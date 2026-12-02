@@ -7,11 +7,22 @@ A free practice app for the **new TOEFL iBT format (from January 21, 2026)**: Re
 ## ⬇ Download
 
 1. Go to **[Releases](../../releases/latest)** and download **`TOEFL_IBT_Prep_2026.zip`**.
-2. Unzip it. You get one folder, `TOEFL_IBT_Prep`.
-3. Double-click **`START_TOEFL.bat`**. The app opens in your browser (Edge or Chrome).
-4. Keep the small server window open while you practise. Allow the microphone for the Speaking section.
+2. **Unblock the zip before you unzip it** (important — see below): right-click the zip → **Properties** → tick **Unblock** at the bottom → **OK**.
+3. Unzip it. You get one folder, `TOEFL_IBT_Prep`.
+4. Double-click **`START_TOEFL.bat`**. The app opens in your browser (Edge or Chrome).
+5. Keep the small server window open while you practise. Allow the microphone for the Speaking section.
 
-Windows 10 or 11. Nothing to install. If Windows shows a SmartScreen warning the first time, choose **More info → Run anyway** (the local server is built from `server/ToeflServer.cs`, included here).
+Windows 10 or 11. Nothing to install. No internet needed after the download.
+
+### ⚠ "Smart App Control blocked…" — what to do
+
+Windows 11 marks every downloaded file as "from the internet". On PCs where **Smart App Control** is on, Windows then refuses to run `START_TOEFL.bat`, and there is no "Run anyway" button. The app is not damaged; Windows just needs to know you trust the file.
+
+- **Fix:** delete the unzipped folder, then right-click **`TOEFL_IBT_Prep_2026.zip` → Properties → tick Unblock → OK**, and unzip it again. `START_TOEFL.bat` will now start normally.
+- **Alternative:** open the unzipped folder, go into **`server`**, and double-click **`ToeflServer.exe`**. It starts the app and opens your browser.
+- If you see the older **SmartScreen** message ("Windows protected your PC") instead, choose **More info → Run anyway**.
+
+The local server is built from `server/ToeflServer.cs`, which is included, so you can see exactly what it does.
 
 ## What's inside
 
