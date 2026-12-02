@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "technology",
+      "text": "Search engines must decide which of the millions of matching pages to list first. Early systems [simply] counted how often the [words] of a query appeared [on] a page, but this was [easily] manipulated by repeating keywords. A major [advance] was to treat links [as] votes: a page that [many] trusted sites link to is [likely] to be useful. Modern engines weigh such signals [together] with hundreds of others, [including] how recently a page was updated and how quickly it loads.",
+      "why": [
+        "Adverb before 'counted' showing that the early method was basic and nothing more.",
+        "Plural noun after 'the'; a query is made up of words, and the plural fits 'appeared'.",
+        "Preposition of place used with 'page': words appear on a page.",
+        "Adverb before the participle 'manipulated'; repeating keywords made cheating simple.",
+        "Noun after 'a major'; a step forward in the technology.",
+        "Pattern 'treat X as Y': links are regarded as votes.",
+        "Quantifier before the plural noun 'sites'; many links from trusted sites suggest quality.",
+        "Pattern 'be likely to' + verb, expressing probability.",
+        "Fixed pairing 'together with', meaning in combination with.",
+        "Preposition introducing examples from the 'hundreds of others'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "history",
+      "text": "In medieval European towns, craftsmen and merchants often organized themselves into guilds. A guild [set] the prices its members [could] charge and checked the [quality] of their goods. Young people [entered] a trade as apprentices, living [with] a master for several [years] while they learned the [skills] of the craft. After this, [they] worked for wages as journeymen. To [become] a master, a journeyman often had to produce a masterpiece that was judged [by] guild officials.",
+      "why": [
+        "Past-tense verb for 'a guild'; to 'set prices' is the usual collocation.",
+        "Modal before the base verb 'charge', expressing what members were allowed to do.",
+        "Noun after 'checked the'; a guild inspected how good the goods were.",
+        "Past-tense verb: young people 'entered a trade', that is, began it.",
+        "Preposition: apprentices lived in the same house as their master.",
+        "Plural noun after 'several'; training lasted a long period of time.",
+        "Plural noun after 'the'; an apprentice learns the skills of a craft.",
+        "Subject pronoun needed before 'worked', referring back to the apprentices.",
+        "Infinitive after 'To' expressing purpose: to become a master.",
+        "Preposition introducing the agent of the passive 'was judged'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "room booking",
+      "title": "Subject: Garden Room booking confirmed - one condition",
+      "body": "From: Bookings, Westbrook Community Centre\nTo: Amara Nwosu\n\nDear Amara,\n\nThank you for your request. I'm pleased to confirm your booking of the Garden Room for the Photography Society's end-of-term party on Saturday 12 April, from 2 to 5 p.m. Your fee of $60 has been received.\n\nThere is one condition. You mentioned that your group would like to use the room's kitchen. Our insurance requires at least one person with a current food safety certificate to be present whenever it is used, so please email us a copy of that person's certificate by Wednesday 9 April. If it does not arrive, your booking will still go ahead, but the kitchen will stay locked.\n\nBest wishes,\nTomás Ferreira\nBookings Coordinator",
+      "questions": [
+        {
+          "q": "What is the main purpose of the email?",
+          "opts": [
+            "To confirm a booking and set a requirement for the kitchen",
+            "To remind Amara that the fee for the room is still unpaid",
+            "To tell Amara that her party has been moved to another date",
+            "To offer the society a larger room that has its own kitchen"
+          ],
+          "skill": "purpose",
+          "why": "The email confirms the Garden Room booking and then explains the one condition for using the kitchen. The fee 'has been received', and the date is unchanged."
+        },
+        {
+          "q": "What will happen if no certificate reaches the centre by 9 April?",
+          "opts": [
+            "The party can be held, but the kitchen cannot be used.",
+            "The booking will be cancelled and the fee given back.",
+            "Amara will have to pay an additional insurance charge.",
+            "A staff member will be sent to supervise the kitchen."
+          ],
+          "skill": "detail",
+          "why": "The writer says that without the certificate 'your booking will still go ahead, but the kitchen will stay locked'. Cancellation, extra charges and supervision are not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "part-time jobs",
+      "title": "Advertisement on a campus jobs board",
+      "body": "# Part-Time Greenhouse Assistant - Hartley Botanical Garden\nThe university's botanical garden is looking for a student to help care for its tropical plant collection.\n- **Hours:** 10-12 per week, mostly weekday mornings from 7 to 10, before the greenhouses open to visitors\n- **Pay:** $17.50 an hour, rising to $21 for the one Sunday a month that each assistant covers\n- **Duties:** watering, repotting, recording plant health and moving bags of soil (up to 15 kg)\n- No gardening experience is required; we will train you. We value reliability above everything else.\n**To apply**, send a short note explaining why the role interests you to garden.jobs@hartley.edu by 28 February. Shortlisted applicants will be invited to a trial morning in the greenhouse, so please bring closed shoes.",
+      "questions": [
+        {
+          "q": "Why is most of the work done early on weekdays?",
+          "opts": [
+            "The tasks have to be finished before visitors arrive.",
+            "The greenhouses become too hot to work in later on.",
+            "Tropical plants must be watered at sunrise every day.",
+            "Assistants are expected to attend lectures from ten."
+          ],
+          "skill": "detail",
+          "why": "The hours are 'mostly weekday mornings from 7 to 10, before the greenhouses open to visitors'. Heat, sunrise watering and lectures are not mentioned."
+        },
+        {
+          "q": "What can be inferred about the kind of person the garden hopes to hire?",
+          "opts": [
+            "Being dependable matters more than knowing about plants.",
+            "A plant science student with experience is strongly preferred.",
+            "The person should be free to work on every Sunday of the month.",
+            "Applicants should already own their own gardening equipment."
+          ],
+          "skill": "inference",
+          "why": "No experience is needed because the garden will provide training, and 'We value reliability above everything else.' Sunday work is only once a month."
+        },
+        {
+          "q": "Why are shortlisted applicants asked to bring closed shoes?",
+          "opts": [
+            "They will spend a morning doing practical greenhouse tasks.",
+            "The garden's rules require closed shoes in every building.",
+            "They will be given a tour of the tropical plant collection.",
+            "Heavy bags of soil may be dropped during the job interview."
+          ],
+          "skill": "inference",
+          "why": "Shortlisted applicants are invited to 'a trial morning in the greenhouse', which suggests they will actually work there, so suitable footwear is needed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "art history",
+      "title": "The Rise of Oil Paint",
+      "text": "For centuries, a popular story held that the Flemish painter Jan van Eyck invented oil paint in the early fifteenth century. The story is appealing but inaccurate. Painters had mixed pigments with drying oils, such as linseed oil, long before his time; cave murals in Afghanistan dating from around the seventh century were painted partly in oil. What van Eyck and his contemporaries in the Low Countries achieved was not the invention of the medium but its refinement.\n\nBefore then, most panel paintings in Europe were made with egg tempera, in which pigment is bound with egg yolk. Tempera dries within minutes, so colors cannot easily be blended on the panel; painters built up shading with many fine strokes instead. Oil, by contrast, does not dry by evaporation but hardens slowly as it absorbs oxygen from the air, a process that can take days. This gave artists time to blend one tone smoothly into another and to make corrections.\n\nOil also allowed painters to apply glazes, thin transparent layers laid one over another. Light passes through these layers and reflects back from the pale ground beneath, giving colors a depth and glow that tempera could rarely match. By the sixteenth century, oil had become the dominant medium across much of Europe.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what is wrong with the popular story about van Eyck?",
+          "opts": [
+            "Oil had been used as a painting medium long before him.",
+            "He painted mainly on cave walls rather than on panels.",
+            "He learned his methods from painters in Afghanistan.",
+            "He lived in the sixteenth century, not the fifteenth."
+          ],
+          "skill": "detail",
+          "why": "The story is 'inaccurate' because painters had mixed pigments with drying oils 'long before his time', as murals from around the seventh century show. No link between van Eyck and Afghan painters is claimed."
+        },
+        {
+          "q": "The word \"refinement\" in the passage is closest in meaning to",
+          "opts": [
+            "improvement",
+            "discovery",
+            "imitation",
+            "popularization"
+          ],
+          "skill": "vocabulary",
+          "why": "Refinement is contrasted with 'invention': van Eyck's circle did not create the medium but made it better, so the word means improvement."
+        },
+        {
+          "q": "According to paragraph 2, why did tempera painters build up shading with many fine strokes?",
+          "opts": [
+            "The paint dried too fast to be blended on the panel.",
+            "Egg yolk made the colors too thick to spread widely.",
+            "Their customers preferred a very detailed style.",
+            "The panels soaked up paint applied in broad strokes."
+          ],
+          "skill": "relationship",
+          "why": "Tempera 'dries within minutes, so colors cannot easily be blended on the panel; painters built up shading with many fine strokes instead'. The fast drying is the cause."
+        },
+        {
+          "q": "What can be inferred about an oil painter who notices a mistake the following day?",
+          "opts": [
+            "The paint may still be soft enough to be changed.",
+            "The entire panel will have to be painted again.",
+            "The error can only be hidden with a layer of tempera.",
+            "The paint will have dried completely by evaporation."
+          ],
+          "skill": "inference",
+          "why": "Oil hardens slowly, 'a process that can take days', which gave artists time 'to make corrections'. A mistake noticed a day later may therefore still be fixable."
+        },
+        {
+          "q": "Why does the author mention the pale ground beneath the glazes?",
+          "opts": [
+            "To explain where the glow of the colors comes from",
+            "To show why oil paintings needed days to dry",
+            "To describe a step that tempera painters left out",
+            "To suggest that oil paintings need strong lighting"
+          ],
+          "skill": "function",
+          "why": "Light passes through the glazes and 'reflects back from the pale ground beneath', which gives colors their 'depth and glow'. The ground is mentioned to explain this effect."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "climate and weather",
+      "title": "When Valleys Trap Cold Air",
+      "text": "Most people learn that air gets colder as you climb a mountain, and on an average day this is true: temperature in the lower atmosphere falls by roughly six or seven degrees Celsius for every kilometer of height. Under certain conditions, however, the pattern is reversed, and a layer of warm air sits on top of colder air near the ground. Meteorologists call this a temperature inversion.\n\nInversions often form on clear, calm nights. Without clouds to hold in heat, the ground loses warmth into space and chills the air just above it. Because cold air is denser than warm air, it slides downhill and collects in valleys and hollows, much as water drains into a basin. By dawn, a valley floor can be several degrees colder than the slopes above it, which is why farmers have traditionally planted frost-sensitive fruit trees on hillsides rather than at the bottom.\n\nAn inversion also acts like a lid. Normally, warm air near the surface rises and carries smoke and exhaust upward, where they spread out. When the coldest air lies at the bottom, this mixing stops, and pollution is trapped close to the ground. In cities built in basins, a stubborn winter inversion can keep a layer of haze in place for days, until wind or a passing storm stirs the air.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what is unusual about a temperature inversion?",
+          "opts": [
+            "Warmer air lies above cooler air near the ground.",
+            "Air cools faster than usual as height increases.",
+            "Temperatures stay the same at every height.",
+            "The air near the ground is warmer than the ground itself."
+          ],
+          "skill": "detail",
+          "why": "Normally temperature falls with height, but in an inversion 'a layer of warm air sits on top of colder air near the ground'. The passage does not say temperature stays the same at all heights."
+        },
+        {
+          "q": "According to paragraph 2, why does cold air collect in valleys?",
+          "opts": [
+            "It is heavier than warm air, so it flows downhill.",
+            "Clouds over the valleys prevent it from rising.",
+            "Water at the bottom of valleys chills the air.",
+            "Wind from the slopes pushes it into the valleys."
+          ],
+          "skill": "detail",
+          "why": "'Because cold air is denser than warm air, it slides downhill and collects in valleys.' Inversions form on calm, clear nights, so clouds and wind are not the cause."
+        },
+        {
+          "q": "What can be inferred about a fruit tree planted at the bottom of a valley?",
+          "opts": [
+            "It faces a greater risk of frost than a tree on a slope.",
+            "It is protected from frost by the air around it.",
+            "It breathes cleaner air than a tree on a hillside.",
+            "It grows faster because the valley stores heat."
+          ],
+          "skill": "inference",
+          "why": "A valley floor can be several degrees colder than the slopes by dawn, which is why farmers plant 'frost-sensitive fruit trees on hillsides rather than at the bottom'."
+        },
+        {
+          "q": "Why does the author say that an inversion \"acts like a lid\"?",
+          "opts": [
+            "To show how it stops air near the ground from rising and mixing",
+            "To explain why inversions develop only above large cities",
+            "To suggest that inversions keep valley floors warm at night",
+            "To describe the shape of the clouds that form over basins"
+          ],
+          "skill": "function",
+          "why": "Normally rising air carries smoke upward, but in an inversion 'this mixing stops, and pollution is trapped close to the ground', just as a lid keeps things inside a pot."
+        },
+        {
+          "q": "The word \"stubborn\" in the passage is closest in meaning to",
+          "opts": [
+            "persistent",
+            "unexpected",
+            "harmful",
+            "shallow"
+          ],
+          "skill": "vocabulary",
+          "why": "The inversion keeps the haze in place 'for days' until wind or a storm breaks it up, so it is long-lasting and hard to remove: persistent."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "zoology",
+      "text": "New Caledonian crows are among the few animals known to make tools. In the wild, they [shape] twigs into hooks [and] use them to pull insect larvae [out] of holes in dead wood. They [also] cut strips from the stiff [leaves] of pandanus plants, [leaving] a stepped edge. Young [birds] learn partly by watching [their] parents, [while] different [groups] produce slightly different tool designs.",
+      "why": [
+        "Verb for 'they' in the pattern 'shape X into Y'.",
+        "Conjunction joining two verbs with the same subject: shape and use.",
+        "Pattern 'pull something out of' a place.",
+        "Adverb adding a second tool-making behaviour.",
+        "Plural noun after 'stiff'; strips are cut from the leaves of a plant.",
+        "Participle clause describing the result of cutting: it leaves a stepped edge.",
+        "Plural noun after 'Young'; the young crows.",
+        "Possessive before 'parents'; the young birds watch their own parents.",
+        "Conjunction linking two facts that are true at the same time.",
+        "Plural noun after 'different'; populations of crows in different places."
+      ],
+      "alt": { "8": ["these", "those"] }
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "volunteering",
+      "title": "Flyer on a library notice board",
+      "body": "# Volunteers Needed: Riverside Book Swap\nHelp us sort donated books for the Riverside Library book swap!\n- Saturday 8 March, 9 a.m. to 1 p.m.\n- No experience needed\n- Free lunch for all volunteers\nPlease wear comfortable clothes. Some boxes are heavy, so we also need a few people who can carry them up from the basement.\nSign up at the front desk by Thursday 6 March.",
+      "questions": [
+        {
+          "q": "What is the purpose of the flyer?",
+          "opts": [
+            "To find helpers for a library event",
+            "To ask people to donate their old books",
+            "To advertise a sale of used books",
+            "To announce new opening hours"
+          ],
+          "skill": "purpose",
+          "why": "The flyer asks for volunteers to 'help us sort donated books' for the book swap. It does not ask for donations or mention a sale."
+        },
+        {
+          "q": "What will some volunteers be asked to do?",
+          "opts": [
+            "Bring boxes up from downstairs",
+            "Prepare lunch for the other helpers",
+            "Work at the front desk on Thursday",
+            "Collect books from people's homes"
+          ],
+          "skill": "detail",
+          "why": "The flyer says 'we also need a few people who can carry them up from the basement'. Lunch is provided for volunteers, and Thursday is the sign-up deadline."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "tutoring",
+      "title": "Schedule posted outside the Writing Centre",
+      "body": "# Writing Centre: Drop-In Tutoring, Week of 17 March\nDay | Time | Tutor | Place\nMonday | 10:00 a.m.-12:00 p.m. | Priya | Room 105\nTuesday | 1:00-3:00 p.m. | Daniel | Room 105\nWednesday | 10:00 a.m.-12:00 p.m. | Priya | Online only\nThursday | 4:00-6:00 p.m. | Keiko | Room 210\n- Sessions are 20 minutes long. No appointment is needed.\n- Please bring a printed copy of your essay.\n- The centre is closed on Friday.",
+      "questions": [
+        {
+          "q": "Marco is free only after 3 p.m. He wants to meet a tutor in person. When should he go?",
+          "opts": [
+            "Thursday",
+            "Tuesday",
+            "Wednesday",
+            "Friday"
+          ],
+          "skill": "detail",
+          "why": "Thursday's session runs from 4:00 to 6:00 p.m. in Room 210. Tuesday's session ends at 3:00, Wednesday's is online only, and the centre is closed on Friday."
+        },
+        {
+          "q": "What should students bring to a session?",
+          "opts": [
+            "A paper copy of their essay",
+            "A booking confirmation number",
+            "Their student ID card",
+            "A laptop with their essay"
+          ],
+          "skill": "detail",
+          "why": "The schedule says, 'Please bring a printed copy of your essay.' No appointment is needed, so there is no booking confirmation."
+        },
+        {
+          "q": "What is true about the Wednesday session?",
+          "opts": [
+            "Students cannot meet the tutor in a room.",
+            "It is longer than the other sessions.",
+            "Students must make an appointment first.",
+            "It is led by a different tutor each week."
+          ],
+          "skill": "detail",
+          "why": "Wednesday's session is 'Online only'. All sessions are drop-in and twenty minutes long."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "medicine and health",
+      "text": "Before the 1840s, surgery was performed on fully conscious patients. Because the pain was [unbearable], surgeons were [valued] above all for their [speed], and operations inside the chest or abdomen were [rarely] attempted. The [introduction] of ether and, soon afterwards, chloroform [allowed] surgeons to work slowly and [carefully] for the first [time]. Yet anesthesia alone did not make surgery [safe]; many patients still [died] from infections until antiseptic methods were adopted later in the century.",
+      "why": [
+        "Adjective after 'was' describing pain so great that it could not be endured.",
+        "Passive participle in 'were valued for', meaning admired or prized.",
+        "Noun after 'their'; without anesthesia, a fast surgeon caused less suffering.",
+        "Adverb before 'attempted'; such operations were seldom tried.",
+        "Noun after 'The' and before 'of': the arrival of new substances in medicine.",
+        "Verb in the pattern 'allow someone to do something'.",
+        "Adverb paired with 'slowly' describing how surgeons could now work.",
+        "Fixed phrase 'for the first time'.",
+        "Adjective after 'make surgery'; 'Yet' signals that dangers remained.",
+        "Past-tense verb in 'died from infections', explaining why surgery was still not safe."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "astronomy",
+      "title": "Curtains of Light at the Poles",
+      "text": "The Sun continuously releases a stream of electrically charged particles, mostly electrons and protons, known as the solar wind. Traveling at several hundred kilometers per second, it reaches Earth in a few days. Most of these particles never enter the atmosphere, because Earth's magnetic field deflects them, much as a rock in a stream diverts the water around it.\n\nThe field does not offer equal protection everywhere, however. Its lines converge near the magnetic poles, and some particles, after being stored and accelerated on Earth's night side, are channeled along these lines into the upper atmosphere. There they collide with atoms and molecules of gas, transferring energy that the gas then gives off as light. The result is the aurora, which usually appears in an oval band around each magnetic pole rather than directly above it.\n\nAn aurora's color reveals which gas is glowing and at what height. Oxygen at roughly 100 to 250 kilometers produces the most common color, a pale green, while oxygen higher still, where the air is extremely thin, emits a deep red. Nitrogen adds blue and purple tones, often along the lower edges. When the Sun ejects an unusually large burst of material, the oval expands toward the equator, and auroras appear in places that rarely see them.",
+      "questions": [
+        {
+          "q": "Why does the author compare Earth's magnetic field to a rock in a stream?",
+          "opts": [
+            "To illustrate how most particles are steered around the planet",
+            "To suggest that the field brings the solar wind to a stop",
+            "To show that the field is weaker in some places than others",
+            "To explain how particles are stored on Earth's night side"
+          ],
+          "skill": "function",
+          "why": "The field 'deflects' the particles 'much as a rock in a stream diverts the water around it'. The comparison shows particles flowing past Earth, not being stopped."
+        },
+        {
+          "q": "The word \"converge\" in the passage is closest in meaning to",
+          "opts": [
+            "come together",
+            "grow weaker",
+            "change direction",
+            "spread apart"
+          ],
+          "skill": "vocabulary",
+          "why": "The field lines converge near the poles, where they meet and channel particles into the atmosphere; converge means come together."
+        },
+        {
+          "q": "According to paragraph 2, where is an aurora usually seen?",
+          "opts": [
+            "In a ring at some distance from each magnetic pole",
+            "Directly above the two magnetic poles of the planet",
+            "On the side of the planet that is facing the Sun",
+            "Wherever the magnetic field lines are farthest apart"
+          ],
+          "skill": "detail",
+          "why": "The aurora 'usually appears in an oval band around each magnetic pole rather than directly above it'. The night side is where particles are stored, not the day side."
+        },
+        {
+          "q": "What can be inferred about a deep red aurora?",
+          "opts": [
+            "It is produced higher up than the common green light.",
+            "It is caused mainly by nitrogen rather than oxygen.",
+            "It is the color that observers see most often.",
+            "It forms where the atmosphere is at its densest."
+          ],
+          "skill": "inference",
+          "why": "Green comes from oxygen at about 100 to 250 kilometers, while red comes from 'oxygen higher still, where the air is extremely thin'. Green, not red, is the most common color."
+        },
+        {
+          "q": "What can be inferred about people who live far from the poles?",
+          "opts": [
+            "Their best chance comes after unusually strong solar activity.",
+            "They usually see only the blue and purple edges of auroras.",
+            "They can see auroras only when the solar wind is very weak.",
+            "They need special instruments to see the light of an aurora."
+          ],
+          "skill": "inference",
+          "why": "When the Sun ejects 'an unusually large burst of material, the oval expands toward the equator', so auroras then reach places that rarely see them. Strong, not weak, activity is required."
+        }
+      ]
+    }
+  ]
+}

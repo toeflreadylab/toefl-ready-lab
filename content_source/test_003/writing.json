@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "What's your new apartment like?",
+      "pre": "It's", "chunks": ["a lot", "quieter", "than", "my old", "one"], "post": ".",
+      "sentence": "It's a lot quieter than my old one.",
+      "focus": "comparative with 'a lot' and substitute 'one'",
+      "why": "'A lot' strengthens the comparative 'quieter', 'than' introduces the comparison, and 'one' replaces the noun 'apartment' after the adjective 'old'."
+    },
+    {
+      "prompt": "Have you seen my umbrella anywhere?",
+      "pre": "I think", "chunks": ["you", "left it", "in", "the hallway"], "post": ".",
+      "sentence": "I think you left it in the hallway.",
+      "focus": "object pronoun and phrase of place",
+      "why": "After 'I think' comes a normal clause: subject + verb + object pronoun, followed by the place phrase 'in the hallway'."
+    },
+    {
+      "prompt": "Why didn't you answer when I called?",
+      "pre": "My phone", "chunks": ["was", "switched off", "during", "the exam"], "post": ".",
+      "extra": ["switching"],
+      "sentence": "My phone was switched off during the exam.",
+      "focus": "past simple passive",
+      "why": "The passive is 'was' + past participle. 'Switching' would mean the phone itself was doing the action, and it cannot be followed directly by 'off during' in this sentence."
+    },
+    {
+      "prompt": "Can you come to the study group tonight?",
+      "pre": "I'd love to, but", "chunks": ["I", "have to", "finish", "an essay first"], "post": ".",
+      "sentence": "I'd love to, but I have to finish an essay first.",
+      "focus": "'have to' + base verb",
+      "why": "'Have to' expresses obligation and is followed by the base verb 'finish' and then its object."
+    },
+    {
+      "prompt": "Do you know where the seminar is?",
+      "pre": "The professor", "chunks": ["didn't", "tell us", "which room", "it's", "in"], "post": ".",
+      "extra": ["is it"],
+      "sentence": "The professor didn't tell us which room it's in.",
+      "focus": "embedded question",
+      "why": "An embedded question uses statement word order: 'which room' + subject + verb. The question order 'is it' is not possible after 'tell us'."
+    },
+    {
+      "prompt": "How was the concert last night?",
+      "pre": "It was", "chunks": ["so crowded", "that", "we could", "hardly", "move"], "post": ".",
+      "sentence": "It was so crowded that we could hardly move.",
+      "focus": "so + adjective + that; position of 'hardly'",
+      "why": "'So' + adjective is followed by a 'that' clause of result. The adverb 'hardly' goes between the modal 'could' and the main verb."
+    },
+    {
+      "prompt": "Are you going to take the job at the bookstore?",
+      "pre": "I'm", "chunks": ["thinking of", "turning", "it", "down"], "post": ".",
+      "extra": ["turn"],
+      "sentence": "I'm thinking of turning it down.",
+      "focus": "preposition + gerund; separable phrasal verb",
+      "why": "After the preposition 'of' we need the -ing form, so 'turn' is wrong. With the phrasal verb 'turn down', a pronoun object must go between the verb and the particle."
+    },
+    {
+      "prompt": "Why is everyone standing outside the building?",
+      "pre": "We", "chunks": ["weren't", "allowed", "to go back", "in", "until", "the alarm stopped"], "post": ".",
+      "sentence": "We weren't allowed to go back in until the alarm stopped.",
+      "focus": "passive 'be allowed to' + time clause",
+      "why": "'Be allowed' is followed by the infinitive with 'to'. The time clause with 'until' comes after the main clause and uses the past simple."
+    },
+    {
+      "prompt": "Did you get a good grade on the quiz?",
+      "pre": "I would have", "chunks": ["done", "better", "if", "I had", "slept", "more"], "post": ".",
+      "alt": [["done", "more", "if", "I had", "slept", "better"]],
+      "sentence": "I would have done better if I had slept more.",
+      "focus": "third conditional",
+      "why": "For an unreal past situation, the result clause uses 'would have' + past participle and the 'if' clause uses the past perfect: 'if I had slept'."
+    },
+    {
+      "prompt": "Who should I ask about the scholarship?",
+      "pre": "The advisor", "chunks": ["whose", "office", "is", "next to", "the elevator"], "post": "can help you.",
+      "sentence": "The advisor whose office is next to the elevator can help you.",
+      "focus": "relative clause with 'whose'",
+      "why": "'Whose' is followed directly by the noun it possesses ('office'), and the whole relative clause comes between the subject 'the advisor' and the main verb 'can help'."
+    }
+  ],
+  "email": {
+    "scenario": "You live in a small apartment building. For several weeks, the shared recycling bins behind the building have been full long before collection day, and some residents have put the wrong things in them, so the collection truck has twice refused to empty them. Your neighbor, Mrs. Novak, has lived in the building for many years and knows the building manager well. Write an email to Mrs. Novak.",
+    "to": "Mrs. Novak",
+    "subject_hint": "Recycling bins behind our building",
+    "bullets": [
+      "Describe the problem with the recycling bins",
+      "Suggest one or two ways to solve it",
+      "Ask Mrs. Novak for her help"
+    ],
+    "keywords": [
+      ["recycling", "bins", "full", "overflowing", "collection", "truck", "wrong items", "food waste"],
+      ["suggest", "sign", "extra bin", "another bin", "could", "idea", "solve", "notice"],
+      ["help", "would you", "could you", "speak to", "manager", "ask", "grateful", "together"]
+    ],
+    "register": "semi-formal",
+    "sample": "Subject: Recycling bins behind our building\n\nDear Mrs. Novak,\n\nI hope you are well. I am your neighbor from the second floor, and I am writing about the recycling bins behind our building.\n\nFor the last few weeks, the bins have been full several days before collection, and bags are left on the ground. In addition, some people put food waste in them, so the truck has refused to empty them twice.\n\nI think two things could help. First, we could put up a simple sign showing what can be recycled. Second, we could ask the manager for one more bin.\n\nSince you know Mr. Haddad well, would you be willing to speak to him about an extra bin? I would be happy to make the sign myself.\n\nThank you very much for your help.\n\nBest regards,\nAmara Diallo",
+    "why_effective": [
+      "The writer says who she is and why she is writing in the first two sentences, which matters when the reader is a neighbor she may not know well.",
+      "The problem is described with two concrete facts (bins full early, the truck refusing to empty them) rather than a general complaint.",
+      "The two suggestions are clearly separated with 'First' and 'Second', so they are easy to find.",
+      "The request is specific and polite ('would you be willing to ...'), and it explains why Mrs. Novak is the right person to ask.",
+      "The writer offers to do part of the work herself, which makes the neighbor more likely to agree."
+    ],
+    "phrases": [
+      "I am writing about ...",
+      "For the last few weeks, ...",
+      "In addition, ...",
+      "I think two things could help.",
+      "Would you be willing to ...?",
+      "I would be happy to ...",
+      "Thank you very much for your help."
+    ],
+    "pitfalls": [
+      "Complaining about other residents at length instead of proposing a solution",
+      "Asking for 'help' in general without saying exactly what you would like the neighbor to do",
+      "Using a tone that is too demanding for a request to a neighbor ('You must talk to the manager')"
+    ]
+  },
+  "discussion": {
+    "course": "Introduction to Sociology",
+    "professor": "Doctor Lindqvist",
+    "prof_post": "This week we are examining the transition from school to adult life. In some countries it is common for young people to take a \"gap year\" between high school and university in order to work, travel or volunteer. Supporters believe this year helps students mature and choose their studies more wisely. Others see it as a delay that many families cannot afford. In your opinion, is a gap year before university valuable? Why or why not?",
+    "students": [
+      {
+        "name": "Hamid",
+        "post": "I think a gap year is valuable. Many eighteen-year-olds choose a major without knowing what they really enjoy, and then they change programs and lose time anyway. A year of working gives you a clearer idea of what you want, so you study with more purpose when you finally start."
+      },
+      {
+        "name": "Sofia",
+        "post": "I'm not convinced. After a year away from school, it is hard to return to studying, and some students lose skills, especially in math. Also, your friends move ahead without you. I think it is better to keep your momentum and use summer vacations for work or travel instead."
+      }
+    ],
+    "keywords": ["gap year", "university", "experience", "mature", "work", "travel", "delay", "momentum", "independence", "plan"],
+    "sample": "I believe a gap year can be very valuable, but only if it has a clear plan. Sofia is right that a year of doing nothing can make it hard to return to studying. However, a year with a purpose is different. My older cousin, for example, worked in a hotel for eight months before university. She saved enough money to pay for her first year, and she also discovered that she liked dealing with customers, so she chose to study tourism management. I would add one point that nobody has mentioned: a gap year teaches independence. Students who have already managed a job, a budget and a schedule usually cope better with university life, where nobody tells you what to do. For these reasons, I think universities should not just allow gap years but help students plan them, so that the year becomes an investment rather than a break.",
+    "why_effective": [
+      "The first sentence gives a clear position and a condition, so the reader knows the argument from the start.",
+      "It engages with Sofia by name, accepts the part of her point that is fair, and then explains where it stops applying.",
+      "The cousin's story is short but specific (a hotel, eight months, tourism management) and supports two benefits: money and a better choice of studies.",
+      "It adds an idea neither classmate raised, independence, and signals this clearly ('one point that nobody has mentioned').",
+      "The last sentence goes one step further than a summary by suggesting what universities could do."
+    ],
+    "vocab": [
+      { "term": "a gap year", "meaning": "a year between school and university spent working, traveling or volunteering" },
+      { "term": "keep your momentum", "meaning": "continue without stopping, so that progress stays easy" },
+      { "term": "with a purpose", "meaning": "with a clear aim, not by accident" },
+      { "term": "cope with something", "meaning": "deal successfully with a difficult situation" },
+      { "term": "manage a budget", "meaning": "plan how to spend a limited amount of money" },
+      { "term": "an investment", "meaning": "something you spend time or money on now in order to gain a benefit later" },
+      { "term": "mature", "meaning": "to become more adult in the way you think and behave" }
+    ],
+    "structure_tip": "State your position with a condition → respond to one classmate by name → give a specific example → add a new point → finish with a recommendation.",
+    "pitfalls": [
+      "Listing the advantages and disadvantages without ever saying which side you are on",
+      "Repeating Hamid's argument about choosing a major without adding a new reason or example",
+      "Writing about gap years in general ('travel broadens the mind') without any concrete case"
+    ]
+  }
+}

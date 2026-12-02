@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "How do I get a permit to park on campus?",
+      "pre": "You", "chunks": ["can", "apply", "for one", "online"], "post": ".",
+      "alt": [["can", "apply", "online", "for one"]],
+      "sentence": "You can apply for one online.",
+      "focus": "modal + verb + prepositional phrase",
+      "why": "The modal 'can' is followed by the base verb 'apply'; 'apply for' takes the object 'one' (a permit), and the adverb 'online' usually comes last, although 'apply online for one' is also correct."
+    },
+    {
+      "prompt": "Have you ever been to the art museum downtown?",
+      "pre": "No,", "chunks": ["I've", "never", "had", "the chance"], "post": ".",
+      "extra": ["have"],
+      "sentence": "No, I've never had the chance.",
+      "focus": "present perfect with 'never'",
+      "why": "'Never' goes between the auxiliary ('I've') and the past participle 'had'. The base form 'have' cannot follow 'I've'."
+    },
+    {
+      "prompt": "What did the library assistant say about your overdue book?",
+      "pre": "She told me", "chunks": ["to return", "the book", "by", "Friday"], "post": ".",
+      "extra": ["returning"],
+      "sentence": "She told me to return the book by Friday.",
+      "focus": "tell + object + infinitive",
+      "why": "The pattern is 'tell someone to do something', so the infinitive 'to return' follows 'me'. 'By' introduces the deadline."
+    },
+    {
+      "prompt": "Do you know where the study group is meeting?",
+      "pre": "I'm not sure", "chunks": ["which room", "we're", "meeting", "in"], "post": ".",
+      "sentence": "I'm not sure which room we're meeting in.",
+      "focus": "embedded question with final preposition",
+      "why": "An embedded question uses statement word order (which room + subject + verb), and the preposition 'in' can stay at the end in natural speech."
+    },
+    {
+      "prompt": "What made you pick this university?",
+      "pre": "It has", "chunks": ["one of", "the best", "engineering", "programs"], "post": "in the country.",
+      "sentence": "It has one of the best engineering programs in the country.",
+      "focus": "one of + superlative + plural noun",
+      "why": "'One of' is followed by a superlative and a plural noun: 'one of the best ... programs'. The noun 'engineering' describes the programs, so it comes before them."
+    },
+    {
+      "prompt": "Have you finished the group project?",
+      "pre": "Almost. We", "chunks": ["just", "need", "to add", "the conclusion"], "post": ".",
+      "sentence": "Almost. We just need to add the conclusion.",
+      "focus": "adverb position + need + infinitive",
+      "why": "The adverb 'just' comes before the main verb 'need', which is followed by an infinitive ('to add') and its object."
+    },
+    {
+      "prompt": "Is the new cafe any good?",
+      "pre": "The sandwiches", "chunks": ["they", "sell", "are", "surprisingly", "cheap"], "post": ".",
+      "sentence": "The sandwiches they sell are surprisingly cheap.",
+      "focus": "relative clause without a relative pronoun",
+      "why": "'They sell' is a reduced relative clause describing 'the sandwiches'; the main verb 'are' follows the whole subject, and 'surprisingly' modifies the adjective 'cheap'."
+    },
+    {
+      "prompt": "What would you do if you missed the last bus home?",
+      "pre": "I", "chunks": ["would", "probably", "call", "a taxi"], "post": ".",
+      "extra": ["will"],
+      "sentence": "I would probably call a taxi.",
+      "focus": "second conditional result clause",
+      "why": "An answer to a hypothetical 'what would you do' question uses 'would' + base verb; 'probably' usually sits between 'would' and the verb. 'Will' does not match the imaginary situation.",
+      "alt": [["probably", "would", "call", "a taxi"]]
+    },
+    {
+      "prompt": "Why was the outdoor concert moved inside?",
+      "pre": "It", "chunks": ["was", "moved", "because", "rain", "was expected"], "post": ".",
+      "sentence": "It was moved because rain was expected.",
+      "focus": "passive voice in two clauses",
+      "why": "Both clauses use the past passive ('was' + past participle) because the people who moved the concert and expected rain are not important; 'because' joins the reason."
+    },
+    {
+      "prompt": "Is it worth joining the hiking club?",
+      "pre": "Definitely. It's", "chunks": ["a great way", "to meet", "people", "who", "enjoy", "the outdoors"], "post": ".",
+      "sentence": "Definitely. It's a great way to meet people who enjoy the outdoors.",
+      "focus": "noun + infinitive + relative clause",
+      "why": "'A great way' is followed by an infinitive of purpose ('to meet people'), and the relative clause 'who enjoy the outdoors' comes right after 'people', the noun it describes."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking a Modern History course with Professor Haddad. A research essay is due this Friday. Last week your family celebrated your grandparents' fiftieth wedding anniversary in your hometown, and you were responsible for helping to organize the event. It took several days, and you have fallen behind with the essay. Write an email to Professor Haddad.",
+    "to": "Professor Haddad",
+    "subject_hint": "Request for an extension",
+    "bullets": [
+      "Explain why you have fallen behind with the essay",
+      "Ask for an extension and say how much time you need",
+      "Describe what you have already completed"
+    ],
+    "keywords": [
+      ["family", "anniversary", "grandparents", "organize", "event", "celebration", "hometown", "fallen behind"],
+      ["extension", "extra time", "deadline", "submit", "monday", "tuesday", "wednesday", "few days"],
+      ["finished", "completed", "outline", "draft", "research", "sources", "already", "half"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request for an extension on the research essay\n\nDear Professor Haddad,\n\nI am a student in your Modern History class, and I am writing to ask for a short extension on the research essay due this Friday.\n\nLast week my family celebrated my grandparents' fiftieth wedding anniversary, and I was responsible for helping to organize the event in my hometown. It took much more time than I expected, so I have fallen behind with my writing.\n\nI have already finished my research and prepared a detailed outline, and about half of the first draft is written. I believe I could submit a complete, carefully edited essay by next Tuesday, if that would be acceptable.\n\nI understand that the deadline applies to everyone, and I apologize for any inconvenience. Thank you for considering my request.\n\nSincerely,\nLucia Ferreira",
+    "why_effective": [
+      "The first paragraph identifies the writer's class and states the request immediately.",
+      "The reason is honest and brief, and it takes responsibility ('I have fallen behind') instead of making excuses.",
+      "Describing the completed research, outline and half draft shows the professor that the student has been working and needs only a little more time.",
+      "The new deadline is specific (next Tuesday) and modest, which makes the request easy to accept.",
+      "The closing shows respect for the rules ('the deadline applies to everyone') while keeping a polite, formal tone."
+    ],
+    "phrases": [
+      "I am writing to ask for a short extension on ...",
+      "I was responsible for helping to organize ...",
+      "It took much more time than I expected.",
+      "I have fallen behind with ...",
+      "I believe I could submit ... by ..., if that would be acceptable.",
+      "I apologize for any inconvenience.",
+      "Thank you for considering my request."
+    ],
+    "pitfalls": [
+      "Asking for 'more time' without naming a new date",
+      "Spending most of the email describing the family event in detail",
+      "Sounding as if the extension is expected rather than requested"
+    ]
+  },
+  "discussion": {
+    "course": "Ethics",
+    "professor": "Doctor Mensah",
+    "prof_post": "This week we are discussing our responsibilities toward animals. Millions of people keep dogs, cats, birds and fish at home, and many see them as members of the family. Others argue that keeping an animal for our own enjoyment limits its freedom and natural behavior, especially when it spends most of its life indoors or in a cage. What do you think? Is it ethically acceptable to keep animals as pets? Why or why not?",
+    "students": [
+      {
+        "name": "Hana",
+        "post": "I think it is acceptable as long as the owner takes good care of the animal. Most dogs and cats today could not survive in the wild, because people have bred them for thousands of years to live with humans. A pet in a caring home gets food, safety and medical care, which many wild animals never have."
+      },
+      {
+        "name": "Diego",
+        "post": "I'm less comfortable with it. Dogs and cats may be fine, but many people buy birds, reptiles or fish that live in small cages or tanks for their whole lives. These animals cannot fly, swim or explore the way they would naturally. I think we keep them mainly for our own entertainment, not for their benefit."
+      }
+    ],
+    "keywords": ["pets", "animals", "ethical", "freedom", "cage", "shelter", "adopt", "responsibility", "natural behavior", "care"],
+    "sample": "I think keeping pets is acceptable, but only when the animal's needs come before the owner's wishes. I agree with Diego that a parrot alone in a small cage is a sad sight, so I would not defend every kind of pet. However, there is a point that neither classmate mentioned: animal shelters are full of dogs and cats that already need homes. Adopting one of them does not take an animal from nature. Instead, it gives that animal a better life. My neighbors adopted an older dog from a shelter two years ago, and he changed from a nervous, thin animal into a healthy, relaxed one. In my view, the real ethical question is less about whether we keep pets and more about which animals we choose and how we treat them. Owners who learn what their animal needs are doing nothing wrong.",
+    "why_effective": [
+      "The opening sentence gives a clear position with a condition, so the reader knows exactly where the writer stands.",
+      "It agrees with part of Diego's argument by name, which shows real engagement instead of simple repetition.",
+      "It adds a new idea, adopting animals from shelters, that neither student raised.",
+      "A short, concrete example (the neighbors' dog) makes the argument believable.",
+      "The conclusion reframes the question, which gives the response a thoughtful ending."
+    ],
+    "vocab": [
+      { "term": "ethically acceptable", "meaning": "right according to moral principles" },
+      { "term": "come before", "meaning": "be more important than" },
+      { "term": "a sad sight", "meaning": "something unpleasant or upsetting to see" },
+      { "term": "an animal shelter", "meaning": "a place that cares for animals without homes until they are adopted" },
+      { "term": "adopt", "meaning": "take an animal or child into your home and care for it" },
+      { "term": "natural behavior", "meaning": "the way an animal acts in the wild" },
+      { "term": "less about X and more about Y", "meaning": "a way to say that Y is the more important issue" }
+    ],
+    "structure_tip": "State your position with any condition → agree or disagree with one classmate by name → add a new reason → support it with a short example → end by restating or reframing the question.",
+    "pitfalls": [
+      "Repeating Hana's point about care and safety without adding anything new",
+      "Discussing only one kind of animal and ignoring the broader question",
+      "Using strong emotional language instead of reasons and examples"
+    ]
+  }
+}

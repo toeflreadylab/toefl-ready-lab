@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Have you decided where you'll live next year?",
+      "pre": "I'm", "chunks": ["thinking of", "moving", "somewhere", "closer to", "campus"], "post": ".",
+      "extra": ["move"],
+      "sentence": "I'm thinking of moving somewhere closer to campus.",
+      "focus": "gerund after a preposition",
+      "why": "After the preposition 'of' the verb takes the -ing form, so 'moving', not 'move'. 'Somewhere closer to campus' is a place phrase after the verb."
+    },
+    {
+      "prompt": "What did the woman at the library desk want from you?",
+      "pre": "She asked", "chunks": ["whether", "I could", "return it", "by the end", "of the week"], "post": ".",
+      "extra": ["could I"],
+      "sentence": "She asked whether I could return it by the end of the week.",
+      "focus": "embedded yes/no question",
+      "why": "A reported yes/no question uses 'whether' + normal statement word order ('I could'), not question order ('could I')."
+    },
+    {
+      "prompt": "Is the new café on Elm Street worth trying?",
+      "pre": "It's", "chunks": ["not as", "cheap", "as", "the old one,", "but", "the coffee's"], "post": "far better.",
+      "sentence": "It's not as cheap as the old one, but the coffee's far better.",
+      "focus": "'not as ... as' comparison; intensified comparative",
+      "why": "Negative comparison uses 'not as' + adjective + 'as'. After the contrast word 'but', 'far' strengthens the comparative 'better'."
+    },
+    {
+      "prompt": "Why did your chemistry lab run so late yesterday?",
+      "pre": "The equipment", "chunks": ["we needed", "hadn't been", "set up", "by the time", "we arrived"], "post": ".",
+      "alt": [["we needed", "by the time", "we arrived", "hadn't been", "set up"]],
+      "sentence": "The equipment we needed hadn't been set up by the time we arrived.",
+      "focus": "contact relative clause; past perfect passive",
+      "why": "'We needed' is a relative clause with the pronoun 'that' left out. The past perfect passive 'hadn't been set up' shows the setting up was not complete before the arrival."
+    },
+    {
+      "prompt": "Why is the north entrance of the library closed?",
+      "pre": "The steps", "chunks": ["leading up", "to it", "are", "being", "repaired"], "post": "after the frost damage.",
+      "sentence": "The steps leading up to it are being repaired after the frost damage.",
+      "focus": "reduced active relative clause; present continuous passive",
+      "why": "'Leading up to it' is a reduced relative clause meaning 'which lead up to it'. The main verb is the present continuous passive 'are being repaired'."
+    },
+    {
+      "prompt": "What makes Professor Haddad's course so popular?",
+      "pre": "Her", "chunks": ["habit of", "linking", "every theory", "to", "a real-world", "case"], "post": "keeps students engaged.",
+      "alt": [["habit of", "linking", "a real-world", "case", "to", "every theory"]],
+      "sentence": "Her habit of linking every theory to a real-world case keeps students engaged.",
+      "focus": "complex noun phrase with a gerund as subject",
+      "why": "The whole subject is 'her habit of linking every theory to a real-world case'; 'habit of' takes a gerund, and the singular verb 'keeps' agrees with 'habit'."
+    },
+    {
+      "prompt": "How did your experiment turn out in the end?",
+      "pre": "Had", "chunks": ["we", "checked", "the readings", "earlier,", "we would have", "saved"], "post": "a whole day.",
+      "sentence": "Had we checked the readings earlier, we would have saved a whole day.",
+      "focus": "inverted third conditional",
+      "why": "'Had we checked' replaces 'If we had checked' in a formal third conditional. The result clause uses 'would have' + past participle."
+    },
+    {
+      "prompt": "Did the guest lecture live up to the hype?",
+      "pre": "Rarely", "chunks": ["have I", "heard", "anyone", "explain", "such", "a complex topic"], "post": "so clearly.",
+      "extra": ["I have"],
+      "sentence": "Rarely have I heard anyone explain such a complex topic so clearly.",
+      "focus": "negative inversion after 'rarely'",
+      "why": "When 'rarely' begins the sentence, the auxiliary comes before the subject: 'have I heard'. 'Hear someone do something' takes the bare infinitive 'explain'."
+    },
+    {
+      "prompt": "Did your group manage to finish the report on time?",
+      "pre": "Not until", "chunks": ["the night", "before", "the deadline", "did we", "manage to", "agree"], "post": "on a title.",
+      "extra": ["we did"],
+      "sentence": "Not until the night before the deadline did we manage to agree on a title.",
+      "focus": "inversion after 'not until'",
+      "why": "A sentence opening with 'not until' + time phrase inverts the main clause: 'did we manage'. 'Manage to' is followed by the base verb 'agree'."
+    },
+    {
+      "prompt": "Why did the committee turn down the stadium proposal?",
+      "pre": "Lacking", "chunks": ["any", "reliable", "cost estimate,", "the plan", "was judged", "too risky"], "post": "to fund.",
+      "sentence": "Lacking any reliable cost estimate, the plan was judged too risky to fund.",
+      "focus": "participle clause of reason; 'too' + adjective + infinitive",
+      "why": "'Lacking any reliable cost estimate' is a reduced clause meaning 'because it lacked'; its implied subject is 'the plan'. 'Too risky to fund' uses 'too' + adjective + to-infinitive."
+    }
+  ],
+  "email": {
+    "scenario": "You live in Harrow Hall, a university residence that normally closes during the three-week winter break. You have just been offered a paid research assistant position in a campus lab that runs through the break, and your family lives a long and expensive flight away. Write an email to the residence manager, Ms. Okonjo.",
+    "to": "Ms. Okonjo, Residence Manager",
+    "subject_hint": "Request to stay in residence over the winter break",
+    "bullets": [
+      "Explain why you need to stay in residence during the break",
+      "Ask what conditions or extra costs would apply",
+      "Ask about one practical arrangement, such as meals or building access"
+    ],
+    "keywords": [
+      ["research", "position", "lab", "job", "work", "flight", "expensive", "break"],
+      ["fee", "cost", "charge", "conditions", "rules", "different room", "move", "pay"],
+      ["meals", "dining hall", "kitchen", "access", "key card", "laundry", "closed", "food"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request to stay in Harrow Hall over the winter break\n\nDear Ms. Okonjo,\n\nI am a second-year student in Room 312 of Harrow Hall, and I am writing to ask whether I could stay in residence during the winter break.\n\nProfessor Nakamura has offered me a paid research assistant position in the soil science lab from December 18 to January 6. Flying home and back would cost more than I would earn, so staying on campus is the only practical option.\n\nCould you tell me whether there is an extra fee for staying, and whether I would need to move to a different room or building? I would of course follow any additional rules.\n\nI also understand that the dining hall closes over the break. Would I be able to use the ground-floor kitchen?\n\nThank you for considering my request.\n\nSincerely,\nTomás Rivera",
+    "why_effective": [
+      "The first paragraph identifies the writer and states the request in a single sentence.",
+      "The reason is specific and verifiable: a named professor, a lab and exact dates, plus a clear explanation of why going home is impractical.",
+      "Both questions about conditions are concrete (a fee, a possible room change), and the writer shows willingness to follow extra rules.",
+      "The practical question shows the writer has thought ahead about the closed dining hall.",
+      "The tone is polite and formal without being stiff, and each paragraph has one job."
+    ],
+    "phrases": [
+      "I am writing to ask whether I could ...",
+      "... is the only practical option.",
+      "Could you tell me whether ...?",
+      "I would of course follow any additional rules.",
+      "I also understand that ...",
+      "Thank you for considering my request."
+    ],
+    "pitfalls": [
+      "Giving a vague reason ('I have things to do on campus') instead of the specific job and dates",
+      "Assuming permission and asking only about practical details",
+      "Using an informal tone ('Hey, can I stick around over the break?') with a residence manager"
+    ]
+  },
+  "discussion": {
+    "course": "Political Science",
+    "professor": "Doctor Mensah",
+    "prof_post": "In a number of democracies, including Australia and Belgium, citizens are legally required to vote, and those who fail to do so without a valid reason may be fined. Supporters argue that compulsory voting produces governments that reflect the whole population rather than only the most motivated citizens. Critics reply that a free society should not force people to take part in politics. Should voting be compulsory in national elections? Explain your position.",
+    "students": [
+      {
+        "name": "Ji-woo",
+        "post": "I support compulsory voting. When voting is optional, turnout tends to be lowest among young and low-income citizens, so politicians focus on older, wealthier people who reliably show up. If everyone has to vote, parties have to pay attention to everyone. A small fine seems a fair price for a government that represents the whole country."
+      },
+      {
+        "name": "Mateo",
+        "post": "I disagree. Forcing people to vote doesn't make them informed. Someone who knows nothing about the candidates may just pick a name at random or choose whoever is listed first, which adds noise to the result. I would rather have fewer voters who actually care than millions of people voting only to avoid a fine."
+      }
+    ],
+    "keywords": ["compulsory", "turnout", "fine", "represent", "informed", "ballot", "obligation", "freedom", "election", "politicians"],
+    "sample": "I lean toward compulsory voting, but only with two conditions attached. Mateo is right that forcing uninformed people to choose a candidate could add random noise to the result. That is why I think every ballot should include a clear 'none of the above' option. People would be required to show up, not to pretend they have an opinion. Second, the government would have to make voting genuinely easy. In Australia, for example, elections are held on Saturdays, and there are several ways to vote early or by mail, so the obligation does not fall hardest on people who work long shifts. With those safeguards in place, I agree with Ji-woo that the benefits are real. When politicians know that every group will vote, they can no longer win simply by appealing to the people most likely to turn up.",
+    "why_effective": [
+      "It takes a clear but qualified position in the first sentence.",
+      "It concedes a valid point to Mateo and turns it into a practical solution, the 'none of the above' option, which neither classmate raised.",
+      "The Australian example is concrete and directly supports the idea that the duty should be easy to fulfil.",
+      "It ends by linking back to Ji-woo's argument about representation, so the response engages with both classmates."
+    ],
+    "vocab": [
+      { "term": "compulsory", "meaning": "required by law or a rule" },
+      { "term": "turnout", "meaning": "the share of eligible people who actually vote" },
+      { "term": "lean toward", "meaning": "tend to prefer one opinion without being completely certain" },
+      { "term": "safeguard", "meaning": "a rule or measure that prevents something bad from happening" },
+      { "term": "an obligation", "meaning": "something you must do because of a law or duty" },
+      { "term": "add noise to", "meaning": "add random, meaningless information that hides the real pattern" },
+      { "term": "appeal to", "meaning": "try to attract the support of a particular group" }
+    ],
+    "structure_tip": "State a qualified position → concede a point to one classmate and answer it with a new idea → give a concrete example → agree with the other classmate on the main benefit → close with the consequence for politicians.",
+    "pitfalls": [
+      "Simply repeating Ji-woo's turnout argument without adding anything new",
+      "Discussing voting in general without saying clearly whether it should be required",
+      "Citing invented statistics about turnout instead of a reasoned example"
+    ]
+  }
+}

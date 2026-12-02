@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "everyday requests",
+      "text": "Do you mind if I borrow your charger for a few minutes?",
+      "opts": ["Go ahead. It's in my bag.", "No, I don't mind the rain at all.", "It takes about two hours to charge.", "Yes, I often borrow novels from friends."],
+      "skill": "purpose",
+      "why": "'Do you mind if I...?' asks for permission. 'Go ahead' gives it and says where the charger is. The other replies echo 'mind', 'charge' and 'borrow'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "advising",
+      "text": "Weren't you supposed to meet your advisor this morning?",
+      "opts": ["She had to cancel at the last minute.", "Yes, her office is on the third floor of the building.", "I usually meet my friends in the morning.", "No, I'm not supposed to eat in there."],
+      "skill": "inference",
+      "why": "The speaker is surprised that the meeting did not seem to happen. Saying the advisor cancelled explains why. The other replies give a location or repeat 'meet' and 'supposed to'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus facilities",
+      "text": "This printer keeps jamming every time I try to use it.",
+      "opts": ["Try the one near the main entrance.", "Yes, I keep all of my printouts in a folder.", "Strawberry is my favorite kind of jam.", "I use it every time I come here, too."],
+      "skill": "inference",
+      "why": "The speaker is complaining about a broken printer, so suggesting another printer is helpful. The other replies misunderstand 'jamming', 'keeps' and 'every time'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "part-time work",
+      "text": "So how long have you had your job at the sports center?",
+      "opts": ["Since the start of last semester.", "Until six o'clock this evening, I think.", "It's right next to the swimming pool.", "About twenty dollars an hour."],
+      "skill": "purpose",
+      "why": "'How long have you had...?' asks for a period up to now, so 'Since the start of last semester' fits. 'Until six o'clock' would answer when today's shift ends."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "exams",
+      "text": "I can't believe they moved the exam to Monday.",
+      "opts": ["At least we get the weekend to study.", "Yes, they moved into a new apartment.", "I believe it's on the second floor.", "No, it was on a Monday last year."],
+      "skill": "inference",
+      "why": "The speaker is surprised and probably unhappy about the change. Pointing out an advantage is a natural reply. The others echo 'moved' and 'believe'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "library services",
+      "text": "Would you like me to show you how the scanner works?",
+      "opts": ["That would be great, thanks.", "It works on the fourth floor, I think.", "I've already shown it to her.", "Yes, I liked the show a lot."],
+      "skill": "purpose",
+      "why": "'Would you like me to...?' is an offer of help, and 'That would be great, thanks' accepts it. The other replies misuse 'works', 'show' and 'like'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "Why don't we take the train instead of driving?",
+      "opts": ["Good idea. Parking downtown costs a fortune.", "Because the train was late yesterday.", "I drove there about an hour ago.", "Yes, we trained for the race together."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a real question about a reason. Agreeing and adding a reason responds to it; 'Because...' treats it as a request for an explanation."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "campus services",
+      "text": "Is this the line for the financial aid office?",
+      "opts": ["No, this one's for student cards.", "Yes, I filled out all the forms online last week.", "I signed on the line at the bottom.", "I'm afraid I've never had any aid."],
+      "skill": "inference",
+      "why": "The speaker wants to know whether he is in the right line. The correct reply says no and tells him what the line is for. The others echo 'line', 'aid' and the topic of forms."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "studying",
+      "text": "You look exhausted. Did you get any sleep last night?",
+      "opts": ["Hardly. I was up finishing my lab report.", "Yes, I got it at the store near here.", "It's the last night of the festival.", "I looked for it all morning."],
+      "skill": "inference",
+      "why": "'Hardly' means almost no sleep, and the reply gives the reason. The other replies use 'get', 'last night' and 'look' in unrelated ways."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "room booking",
+      "text": "I'm afraid the seminar room is booked for the whole afternoon.",
+      "opts": ["Could we use the lounge instead?", "Don't be afraid. It's perfectly safe.", "I booked my flight home last week.", "The seminar starts at two, doesn't it?"],
+      "skill": "inference",
+      "why": "'I'm afraid' politely gives bad news. Asking about another place responds to the problem. 'Don't be afraid' takes the phrase literally."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "course selection",
+      "text": "Have you decided which elective you're taking next term?",
+      "opts": ["Not yet. I'm torn between two.", "Yes, the election was last week.", "I took that one the term before.", "Next term starts at the end of August."],
+      "skill": "inference",
+      "why": "'Torn between two' means the speaker has not chosen yet. The other replies confuse 'elective' with 'election' or answer when the term starts."
+    },
+    {
+      "type": "conversation", "topic": "student housing",
+      "context": "Listen to a conversation between two roommates.",
+      "turns": [
+        { "voice": "au_m1", "text": "Mei, have you filled out the room form for next year yet?" },
+        { "voice": "us_f2", "text": "Not yet. It's not due until the end of the month, is it?" },
+        { "voice": "au_m1", "text": "That's what I thought too. But I just read the email again. The end of the month is when they announce the rooms. The form's due this Friday." },
+        { "voice": "us_f2", "text": "This Friday? Good thing you checked. I've got two exams this week." },
+        { "voice": "au_m1", "text": "There's something else. If we want to stay together, we both have to write each other's names on the form." },
+        { "voice": "us_f2", "text": "Oh. So if only one of us lists the other, it doesn't count?" },
+        { "voice": "au_m1", "text": "Exactly. They'd treat us as two separate students." },
+        { "voice": "us_f2", "text": "OK, let's sit down and do it together tonight, after dinner. That way neither of us makes a mistake." },
+        { "voice": "au_m1", "text": "Sounds good. I'll bring my laptop to the kitchen." }
+      ],
+      "questions": [
+        {
+          "q": "What had both roommates misunderstood?",
+          "opts": [
+            "When the form had to be handed in",
+            "Where the room results would be posted",
+            "Which exams they were taking this week",
+            "How many names the form could include"
+          ],
+          "skill": "detail",
+          "why": "Both thought the form was due at the end of the month, but that is when rooms are announced; the form is due this Friday. Nothing is said about where results appear or how many names fit."
+        },
+        {
+          "q": "What will the roommates probably do this evening?",
+          "opts": [
+            "Fill out their forms at the same time",
+            "Email the housing office about the rule",
+            "Ask for more time because of their exams",
+            "Look for a different roommate for next year"
+          ],
+          "skill": "prediction",
+          "why": "Mei suggests doing the form together after dinner so that neither makes a mistake, and the man agrees and will bring his laptop."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "financial aid",
+      "context": "Listen to a conversation between a student and an employee at the financial aid office.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. My scholarship payment still hasn't arrived. It was supposed to be in my account two weeks ago." },
+        { "voice": "uk_f1", "text": "I'm sorry about that. Could I have your student number, please?" },
+        { "voice": "us_m1", "text": "Sure. I've already called twice, and both times someone told me it was on its way." },
+        { "voice": "uk_f1", "text": "I understand why you're frustrated. Let me have a look. Ah, I see. The bank details we have for you are incomplete, so the payment was sent back to us." },
+        { "voice": "us_m1", "text": "Incomplete? But I updated them online in August." },
+        { "voice": "uk_f1", "text": "You did, but the account number is missing a digit. It happens more often than you'd think." },
+        { "voice": "us_m1", "text": "Oh. So what do I need to do?" },
+        { "voice": "uk_f1", "text": "Just fill in this form with the correct details. I'll mark it urgent, so the money should reach you within three working days." },
+        { "voice": "us_m1", "text": "Three days is fine. Thanks for actually finding out what happened." },
+        { "voice": "uk_f1", "text": "Of course. I'll also add a note to your file." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the payment not reach the student?",
+          "opts": [
+            "Part of his account information was missing.",
+            "He applied for the scholarship after the deadline.",
+            "The office sent it to another student by mistake.",
+            "He forgot to update his bank details in August."
+          ],
+          "skill": "detail",
+          "why": "The employee finds that 'the account number is missing a digit', so the payment was sent back. He did update his details in August; they were just incomplete."
+        },
+        {
+          "q": "What does the student imply when he thanks the employee?",
+          "opts": [
+            "Staff he spoke to earlier had not looked into the problem.",
+            "He expected to wait a lot longer than three working days.",
+            "He would prefer to correct his details online next time.",
+            "He has had problems with the office in previous years."
+          ],
+          "skill": "inference",
+          "why": "He thanks her for 'actually finding out what happened'. The word 'actually' contrasts her with the two earlier calls, when he was only told the money was on its way."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "health services",
+      "context": "Listen to a conversation between a student and a receptionist at the campus health clinic.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'd like to book a vaccination for a study trip. My form says I need it before I travel." },
+        { "voice": "au_f1", "text": "Sure. And when are you leaving?" },
+        { "voice": "us_m2", "text": "On the twenty-second of next month. So there's no rush, really." },
+        { "voice": "au_f1", "text": "Can I see the form? Ah, it says here the vaccine has to be given at least two weeks before departure." },
+        { "voice": "us_m2", "text": "Two weeks? I completely missed that. So I need it by the eighth." },
+        { "voice": "au_f1", "text": "That's right. And the nurse who does travel vaccines is only here on Tuesdays." },
+        { "voice": "us_m2", "text": "Then could I come in this Tuesday? I'd rather not leave it to the last minute." },
+        { "voice": "au_f1", "text": "There's a slot at ten fifteen. Bring that form with you so she can sign it." },
+        { "voice": "us_m2", "text": "Perfect. I'll be there." }
+      ],
+      "questions": [
+        {
+          "q": "What does the receptionist point out to the student?",
+          "opts": [
+            "He has less time than he thought.",
+            "His trip has been moved to an earlier date.",
+            "His form must be signed by a professor.",
+            "He needs to get two doses of the vaccine."
+          ],
+          "skill": "main_idea",
+          "why": "He believes there is 'no rush', but the form says the vaccine must be given at least two weeks before departure, so his real deadline is the eighth. The trip date itself has not changed."
+        },
+        {
+          "q": "What will the student bring to his appointment?",
+          "opts": [
+            "The form he showed the receptionist",
+            "A ticket showing his travel dates",
+            "A letter from his study trip leader",
+            "A list of the vaccines he has had"
+          ],
+          "skill": "detail",
+          "why": "The receptionist tells him to 'bring that form with you so she can sign it', meaning the trip form he has just shown her."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "transport",
+      "context": "Listen to an announcement by a campus shuttle driver.",
+      "voice": "us_m1",
+      "text": "Good morning, everyone, and welcome aboard the Blue Line shuttle. Before we pull out, a quick note about a new rule. Starting today, large items like bicycles, suitcases and furniture aren't allowed on the shuttle. There just isn't room when the bus is full. The one exception is the last week of each semester, when a lot of students are moving out. During that week, you can bring one suitcase on board, as long as it fits under your seat or between your knees. If you need to move something bigger, the Student Union lends out carts for free. All right, next stop is the Science Library.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To explain a limit on what riders may bring",
+            "To announce a new shuttle stop at the Science Library",
+            "To advertise a moving service run by the Student Union",
+            "To warn riders that the shuttle will be crowded today"
+          ],
+          "skill": "purpose",
+          "why": "The driver announces 'a new rule': large items are no longer allowed, with one exception. The Science Library is just the next stop, and the Union lends carts rather than running a moving service."
+        },
+        {
+          "q": "When may a rider bring a suitcase on the shuttle?",
+          "opts": [
+            "During the final week of a semester",
+            "Whenever the shuttle is not full",
+            "Only on the way to the Science Library",
+            "After borrowing a cart from the Union"
+          ],
+          "skill": "detail",
+          "why": "The exception is 'the last week of each semester', and only for one suitcase that fits under the seat or between the knees."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "dining services",
+      "context": "Listen to a service update on a campus radio station.",
+      "voice": "us_f2",
+      "text": "You're listening to Campus Radio, and here's a service update. The main dining hall in Parker Commons will be closed from Monday to Wednesday next week while the kitchen floor is replaced. During those three days, students with a meal plan can use their cards at the food trucks parked outside the Engineering Building. The trucks will be there from eleven in the morning until eight at night. Please note that breakfast won't be available, so you may want to pick up something the evening before. Parker Commons reopens on Thursday morning at seven. And now, back to the music.",
+      "questions": [
+        {
+          "q": "Why will the dining hall be closed?",
+          "opts": [
+            "Work is being done in its kitchen.",
+            "The food trucks are replacing it for good.",
+            "It is being prepared for a special event.",
+            "The meal plans are changing next week."
+          ],
+          "skill": "detail",
+          "why": "The hall will be closed 'while the kitchen floor is replaced'. The food trucks are only a temporary alternative, and it reopens on Thursday."
+        },
+        {
+          "q": "What does the speaker suggest that students do?",
+          "opts": [
+            "Buy their breakfast food ahead of time",
+            "Get a new meal plan card before Monday",
+            "Eat in the Engineering Building cafeteria",
+            "Arrive at Parker Commons early on Monday"
+          ],
+          "skill": "detail",
+          "why": "Because breakfast won't be available, students 'may want to pick up something the evening before'. The trucks are parked outside the Engineering Building; there is no mention of a cafeteria there."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "orientation",
+      "context": "Listen to an orientation leader talking to new students.",
+      "voice": "uk_m1",
+      "text": "Okay, everyone, before we start the campus tour, there's one problem I need to mention. The wireless internet is down in all the residence halls this afternoon. Engineers are working on it and expect to have it fixed by about nine tonight. Until then, you won't be able to finish your online registration from your room. If you need to register today, the computer lab in the library basement is working normally, and it's open until midnight. Please don't call the help desk about this. They already know, and their phone lines are very busy. Right, let's head out.",
+      "questions": [
+        {
+          "q": "What problem does the speaker describe?",
+          "opts": [
+            "Students cannot go online from their rooms.",
+            "The library computer lab is closed today.",
+            "The help desk phone lines are not working.",
+            "The campus tour has had to be cancelled."
+          ],
+          "skill": "main_idea",
+          "why": "The internet 'is down in all the residence halls', so students cannot register from their rooms. The library lab works normally, and the phone lines are busy, not broken."
+        },
+        {
+          "q": "What does the speaker ask students not to do?",
+          "opts": [
+            "Contact the help desk about the problem",
+            "Register online before nine o'clock tonight",
+            "Use the computers in the library basement",
+            "Stay in the residence halls this afternoon"
+          ],
+          "skill": "detail",
+          "why": "He says, 'Please don't call the help desk about this,' because staff already know and the lines are busy. He recommends the library lab."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "sociology", "title": "Community in the City",
+      "context": "Listen to part of a talk in a sociology class.",
+      "voice": "au_f1",
+      "text": "Okay, let's get started. Today's topic is what happens to community when people move to cities. Now, this is an old worry. In the late eighteen hundreds, as factories drew millions of people from villages into cities, several sociologists argued that something valuable was being lost. In a village, you knew everyone. Your neighbors were also your relatives, your customers, the people you worked beside. In a city, they said, people would become strangers, connected to one another only by money and work. So, were they right? Well, partly. It's true that most city dwellers don't know the names of everyone on their street. But when researchers later went into city neighborhoods and actually talked to residents, they found something the earlier thinkers hadn't expected. Community hadn't disappeared. It had changed shape. Many immigrant neighborhoods, for example, worked a lot like villages, with their own shops, festivals and families who'd known each other for years. And there's a second change. In a city, your community doesn't have to be the people who live next to you. It can be built around shared interests. Think of a runner in a big city. She might not know her neighbors at all, but she sees the same twenty people at her running club every Saturday, and they're the ones who'd help her move apartments. Sociologists sometimes say community has shifted from being based on place to being based on choice. Oh, and that shift has a downside, which we'll get to on Wednesday.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How city life changed community instead of ending it",
+            "Why factories drew so many people away from villages",
+            "How immigrant neighborhoods kept their old festivals alive",
+            "Why people in cities rarely learn the names of their neighbors"
+          ],
+          "skill": "main_idea",
+          "why": "The professor presents the early fear that cities destroy community and then explains that 'Community hadn't disappeared. It had changed shape.' Factories and immigrant neighborhoods are supporting details."
+        },
+        {
+          "q": "According to the professor, what did some early sociologists believe about cities?",
+          "opts": [
+            "People there would share little except money and work.",
+            "Factories would eventually move back to the villages.",
+            "Neighbors would replace relatives as the center of life.",
+            "Immigrants would build new communities like villages."
+          ],
+          "skill": "detail",
+          "why": "They argued that city people 'would become strangers, connected to one another only by money and work'. The finding about immigrant neighborhoods came from later researchers."
+        },
+        {
+          "q": "Why does the professor talk about a runner?",
+          "opts": [
+            "To illustrate a community based on a shared interest",
+            "To show that people in cities have more free time",
+            "To explain why city residents often move apartments",
+            "To argue that regular exercise improves friendships"
+          ],
+          "skill": "function",
+          "why": "The runner does not know her neighbors but belongs to a running club whose members would help her, an example of community 'built around shared interests' rather than place."
+        },
+        {
+          "q": "What does the professor imply at the end of the talk?",
+          "opts": [
+            "Communities based on choice also have disadvantages.",
+            "The class will discuss running clubs on Wednesday.",
+            "The early sociologists were completely mistaken.",
+            "Most people would rather live in a village than a city."
+          ],
+          "skill": "inference",
+          "why": "She says the shift to choice-based community 'has a downside', which the class will discuss later. She also says the early sociologists were 'partly' right, not completely wrong."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "agriculture and food science", "title": "The Cold Chain",
+      "context": "Listen to part of a talk in a food science class.",
+      "voice": "au_m1",
+      "text": "So, last week we talked about drying and salting as ways to make food last. Today I want to look at a different idea: keeping food cold, not just at home, but all the way from the farm to the shop. We call that the cold chain. Here's a question to start with. In the eighteen seventies, New Zealand had millions of sheep and plenty of meat. Britain had millions of hungry city workers. So why couldn't New Zealand just sell its meat to Britain? Well, the voyage by ship took about three months, much of it through the tropics. Fresh meat simply wouldn't survive the trip. So farmers kept sheep mostly for their wool, and a lot of the meat went to waste. That changed in eighteen eighty-two, when a ship called the Dunedin was fitted with a refrigeration machine. It carried thousands of frozen sheep to London, and the meat arrived in good condition. Within a few years, frozen meat had become one of New Zealand's main exports. Think about that. One machine on a ship helped reshape the economy of an entire country. Now, cold storage isn't only about freezing. Bananas, for example, are picked green and kept cool on the voyage so they don't ripen too early. But not too cool. Actually, I should say they're damaged if they get too cold. Then they're ripened on purpose near the place where they'll be sold. So the cold chain lets us control when food ripens, not just how long it lasts.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How cooling food made long-distance trade possible",
+            "Why farmers in New Zealand kept sheep mainly for wool",
+            "How drying and salting were used to preserve meat",
+            "Why bananas are picked before they have become ripe"
+          ],
+          "skill": "main_idea",
+          "why": "The professor introduces the cold chain and shows how refrigeration let New Zealand sell meat in Britain and lets bananas travel and ripen on schedule. Drying and salting were last week's topic."
+        },
+        {
+          "q": "Why could New Zealand not sell fresh meat to Britain before 1882?",
+          "opts": [
+            "The meat would go bad during the long voyage.",
+            "Britain did not allow meat to be brought in by ship.",
+            "Most of the sheep were raised too far from the ports.",
+            "The ships were all needed for carrying wool to London."
+          ],
+          "skill": "detail",
+          "why": "The voyage took about three months through the tropics, and 'fresh meat simply wouldn't survive the trip'."
+        },
+        {
+          "q": "Why does the professor say that one machine helped reshape the economy of an entire country?",
+          "opts": [
+            "To emphasize how large the effect of refrigeration was",
+            "To suggest that New Zealand depended too much on one ship",
+            "To explain why refrigeration machines were so expensive",
+            "To show that wool had become less valuable than before"
+          ],
+          "skill": "function",
+          "why": "After explaining that frozen meat quickly became a main export, the professor says 'Think about that' to stress how much one invention changed a whole country's trade."
+        },
+        {
+          "q": "According to the professor, why are bananas kept cool but not too cold during shipping?",
+          "opts": [
+            "To delay ripening without harming the fruit",
+            "To make them ripen faster during the voyage",
+            "To kill any insects that are living on them",
+            "To keep them green after they reach the shops"
+          ],
+          "skill": "detail",
+          "why": "They are kept cool 'so they don't ripen too early', but they are 'damaged if they get too cold'. They are then ripened on purpose before being sold."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "shopping",
+      "text": "What time does the pharmacy close today?",
+      "opts": ["At seven, I think.", "It's across the street.", "About ten dollars.", "Yes, it's very close."],
+      "skill": "purpose",
+      "why": "'What time...?' asks for a time. Only 'At seven' gives one. 'Yes, it's very close' confuses 'close' (shut) with 'close' (near)."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "classes",
+      "text": "Excuse me, is anyone sitting here?",
+      "opts": ["No, go ahead.", "I sat down at nine.", "Yes, it's a nice chair.", "I took the bus here."],
+      "skill": "purpose",
+      "why": "The speaker wants to know if the seat is free. 'No, go ahead' means nobody is using it and the speaker may sit."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "travel",
+      "text": "How was your trip to the mountains?",
+      "opts": ["Great, but it was cold.", "By train, mostly.", "Next weekend, I hope.", "It's three hours away."],
+      "skill": "purpose",
+      "why": "'How was...?' asks for an opinion about something that has already happened. 'By train' answers how the person travelled, and 'Next weekend' talks about the future."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "moving",
+      "text": "Thanks for helping me carry all those boxes.",
+      "opts": ["No problem. Any time.", "I'll carry them tomorrow.", "They're in the box.", "Yes, I have three boxes too."],
+      "skill": "purpose",
+      "why": "The speaker is thanking the listener. 'No problem. Any time' is the natural reply to thanks."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "transport",
+      "text": "Which bus goes to the stadium?",
+      "opts": ["The number twelve.", "Every twenty minutes.", "About five dollars.", "Yes, I went there."],
+      "skill": "purpose",
+      "why": "'Which bus...?' asks the listener to name a bus. Only 'The number twelve' does; the others answer 'how often' or 'how much'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "food",
+      "text": "Would you like some more tea?",
+      "opts": ["No, thanks. I'm fine.", "I'd like to see it.", "The tea shop is closed.", "More than ten, I think."],
+      "skill": "purpose",
+      "why": "This is an offer. 'No, thanks. I'm fine' politely refuses it. The other replies do not answer the offer."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "homework",
+      "text": "Did you finish the homework for math class?",
+      "opts": ["Almost. One problem left.", "It's in room twenty.", "Math is on Mondays.", "I finished my lunch."],
+      "skill": "inference",
+      "why": "'Almost. One problem left' means the homework is nearly done. The other replies give a room, a day, or talk about lunch."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus services",
+      "text": "I think I lost my student card somewhere.",
+      "opts": ["Did you check the lost and found?", "I found it very interesting.", "Yes, I'm a student too.", "The card game was fun."],
+      "skill": "inference",
+      "why": "The speaker has a problem, so a helpful suggestion is the best reply. The others repeat 'lost', 'student' and 'card' without helping."
+    },
+    {
+      "type": "conversation", "topic": "grades",
+      "context": "Listen to a conversation between a student and a teaching assistant.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi, do you have a minute? It's about my quiz." },
+        { "voice": "au_m1", "text": "Sure. What's the problem?" },
+        { "voice": "us_f1", "text": "I got six out of ten. But I think question four was marked wrong by mistake." },
+        { "voice": "au_m1", "text": "Let me see. Hmm. You wrote the right answer, but you didn't show your steps." },
+        { "voice": "us_f1", "text": "The instructions didn't say we had to show our steps." },
+        { "voice": "au_m1", "text": "You're right. They didn't. That's our mistake, not yours." },
+        { "voice": "us_f1", "text": "So can you change my grade?" },
+        { "voice": "au_m1", "text": "Yes. I'll give you the two points. That makes it eight out of ten." },
+        { "voice": "us_f1", "text": "Great. Thank you so much." },
+        { "voice": "au_m1", "text": "No problem. We'll make the instructions clearer next time." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student go to see the teaching assistant?",
+          "opts": [
+            "She thinks one answer was marked unfairly.",
+            "She wants to know when the next quiz is.",
+            "She did not understand question four.",
+            "She lost the instructions for the quiz."
+          ],
+          "skill": "main_idea",
+          "why": "She says question four 'was marked wrong by mistake'. She had written the right answer, so she understood the question."
+        },
+        {
+          "q": "What does the teaching assistant decide to do?",
+          "opts": [
+            "Give the student a higher grade",
+            "Give the student a new quiz",
+            "Ask the student to show her steps",
+            "Talk to the professor about it first"
+          ],
+          "skill": "detail",
+          "why": "He agrees the instructions were unclear and says, 'I'll give you the two points. That makes it eight out of ten.'"
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "department event",
+      "context": "Listen to a conversation between a student volunteer and a department secretary.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Thanks for coming in, Jonas. We need to get ready for Saturday's open day. There are two jobs. Making name cards for the visitors, and putting up signs around the building." },
+        { "voice": "us_m1", "text": "I can do both, if you like." },
+        { "voice": "uk_f1", "text": "That's kind, but it's too much for one person. I'll make the name cards, and you can do the signs." },
+        { "voice": "us_m1", "text": "Actually, could we switch? I don't know the building very well yet." },
+        { "voice": "uk_f1", "text": "Hmm. But the printer is here in my office, and the cards need printing." },
+        { "voice": "us_m1", "text": "Oh, right. Then maybe I could print them here, at your desk?" },
+        { "voice": "uk_f1", "text": "Yes, that works. And I'll walk around and put up the signs." },
+        { "voice": "us_m1", "text": "Great. Where's the list of visitors?" },
+        { "voice": "uk_f1", "text": "In the blue folder. There are about sixty names." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student want to switch jobs?",
+          "opts": [
+            "He does not know the building well.",
+            "He does not know how to use the printer.",
+            "He wants to finish both jobs by himself.",
+            "He has to leave before the open day."
+          ],
+          "skill": "detail",
+          "why": "He says, 'I don't know the building very well yet,' so putting up signs around it would be hard for him."
+        },
+        {
+          "q": "What will the student do?",
+          "opts": [
+            "Make cards with the visitors' names",
+            "Put up signs around the building",
+            "Find a new printer for the office",
+            "Phone the visitors on the list"
+          ],
+          "skill": "prediction",
+          "why": "They agree that he will print the name cards at her desk while she puts up the signs. He then asks for the list of visitors."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "exams",
+      "context": "Listen to an announcement at the start of an exam.",
+      "voice": "us_m2",
+      "text": "Good morning. Please listen carefully before we begin. You have two hours for this exam. I will tell you when there are ten minutes left. When I say stop, put your pen down right away. If you keep writing after that, your paper will not be marked. Your phone must be switched off and placed in your bag at the front of the room. Write your student number, not your name, at the top of each page. You may leave after the first hour, but not in the last fifteen minutes. Okay, you may now turn over your paper.",
+      "questions": [
+        {
+          "q": "What will happen if a student keeps writing after the exam ends?",
+          "opts": [
+            "The paper will not be graded.",
+            "The student will lose ten minutes.",
+            "The student must leave the room.",
+            "The student's phone will be taken."
+          ],
+          "skill": "detail",
+          "why": "The speaker says, 'If you keep writing after that, your paper will not be marked.'"
+        },
+        {
+          "q": "What should students write on each page?",
+          "opts": [
+            "Their student number",
+            "Their full name",
+            "The time they finish",
+            "The name of the course"
+          ],
+          "skill": "detail",
+          "why": "Students must write 'your student number, not your name, at the top of each page'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports and fitness",
+      "context": "Listen to an announcement at a campus recreation center.",
+      "voice": "au_f1",
+      "text": "Hi, everyone. This is a message from the Recreation Center. The swimming pool will be closed from this Saturday until the end of the month. We are putting in new lights. During this time, members can swim for free at the city pool on Lake Street. Just show your student card at the front desk there. The city pool is open from six in the morning until nine at night. A free bus to Lake Street leaves from the Recreation Center every thirty minutes. The gym and the climbing wall will stay open as usual. Thank you.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "Where students can swim while the pool is closed",
+            "New opening hours for the climbing wall",
+            "A new bus route to the city center",
+            "The price of joining the city pool"
+          ],
+          "skill": "main_idea",
+          "why": "The speaker explains that the pool is closing for new lights and that members can swim for free at the city pool instead. The climbing wall stays open as usual."
+        },
+        {
+          "q": "What do students need to swim at the city pool?",
+          "opts": [
+            "Their student card",
+            "A ticket for the bus",
+            "A new membership",
+            "A swimming lesson"
+          ],
+          "skill": "detail",
+          "why": "The speaker says, 'Just show your student card at the front desk there.' The bus is free and no new membership is needed."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "I was hoping you could fill me in on what I missed in Tuesday's seminar.",
+      "opts": ["Sure, though my notes are a bit of a mess.", "I filled it in and gave it to the professor.", "You missed the bus by about two minutes.", "Tuesday's usually when I go to the gym."],
+      "skill": "purpose",
+      "why": "'Fill me in' means tell me what happened. Agreeing while warning about messy notes answers the request. 'I filled it in' treats the phrase as completing a form."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "You're not still working on that essay, are you?",
+      "opts": ["Afraid so. The ending just won't come together.", "Yes, it's still in the same building as before.", "I worked there for about a year.", "The essay is about climate change."],
+      "skill": "inference",
+      "why": "The speaker is surprised that the essay is not finished. 'Afraid so' admits that it isn't and explains why. The other replies take 'working' as a job or give the topic."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "library services",
+      "text": "I could've sworn the library said it was open till midnight.",
+      "opts": ["Only during exam season, unfortunately.", "Please try not to swear in the library.", "Yes, it was open until noon.", "Midnight is when the film starts."],
+      "skill": "inference",
+      "why": "'I could've sworn' means 'I was sure', so the speaker is puzzled to find the library closed. The correct reply explains that the late hours apply only at certain times. The second reply takes 'sworn' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "student projects",
+      "text": "Let's not get ahead of ourselves. We haven't even got the funding yet.",
+      "opts": ["Fair enough. I'll hold off on booking anything.", "I'm sure we'll get ahead of the other teams.", "We got it from the library last year.", "Yes, the fund is ahead of schedule."],
+      "skill": "inference",
+      "why": "'Let's not get ahead of ourselves' warns against planning too early. Agreeing to 'hold off', or wait, accepts the warning. The other replies misuse 'ahead' and 'got'."
+    },
+    {
+      "type": "conversation", "topic": "study group",
+      "context": "Listen to a conversation between two students in a study group.",
+      "turns": [
+        { "voice": "us_m1", "text": "Ines, I hate to ask, but could I borrow your notes from the last three lectures? I was off sick, and the midterm's on Monday." },
+        { "voice": "au_f1", "text": "I don't mind in principle. The thing is, I'm using them to revise this weekend myself." },
+        { "voice": "us_m1", "text": "Right, of course. What if I photographed them tonight and gave them straight back?" },
+        { "voice": "au_f1", "text": "That works, as long as the photos don't get passed around. Last term a couple of people borrowed them and they ended up all over the group chat." },
+        { "voice": "us_m1", "text": "Fair enough. They'll stay on my phone. Anything else?" },
+        { "voice": "au_f1", "text": "Well, my handwriting's pretty awful, so if you can't read something, check with me before you assume it's right. I'd hate for you to learn my mistakes." },
+        { "voice": "us_m1", "text": "Deal. And I owe you one. How about I make the flashcards for the whole group this time?" },
+        { "voice": "au_f1", "text": "Now that's an offer I'm not going to turn down." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the woman hesitate at first?",
+          "opts": [
+            "She needs the notes for her own revision.",
+            "She lent her notes to other people last term.",
+            "She thinks he should ask the professor instead.",
+            "She has not finished writing up the lectures."
+          ],
+          "skill": "detail",
+          "why": "She says she doesn't mind 'in principle' but is 'using them to revise this weekend myself'. What happened last term becomes a condition only after he offers to photograph the notes."
+        },
+        {
+          "q": "Why does the woman mention the group chat?",
+          "opts": [
+            "To explain why she wants the photos kept private",
+            "To suggest that he ask other students for their notes",
+            "To show how popular her notes are with classmates",
+            "To remind him that the midterm date has changed"
+          ],
+          "skill": "function",
+          "why": "Her condition is that the photos 'don't get passed around', and she gives last term's experience, when her notes 'ended up all over the group chat', as the reason."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "room access",
+      "context": "Listen to a conversation between a student and a department secretary.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I was wondering if I could get a key to the graduate study room. My lab group meets in the evenings, and the library's always packed." },
+        { "voice": "uk_f1", "text": "I'm afraid that room's reserved for graduate students. It's a department rule, so my hands are tied." },
+        { "voice": "us_m2", "text": "I figured that might be the case. It's just that we've got a big project due in three weeks." },
+        { "voice": "uk_f1", "text": "Have you thought about the seminar rooms on the second floor? They sit empty most evenings." },
+        { "voice": "us_m2", "text": "Can undergraduates book those?" },
+        { "voice": "uk_f1", "text": "You can, but it has to go through a faculty member. If your instructor sends me an email, I can hold one for you every Tuesday and Thursday until the project's due." },
+        { "voice": "us_m2", "text": "That'd be perfect. Doctor Reyes is our instructor. I'll ask her after class tomorrow." },
+        { "voice": "uk_f1", "text": "Great. Just make sure she mentions how many of you there are. Some of those rooms only seat four." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the student get a key to the graduate study room?",
+          "opts": [
+            "It may only be used by a different group of students.",
+            "It is already reserved on Tuesday and Thursday evenings.",
+            "His instructor has not yet sent the office an email.",
+            "It is too small for the number of people in his group."
+          ],
+          "skill": "detail",
+          "why": "The secretary says the room is 'reserved for graduate students' because of a department rule. The email and room size concern the seminar rooms she suggests instead."
+        },
+        {
+          "q": "What does the secretary imply about the seminar rooms?",
+          "opts": [
+            "Not all of them may be big enough for his group.",
+            "They are usually busier in the evening than the library.",
+            "Only graduate students are permitted to book them.",
+            "They can be reserved without anyone's approval."
+          ],
+          "skill": "inference",
+          "why": "She asks that the instructor mention the group size because 'some of those rooms only seat four', suggesting his group might not fit in every room. Booking needs a faculty member, so approval is required."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "ecology", "title": "Islands and Species",
+      "context": "Listen to part of a talk in an ecology class.",
+      "voice": "uk_f1",
+      "text": "Here's a question that puzzled naturalists. Why do some islands have so many more species than others? In the nineteen sixties, two ecologists, Robert MacArthur and Edward Wilson, proposed an answer that's elegant in its simplicity. They argued that the number of species on an island reflects a balance between two processes. On one side, new species keep arriving. A bird gets blown off course, seeds are carried by the wind, insects drift over on a floating log. On the other side, species that are already there die out. When arrivals and losses roughly cancel each other out, the number of species tends to level off, even though the particular species keep changing. So what affects that balance? Two things, mainly. The first is distance. An island close to the mainland gets far more arrivals than one in the middle of the ocean. The second is size. Large islands support bigger populations and more kinds of habitat, so extinctions happen less often. Put those together, and the prediction is that a large island near the coast should be the richest, and a small, remote one the poorest. And that's broadly what we find. Now, here's where it gets interesting for conservation. An island doesn't have to be surrounded by water. A patch of forest surrounded by farmland behaves in much the same way. So if we cut a forest into small, isolated pieces, we should expect those pieces to lose species over time. Real landscapes are messier, of course, but the model has been enormously influential.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "A model of island species numbers and its wider use",
+            "How animals and plants manage to travel across oceans",
+            "Why large islands contain more kinds of habitat than small ones",
+            "A disagreement between two ecologists over conservation"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the theory that species numbers balance arrivals and extinctions, shows how distance and size affect it, and applies it to forest fragments. Travel across oceans and habitat variety are only details."
+        },
+        {
+          "q": "According to the theory, why do large islands lose fewer species?",
+          "opts": [
+            "They support larger populations and more varied habitats.",
+            "They are usually located closer to the mainland.",
+            "They receive more birds and seeds blown from the sea.",
+            "Their species stop changing once the number is stable."
+          ],
+          "skill": "detail",
+          "why": "'Large islands support bigger populations and more kinds of habitat, so extinctions happen less often.' Closeness to the mainland affects arrivals, not losses."
+        },
+        {
+          "q": "What can be inferred about an island where the number of species has stayed the same for many years?",
+          "opts": [
+            "Some of its species may have been replaced by others.",
+            "No new species have reached it during that time.",
+            "It must lie fairly close to a large area of mainland.",
+            "All of its species have adapted well to its habitats."
+          ],
+          "skill": "inference",
+          "why": "The number levels off 'even though the particular species keep changing', so a stable total can hide arrivals and extinctions that cancel out."
+        },
+        {
+          "q": "Why does the professor mention a patch of forest surrounded by farmland?",
+          "opts": [
+            "To show that the theory also applies to places on land",
+            "To explain why farmers often clear forests for their crops",
+            "To give an example of a habitat that has unusually many species",
+            "To contrast a real landscape with an island that is imaginary"
+          ],
+          "skill": "function",
+          "why": "She says an island 'doesn't have to be surrounded by water': a forest patch in farmland 'behaves in much the same way', which lets the model be used in conservation."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "architecture", "title": "Houses on Stilts",
+      "context": "Listen to part of a talk in an architecture class.",
+      "voice": "us_m1",
+      "text": "OK, so we've been looking at how climate shapes houses. Today, stilt houses, buildings raised off the ground on posts. You'll find them along rivers in Southeast Asia, in the Amazon basin, on lagoons in West Africa, and, interestingly, archaeologists have found the remains of very similar villages along lakeshores in the Alps from thousands of years ago. So why would so many different peoples, who never had contact with one another, come up with the same solution? The obvious answer is water. If a river floods every rainy season, lifting the floor above the flood line just makes sense. But that's only part of the story, and honestly, it's not always the main part. In hot, humid places, a raised floor lets air move underneath the house, which keeps the living space cooler and helps everything dry out after rain. Wood sitting on wet ground rots quickly. Wood up in the breeze lasts much longer. Height also keeps out snakes, rats and a fair number of insects. And then there's the space underneath. People don't waste it. In many villages, that's where you'd find the chickens, the firewood, the fishing nets, sometimes a loom where someone's weaving in the shade. In other words, the house really has two levels with two different jobs. So here's my point. A stilt house isn't a single trick for dealing with floods. It solves several problems at once, which is probably why it keeps turning up in so many places.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The range of benefits that explains why stilt houses are so common",
+            "How archaeologists date villages found along lakeshores",
+            "Why rivers in Southeast Asia flood every rainy season",
+            "How builders in the Alps passed on their methods to Asia"
+          ],
+          "skill": "main_idea",
+          "why": "The professor asks why so many unconnected peoples built stilt houses and concludes that the design 'solves several problems at once'. He stresses that these peoples never had contact."
+        },
+        {
+          "q": "What does the professor suggest about protection from floods?",
+          "opts": [
+            "It is not always the most important reason for raising a house.",
+            "It is the only reason that stilt houses are built in the Amazon.",
+            "It became a reason for using stilts only in modern times.",
+            "It matters more in the Alps than it does in Southeast Asia."
+          ],
+          "skill": "attitude",
+          "why": "He calls water 'the obvious answer' but adds that it is 'only part of the story' and 'not always the main part', before listing other benefits."
+        },
+        {
+          "q": "According to the professor, how does raising a house help the wood it is built from?",
+          "opts": [
+            "The wood stays drier and does not rot as fast.",
+            "The wood can be replaced more easily by villagers.",
+            "The wood is shaded from the strong afternoon sun.",
+            "The posts can be made from thinner pieces of wood."
+          ],
+          "skill": "detail",
+          "why": "He says, 'Wood sitting on wet ground rots quickly. Wood up in the breeze lasts much longer,' because air moving underneath helps it dry out."
+        },
+        {
+          "q": "Why does the professor mention chickens, firewood and fishing nets?",
+          "opts": [
+            "To show that the area under the house is put to use",
+            "To describe the goods that villagers sell at markets",
+            "To explain why stilt houses need to be built so high",
+            "To give examples of things that floods often destroy"
+          ],
+          "skill": "function",
+          "why": "They are examples of what is kept in the space underneath, supporting his point that 'People don't waste it' and that the house has 'two levels with two different jobs'."
+        }
+      ]
+    }
+  ]
+}

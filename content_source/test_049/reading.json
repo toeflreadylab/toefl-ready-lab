@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "psychology",
+      "text": "Flow is the state of complete absorption that people sometimes reach while painting, climbing or writing code. The psychologist Mihaly Csikszentmihalyi, who [coined] the term, found that it [arises] most [readily] when a task is [neither] too easy nor too [hard] for the person attempting it. Too little challenge [breeds] boredom; too much [produces] anxiety. In flow, attention is so [fully] engaged that people often lose [track] of time and report that hours [passed] like minutes.",
+      "why": [
+        "To invent a new term is to 'coin' it; a past-tense verb is needed after 'who'.",
+        "Singular verb for 'it' (flow); a state 'arises' when conditions allow it.",
+        "Adverb after 'most': flow appears most easily, or readily, under certain conditions.",
+        "Paired with 'nor' later in the clause: 'neither too easy nor too hard'.",
+        "The opposite of 'easy' in the 'neither ... nor' pair.",
+        "Singular verb for 'too little challenge'; to 'breed boredom' is to cause it.",
+        "Parallel to 'breeds': too much challenge causes, or produces, anxiety.",
+        "Adverb modifying 'engaged'; attention is completely, or fully, taken up.",
+        "Fixed expression 'lose track of time'.",
+        "Past tense in reported experience: hours went by, or passed, like minutes."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "music",
+      "text": "Opera emerged in Italy around the year 1600. A circle of scholars and musicians in Florence, known [as] the Camerata, [believed] that ancient Greek drama had been sung [throughout], and they set out to [recreate] it. Their solution was a style [called] recitative, in which a single [voice] follows the natural rhythms of [speech] over a [simple] accompaniment. Claudio Monteverdi's Orfeo, first [performed] in Mantua in 1607, is often [regarded] as the earliest opera that still holds a regular place in the repertoire.",
+      "why": [
+        "Fixed pattern 'known as' + name.",
+        "Past-tense verb of opinion followed by a 'that' clause.",
+        "Adverb meaning 'from beginning to end': the whole drama was sung.",
+        "'Set out to' + base verb; they tried to bring the ancient form back, or recreate it.",
+        "Past participle in a reduced clause: 'a style (that was) called recitative'.",
+        "A single singer's line is 'a single voice'.",
+        "What has 'natural rhythms' that the music imitates is ordinary speech.",
+        "Adjective describing an accompaniment that does not compete with the voice.",
+        "Past participle with 'first': the work was first staged, or performed, in 1607.",
+        "Pattern 'be regarded as': to be considered something."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "shared spaces",
+      "title": "Notice on the door of a graduate student lounge",
+      "body": "# Calloway Building Graduate Lounge: New Rules from 1 October\nFollowing a survey of lounge users, the Graduate Student Association has agreed the following changes.\n- The two large tables by the windows can now be booked online for up to two hours at a time. If a booked table is still empty 15 minutes after the booking begins, anyone may use it.\n- The alcove behind the bookshelves becomes a silent area. Phone and video calls, even with headphones, must be taken in the corridor.\n- Hot food may be eaten only at the kitchenette counter. Cold snacks and covered drinks are allowed everywhere.\n- Belongings left overnight will be moved to the lost-property shelf and donated if unclaimed after 7 days.",
+      "questions": [
+        {
+          "q": "A student has booked a window table from 2:00 to 4:00 but does not arrive until 2:20. What may she find?",
+          "opts": [
+            "Another lounge user sitting at the table",
+            "Her booking extended to make up for lost time",
+            "Her bag moved to the lost-property shelf",
+            "A message asking her to book a new two-hour slot"
+          ],
+          "skill": "inference",
+          "why": "If a booked table 'is still empty 15 minutes after the booking begins, anyone may use it', so by 2:20 someone else may have taken it. Nothing is said about extending or rebooking, and the shelf is for items left overnight."
+        },
+        {
+          "q": "Where in the lounge may a student eat a bowl of hot soup?",
+          "opts": [
+            "Only at the counter in the kitchenette",
+            "At a window table she has booked online",
+            "Anywhere, as long as the bowl is covered",
+            "In the corridor, where calls are taken"
+          ],
+          "skill": "detail",
+          "why": "'Hot food may be eaten only at the kitchenette counter.' The rule about covering applies to drinks, not to hot food."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "parking",
+      "title": "Notice posted at the entrance to a campus parking garage",
+      "body": "# Kestrel Lane Parkade: Partial Closure for Concrete Repairs\nLevels 2 and 3 will close on Monday, 10 November, while the deck is repaired. The work is expected to take three weeks.\n- Level 1 stays open, but only to holders of accessible-parking permits and to delivery vehicles.\n- All other Kestrel Lane permit holders may park in Lot F on Ridgeway Drive at no extra charge. Display your permit as usual; enforcement officers have been informed.\n- Lot F is a 12-minute walk from the main campus. A shuttle will run between Lot F and the Library loop every 15 minutes, 7 a.m. to 7 p.m., Monday to Friday.\n- Visitor parking at Kestrel Lane is suspended. Visitors should use the pay station at Lot C.\nPermit fees for November will not be reduced, as alternative parking is being provided.",
+      "questions": [
+        {
+          "q": "Who may still park in the Kestrel Lane Parkade during the repairs?",
+          "opts": [
+            "A driver whose permit is for accessible parking",
+            "Any permit holder who arrives before 7 a.m.",
+            "A visitor who pays at the station on Level 1",
+            "Staff who would otherwise have to use Lot C"
+          ],
+          "skill": "detail",
+          "why": "Level 1 'stays open, but only to holders of accessible-parking permits and to delivery vehicles'. Visitor parking is suspended, and arrival time makes no difference."
+        },
+        {
+          "q": "A permit holder who works on Saturday mornings parks in Lot F. What can be inferred?",
+          "opts": [
+            "She will have to walk to the main campus.",
+            "She will need to buy a separate Lot F permit.",
+            "She can take the shuttle until 7 p.m.",
+            "She may use Level 1 on weekends instead."
+          ],
+          "skill": "inference",
+          "why": "The shuttle runs 'Monday to Friday' only, so on Saturday she must make the 12-minute walk. Her usual permit is valid in Lot F, and Level 1 is restricted every day."
+        },
+        {
+          "q": "According to the notice, why will permit holders pay the full fee for November?",
+          "opts": [
+            "Somewhere else to park is being made available.",
+            "The repairs should be finished in under a month.",
+            "Part of the parkade will remain open throughout.",
+            "The shuttle to Lot F is being run free of charge."
+          ],
+          "skill": "detail",
+          "why": "The final sentence says fees 'will not be reduced, as alternative parking is being provided'. The other statements are either true but not given as the reason, or not stated."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "economics",
+      "title": "The Sunk Cost Fallacy",
+      "text": "Economists hold that a rational choice should look only forward. Money, time or effort that has already been spent and cannot be recovered, known as a sunk cost, is gone whichever option one now takes, so it ought to have no bearing on the decision. The only relevant question is whether the future benefits of continuing outweigh its future costs.\n\nPeople routinely violate this principle. Someone holding a nonrefundable concert ticket will often struggle out through a snowstorm to attend, though they would never have bought a ticket for a performance on such a night. On a grander scale, the British and French governments kept funding the Concorde airliner long after it was evident that it would never earn back its development costs, which is why behavioral biologists have sometimes called the error the Concorde fallacy.\n\nPsychologists trace the pattern partly to loss aversion: abandoning a project turns a loss on paper into a realized one, which feels worse. Quitting also means admitting a mistake, at some cost to one's self-image and to one's standing with others. That last point complicates the textbook verdict. A manager who persists with a failing venture may be acting irrationally on behalf of her firm yet quite rationally on her own behalf, if withdrawing would be read as proof of poor judgment.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what is the only consideration that should guide a rational decision?",
+          "opts": [
+            "How the remaining costs of going on compare with its remaining benefits",
+            "How much has been invested so far compared with what has been earned",
+            "Whether any of the money already spent can still be recovered by stopping",
+            "Whether abandoning the project would be judged a mistake by others"
+          ],
+          "skill": "detail",
+          "why": "The 'only relevant question is whether the future benefits of continuing outweigh its future costs'. Past investment is exactly what the principle says to ignore, and how others judge the decision belongs to the psychological explanation, not to the rule."
+        },
+        {
+          "q": "Why does the author mention a concert ticket and a snowstorm?",
+          "opts": [
+            "To illustrate past spending driving a choice one would otherwise reject",
+            "To show that people value live performances more than they admit",
+            "To suggest that refund policies encourage customers to decide badly",
+            "To explain why people find it hard to admit that they were mistaken"
+          ],
+          "skill": "function",
+          "why": "The ticket holder goes out in conditions in which they 'would never have bought a ticket', so only the money already spent explains the choice. Difficulty admitting mistakes is discussed later as a cause, not illustrated by this example."
+        },
+        {
+          "q": "The word \"bearing\" in the passage is closest in meaning to",
+          "opts": [
+            "influence",
+            "direction",
+            "burden",
+            "support"
+          ],
+          "skill": "vocabulary",
+          "why": "To 'have no bearing on' a decision is to have no relevance to it or influence on it. 'Bearing' can also mean direction, but not in this phrase."
+        },
+        {
+          "q": "What can be inferred about the Concorde from the passage?",
+          "opts": [
+            "Continuing to fund it could not be justified by the returns it promised.",
+            "It was abandoned as soon as its costs were found to exceed its earnings.",
+            "Biologists first identified the fallacy while studying its effects on animals.",
+            "It eventually repaid its development costs once production was complete."
+          ],
+          "skill": "inference",
+          "why": "Funding went on 'long after it was evident that it would never earn back its development costs', which is the sunk cost error. Biologists borrowed the name for behavior in animals; they did not study the aircraft."
+        },
+        {
+          "q": "What does the author suggest about the manager described in the final paragraph?",
+          "opts": [
+            "Her persistence may protect her reputation even as it harms the firm.",
+            "She is less affected by loss aversion than most decision-makers are.",
+            "Her behavior shows that the sunk cost principle is generally mistaken.",
+            "She does not realize that the money already spent cannot be recovered."
+          ],
+          "skill": "inference",
+          "why": "She may act 'irrationally on behalf of her firm yet quite rationally on her own behalf' if quitting would look like 'proof of poor judgment'. The author says this complicates the textbook verdict, not that it overturns it."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "philosophy",
+      "title": "When Is a Fallacy a Fallacy?",
+      "text": "Logicians distinguish two ways in which an argument can go wrong: its premises may be false, or they may fail to support its conclusion. An argument is called valid when the conclusion follows necessarily from the premises, so that the premises cannot all be true while the conclusion is false. Validity is a matter of form alone. 'All fish can fly; salmon are fish; therefore salmon can fly' is perfectly valid, yet it is unsound, because its first premise is false.\n\nA formal fallacy is a defect in that form. Consider: 'If it has rained, the street will be wet; the street is wet; therefore it has rained.' This pattern, known as affirming the consequent, overlooks other possible causes, such as a burst water main. Informal fallacies, by contrast, cannot be spotted from structure alone; they depend on what is being claimed and in what setting. The appeal to authority is a familiar example.\n\nHere, labels can mislead. Deferring to a qualified expert on a question within her field is not a lapse in reasoning but the way most of what anyone knows is acquired. An appeal to authority becomes fallacious when the authority is cited outside his competence, or when expert opinion is treated as settling a disputed matter beyond question. Catalogues of fallacies, in short, flag patterns that warrant suspicion, not ones that are invariably wrong.",
+      "questions": [
+        {
+          "q": "According to the passage, what makes an argument valid?",
+          "opts": [
+            "Its conclusion cannot be false if all of its premises are true.",
+            "All of the premises on which it rests have been shown to be true.",
+            "Its conclusion is supported by a recognized expert in the field.",
+            "None of its premises depends on the setting in which it is made."
+          ],
+          "skill": "detail",
+          "why": "An argument is valid when 'the premises cannot all be true while the conclusion is false'. True premises are a separate matter: the flying-fish argument is valid despite a false premise."
+        },
+        {
+          "q": "Why does the author mention salmon that can fly?",
+          "opts": [
+            "To show that correct form does not guarantee a true conclusion",
+            "To give an example of the fallacy of affirming the consequent",
+            "To show that an argument with a false premise cannot be valid",
+            "To illustrate how informal fallacies depend on their content"
+          ],
+          "skill": "function",
+          "why": "The example is 'perfectly valid, yet it is unsound' because a premise is false, so it separates validity from truth. Affirming the consequent is illustrated later with the wet street."
+        },
+        {
+          "q": "What can be inferred about affirming the consequent?",
+          "opts": [
+            "It can be recognized without knowing what the argument is about.",
+            "It produces a false conclusion every time it is used.",
+            "It is a pattern that experts are especially likely to use.",
+            "It becomes acceptable when the premises come from a reliable source."
+          ],
+          "skill": "inference",
+          "why": "It is a formal fallacy, a defect of form, whereas informal fallacies 'cannot be spotted from structure alone'. So this one can be identified from structure without regard to content. Its conclusion may happen to be true, as when it really did rain."
+        },
+        {
+          "q": "The word \"invariably\" in the passage is closest in meaning to",
+          "opts": [
+            "always",
+            "obviously",
+            "deliberately",
+            "ultimately"
+          ],
+          "skill": "vocabulary",
+          "why": "Patterns that are 'invariably wrong' are wrong in every case without exception, that is, always wrong."
+        },
+        {
+          "q": "Which of the following would the author most likely consider a fallacious appeal to authority?",
+          "opts": [
+            "Trusting a well-known novelist about whether a bridge is safe",
+            "Following a structural engineer's advice about a cracked foundation",
+            "Citing a linguist's research on how children acquire grammar",
+            "Asking a pharmacist whether two medicines can be taken together"
+          ],
+          "skill": "inference",
+          "why": "An appeal becomes fallacious 'when the authority is cited outside his competence'; a novelist is not qualified to judge bridge safety. The other cases defer to experts 'on a question within' their field, which the author calls normal reasoning."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "physics",
+      "text": "Most objects have a natural frequency at which they tend to vibrate. When a force is applied [repeatedly] at that same frequency, the vibrations [grow] larger and larger. This effect is [called] resonance. A child on a [swing] shows how it works: a small push [given] at just the right moment in each [cycle] sends the swing [higher], while pushes at random times [achieve] very little. Musical instruments [rely] on resonance too, since their hollow bodies make the [sound] of the strings louder.",
+      "why": [
+        "Adverb describing a force applied again and again at the same frequency.",
+        "Verb in the main clause; 'grow larger and larger' means keep increasing.",
+        "Passive naming pattern: 'This effect is called ...'.",
+        "A child sits on a swing in a playground.",
+        "Past participle in a reduced clause: 'a push (that is) given at the right moment'.",
+        "One complete movement back and forth is a cycle.",
+        "Comparative adverb after 'sends the swing'; it goes higher each time.",
+        "Plural verb for 'pushes'; pushes at random times achieve, or accomplish, little.",
+        "Plural verb for 'instruments'; 'rely on' means depend on.",
+        "What strings produce and hollow bodies make louder is sound."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "campus facilities",
+      "title": "Instructions posted beside a machine in a student makers' room",
+      "body": "# How to Use the Heat Press (Makers' Room, Lower Level)\n1. Sign the logbook with your name and start time.\n2. Switch on at the wall and set the temperature using the chart on the side of the press. Different fabrics need different settings.\n3. Wait for the green light (about 5 minutes) before placing your item.\n4. Lay a sheet of baking paper over your design, close the lid and press the timer button.\n5. When the alarm sounds, lift the lid and remove your item at once. The plate stays hot for 20 minutes.\n6. Switch off at the wall and write your finish time in the logbook.\nIf the baking paper drawer is empty, ask at the front desk.",
+      "questions": [
+        {
+          "q": "What should users do before placing an item in the press?",
+          "opts": [
+            "Wait for a light to show that it is ready",
+            "Ask the desk staff to check the settings",
+            "Leave the plate to cool for twenty minutes",
+            "Put the baking paper underneath the item"
+          ],
+          "skill": "detail",
+          "why": "Step 3 says to 'wait for the green light' before placing the item. The plate stays hot for 20 minutes after use, and the baking paper goes over the design, not under it."
+        },
+        {
+          "q": "Why are users told to look at the chart on the side of the press?",
+          "opts": [
+            "The right temperature depends on the fabric.",
+            "It shows how long each item must be pressed.",
+            "It lists the times when the press is booked.",
+            "It explains how to switch off at the wall."
+          ],
+          "skill": "purpose",
+          "why": "Users set the temperature with the chart because 'different fabrics need different settings'. Start and finish times go in the logbook, not on the chart."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "student programs",
+      "title": "Sign-up instructions on a university website",
+      "body": "# Language Exchange Program: How to Sign Up\nPartners meet for one hour a week and spend half the time in each language.\n1. Log in to the Student Hub and choose Language Exchange under Activities.\n2. Enter the language you speak fluently and the one you want to practice. You may list up to two of each.\n3. Choose at least three one-hour time slots when you are free.\n4. Submit the form by Friday, 24 January. Forms received later go on a waiting list.\nMatches are emailed the following Wednesday. If you have not heard from us by then, check your junk folder before contacting us. Partners who miss two meetings without notice will be removed from the program.",
+      "questions": [
+        {
+          "q": "What must students include on the form?",
+          "opts": [
+            "At least three times when they could meet",
+            "The name of a partner they would like",
+            "Two languages that they speak fluently",
+            "A Wednesday when they are available"
+          ],
+          "skill": "detail",
+          "why": "Step 3 asks students to 'choose at least three one-hour time slots'. They may list up to two fluent languages, but one is enough, and Wednesday is when matches are sent."
+        },
+        {
+          "q": "What will happen to a form that is submitted on 27 January?",
+          "opts": [
+            "It will be put on a waiting list.",
+            "It will be returned as incomplete.",
+            "It will be matched that Wednesday.",
+            "It will be sent to the junk folder."
+          ],
+          "skill": "inference",
+          "why": "The deadline is 24 January, and 'forms received later go on a waiting list'. The junk folder is mentioned only as a place where the match email might land."
+        },
+        {
+          "q": "A student has had no email by the Wednesday after the deadline. What should he do first?",
+          "opts": [
+            "Look for the message in his junk folder",
+            "Contact the program to ask about it",
+            "Send in a new form on the Student Hub",
+            "Wait to be contacted by his partner"
+          ],
+          "skill": "detail",
+          "why": "Students who have not heard by Wednesday should 'check your junk folder before contacting us', so contacting the program comes second."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "environmental science",
+      "text": "Electric vehicles produce no exhaust while being driven, but their environmental record cannot be judged from the tailpipe alone. Manufacturing the battery is energy-[intensive], so an electric car [typically] begins life with a [larger] carbon debt than a comparable gasoline model. That debt is [gradually] repaid over the vehicle's lifetime, at a [rate] that varies with how the [electricity] used to charge it is [generated]. Where grids [depend] on coal, the advantage [narrows] considerably; where renewables [dominate], it widens.",
+      "why": [
+        "'Energy-intensive' is the compound adjective for a process that uses a great deal of energy.",
+        "Adverb meaning 'usually' or 'in the normal case'.",
+        "Comparative adjective required by 'than a comparable gasoline model'.",
+        "Adverb describing a debt paid back slowly over the vehicle's lifetime.",
+        "'At a rate that' describes the speed at which the debt is repaid.",
+        "What is used to charge an electric car is electricity.",
+        "Passive past participle: electricity is generated, or produced, in different ways.",
+        "Plural verb for 'grids'; 'depend on' coal means use it as the main source.",
+        "Singular verb for 'the advantage'; it becomes smaller, the opposite of 'widens'.",
+        "Plural verb for 'renewables'; to dominate is to be the main source, contrasted with coal."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geography",
+      "title": "The Ring of Fire",
+      "text": "The so-called Ring of Fire is neither a ring nor a single geological feature. The name refers to a horseshoe-shaped belt, some 40,000 kilometers long, that traces the margins of the Pacific Ocean from New Zealand through Japan and Alaska to the southern tip of South America. Along it lie roughly three-quarters of the world's active volcanoes, and it is the setting for the large majority of its earthquakes.\n\nWhat unites the belt is not a shared cause so much as a recurring one. Around most of the Pacific, dense oceanic plates are being driven beneath neighboring plates in the process called subduction. As the descending slab sinks, it releases water into the hot mantle above it, lowering the temperature at which that rock melts. The resulting magma rises to feed chains of volcanoes running parallel to the deep trenches that mark where the plates converge.\n\nThe correspondence is imperfect, however. Some segments, such as California's San Andreas Fault, are boundaries where plates slide past one another, generating earthquakes but few volcanoes. Conversely, Hawaii, though it sits in the middle of the Pacific and is volcanically vigorous, owes its activity to a hotspot and lies well outside the belt. The Ring, in other words, is a convenient summary of a pattern rather than an explanation of it.",
+      "questions": [
+        {
+          "q": "What does the author mean by saying that the belt is united \"not by a shared cause so much as a recurring one\"?",
+          "opts": [
+            "The same process operates separately along many stretches of it.",
+            "A single plate is responsible for all the activity along its length.",
+            "Its earthquakes and its volcanoes have causes that are unrelated.",
+            "Activity along it repeats in cycles that can be forecast in advance."
+          ],
+          "skill": "inference",
+          "why": "The next sentences describe subduction happening 'around most of the Pacific', with oceanic plates sinking beneath various neighboring plates: one kind of process repeated in many places, not one cause. 'Recurring' here refers to place, not to time cycles."
+        },
+        {
+          "q": "According to the second paragraph, how does the descending plate contribute to the formation of volcanoes?",
+          "opts": [
+            "It releases water that makes the overlying rock easier to melt.",
+            "It is heated by friction until it melts and rises to the surface.",
+            "It cracks the plate above it, allowing existing magma to escape.",
+            "It pushes hot mantle rock upward into the trenches along its edge."
+          ],
+          "skill": "detail",
+          "why": "The sinking slab 'releases water into the hot mantle above it, lowering the temperature at which that rock melts'. Friction and cracking are not mentioned, and the trenches mark where plates meet, not where magma rises."
+        },
+        {
+          "q": "What can be inferred about the San Andreas Fault?",
+          "opts": [
+            "It lacks a sinking plate to supply magma to volcanoes.",
+            "It is the most earthquake-prone segment of the belt.",
+            "It lies outside the belt although it borders the Pacific.",
+            "It is gradually becoming a zone where one plate is subducted."
+          ],
+          "skill": "inference",
+          "why": "There the plates 'slide past one another' rather than one sinking beneath the other, and since magma comes from the subducting slab, it has 'few volcanoes'. It is described as a segment of the belt, not as outside it."
+        },
+        {
+          "q": "The word \"vigorous\" in the passage is closest in meaning to",
+          "opts": [
+            "energetic",
+            "isolated",
+            "ancient",
+            "unstable"
+          ],
+          "skill": "vocabulary",
+          "why": "A 'volcanically vigorous' place is one with strong, energetic volcanic activity."
+        },
+        {
+          "q": "Why does the author mention Hawaii?",
+          "opts": [
+            "To show that intense Pacific volcanism can occur outside the belt",
+            "To give an example of volcanoes formed where one plate sinks below another",
+            "To explain why the belt is shaped like a horseshoe rather than a ring",
+            "To show that plates sliding past each other rarely produce volcanoes"
+          ],
+          "skill": "function",
+          "why": "Hawaii is the converse of the San Andreas case: it is highly volcanic and in the Pacific, yet its activity comes from a hotspot and it 'lies well outside the belt'. This supports the point that the Ring summarizes a pattern rather than explaining it."
+        }
+      ]
+    }
+  ]
+}

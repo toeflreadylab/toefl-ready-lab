@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "medicine and health",
+      "text": "Hand hygiene is among the simplest ways of preventing infections in hospitals. Its value was [first] demonstrated in the 1840s, when a physician in Vienna [noticed] that a dangerous fever was far more [common] on a ward staffed by doctors [who] came directly from performing autopsies. Requiring staff to wash in a chlorine solution [sharply] reduced the illness, yet many of his [colleagues] dismissed the idea. Germ theory [later] supplied the explanation he had [lacked], and alcohol-based rubs [are] now used [between] contacts with patients.",
+      "why": [
+        "'First demonstrated' marks the earliest occasion on which the value was shown.",
+        "Past-tense verb after 'a physician in Vienna'; he observed, or noticed, a pattern.",
+        "'Far more common on a ward' compares how often the fever appeared.",
+        "Relative pronoun for people ('doctors who came').",
+        "Adverb modifying 'reduced'; the drop was steep, or sharp.",
+        "Plural noun after 'his'; the people he worked with were his colleagues.",
+        "Adverb of time: the explanation came afterwards.",
+        "Past participle after 'had'; he did not have, or lacked, an explanation.",
+        "Plural present passive 'are used' with the subject 'rubs'.",
+        "Preposition meaning in the interval separating one contact from the next."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "astronomy",
+      "text": "A comet is a small body of ice, dust and rock that travels around the Sun. For most of [its] orbit it is frozen and [nearly] invisible, but as it approaches the Sun its ices [begin] to turn into gas, releasing dust [that] forms a glowing cloud around the [nucleus]. Two tails often [develop]. The dust tail is broad, curved [and] yellowish, while the fainter ion tail, [pushed] by the solar wind, points almost [directly] away from the Sun, [regardless] of the direction in which the comet is moving.",
+      "why": [
+        "Possessive determiner referring back to 'a comet'.",
+        "Adverb before 'invisible' meaning almost.",
+        "'Begin to' + verb; the change starts as the comet nears the Sun.",
+        "Relative pronoun introducing a clause about the released dust.",
+        "The solid core of a comet is its nucleus.",
+        "Plural verb for 'two tails'; they form, or develop.",
+        "Conjunction joining the last adjective in a list.",
+        "Past participle in a reduced passive clause: the tail is pushed by the solar wind.",
+        "Adverb before 'away from'; the tail points straight away from the Sun.",
+        "Fixed expression 'regardless of', meaning whatever the direction is."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "housing",
+      "title": "Group chat between three flatmates",
+      "body": "Chiamaka: Okay, since \"whoever notices first\" has turned into \"nobody ever notices\", here's a proposal: we rotate weekly between bathroom, kitchen and bins/recycling, and swap on Sundays.\nRafael: Fine by me in principle, but kitchen can't count the same as bins. Bins take five minutes.\nChiamaka: Fair. So whoever has bins also does the hallway floor and the Friday fridge clear-out?\nInes: Works for me. One snag: I'm on placement the last two weekends of every month, so I can't do a Sunday handover then.\nRafael: Then take bins on those weeks? It's the only job that doesn't have to happen on a set day.\nInes: Deal. Oh, and anyone who skips their week buys the next round of cleaning supplies.\nChiamaka: Harsh but fair. I'll stick the rota on the fridge tonight.",
+      "questions": [
+        {
+          "q": "What is Rafael's objection to the first proposal?",
+          "opts": [
+            "It treats tasks that take very different amounts of effort as equal.",
+            "It replaces an arrangement that he thinks has been working well.",
+            "It requires the three of them to change tasks on a Sunday.",
+            "It makes one person responsible for buying cleaning supplies."
+          ],
+          "skill": "detail",
+          "why": "Rafael says the kitchen 'can't count the same as bins', because bins take only five minutes. He accepts the rotation 'in principle', and the cleaning-supplies rule is Ines's later idea."
+        },
+        {
+          "q": "What will Ines most likely be responsible for in the weeks when she is away at weekends?",
+          "opts": [
+            "The bins, together with the hallway floor and the fridge",
+            "The kitchen, which she will clean before leaving on Friday",
+            "Buying cleaning supplies in place of doing a regular chore",
+            "Swapping chores with Rafael on a weekday instead of Sunday"
+          ],
+          "skill": "inference",
+          "why": "Rafael suggests she take bins, which can be done any day, and Ines agrees. Chiamaka had already added the hallway floor and the fridge clear-out to the bins job. Buying supplies is a penalty for skipping a week, not a substitute."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "student clubs",
+      "title": "Flyer in a student center",
+      "body": "# 24-Hour Row-a-thon\n**Kestrel Point University Rowing Club**\n**Friday 6 p.m. to Saturday 6 p.m., Harmon Student Centre atrium**\nTwo rowing machines, one goal: 400 km in 24 hours to replace our oldest boat, whose hull is now beyond repair.\n- **Sponsor a rower:** pledge any amount per 10 km at our table or online. Pledges are collected only if the 400 km target is reached.\n- **Beat the Rower:** $3 per attempt. Row 500 m faster than the club member on the machine and win a smoothie from Juice Lab. No experience needed; a coach will show you the technique first.\n- **Quiet hours, 1 a.m. to 6 a.m.:** the atrium stays open, but there is no music and no challenges.\nDonations of any size are welcome at the table. Receipts are available for gifts over $20.",
+      "questions": [
+        {
+          "q": "What is the money raised by the event intended for?",
+          "opts": [
+            "Buying a boat to take the place of one that cannot be fixed",
+            "Repairing the damaged hull of the club's oldest racing boat",
+            "Purchasing two new rowing machines for the student centre",
+            "Paying a coach to teach rowing technique to new members"
+          ],
+          "skill": "purpose",
+          "why": "The goal is 'to replace our oldest boat, whose hull is now beyond repair'. Repairing the hull is exactly what the flyer says is no longer possible, and the machines and coach are part of the event, not its purpose."
+        },
+        {
+          "q": "What can be inferred about a sponsor who pledges $2 per 10 km?",
+          "opts": [
+            "The sponsor will pay nothing if the rowers fall short of 400 km.",
+            "The sponsor will pay $80 whatever distance is finally rowed.",
+            "The sponsor must pay at the table before the event begins.",
+            "The sponsor will automatically receive a receipt for the gift."
+          ],
+          "skill": "inference",
+          "why": "Pledges 'are collected only if the 400 km target is reached', so a shortfall means no payment. The sum of $80 applies only if the target is met, and receipts are mentioned for donations over $20, not pledges."
+        },
+        {
+          "q": "A student arrives at 2 a.m. hoping to try Beat the Rower. What will happen?",
+          "opts": [
+            "She will find the atrium open but the challenge unavailable.",
+            "She will be asked to row against a coach instead of a member.",
+            "She will have to pay double because it is outside normal hours.",
+            "She will be unable to enter, as the building closes at 1 a.m."
+          ],
+          "skill": "inference",
+          "why": "During quiet hours, from 1 a.m. to 6 a.m., 'the atrium stays open, but there is no music and no challenges'. Nothing is said about a higher price or rowing against a coach."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "chemistry",
+      "title": "Living Cells or Mere Chemistry?",
+      "text": "For much of the nineteenth century, scientists disputed what fermentation actually was. The German chemist Justus von Liebig regarded it as a purely chemical process: sugar, he argued, was broken apart by an instability passed on to it from decomposing matter. Yeast, on this view, played no essential part. Louis Pasteur countered that fermentation was inseparable from life. His experiments in the 1850s and 1860s associated particular microorganisms with particular fermentations and showed that these organisms could thrive without air, which led him to call fermentation life without oxygen.\n\nEach side, it turned out, was partly right. In 1897 Eduard Buchner ground yeast with sand, pressed out the juice, and found that this cell-free extract, in which nothing remained alive, still converted sugar into alcohol and carbon dioxide. The agent responsible was not life itself but a substance that living cells manufacture, which Buchner called zymase. It belonged to the class of compounds already known as enzymes, a term derived from the Greek for \"in leaven\".\n\nBuchner's result did more than settle an old quarrel. By showing that a process once thought to require an intact organism could be reproduced in a test tube, it implied that the chemistry of living things could be taken apart and studied one reaction at a time, the approach on which modern biochemistry was built.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, how did Liebig account for fermentation?",
+          "opts": [
+            "Sugar was destabilized by contact with material that was rotting.",
+            "Yeast broke sugar apart once it had been deprived of oxygen.",
+            "Particular organisms produced particular kinds of fermentation.",
+            "Yeast cells released their contents into sugar as they decayed."
+          ],
+          "skill": "detail",
+          "why": "Liebig held that sugar was broken apart 'by an instability passed on to it from decomposing matter' and gave yeast no essential role. Life without oxygen and specific organisms belong to Pasteur's view."
+        },
+        {
+          "q": "The word \"countered\" in the passage is closest in meaning to",
+          "opts": [
+            "objected",
+            "conceded",
+            "speculated",
+            "recalled"
+          ],
+          "skill": "vocabulary",
+          "why": "Pasteur answered Liebig with an opposing claim, that fermentation depends on life; to counter is to reply in opposition, or object."
+        },
+        {
+          "q": "In what sense was each side \"partly right\", according to the passage?",
+          "opts": [
+            "The process is chemical, but its agent is made by living cells.",
+            "Yeast is essential, but only once it has stopped being alive.",
+            "Fermentation needs no air, but it does require decaying matter.",
+            "Both men studied yeast, but neither tested a cell-free extract."
+          ],
+          "skill": "inference",
+          "why": "Buchner showed that a chemical substance could ferment sugar without life, supporting Liebig, but that substance is 'a substance that living cells manufacture', supporting Pasteur. Dead yeast is not said to be essential, and decaying matter plays no role in Buchner's result."
+        },
+        {
+          "q": "Why was it significant that Buchner's extract contained no living cells?",
+          "opts": [
+            "It separated the chemical activity from the organism that produced it.",
+            "It proved that yeast was merely a by-product of fermenting sugar.",
+            "It demonstrated that sand could act as a catalyst for fermentation.",
+            "It allowed the gases given off by fermentation to be measured."
+          ],
+          "skill": "function",
+          "why": "Because 'nothing remained alive', the fact that the extract still fermented sugar showed that the reaction did not need a living organism, only a substance the cells make. The result did not show that yeast was a by-product, as Liebig had claimed."
+        },
+        {
+          "q": "What can be inferred about the approach described in the final paragraph?",
+          "opts": [
+            "It depends on being able to examine reactions outside the cell.",
+            "It denies that living cells play any part in their own chemistry.",
+            "It was first put forward by Pasteur in his work on microorganisms.",
+            "It became possible only after the term \"enzyme\" had been coined."
+          ],
+          "skill": "inference",
+          "why": "Buchner's test-tube result 'implied that the chemistry of living things could be taken apart and studied one reaction at a time', so the approach rests on studying reactions apart from the intact organism. It does not deny the role of cells, and the term enzyme already existed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "biology",
+      "title": "Forgetful Gardeners",
+      "text": "Many plants depend on animals to carry their seeds away from the parent, near which seedlings would have to compete with it for light and water and would be exposed to the pests that gather around it. Plants with fleshy fruits pay for this service with pulp: an animal eats the fruit and later deposits the seeds elsewhere. Nut-bearing trees such as oaks appear to strike a riskier bargain, since the animals that move their seeds, among them jays and squirrels, fully intend to eat them.\n\nThe arrangement works because of the way these animals store food. Rather than keeping a harvest in one place, scatter-hoarders bury nuts singly or in small groups across a wide area, often in loosened soil of the kind in which a seed can germinate. A cache that is never recovered, because its owner forgets it, finds enough food elsewhere or does not survive the winter, becomes in effect a planted seed.\n\nThe relationship is therefore conditional. In years when trees bear modest crops, hoarders may retrieve and consume nearly every nut, and the trees gain little. Many oaks, however, produce enormous crops at irregular intervals, a pattern known as masting. One hypothesis holds that such gluts outstrip what the animals can eat, so that a larger share of caches is left to grow.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, why do seeds benefit from being carried away from the parent plant?",
+          "opts": [
+            "Seedlings close by would struggle for resources and face more pests.",
+            "Seeds must pass through an animal's gut before they can germinate.",
+            "The parent plant releases substances that stop nearby seeds growing.",
+            "Animals feeding near the parent would trample the young seedlings."
+          ],
+          "skill": "detail",
+          "why": "Near the parent, seedlings 'would have to compete with it for light and water' and 'would be exposed to the pests that gather around it'. The passage mentions no chemical substances or trampling, and passing through a gut is not said to be required."
+        },
+        {
+          "q": "Why does the author describe the bargain struck by oaks as \"riskier\"?",
+          "opts": [
+            "Their seeds are moved by animals whose aim is to consume them.",
+            "They offer no pulp to reward the animals that carry their seeds.",
+            "Jays and squirrels carry seeds a shorter distance than fruit eaters.",
+            "Their nuts can germinate only in soil that has been loosened."
+          ],
+          "skill": "function",
+          "why": "The risk lies in the fact that jays and squirrels 'fully intend to eat' the seeds they carry, whereas a fruit eater consumes only the pulp. Oaks do lack pulp, but that alone is not what makes the bargain risky."
+        },
+        {
+          "q": "What can be inferred about the places where scatter-hoarders bury nuts?",
+          "opts": [
+            "They often give a forgotten nut a good chance of becoming a tree.",
+            "They are chosen to keep the nuts at a distance from other trees.",
+            "They are usually revisited and emptied within a few days.",
+            "They lie close to the parent tree, where the soil is richest."
+          ],
+          "skill": "inference",
+          "why": "Hoarders bury nuts 'often in loosened soil of the kind in which a seed can germinate', so an unrecovered cache 'becomes in effect a planted seed'. Nothing is said about the animals choosing sites far from other trees or close to the parent."
+        },
+        {
+          "q": "The word \"outstrip\" in the passage is closest in meaning to",
+          "opts": [
+            "exceed",
+            "deplete",
+            "satisfy",
+            "attract"
+          ],
+          "skill": "vocabulary",
+          "why": "A glut that outstrips what the animals can eat is larger than they can consume, that is, it exceeds their appetite."
+        },
+        {
+          "q": "According to the hypothesis mentioned in the final paragraph, which situation would most benefit a population of oaks?",
+          "opts": [
+            "A huge crop produced after several years of small ones",
+            "A steady, moderate crop produced every single year",
+            "A year in which hoarders recover their caches efficiently",
+            "A year in which the number of squirrels rises sharply"
+          ],
+          "skill": "inference",
+          "why": "Masting means enormous crops 'at irregular intervals', and the hypothesis is that such gluts exceed what the animals can eat, leaving more caches to grow. Modest crops are almost entirely eaten, and efficient recovery or more squirrels would leave fewer seeds."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "sociology",
+      "text": "Labels such as baby boomers and millennials are used to describe people born in particular periods. They are [popular] because they offer a [simple] way to talk about social [change]. However, many sociologists [are] cautious about using them. The [dates] that separate one generation [from] the next are not fixed, [and] people born in the same years can [have] very different experiences [depending] on where they [grow] up.",
+      "why": [
+        "Adjective after 'are'; the labels are widely liked, or popular.",
+        "Adjective before 'way'; an easy way is a simple one.",
+        "'Social change' is the usual collocation for how society develops.",
+        "Plural verb for 'many sociologists'.",
+        "Plural noun; the years that divide generations are dates.",
+        "Fixed pattern 'separate one thing from another'.",
+        "Conjunction joining two clauses that both give reasons for caution.",
+        "Base verb after the modal 'can'; people have experiences.",
+        "Fixed expression 'depending on', meaning that something varies with a condition.",
+        "Base verb in 'where they grow up', the place they spend their childhood."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "volunteering",
+      "title": "Subject: You're invited: Volunteer Thank-You Dinner",
+      "body": "From: Priya Venkatesan, Volunteer Coordinator, Riverside Community Library\nTo: Saturday Reading Buddies volunteers\n\nHello everyone,\n\nTo thank you for a year of reading with young children every Saturday, we would like to invite you to a dinner on Thursday, May 22, at 6:30 p.m. in the library's Garden Room. You are welcome to bring one guest.\n\nPlease reply to this email by May 12 and tell us how many people are coming. If you or your guest have any food allergies, mention them in your reply so the caterer can plan for them.\n\nWe will also be presenting certificates, so let me know if your name should be spelled differently from the way it appears on this email list.\n\nBest wishes,\nPriya",
+      "questions": [
+        {
+          "q": "What information should volunteers give in their reply?",
+          "opts": [
+            "How many people will attend and any food allergies",
+            "Which Saturday they would prefer for the dinner",
+            "The name of the guest they intend to bring along",
+            "How many children they have read with this year"
+          ],
+          "skill": "detail",
+          "why": "Volunteers must say 'how many people are coming' and mention any food allergies. The date is already fixed, and the guest's name is not requested."
+        },
+        {
+          "q": "Why does Priya mention the certificates?",
+          "opts": [
+            "So that volunteers can make sure their names will be correct",
+            "So that volunteers know they must attend to receive one",
+            "So that volunteers can choose what will be written on them",
+            "So that volunteers remember to bring their old certificates"
+          ],
+          "skill": "purpose",
+          "why": "She asks volunteers to tell her 'if your name should be spelled differently', so the names printed on the certificates are right. She does not say attendance is required to receive one."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "volunteering",
+      "title": "Memo posted in a community bike workshop",
+      "body": "# MEMO\nTo: All volunteer mechanics, Spoke & Sprocket Community Bike Workshop\nFrom: Adaeze Nwosu, Workshop Coordinator\nDate: October 2\nRe: New tool checkout procedure\n\nFrom next Saturday, our specialist tools (the wheel truing stand, the bottom bracket tools and the torque wrench) will no longer hang on the open wall.\n- To use one, write your name and the tool on the clipboard at the front desk, then collect it from the locked cabinet.\n- When you finish, return it to the front desk, not the cabinet, so the shift leader can check it before putting it away.\n- Basic tools such as tire levers and spanners stay on the wall as before.\nSeveral expensive tools have gone missing this year. Thank you for helping us keep them in the workshop.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the memo?",
+          "opts": [
+            "To explain a change in how certain tools are borrowed",
+            "To ask volunteers to help find tools that have gone missing",
+            "To announce that the workshop is buying new specialist tools",
+            "To remind volunteers where the basic tools are kept"
+          ],
+          "skill": "purpose",
+          "why": "The memo introduces a 'new tool checkout procedure' for specialist tools. Missing tools are the reason for the change, not a request to search for them, and basic tools are mentioned only because they are not affected."
+        },
+        {
+          "q": "What should a volunteer do after using the torque wrench?",
+          "opts": [
+            "Hand it in at the front desk",
+            "Put it back in the locked cabinet",
+            "Hang it on the open wall again",
+            "Cross their name off the clipboard"
+          ],
+          "skill": "detail",
+          "why": "Volunteers must 'return it to the front desk, not the cabinet', so that the shift leader can check it."
+        },
+        {
+          "q": "Why has the workshop introduced the new procedure?",
+          "opts": [
+            "Some costly equipment has disappeared in recent months.",
+            "Shift leaders have had trouble finding the basic tools.",
+            "Volunteers have been using specialist tools incorrectly.",
+            "The open wall no longer has space for all the tools."
+          ],
+          "skill": "inference",
+          "why": "The memo ends by saying 'Several expensive tools have gone missing this year' and thanks volunteers for helping keep them in the workshop. Incorrect use and lack of space are not mentioned."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "agriculture and food science",
+      "text": "For most of human history, salt was far more valuable than its abundance today would suggest. Before refrigeration it was [essential] for preserving meat and fish, [and] communities without [access] to the sea or to salt springs [had] to obtain it through long-distance [trade]. Rulers were quick to [exploit] this dependence. Salt taxes, [levied] on a commodity nobody could do [without], helped finance states as [different] as imperial China and royal France, [where] the hated gabelle became one of the grievances behind the Revolution.",
+      "why": [
+        "Adjective after 'was' meaning absolutely necessary; 'essential for' preserving food.",
+        "Conjunction adding a second, related clause.",
+        "'Access to' a resource: the ability to reach and use it.",
+        "Past-tense 'had to', expressing necessity in the past.",
+        "'Long-distance trade' is the collocation for exchange over great distances.",
+        "'Quick to' + verb; to take advantage of a dependence is to exploit it.",
+        "Past participle in a reduced clause; taxes are levied on goods.",
+        "Fixed expression 'do without', meaning to manage without something.",
+        "'As different as A and B' stresses how unlike the two states were.",
+        "Relative adverb referring to France as a place; 'whose' is also accepted."
+      ],
+      "alt": { "10": ["whose"] }
+    },
+    {
+      "type": "academic",
+      "topic": "ecology",
+      "title": "A Cascade Disputed",
+      "text": "When gray wolves were reintroduced to Yellowstone National Park in 1995, after an absence of some seventy years, ecologists anticipated a trophic cascade: an effect of a top predator that propagates down a food chain. By reducing elk numbers, and by making elk wary of lingering in exposed valley bottoms, wolves were expected to release the willow and aspen that browsing elk had long suppressed. Within a decade, accounts of regenerating streamside thickets had made the park a celebrated demonstration of the idea.\n\nSubsequent research has complicated the story. Elk were also being shot by hunters outside the park and taken by bears and cougars, so wolves were far from the only pressure on them. Evidence that elk actually shunned risky places, the so-called landscape of fear, has proved elusive when animals fitted with GPS collars are tracked. And where willow did recover, it did so unevenly.\n\nOne explanation for that unevenness involves beavers. During the decades without wolves, heavy browsing deprived beavers of the willow they depend on, and as their dams fell into disrepair, streams cut deeper channels and the water table dropped. Willow stranded on the now higher banks may stay stunted however few elk remain. Removing a predator, it seems, can push an ecosystem into a state that restoring the predator does not reverse.",
+      "questions": [
+        {
+          "q": "The word \"propagates\" in the passage is closest in meaning to",
+          "opts": [
+            "spreads",
+            "weakens",
+            "originates",
+            "reverses"
+          ],
+          "skill": "vocabulary",
+          "why": "A cascade is an effect that passes from the predator down through the levels of a food chain; it spreads."
+        },
+        {
+          "q": "According to the first paragraph, how were wolves expected to help willow and aspen?",
+          "opts": [
+            "By cutting elk numbers and changing where elk chose to feed",
+            "By driving elk out of the park and into areas open to hunters",
+            "By preying on the beavers that had been felling streamside trees",
+            "By shifting elk from woody plants toward grasses on high ground"
+          ],
+          "skill": "detail",
+          "why": "Wolves would act 'by reducing elk numbers, and by making elk wary of lingering in exposed valley bottoms'. Hunters are mentioned later as a separate pressure, and beavers are presented as allies of willow, not as a threat to it."
+        },
+        {
+          "q": "Why does the author mention hunters, bears and cougars?",
+          "opts": [
+            "To show that the drop in elk cannot be credited to wolves alone",
+            "To explain why wolves had disappeared from the park for so long",
+            "To suggest that these predators were also reintroduced in 1995",
+            "To argue that elk numbers ought to be controlled by hunting"
+          ],
+          "skill": "function",
+          "why": "The author notes that elk were also killed by hunters, bears and cougars, 'so wolves were far from the only pressure on them'. This weakens the claim that wolves alone caused the cascade."
+        },
+        {
+          "q": "What does the author imply about the \"landscape of fear\"?",
+          "opts": [
+            "It has been asserted more readily than it has been demonstrated.",
+            "It has been conclusively disproved by data from tracking collars.",
+            "It accounts fully for the uneven way in which willow recovered.",
+            "It describes how wolves avoid places where elk are numerous."
+          ],
+          "skill": "inference",
+          "why": "Evidence for it 'has proved elusive', which suggests the idea was widely accepted without firm support. Elusive evidence is not the same as disproof, and the uneven recovery is explained by beavers in the next paragraph."
+        },
+        {
+          "q": "Which conclusion is best supported by the final paragraph?",
+          "opts": [
+            "Bringing back a predator may not undo changes its absence caused.",
+            "Beavers rather than elk were responsible for the loss of willow.",
+            "Willow will recover fully once the elk have been removed entirely.",
+            "Wolves should be removed again so that beavers can return."
+          ],
+          "skill": "inference",
+          "why": "Because streams cut deeper and the water table fell, willow 'may stay stunted however few elk remain', so restoring the predator 'does not reverse' the shift. Elk browsing is what deprived the beavers of willow, so beavers were not the cause."
+        }
+      ]
+    }
+  ]
+}

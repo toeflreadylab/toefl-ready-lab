@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a new assistant in the geology department's rock lab. Listen to the lab technician and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Welcome to the rock lab.",
+      "Please put on these safety glasses.",
+      "The samples are sorted by type on these shelves.",
+      "Always write the sample code on the label first.",
+      "If you drop a sample, don't try to pick up the sharp pieces yourself.",
+      "The microscope that we use for thin sections is the one next to the window.",
+      "Before you leave each afternoon, make sure every sample you've taken out has gone back into the right drawer."
+    ]
+  },
+  "interview": {
+    "topic": "Reading habits",
+    "voice": "us_f2",
+    "intro": "Hello, and thanks for taking part in our survey about how students read today. I'm going to ask you a few questions about your own reading. Please answer as fully as you can.",
+    "questions": [
+      {
+        "q": "Let's start with your everyday reading. What kinds of things do you usually read, and when do you find time to read them?",
+        "function": "personal experience",
+        "model": "Most of what I read is for my courses, like textbook chapters and articles that my professors post online. I usually do that in the evening, after dinner, because it's the quietest time in my apartment. For fun, I mostly read news on my phone and sometimes a novel. I read the news on the bus in the morning, which takes about twenty minutes. Novels are harder to fit in during the term, so I read them mainly on weekends or during holidays. Last summer, for example, I finished four books, but this term I've only read one.",
+        "stronger": "Honestly, the bulk of my reading is for my courses, so it's textbook chapters and journal articles that my professors put online. I tend to get through those in the evening, once dinner's out of the way, because that's when my apartment finally goes quiet. Reading for pleasure is a different story. I skim the news on my phone during my twenty-minute bus ride every morning, which has become a kind of habit. Novels are what I'd like to read more of, but during the term they get squeezed out. I save them for weekends and holidays. Last summer I got through four books in a month, whereas this term I've barely finished one.",
+        "tips": [
+          "Answer both parts of the question: what you read and when you read it.",
+          "Separate reading for study from reading for pleasure to give your answer a clear structure.",
+          "Add a small concrete detail, such as the length of your bus ride, so it sounds personal."
+        ]
+      },
+      {
+        "q": "Do you prefer reading printed books or reading on a screen, like a tablet or a phone? Please explain why.",
+        "function": "preference",
+        "model": "I prefer printed books, especially for studying. When I read on paper, I can write notes in the margins and remember where things are on the page, so I understand and remember more. On a screen, I get tired more quickly, and I'm always tempted to check messages. However, screens are useful in some situations. For example, when I travel, I take my tablet because it's much lighter than carrying three or four books. So for serious reading I choose paper, but for convenience I sometimes use a screen.",
+        "stronger": "For anything I really need to understand, I'd choose paper every time. There's something about a printed page that helps me concentrate. I can scribble notes in the margin, and later I often remember that an idea was near the bottom of a left-hand page, which sounds strange but genuinely helps me find it again. On a screen, my eyes get tired faster, and there's always a notification waiting to pull me away. That said, I wouldn't want to give up my tablet completely. When I went home for the holidays, I carried six novels on it, which would have filled half my suitcase otherwise. So paper for studying, screens for convenience.",
+        "tips": [
+          "State your preference clearly in the first sentence.",
+          "Give at least one reason connected to learning or concentration, not just comfort.",
+          "Mention one advantage of the other option to show balance, then return to your choice."
+        ]
+      },
+      {
+        "q": "Some people believe that young people today read much less than earlier generations did. Do you agree with that? Why or why not?",
+        "function": "opinion",
+        "model": "I partly disagree. I think young people today read a lot, but they read different things. We read messages, websites, and social media posts all day. What has changed is that we read fewer long books. For example, my grandfather read a newspaper every morning and a novel every week. I read more words than he did, probably, but in very short pieces. So I would say young people don't read less, but they read in a more broken-up way, and that may make it harder to focus on long texts.",
+        "stronger": "I'd say that's only half true. If you count every word, young people probably read more than any generation before, because so much of our communication happens in writing, through messages, posts and articles. What has clearly declined is sustained reading, sitting with one long text for an hour. My grandfather, for instance, read the newspaper cover to cover every morning and got through a novel a week. I see far more text than he did, but in fragments of a few lines. So the real issue isn't quantity, it's depth. And I think that matters, because the ability to follow a long argument is something you only build by practicing it.",
+        "tips": [
+          "You don't have to agree or disagree completely; 'partly' is fine if you explain both sides.",
+          "A comparison with an older relative is an easy way to give a concrete example.",
+          "Finish by saying why the difference matters."
+        ]
+      },
+      {
+        "q": "Some people predict that audiobooks and short videos will replace reading for most people in the future. How likely do you think that is, and would it be a loss?",
+        "function": "prediction",
+        "model": "I don't think reading will disappear, but I think it will become less common for entertainment. Audiobooks are very convenient because you can listen while you cook or drive, and short videos explain things quickly. However, reading is still the fastest way to find information, and you can easily go back and check something. Also, schools and jobs will always need people who read well. If people stopped reading completely, I think it would be a loss, because reading helps us think slowly and carefully. So I expect a mix of all three in the future.",
+        "stronger": "I doubt reading will be replaced, but I can definitely see it losing ground, at least as a form of entertainment. Audiobooks fit into dead time, like commuting or cooking, and a three-minute video can sometimes explain a process better than a page of text. Even so, reading has advantages that are hard to beat. You control the speed, you can skim, and you can jump back to check a detail in seconds. Most workplaces still run on written documents, too. If people did stop reading for themselves, I think we'd lose something important, namely the habit of slow, careful thinking that a long text demands. So my prediction is coexistence rather than replacement.",
+        "tips": [
+          "Answer both parts: how likely the change is, and whether it would be a loss.",
+          "Give one reason why the new formats are attractive before explaining what reading still offers.",
+          "Use language of prediction such as 'I doubt', 'I expect' or 'I can see ... happening'."
+        ]
+      }
+    ]
+  }
+}

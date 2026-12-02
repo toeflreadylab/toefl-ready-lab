@@ -1,0 +1,388 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "history",
+      "text": "The calendar most of the world uses today is the product of centuries of adjustment. Early Roman calendars [were] based on the moon, so they slowly [drifted] out of step [with] the seasons. Julius Caesar introduced a solar [year] of 365 days, with an [extra] day added every fourth year. Even [this] system was slightly too [long], and by the sixteenth [century] the error had grown to ten days. Pope Gregory XIII corrected [it] by dropping those days and changing the [rule] for leap years.",
+      "why": [
+        "Passive 'were based on' with the plural subject 'calendars', in the past.",
+        "Past-tense verb: a calendar that does not match the sun 'drifts' away from the seasons; 'slowly' needs a verb of gradual movement.",
+        "Fixed expression 'out of step with'.",
+        "'A solar year of 365 days': the unit that lasts 365 days.",
+        "'An extra day added every fourth year' describes the leap day; an adjective beginning with a vowel sound follows 'an'.",
+        "Determiner pointing back to the system just described.",
+        "'Too long': the year was slightly more than the true length, so an error built up.",
+        "'The sixteenth century': the noun that follows an ordinal number in dates.",
+        "Object pronoun referring to 'the error'.",
+        "'The rule for leap years': a singular noun for the principle that was changed."
+      ],
+      "alt": { "6": ["that"] }
+    },
+    {
+      "type": "ctw",
+      "topic": "art history",
+      "text": "Calligraphy is the art of producing beautiful handwriting. In many cultures it has been [valued] as highly as painting. Chinese calligraphers [use] a soft brush and black [ink], and each character must [be] completed in a fixed [order] of strokes. In the Islamic [world], where pictures of living things were [often] avoided in religious buildings, elegant [script] became the main form of [decoration]. Medieval European monks, meanwhile, copied [books] by hand with pens cut from feathers.",
+      "why": [
+        "Past participle after 'has been'; 'valued as highly as' is a comparison of esteem.",
+        "Plural present verb for 'calligraphers', followed by the tools they work with.",
+        "The black liquid used with a brush for writing.",
+        "Passive infinitive after the modal: 'must be completed'.",
+        "Fixed phrase 'in a fixed order of' strokes.",
+        "Collocation 'the Islamic world', followed by 'where'.",
+        "Adverb of frequency between 'were' and the participle 'avoided'.",
+        "A noun for a style of writing, described by 'elegant'; it is the subject of 'became'.",
+        "'A form of decoration': writing took the place that pictures might have had on buildings.",
+        "Plural noun for what monks copied by hand."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "campus jobs",
+      "title": "Memo to peer tutors at a university writing center",
+      "body": "**MEMO**\nTo: All peer tutors, Hartwell Writing Center\nFrom: Ngozi Adeyemi, Coordinator\nRe: November staff meeting\n\nBecause the seminar room is being fitted with new projectors, our monthly meeting cannot take place there on Thursday. We will meet instead on Friday, November 6, at 12:15 in Room 118 of the Lindqvist Building. The agenda is unchanged, but the meeting will be cut to forty-five minutes so that tutors with one o'clock appointments can get back in time.\n\nA light lunch will be provided. If you have a class on Friday at noon, you need not attend; send me your questions about the new booking software by Wednesday and I will raise them for you. Minutes will be circulated the following Monday.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the memo?",
+          "opts": [
+            "To announce a new day and place for a regular meeting",
+            "To ask tutors to try out the new booking software by Friday",
+            "To explain why the seminar room projectors are being replaced",
+            "To invite tutors to add items to the agenda for November"
+          ],
+          "skill": "purpose",
+          "why": "The memo says the monthly meeting cannot be held in the seminar room on Thursday and gives a new day, time and room. The projectors are only the reason, and the agenda is described as unchanged."
+        },
+        {
+          "q": "Why will the meeting be shorter than usual?",
+          "opts": [
+            "Some tutors have students to see soon afterward.",
+            "Lunch has to be served once the meeting has ended.",
+            "Room 118 is needed for a class at one o'clock.",
+            "There are fewer items than usual on the agenda."
+          ],
+          "skill": "detail",
+          "why": "The meeting is cut to forty-five minutes 'so that tutors with one o'clock appointments can get back in time'. The agenda is unchanged, and nothing is said about another class in Room 118."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "transport",
+      "title": "Subject: Your bicycle locker rental ends on January 31",
+      "body": "From: Campus Transport Office\nTo: Mateus Carvalho\n\nDear Mateus,\n\nYour rental of secure bicycle locker C-14 runs out on January 31. To keep the same locker for the spring term, renew through your transport account by January 24. The fee is unchanged at $45 per term; renewals made after the 24th are still accepted until the 31st but carry a $10 administration charge.\n\nIf we have not heard from you by January 31, the locker will be offered to the next person on the waiting list, and any bicycle left inside will be moved to the storage compound behind the Facilities Building, where it can be collected on weekdays with photo ID.\n\nNot planning to renew? Please return your key to our office so that your $20 key deposit can be refunded.\n\nRegards,\nCampus Transport Office",
+      "questions": [
+        {
+          "q": "How much will Mateus pay in total if he renews the locker on January 28?",
+          "opts": ["$55", "$45", "$65", "$75"],
+          "skill": "inference",
+          "why": "January 28 is after the 24th but before the 31st, so the renewal is accepted with the $10 administration charge added to the $45 fee. The $20 deposit has already been paid and is not charged again."
+        },
+        {
+          "q": "What will happen to a bicycle that is still in locker C-14 after January 31 if the rental has not been renewed?",
+          "opts": [
+            "It will be taken somewhere else for its owner to pick up.",
+            "It will be passed on to the next person on the waiting list.",
+            "It will stay locked inside until the key has been returned.",
+            "It will be held at the Transport Office until a fee is paid."
+          ],
+          "skill": "detail",
+          "why": "A bicycle left inside 'will be moved to the storage compound behind the Facilities Building, where it can be collected'. It is the locker, not the bicycle, that goes to the next person on the list."
+        },
+        {
+          "q": "What can be inferred about the bicycle lockers?",
+          "opts": [
+            "More people want one than can currently have one.",
+            "They cost more this term than they did last term.",
+            "They can be rented for the spring term but not the fall.",
+            "Most of them stand behind the Facilities Building."
+          ],
+          "skill": "inference",
+          "why": "The email mentions 'the next person on the waiting list', so there are people waiting for a locker to become free. The fee is 'unchanged', and the Facilities Building is where removed bicycles are stored."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "climate and weather",
+      "title": "How a Snowflake Takes Shape",
+      "text": "A snowflake begins not with water alone but with a speck of dust or pollen floating high in a cloud. When the air is well below freezing, water vapor settles on this particle and freezes directly into ice, skipping the liquid stage altogether. The result is a tiny six-sided plate, because water molecules lock together in a hexagonal pattern.\n\nAs the crystal drifts through the cloud, more vapor freezes onto it. The six corners stick out slightly farther into the moist air than the flat edges do, so they collect vapor faster and grow into arms. What these arms look like depends on the conditions the crystal passes through. Near minus fifteen degrees Celsius, for instance, crystals tend to develop broad, feathery branches, whereas at around minus five degrees they form slender columns or needles. Greater humidity generally produces more elaborate shapes.\n\nThis sensitivity explains two familiar observations. The six arms of a single flake are nearly identical because all of them experienced the same sequence of temperature and humidity at the same moments. Yet no two flakes follow precisely the same path through a cloud, which is why finding a matching pair is so unlikely. In effect, every snowflake carries a record of its own journey to the ground.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what does a snowflake need in order to begin forming?",
+          "opts": [
+            "A tiny solid particle for vapor to freeze onto",
+            "A droplet of liquid water that cools very slowly",
+            "A cloud in which the air is just above freezing",
+            "A six-sided plate of ice that has already formed"
+          ],
+          "skill": "detail",
+          "why": "A snowflake begins 'with a speck of dust or pollen', on which vapor settles and freezes. The liquid stage is skipped, the air is well below freezing, and the plate is the result, not the starting point."
+        },
+        {
+          "q": "Why do arms grow from the corners of the young crystal?",
+          "opts": [
+            "The corners reach more of the moist air and gain vapor sooner.",
+            "The corners are colder than the flat edges and freeze vapor faster.",
+            "The corners are where water molecules first lock into a hexagon.",
+            "The corners are pushed outward as the crystal drifts along."
+          ],
+          "skill": "relationship",
+          "why": "The corners 'stick out slightly farther into the moist air than the flat edges do, so they collect vapor faster'. The passage says nothing about the corners being colder or being pushed."
+        },
+        {
+          "q": "What can be inferred about a snow crystal shaped like a thin needle?",
+          "opts": [
+            "It probably grew in air only a few degrees below freezing.",
+            "It probably formed in the most humid part of the cloud.",
+            "It probably fell through air at about minus fifteen degrees.",
+            "It probably started on pollen and not on a speck of dust."
+          ],
+          "skill": "inference",
+          "why": "Needles form 'at around minus five degrees', which is only a little below the freezing point. Minus fifteen gives feathery branches, and high humidity is linked with elaborate shapes, not simple needles."
+        },
+        {
+          "q": "The word \"elaborate\" in the passage is closest in meaning to",
+          "opts": ["complicated", "fragile", "regular", "enormous"],
+          "skill": "vocabulary",
+          "why": "Elaborate shapes are complicated ones with many detailed parts, in contrast to plain plates or needles."
+        },
+        {
+          "q": "Why does the author say that every snowflake \"carries a record of its own journey\"?",
+          "opts": [
+            "To stress that a flake's form reflects the conditions it met",
+            "To suggest that scientists can trace where each flake has landed",
+            "To explain why the six arms of one flake differ from each other",
+            "To show that flakes grow more slowly as they near the ground"
+          ],
+          "skill": "function",
+          "why": "The final sentence sums up the passage: shape depends on the temperature and humidity along the crystal's path, so the shape is a kind of record of that path. The arms of one flake are said to be nearly identical, not different."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "zoology",
+      "title": "Why Animals Play",
+      "text": "Young mammals spend a surprising share of their time in activities that seem to accomplish nothing. Kittens pounce on leaves, lambs leap into the air, and young chimpanzees chase one another in circles. Biologists classify such behavior as play, and it presents a puzzle: play uses energy, can lead to injury, and may attract the attention of predators. A behavior this costly would hardly have persisted unless it also brought benefits.\n\nOne long-standing explanation is that play is practice. A kitten stalking a leaf rehearses the movements it will later need for hunting. However, experiments have complicated this view: in some of them, kittens given no chance to play with objects still grew into competent hunters. Many researchers now emphasize a different benefit. Because play is full of slips, falls and sudden reversals, it may train young animals to cope with the unexpected, both physically and emotionally.\n\nPlay also depends on clear communication. Dogs invite a partner by lowering the front of the body in a \"play bow,\" a signal that the nips and growls to follow are not serious. Stronger animals often hold back as well, allowing a weaker partner to win now and then. Without such restraint, the game would quickly end.",
+      "questions": [
+        {
+          "q": "Why does the author mention energy, injury and predators in the first paragraph?",
+          "opts": [
+            "To show why the existence of play calls for an explanation",
+            "To argue that play does young animals more harm than good",
+            "To list the dangers that play teaches young animals to avoid",
+            "To explain why play is found in mammals but not in other animals"
+          ],
+          "skill": "function",
+          "why": "These costs are what make play 'a puzzle': something so costly 'would hardly have persisted unless it also brought benefits'. The author goes on to look for those benefits, so the passage does not argue that play is harmful."
+        },
+        {
+          "q": "What does the author imply about the experiments with kittens?",
+          "opts": [
+            "They suggest that practice cannot fully explain play.",
+            "They prove that kittens gain nothing at all from play.",
+            "They show that playing with objects makes kittens hunt better.",
+            "They were set up to see how kittens react to surprises."
+          ],
+          "skill": "inference",
+          "why": "The experiments 'complicated' the practice view because kittens that could not play with objects still hunted well. This weakens practice as a complete explanation, but the author does not say play is useless and then offers another benefit."
+        },
+        {
+          "q": "According to the second paragraph, what benefit of play do many researchers now stress?",
+          "opts": [
+            "Learning to handle events that cannot be predicted",
+            "Building the muscles that are needed to catch prey",
+            "Finding out which animals in a group are strongest",
+            "Using up energy that would make animals restless"
+          ],
+          "skill": "detail",
+          "why": "Play 'may train young animals to cope with the unexpected, both physically and emotionally'. Muscles, rank and spare energy are not mentioned."
+        },
+        {
+          "q": "According to the passage, what does a dog's play bow tell its partner?",
+          "opts": [
+            "That the rough behavior coming next is meant in fun",
+            "That the dog accepts the partner as the stronger animal",
+            "That the dog is tired and wants the game to stop soon",
+            "That the partner should lower its own body in reply"
+          ],
+          "skill": "detail",
+          "why": "The bow is 'a signal that the nips and growls to follow are not serious'. It is an invitation to play, not a sign of rank or tiredness."
+        },
+        {
+          "q": "The word \"restraint\" in the passage is closest in meaning to",
+          "opts": ["self-control", "enthusiasm", "rivalry", "practice"],
+          "skill": "vocabulary",
+          "why": "'Such restraint' refers to stronger animals that 'hold back' and let a weaker partner win, that is, they control their own strength."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "medicine and health",
+      "text": "Maps have long helped doctors understand how diseases spread. In 1854, a London doctor named John Snow marked [each] case of cholera on a street [map]. He noticed that [most] of the sick people [lived] near one water pump. After the pump [was] closed, the outbreak soon [ended]. Today, health workers [still] put cases on maps, but they [use] computers instead of [paper]. These modern maps can show quickly [where] help is needed most.",
+      "alt": { "3": ["more"] },
+      "why": [
+        "Determiner before the singular noun 'case': every single case was marked.",
+        "'A street map': the thing on which the cases were marked.",
+        "'Most of the sick people': the large majority lived in one area.",
+        "Past-tense verb for 'the sick people', followed by 'near'.",
+        "Passive in the past: the pump 'was closed'.",
+        "Past-tense verb for 'the outbreak'; after the pump closed, the disease stopped spreading.",
+        "Adverb showing that the old method continues today.",
+        "Present verb for 'they', followed by the tool: they use computers.",
+        "What maps were drawn on before computers; contrast after 'instead of'.",
+        "Question word introducing a clause about place: 'where help is needed'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "campus clubs",
+      "title": "Instructions on a student website",
+      "body": "# How to Apply for a Campus Garden Plot\n1. Fill in the online form on the Green Campus website before March 15.\n2. Choose a plot size: small ($10 per season) or large ($18 per season).\n3. Wait for a confirmation email. Plots are given out in the order that forms arrive.\n4. Pay at the Student Union desk within five days of the email, or your plot will go to someone else.\n5. Come to the garden gate on April 2 at 10 a.m. to get your plot number and a key to the tool shed.\n\nFirst-time gardeners must also attend a one-hour safety talk on the same day.",
+      "questions": [
+        {
+          "q": "Why is it a good idea to send in the form early?",
+          "opts": [
+            "Plots go to the students whose forms come in first.",
+            "The price of a plot goes up after March 15.",
+            "Large plots are kept for the earliest applicants.",
+            "The safety talk has only a few seats left."
+          ],
+          "skill": "inference",
+          "why": "Step 3 says plots 'are given out in the order that forms arrive', so an early form has a better chance. The prices do not change, and both sizes are open to everyone."
+        },
+        {
+          "q": "What must only first-time gardeners do on April 2?",
+          "opts": [
+            "Go to a talk about safety",
+            "Pay at the Student Union desk",
+            "Pick up a key to the tool shed",
+            "Choose the size of their plot"
+          ],
+          "skill": "detail",
+          "why": "The last line says first-time gardeners 'must also attend a one-hour safety talk on the same day'. Everyone gets a key, and paying and choosing a size happen earlier."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "food services",
+      "title": "Lunch package menu from campus dining services",
+      "body": "# Hilltop Dining: Meeting Lunch Packages\nPackage | Includes | Price per person\nSoup and salad | soup, green salad, bread roll | $9\nPasta lunch | pasta, salad, dessert | $12\nCurry lunch | rice, two curries, flatbread | $13\n- Minimum order: 8 people.\n- Book on the Dining Services website at least three working days ahead.\n- Plates and cutlery are included. Staff collect them two hours after delivery.\n- Cancel up to 24 hours before delivery for a full refund. Later cancellations are charged 50%.\n- A vegan version of every package is available at no extra cost.",
+      "questions": [
+        {
+          "q": "A club orders the pasta lunch for ten people. How much will it pay?",
+          "opts": ["$120", "$12", "$90", "$130"],
+          "skill": "detail",
+          "why": "The pasta lunch costs $12 per person, so ten people cost $120. $90 and $130 are the prices of the other two packages for ten people."
+        },
+        {
+          "q": "A group cancels its order on the morning of the delivery. What will most likely happen?",
+          "opts": [
+            "It will pay half the price.",
+            "It will get all its money back.",
+            "It will pay the full price.",
+            "It will have to order again."
+          ],
+          "skill": "inference",
+          "why": "A full refund is given only up to 24 hours before delivery. A cancellation on the same morning is later than that, so it is 'charged 50%', which is half the price."
+        },
+        {
+          "q": "What is true about the vegan lunches?",
+          "opts": [
+            "They cost the same as the other lunches.",
+            "They must be booked a week ahead.",
+            "They come only with the curry lunch.",
+            "They do not include plates or cutlery."
+          ],
+          "skill": "detail",
+          "why": "The menu says a vegan version of every package 'is available at no extra cost', so the price does not change. It is offered for every package, not only the curry lunch."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "astronomy",
+      "text": "Astronomers face an unusual difficulty in mapping the Milky Way: they are trying to chart a structure from the inside. Seen from Earth, the galaxy [appears] as a pale band [across] the night sky, which [suggests] that most of its stars lie [within] a flattened disk. Clouds of dust [block] visible light, so researchers [rely] on radio and infrared [telescopes] to trace the spiral arms. Their [measurements] indicate a central bar of stars and a disk that is slightly [warped] at its outer [edges], like the brim of a hat.",
+      "why": [
+        "Singular present verb for 'the galaxy'; 'appears as' means 'looks like'.",
+        "Preposition of extent: a band stretches 'across' the sky.",
+        "Singular verb after 'which', referring to the whole observation; it is followed by a that-clause giving the conclusion.",
+        "Preposition of place: the stars lie 'within' (inside) a disk.",
+        "Plural present verb for 'clouds of dust'; dust stops visible light from passing, which is why other telescopes are needed.",
+        "'Rely on' is the fixed verb and preposition pattern meaning 'depend on'.",
+        "The instruments that detect radio and infrared radiation; plural noun after two adjectives.",
+        "Plural noun after 'their' and subject of 'indicate': the results that researchers obtain.",
+        "Participle describing the disk; the comparison with the bent brim of a hat shows the disk is bent out of shape.",
+        "'At its outer edges': the parts of a disk farthest from the center; plural noun."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "chemistry",
+      "title": "The Chemistry of Firework Colors",
+      "text": "For most of their thousand-year history, fireworks offered noise and a golden-orange glow but little else. The vivid reds, greens and blues of a modern display became possible only in the nineteenth century, when chemists learned to exploit a property of metal compounds.\n\nWhen a firework shell bursts, small pellets called stars are ignited. The heat excites electrons in the metal atoms packed inside them, lifting the electrons to higher energy levels. Almost at once they fall back, shedding the surplus energy as light. Because the gaps between energy levels differ from one element to another, each metal emits its own characteristic wavelengths: strontium compounds yield red, barium green, and sodium an intense yellow.\n\nBlue has always been the firework maker's most stubborn problem. It depends on copper compounds that glow blue only within a narrow range of temperatures; if the flame burns too hot, the light-emitting molecules break apart and the color washes out. A brilliant flame and a deep blue are thus difficult to reconcile, and the blues in a display are typically dimmer than the reds and greens beside them. Sodium poses a different hazard, since even slight contamination can drown subtler colors in yellow.",
+      "questions": [
+        {
+          "q": "According to the second paragraph, what directly produces the light of a firework?",
+          "opts": [
+            "Electrons giving up energy as they drop to lower levels",
+            "Electrons taking in heat as the pellets begin to burn",
+            "Metal atoms splitting apart at the moment the shell bursts",
+            "Pellets striking one another as they fly out of the shell"
+          ],
+          "skill": "detail",
+          "why": "The electrons are lifted by heat and then 'fall back, shedding the surplus energy as light'. Taking in heat is the earlier step that excites them; it does not itself produce the light."
+        },
+        {
+          "q": "Why do different metals produce different colors?",
+          "opts": [
+            "The distances between their energy levels are not the same.",
+            "They are heated to different temperatures inside the shell.",
+            "Their electrons need different lengths of time to fall back.",
+            "They are packed into the stars in very different amounts."
+          ],
+          "skill": "relationship",
+          "why": "The passage says, 'Because the gaps between energy levels differ from one element to another, each metal emits its own characteristic wavelengths.' Temperature, timing and quantity are not given as causes."
+        },
+        {
+          "q": "What can be inferred about a firework maker who raises the flame temperature in order to get a brighter blue?",
+          "opts": [
+            "The blue would probably become paler, not stronger.",
+            "The blue would probably turn green as the copper burned.",
+            "The firework would probably burst sooner than intended.",
+            "The firework would probably give off a yellow light instead."
+          ],
+          "skill": "inference",
+          "why": "Copper compounds glow blue only in a narrow temperature range, and if the flame is too hot 'the light-emitting molecules break apart and the color washes out'. A hotter, brighter flame therefore weakens the blue. Yellow comes from sodium, not from heat."
+        },
+        {
+          "q": "The word \"reconcile\" in the passage is closest in meaning to",
+          "opts": ["bring together", "tell apart", "keep alight", "pay for"],
+          "skill": "vocabulary",
+          "why": "To reconcile two things is to make them exist together. A bright flame and a deep blue are hard to combine because the heat that gives brightness destroys the blue."
+        },
+        {
+          "q": "Why does the author mention sodium in the final sentence?",
+          "opts": [
+            "To give a second way in which a color can be spoiled",
+            "To explain why yellow is the cheapest color to produce",
+            "To show that blue and yellow come from the same metal",
+            "To argue that sodium should be kept out of all fireworks"
+          ],
+          "skill": "function",
+          "why": "After the temperature problem with blue, sodium 'poses a different hazard': a trace of it can drown subtler colors in yellow. It is another example of a difficulty in producing pure colors, not an argument against sodium, which is used for yellow."
+        }
+      ]
+    }
+  ]
+}

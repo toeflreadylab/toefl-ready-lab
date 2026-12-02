@@ -1,0 +1,172 @@
+{
+ "number": 28,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "sociology",
+     "topic": "how rumors spread"
+    },
+    {
+     "discipline": "agriculture and food science",
+     "topic": "pasture rotation"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "exam or tutoring session times"
+    },
+    {
+     "format": "receipt",
+     "subject": "a purchase with a return policy"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "ecology",
+     "topic": "beaver dams and landscapes"
+    },
+    {
+     "discipline": "architecture",
+     "topic": "the dome of the Pantheon"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "education",
+     "topic": "literacy campaigns"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "a reply to a complaint or request"
+    },
+    {
+     "format": "webpage",
+     "subject": "rules for borrowing equipment"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "business and marketing",
+     "topic": "market research"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "anthropology",
+     "topic": "cultural diffusion"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and department secretary",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "tenant and landlord",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "tenant and landlord",
+     "situation": "an appointment that has to be rearranged"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a student union event host",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "a temporary closure and an alternative"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "psychology",
+     "topic": "decision fatigue"
+    },
+    {
+     "discipline": "music",
+     "topic": "the guitar's history"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and librarian",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "two friends planning a trip",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a student union event host",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "a service disruption and what to do"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and print shop employee",
+     "situation": "a choice between two options with different advantages"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a scheduling conflict that needs a compromise"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "economics",
+     "topic": "creative destruction"
+    },
+    {
+     "discipline": "philosophy",
+     "topic": "the ship of Theseus"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "suggest improvements to the orientation program to the dean of students",
+  "discussion": {
+   "course": "Education",
+   "question": "whether homework should be abolished in primary school"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a participant in a campus walking tour listening to the student guide",
+  "interview_topic": "Giving presentations"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

@@ -1,0 +1,801 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday requests",
+      "text": "Would you mind getting the door for me? My hands are full.",
+      "opts": ["Not at all. There you go.", "Yes, the hall is really full today.", "It holds about forty people, I think.", "Sure, I'll mind them for you."],
+      "skill": "purpose",
+      "why": "'Would you mind...?' is a polite request, and 'Not at all' means the speaker is happy to help. The other replies pick up 'full', 'holding' and 'mind' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "coursework",
+      "text": "I can't seem to find the reading list for this module anywhere.",
+      "opts": ["It's on the course page, near the bottom.", "I've read most of it already, thanks.", "The module starts in January, I believe.", "I can't see very well without my glasses either."],
+      "skill": "inference",
+      "why": "The statement is an indirect request for help locating the list. The useful reply tells the speaker where it is. The others respond to 'reading', 'module' and 'can't'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "careers",
+      "text": "So, how did your interview go this morning?",
+      "opts": ["Better than I'd expected.", "I took the bus there, as usual.", "At ten, in the main office.", "It's supposed to rain this morning."],
+      "skill": "inference",
+      "why": "'How did it go?' asks about the result of the interview. Only the reply giving an evaluation answers it; the others answer how, when or where."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "classes",
+      "text": "The lecture's been moved to the big hall, hasn't it?",
+      "opts": ["That's what the email said.", "No, I haven't moved house yet.", "It's a really big lecture course.", "Yes, I watched it in the hall."],
+      "skill": "inference",
+      "why": "The tag question asks for confirmation of a change. 'That's what the email said' confirms it indirectly. The others misuse 'moved', 'big' and 'hall'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "course selection",
+      "text": "I'm thinking of dropping chemistry. The labs are eating up my whole week.",
+      "opts": ["Maybe talk to your advisor first?", "I dropped my phone yesterday, too.", "The chemistry lab is upstairs.", "Yes, I've already eaten, thanks."],
+      "skill": "inference",
+      "why": "'Eating up my whole week' means the course takes too much time. A sensible reply gives advice about the decision. The others play on 'dropping', 'chemistry' and 'eating'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "studying",
+      "text": "You couldn't lend me your notes from Monday, could you?",
+      "opts": ["Sure, if you can read my writing.", "I didn't lend anything to anyone on Monday.", "Yes, I could have gone on Monday.", "The notes are worth twenty percent."],
+      "skill": "purpose",
+      "why": "'You couldn't..., could you?' is a tentative British way of asking a favor. The appropriate reply agrees, with a joking condition. The others misread 'lend', 'could' and 'notes'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "shopping",
+      "text": "Wasn't the bookstore supposed to have the new edition in by now?",
+      "opts": ["Next week, last I heard.", "Yes, I've already read the old one.", "It's supposed to rain later today.", "The store is right next to the bank."],
+      "skill": "inference",
+      "why": "The negative question expresses surprise that the book has not arrived. 'Next week, last I heard' explains the delay. The others echo 'edition', 'supposed' and 'store'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "food",
+      "text": "I'd steer clear of the cafeteria pizza if I were you.",
+      "opts": ["That bad, is it? Salad, then.", "I'd love a slice, thanks for offering.", "I don't know how to steer a boat.", "I was a cafeteria worker once."],
+      "skill": "inference",
+      "why": "To 'steer clear of' something is to avoid it, so this is a warning. The fitting reply accepts it and chooses something else. Thanking the speaker for an offer misunderstands the warning."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "coursework",
+      "text": "Do you know whether the lab report needs a cover page?",
+      "opts": ["I'd double-check the syllabus.", "It's covered in chapter four.", "Yes, the report was really long.", "The lab is open until nine."],
+      "skill": "inference",
+      "why": "The speaker is unsure about a requirement. The reply does not know either but points to where the answer can be found. The others respond to 'cover', 'report' and 'lab'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "jobs",
+      "text": "Congratulations! I heard you got the research assistant position.",
+      "opts": ["Thanks! I'm still in shock.", "Yes, I heard it on the radio, too.", "I'd apply for it if I were you.", "The position is on the left side."],
+      "skill": "purpose",
+      "why": "The speaker is congratulating the listener on getting a job, so thanks are the natural response. Advising the speaker to apply ignores the fact that the listener already has the position."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "making plans",
+      "text": "Shall we grab lunch before or after the review session?",
+      "opts": ["After. I'm too nervous to eat.", "Yes, let's grab one each.", "The session covers chapter six.", "I had lunch with her yesterday."],
+      "skill": "inference",
+      "why": "The question offers a choice between two times, so a yes or no does not answer it. The correct reply chooses 'after' and gives a reason."
+    },
+    {
+      "type": "conversation", "topic": "charity book sale",
+      "context": "Listen to a conversation between two volunteers at a charity book sale.",
+      "turns": [
+        { "voice": "us_f1", "text": "Callum, can I ask your advice? We've still got three tables of old textbooks, and the sale ends in an hour." },
+        { "voice": "au_m1", "text": "Yeah, I noticed. Nobody's touched the economics ones all morning." },
+        { "voice": "us_f1", "text": "I was thinking of cutting the price to a dollar each. Do you think that would help?" },
+        { "voice": "au_m1", "text": "Honestly? I'd go the other way. Stop charging for them altogether." },
+        { "voice": "us_f1", "text": "Give them away? But we're supposed to be raising money." },
+        { "voice": "au_m1", "text": "Sure, but most of these are old editions. Students won't pay even a dollar for them. Put out a donation jar and let people take what they like." },
+        { "voice": "us_f1", "text": "Hmm. People do tend to give more than they'd pay, don't they?" },
+        { "voice": "au_m1", "text": "In my experience, yeah. And anything that's left, we'd only have to carry back to the storeroom." },
+        { "voice": "us_f1", "text": "Good point. I'll go and make a sign for the jar." }
+      ],
+      "questions": [
+        {
+          "q": "What does the man suggest doing with the textbooks?",
+          "opts": [
+            "Letting people take them for whatever they choose to give",
+            "Lowering the price of each one to a single dollar",
+            "Moving the economics books to a better table",
+            "Taking the old editions back to the storeroom now"
+          ],
+          "skill": "detail",
+          "why": "He says to 'stop charging for them altogether' and to 'put out a donation jar and let people take what they like'. A dollar each was the woman's idea, which he rejects."
+        },
+        {
+          "q": "What does the man imply about the old editions?",
+          "opts": [
+            "Students are unlikely to buy them even very cheaply.",
+            "They are worth more than the newer textbooks.",
+            "They should be sent back to the publishers.",
+            "They sold well earlier in the morning."
+          ],
+          "skill": "inference",
+          "why": "He says that 'students won't pay even a dollar for them', which is why a lower price will not help. He also notes that nobody has touched some of them all morning."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "health clinic",
+      "context": "Listen to a telephone conversation between a patient and a clinic receptionist.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'm calling about my appointment with Doctor Mensah on Thursday at two." },
+        { "voice": "uk_f1", "text": "Let me find you. Arjun Mehta? Yes, I've got you here." },
+        { "voice": "us_m2", "text": "I've just found out I have a midterm at exactly that time. Is there any chance of moving it?" },
+        { "voice": "uk_f1", "text": "Doctor Mensah's fully booked for the rest of the week, I'm afraid. The earliest I can offer with her is next Wednesday morning." },
+        { "voice": "us_m2", "text": "That's a bit late. It's only a follow-up for my wrist, but I was told it should be checked by the end of this week." },
+        { "voice": "uk_f1", "text": "In that case, Doctor Ruiz has a slot on Friday at eleven. He'd have your notes from last time." },
+        { "voice": "us_m2", "text": "Friday at eleven works. Do I need to bring anything?" },
+        { "voice": "uk_f1", "text": "Just your X-ray report, if you have a copy. Otherwise we can request it, but that takes a couple of days." },
+        { "voice": "us_m2", "text": "I've got it at home. I'll bring it with me." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man call the clinic?",
+          "opts": [
+            "His appointment is at the same time as an exam.",
+            "His wrist has become more painful since his visit.",
+            "He wants to see a different doctor from before.",
+            "He needs a copy of his X-ray report for school."
+          ],
+          "skill": "purpose",
+          "why": "He says he has 'a midterm at exactly that time' and asks to move the appointment. He accepts another doctor only later, because of the timing."
+        },
+        {
+          "q": "Why does the man agree to see Doctor Ruiz?",
+          "opts": [
+            "His wrist has to be checked before a certain deadline.",
+            "He was unhappy with Doctor Mensah's earlier treatment.",
+            "Doctor Ruiz is the one who has his X-ray report.",
+            "Doctor Mensah no longer works at the clinic on Fridays."
+          ],
+          "skill": "inference",
+          "why": "Next Wednesday is 'a bit late' because his wrist 'should be checked by the end of this week'. Doctor Ruiz can see him on Friday, so the timing is the reason, not a preference."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "science festival",
+      "context": "Listen to a conversation between two volunteers at a science festival.",
+      "turns": [
+        { "voice": "us_m1", "text": "Ngozi, any chance you'd swap stations with me? I'm on face painting, and, well, I'm not exactly an artist." },
+        { "voice": "au_f1", "text": "Sorry, Luis, I can't. I'm running the robot demo, and I'm the only one who's been trained on it." },
+        { "voice": "us_m1", "text": "Right, of course. It's just that the kids keep asking for tigers, and mine look like potatoes." },
+        { "voice": "au_f1", "text": "Ha! Look, I can't swap, but Marisol did face painting last year, and she's on her break right now. Why not ask her for a quick lesson?" },
+        { "voice": "us_m1", "text": "A lesson? In the middle of the festival?" },
+        { "voice": "au_f1", "text": "Ten minutes, tops. She showed me a butterfly once, and it's really just a few simple brush strokes." },
+        { "voice": "us_m1", "text": "That would help. Where is she?" },
+        { "voice": "au_f1", "text": "By the coffee cart, I think. Go now, before the next school group arrives." },
+        { "voice": "us_m1", "text": "Thanks, Ngozi. I owe you one." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the woman refuse to swap stations?",
+          "opts": [
+            "Nobody else knows how to run her demonstration.",
+            "She has never tried face painting before today.",
+            "The coordinator has told her to stay where she is.",
+            "She is about to take her break by the coffee cart."
+          ],
+          "skill": "detail",
+          "why": "She says she is 'the only one who's been trained on' the robot demo, so no one could take her place. It is Marisol, not Ngozi, who is on her break."
+        },
+        {
+          "q": "What will the man probably do next?",
+          "opts": [
+            "Ask another volunteer to teach him some techniques",
+            "Paint butterflies instead of tigers for the children",
+            "Help out at the robot demonstration for ten minutes",
+            "Close the face-painting station until the next group"
+          ],
+          "skill": "prediction",
+          "why": "Ngozi suggests asking Marisol 'for a quick lesson' and tells him where she is. He asks 'Where is she?' and thanks Ngozi, showing that he will go and find her."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "career center",
+      "context": "Listen to an announcement from a career center workshop leader.",
+      "voice": "us_f2",
+      "text": "Hi, everyone, this is Beatriz Lopes from the Career Center, with a quick update about Thursday's interview skills workshop. It was going to be in Room one twelve of the Carver Building at four o'clock, but that room is being used for exams all week. So we've moved the workshop to the Career Center itself, on the second floor of the Student Union. We're also starting half an hour later, at four thirty, so that students coming from afternoon labs can make it. Please bring a printed copy of your resume, because we'll be using it for practice questions. And if you've already signed up, there's no need to register again.",
+      "questions": [
+        {
+          "q": "Why is the workshop being held in a different place?",
+          "opts": [
+            "Its original room is needed for exams.",
+            "More students signed up than expected.",
+            "The Carver Building is closed on Thursday.",
+            "The Career Center has new equipment."
+          ],
+          "skill": "detail",
+          "why": "The speaker explains that the room in the Carver Building 'is being used for exams all week'. The building itself is not said to be closed."
+        },
+        {
+          "q": "Why will the workshop start later than planned?",
+          "opts": [
+            "To allow students who have labs to attend",
+            "To give staff time to print students' resumes",
+            "To avoid clashing with exams in the Union",
+            "To let the leader travel from the Carver Building"
+          ],
+          "skill": "detail",
+          "why": "It starts at four thirty 'so that students coming from afternoon labs can make it'. Students print their own resumes, and the exams are in the Carver Building."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "library",
+      "context": "Listen to an announcement in a university library.",
+      "voice": "uk_m1",
+      "text": "Attention, please. This is a correction to an announcement made earlier this morning. We said that the library would close at six p.m. today because of a staff training session. That was incorrect. The library itself will remain open until the usual time of ten p.m. It's only the help desk on the ground floor that will close at six. After that, you'll still be able to borrow books using the self-checkout machines by the entrance, but questions about fines or interlibrary loans will have to wait until tomorrow morning. We apologize for any confusion.",
+      "questions": [
+        {
+          "q": "What was wrong with the earlier announcement?",
+          "opts": [
+            "It gave the wrong closing time for the whole building.",
+            "It said the training session would take place tomorrow.",
+            "It said that the self-checkout machines were not working.",
+            "It gave the wrong floor for the library's help desk."
+          ],
+          "skill": "detail",
+          "why": "The earlier message said the library would close at six, but in fact the library stays open until ten. Only the help desk closes at six."
+        },
+        {
+          "q": "A student wants to ask about a library fine at seven p.m. today. What will most likely happen?",
+          "opts": [
+            "She will need to come back the following day.",
+            "She can deal with it at a self-checkout machine.",
+            "She will find the library already locked.",
+            "She can ask at the help desk on the ground floor."
+          ],
+          "skill": "inference",
+          "why": "The help desk closes at six, and 'questions about fines... will have to wait until tomorrow morning'. The library is still open, but the machines are only for borrowing."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus safety",
+      "context": "Listen to a bulletin on a campus radio station.",
+      "voice": "au_m1",
+      "text": "You're listening to Campus Radio, and here's a safety notice from Grounds and Facilities. Starting Monday, crews will be trimming trees along Riverside Walk, between the library and the boathouse. The work will run from eight in the morning until three in the afternoon all week. During those hours the path stays open to pedestrians, but cyclists must get off and walk their bikes through the work zone, which will be marked with orange fencing. The crews will be using heavy machinery overhead, and it's hard for them to react to fast-moving traffic. If you'd rather avoid the area altogether, the path behind the sports field is a good alternative.",
+      "questions": [
+        {
+          "q": "What are cyclists required to do on Riverside Walk while the work is going on?",
+          "opts": [
+            "Walk their bikes through the fenced section",
+            "Use the path behind the sports field instead",
+            "Ride through only after three in the afternoon",
+            "Wear bright clothing near the orange fencing"
+          ],
+          "skill": "detail",
+          "why": "Cyclists 'must get off and walk their bikes through the work zone'. The path behind the sports field is only suggested for people who want to avoid the area."
+        },
+        {
+          "q": "According to the announcement, why is the rule for cyclists necessary?",
+          "opts": [
+            "The crews may not be able to respond to fast riders.",
+            "Branches falling on the path could damage bicycles.",
+            "The path will be too narrow for bikes and walkers.",
+            "Orange fencing will block part of the cycle lane."
+          ],
+          "skill": "detail",
+          "why": "The speaker says the crews are using heavy machinery overhead 'and it's hard for them to react to fast-moving traffic'. Falling branches and narrow paths are not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "art history", "title": "How Far to Clean a Painting",
+      "context": "Listen to part of a talk in an art history class.",
+      "voice": "us_m2",
+      "text": "Okay, so today I want to look at what happens when a painting needs repair, and why restorers argue so much about it. Over the centuries, paintings get dirty. Smoke, dust, and, above all, varnish. Varnish was put on to protect the surface, but as it ages it turns yellow, sometimes brown. So a bright blue sky can end up looking sort of greenish. Removing that old varnish can be dramatic, almost like opening a window. But here's the problem. How do you know when to stop? Some artists brushed very thin, transparent layers called glazes over their paint to soften the colors, and a glaze can look a lot like grime. Take off too much, and you've erased part of the original work. That's exactly what critics have accused some famous cleanings of doing. So today, restorers follow a few principles. One is that anything they add should be reversible, meaning a future restorer can remove it without harming the original paint. Another is that retouching, filling in small losses, should stay strictly within the damaged areas. Think of a good editor. You fix the typos, but you don't rewrite the author's sentences. And, well, I'll be honest, even with these rules, two experts can stand in front of the same painting and disagree completely.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why restoring paintings is difficult and what rules guide it",
+            "How artists in the past protected their work with varnish",
+            "Why famous paintings are cleaned more often than others",
+            "How restorers learn to paint in the style of old masters"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the central problem of cleaning (knowing when to stop) and then the principles restorers follow. Varnish is one part of the problem, not the topic."
+        },
+        {
+          "q": "According to the professor, why does a blue sky in an old painting sometimes look greenish?",
+          "opts": [
+            "Aged varnish over it has turned yellow.",
+            "The artist mixed glaze into the blue paint.",
+            "The blue pigment has faded in the light.",
+            "An earlier restorer retouched it badly."
+          ],
+          "skill": "detail",
+          "why": "Varnish 'turns yellow, sometimes brown' as it ages, and yellow over blue looks green. Fading and earlier retouching are not given as causes."
+        },
+        {
+          "q": "Why does the professor mention a good editor?",
+          "opts": [
+            "To show that repairs should not change the artist's own work",
+            "To suggest that restorers should write reports on each painting",
+            "To compare removing varnish with correcting a spelling mistake",
+            "To explain why experts so often disagree about a painting"
+          ],
+          "skill": "function",
+          "why": "An editor fixes typos 'but you don't rewrite the author's sentences', just as retouching should stay 'strictly within the damaged areas' and not alter the original."
+        },
+        {
+          "q": "What does the professor imply about decisions in restoration?",
+          "opts": [
+            "They depend on judgment even when rules are followed.",
+            "They are now made by computers rather than by experts.",
+            "They have become simple since the rules were agreed.",
+            "They are usually left to the artist's own instructions."
+          ],
+          "skill": "inference",
+          "why": "He ends by admitting that 'even with these rules, two experts can... disagree completely', so the principles do not remove the need for personal judgment."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "meteorology", "title": "Reading the Sky",
+      "context": "Listen to part of a talk in a meteorology class.",
+      "voice": "au_f1",
+      "text": "Alright, let's talk about clouds, and specifically how we name them. The system we still use goes back to the early eighteen hundreds, when an English amateur scientist named Luke Howard proposed Latin names based on what clouds look like. And honestly, the basic idea is simple. There are three main shapes. Cirrus means a curl or a wisp of hair, so those are the thin, feathery clouds very high up. Cumulus means a heap, the puffy, cotton-wool clouds. And stratus means a layer, the flat grey sheets that can cover the whole sky. Most other names are combinations. Cirrostratus, for example, is a thin, high layer. Now, why does any of this matter, apart from sounding impressive at parties? Because clouds tell you what the air is doing. Puffy cumulus clouds form where pockets of warm air rise. On a summer afternoon, if you see them growing taller and taller, with dark bases, they may be turning into cumulonimbus, the thunderstorm cloud. Nimbus, by the way, means rain. A flat layer of stratus, on the other hand, usually means the air is fairly stable, so you might get some drizzle, but not a storm. So, a bit of homework. Look up a few times this week and try to name what you see.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How clouds are named and what they reveal about the air",
+            "How Luke Howard became a famous English scientist",
+            "Why thunderstorms happen mostly on summer afternoons",
+            "Why Latin is still used for naming in the sciences"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains Howard's naming system and then how cloud types show 'what the air is doing'. Howard and thunderstorms are parts of the talk, not its focus."
+        },
+        {
+          "q": "According to the professor, what are Howard's names based on?",
+          "opts": [
+            "The way the clouds appear",
+            "The height of the clouds",
+            "The weather that follows",
+            "The places they were seen"
+          ],
+          "skill": "detail",
+          "why": "Howard 'proposed Latin names based on what clouds look like': a wisp of hair, a heap, a layer. Height is mentioned in descriptions, but it is not the basis of the names."
+        },
+        {
+          "q": "Why does the professor ask why any of this matters?",
+          "opts": [
+            "To turn from naming clouds to what they tell us",
+            "To admit that cloud names are not very useful",
+            "To check whether students did the reading",
+            "To introduce a joke about going to parties"
+          ],
+          "skill": "function",
+          "why": "Right after the question, she answers it: 'Because clouds tell you what the air is doing.' The question moves the talk from names to their practical meaning."
+        },
+        {
+          "q": "What can be inferred about a day when the sky is covered by a flat layer of stratus?",
+          "opts": [
+            "A severe storm is not very likely.",
+            "Heavy rain will begin within hours.",
+            "Warm air is rising quickly in pockets.",
+            "Cumulonimbus clouds will soon appear."
+          ],
+          "skill": "inference",
+          "why": "Stratus 'usually means the air is fairly stable', bringing perhaps drizzle 'but not a storm'. Rising pockets of warm air are linked to cumulus, not stratus."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "Where can I buy a parking pass?",
+      "opts": ["At the security office.", "About twenty dollars a month.", "Yes, I passed the test.", "I parked there yesterday."],
+      "skill": "purpose",
+      "why": "'Where...?' asks for a place. Only the security office is a place. The others give a price or respond to 'pass' and 'parking'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "campus life",
+      "text": "Sorry, is somebody using this chair?",
+      "opts": ["No, go ahead.", "Yes, I use it for work.", "It's a very comfortable chair.", "I'm sorry too."],
+      "skill": "purpose",
+      "why": "The speaker is asking whether they may take the chair. 'No, go ahead' means it is free. The others repeat 'using', 'chair' and 'sorry'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "sports",
+      "text": "What time does the gym close tonight?",
+      "opts": ["Ten, I think.", "It's near the library.", "I go there every night.", "Yes, it's very close."],
+      "skill": "purpose",
+      "why": "'What time...?' asks for a time. Only 'Ten, I think' gives one. 'Close' as in 'near' is a different word."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "transport",
+      "text": "I missed the bus again this morning.",
+      "opts": ["Oh no. Were you late?", "I'll miss you too.", "The bus is blue and white.", "Yes, it was a lovely morning."],
+      "skill": "inference",
+      "why": "The speaker reports a problem, and a natural reply shows sympathy and asks about the result. 'I'll miss you' uses a different meaning of 'miss'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "everyday requests",
+      "text": "Could you give me a hand with these heavy bags?",
+      "opts": ["Sure. Where are they going?", "Yes, my hands are cold.", "I carry a bag every day.", "They came from the store."],
+      "skill": "purpose",
+      "why": "'Give me a hand' means 'help me', so this is a request. 'Sure' accepts, and the question about where the bags are going shows the listener is ready to help."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "homework",
+      "text": "Did you finish the math homework?",
+      "opts": ["Almost. One question left.", "Math is my favorite subject.", "Yes, I'm at home now.", "It finished at noon."],
+      "skill": "purpose",
+      "why": "The yes or no question is answered by 'Almost', with a detail. The other replies talk about a subject, being home, or something else finishing."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "hospitality",
+      "text": "Would you like a cup of tea?",
+      "opts": ["I'd love one, thanks.", "Yes, I'd like to see it.", "The tea is from India.", "I'll be there at three."],
+      "skill": "purpose",
+      "why": "This is an offer. 'I'd love one, thanks' accepts it politely. The other replies mishear 'tea' or answer a different question."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "lost items",
+      "text": "I think I left my umbrella in the classroom.",
+      "opts": ["Let's go back and look.", "Yes, it's raining hard.", "The class was interesting.", "I left at four o'clock."],
+      "skill": "inference",
+      "why": "The speaker has lost something, so offering to go back and look is helpful. The other replies pick up 'left', 'classroom' and the idea of rain."
+    },
+    {
+      "type": "conversation", "topic": "food fair",
+      "context": "Listen to a conversation between two volunteers at an international food fair.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hey, Tomás. I'm on my break. Which stall should I try first? Everything smells so good." },
+        { "voice": "us_m2", "text": "Have you tried the Ethiopian stall yet? The lentil stew is amazing." },
+        { "voice": "au_f1", "text": "Not yet. Is it very spicy? I can't eat really hot food." },
+        { "voice": "us_m2", "text": "Hmm, it's a bit spicy. Then maybe try the Korean pancakes. They're not spicy at all." },
+        { "voice": "au_f1", "text": "That sounds great. Where's that stall?" },
+        { "voice": "us_m2", "text": "Next to the main stage. But go soon. The line gets really long at lunchtime." },
+        { "voice": "au_f1", "text": "Okay, I'll go now. Do they take cards?" },
+        { "voice": "us_m2", "text": "I think it's cash only, actually. There's a cash machine by the entrance." },
+        { "voice": "au_f1", "text": "Oh, good thing you told me. Thanks!" }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man change his recommendation?",
+          "opts": [
+            "The woman cannot eat very spicy food.",
+            "The Ethiopian stall has a long line.",
+            "The lentil stew has already sold out.",
+            "The woman wants something quick to eat."
+          ],
+          "skill": "detail",
+          "why": "After the woman says she 'can't eat really hot food', he admits the stew is a bit spicy and suggests the Korean pancakes. It is the Korean stall that gets a long line at lunchtime."
+        },
+        {
+          "q": "What will the woman probably do first?",
+          "opts": [
+            "Get some money from the cash machine",
+            "Go straight to the Ethiopian stall",
+            "Wait for the man to finish his shift",
+            "Pay for the pancakes with her card"
+          ],
+          "skill": "prediction",
+          "why": "The stall is 'cash only', and she says 'good thing you told me', which suggests she has no cash with her. She will need to use the cash machine before buying food."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "cafeteria",
+      "context": "Listen to a conversation between a student and the manager of a campus cafeteria.",
+      "turns": [
+        { "voice": "us_m1", "text": "Excuse me, are you the manager? I wanted to ask about the hot lunch menu." },
+        { "voice": "uk_f1", "text": "Yes, I'm Helen Clarke, the manager. What can I do for you?" },
+        { "voice": "us_m1", "text": "Some of us would like a vegetarian hot meal every day. Right now there's only one, on Fridays." },
+        { "voice": "uk_f1", "text": "I understand. But we tried more vegetarian dishes two years ago, and a lot of food got thrown away." },
+        { "voice": "us_m1", "text": "Our vegetarian club has about sixty members now. That's much bigger than two years ago." },
+        { "voice": "uk_f1", "text": "Sixty? I didn't know that. Still, I'd need to be sure people would actually buy it." },
+        { "voice": "us_m1", "text": "What if you tried it for two weeks? The club could tell all its members about it." },
+        { "voice": "uk_f1", "text": "Two weeks sounds fair. If sales are good, we'll keep it." },
+        { "voice": "us_m1", "text": "Great. Thank you so much!" }
+      ],
+      "questions": [
+        {
+          "q": "Why is the manager unsure about the student's idea at first?",
+          "opts": [
+            "Food was wasted when it was tried before.",
+            "Vegetarian meals cost more to prepare.",
+            "The cafeteria kitchen is too small.",
+            "Students complained about the Friday meal."
+          ],
+          "skill": "detail",
+          "why": "She explains that when they tried more vegetarian dishes two years ago, 'a lot of food got thrown away'. Cost, space and complaints are not mentioned."
+        },
+        {
+          "q": "What do the speakers agree on?",
+          "opts": [
+            "Offering the meal daily for a trial period",
+            "Serving vegetarian food only on Fridays",
+            "Letting the club cook its own lunches",
+            "Asking club members to fill in a survey"
+          ],
+          "skill": "detail",
+          "why": "The student suggests trying it 'for two weeks', and the manager agrees, keeping it if sales are good. The club will tell its members, not cook or answer a survey."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "fire safety",
+      "context": "Listen to an announcement made over the intercom in a university department.",
+      "voice": "us_f2",
+      "text": "Good morning, everyone in the Biology Department. This is Karen from the main office. The fire alarm system in this building will be tested tomorrow, Wednesday, between ten and eleven a.m. The alarm may ring several times during that hour, but you do not need to leave the building. However, if the alarm rings for more than two minutes without stopping, treat it as a real emergency and leave by the nearest exit. Please do not use the elevators. Thank you.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "A test of the building's fire alarm",
+            "A change to the office opening hours",
+            "A fire drill for all biology students",
+            "Repairs to the elevators on Wednesday"
+          ],
+          "skill": "main_idea",
+          "why": "Karen announces that the fire alarm system 'will be tested tomorrow'. People do not need to leave during the test, so it is not a drill."
+        },
+        {
+          "q": "What should people do if the alarm rings for a long time without stopping?",
+          "opts": [
+            "Leave the building by the closest exit",
+            "Call the main office to ask about it",
+            "Take the elevator to the ground floor",
+            "Wait until the test hour has finished"
+          ],
+          "skill": "detail",
+          "why": "If it rings 'for more than two minutes without stopping', people should 'leave by the nearest exit'. They are told not to use the elevators."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "laboratory",
+      "context": "Listen to a lab instructor speaking before an experiment.",
+      "voice": "au_m1",
+      "text": "Before we start today's experiment, a quick note. Next Saturday, the chemistry department is holding an open lab for high school students, and we're looking for student helpers. Helpers will show visitors some simple experiments, like changing the color of a liquid. To join, you must have finished the lab safety course, and you need to be free from nine until one. Helpers will get a free lunch and a certificate. If you're interested, write your name on the sheet by the door before you leave today. Okay, safety glasses on, please.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To find students to help at an event",
+            "To explain today's experiment in detail",
+            "To invite high school students to a lab",
+            "To remind students about a safety course"
+          ],
+          "skill": "purpose",
+          "why": "The instructor says the department is 'looking for student helpers' for the open lab and explains how to sign up. The high school students are the visitors, not the audience."
+        },
+        {
+          "q": "What must students have done to become helpers?",
+          "opts": [
+            "Completed a course on lab safety",
+            "Shown an experiment to visitors",
+            "Worked in the lab on a Saturday",
+            "Earned a certificate in chemistry"
+          ],
+          "skill": "detail",
+          "why": "'To join, you must have finished the lab safety course.' The certificate is something helpers receive afterwards."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "studying",
+      "text": "I wouldn't count on the library being quiet this close to exams.",
+      "opts": ["Good point. I'll work at home.", "I've counted them twice already.", "Yes, it's very close to the exam hall.", "Then it should be nice and peaceful."],
+      "skill": "inference",
+      "why": "'I wouldn't count on...' means 'don't expect', so the speaker is warning that the library will be noisy. The fitting reply accepts the warning and changes plans; 'nice and peaceful' reverses the meaning."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "studying",
+      "text": "You've been glued to that screen all afternoon. Want to take five?",
+      "opts": ["Go on, then. My eyes need it.", "I've taken five classes this term.", "It's stuck with some kind of glue.", "The screen is about fifteen inches."],
+      "skill": "inference",
+      "why": "'Glued to a screen' means unable to stop looking at it, and 'take five' means take a short break. The appropriate reply accepts the suggestion. The others take 'glued' and 'five' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "coursework",
+      "text": "I'm not convinced the professor bought my excuse.",
+      "opts": ["Did she ask for any proof?", "How much did she pay for it?", "She bought it at the campus store.", "I'm not sure I'd buy one either."],
+      "skill": "inference",
+      "why": "To 'buy' an excuse is to believe it. The natural reply asks how the professor reacted, for example whether she wanted evidence. The other replies treat 'bought' as a real purchase."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "group work",
+      "text": "Honestly, that group presentation could've gone a lot worse.",
+      "opts": ["Yeah, we pulled it off in the end.", "I'm so sorry it went that badly.", "It'll be even worse next Tuesday.", "The group is a lot bigger now."],
+      "skill": "inference",
+      "why": "'It could've gone a lot worse' is a modest way of saying the presentation went reasonably well. 'We pulled it off' agrees that they succeeded. Apologizing for a bad result misreads the comment."
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between two roommates.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Jae, you won't believe this. Professor Adeyemi just asked if I want to join her dig in Portugal." },
+        { "voice": "us_m2", "text": "Wait, the one you applied for in the spring? I thought you didn't get a place." },
+        { "voice": "uk_f1", "text": "I didn't. But someone's dropped out, and they need a replacement by Saturday. Flights are covered and everything." },
+        { "voice": "us_m2", "text": "This Saturday? That's, what, four days from now?" },
+        { "voice": "uk_f1", "text": "I know. And I'm meant to be working at the bookshop for the next fortnight. Plus there's Biscuit to think about." },
+        { "voice": "us_m2", "text": "Leave Biscuit to me. I've fed that cat more than you have this month anyway." },
+        { "voice": "uk_f1", "text": "Fair enough. The shop's the real headache, though." },
+        { "voice": "us_m2", "text": "Didn't your manager say the new guy was desperate for more hours? He'd probably jump at it." },
+        { "voice": "uk_f1", "text": "Oh, that's true. I'll ring her this afternoon before I say yes to anything." },
+        { "voice": "us_m2", "text": "Honestly, Siobhan, chances like this don't come round twice." }
+      ],
+      "questions": [
+        {
+          "q": "Why has the woman been offered a place on the dig?",
+          "opts": [
+            "Someone who had been chosen has withdrawn.",
+            "Her spring application has just been accepted.",
+            "The professor needs a person who speaks Portuguese.",
+            "The organizers have extra money for flights."
+          ],
+          "skill": "detail",
+          "why": "She did not get a place originally, 'but someone's dropped out, and they need a replacement'. Paid flights are a benefit, not the reason for the offer."
+        },
+        {
+          "q": "What does the man imply about the new employee at the bookshop?",
+          "opts": [
+            "He would probably be glad to take her shifts.",
+            "He is the reason she cannot leave the shop.",
+            "He has offered to look after the cat as well.",
+            "He was hired to replace her while she is away."
+          ],
+          "skill": "inference",
+          "why": "The new employee 'was desperate for more hours' and 'would probably jump at it', meaning he would eagerly cover her work. The man himself offers to feed the cat."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "library services",
+      "context": "Listen to a conversation between a student and a librarian.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi. I know this atlas is reference only, but is there any way I could take it home tonight? My presentation's at ten tomorrow, and I need these maps." },
+        { "voice": "us_f2", "text": "Reference books don't normally leave the building. That said, we do make overnight exceptions now and then." },
+        { "voice": "au_m1", "text": "Really? That'd be a lifesaver." },
+        { "voice": "us_f2", "text": "There are a few conditions. It has to be back by nine tomorrow morning, when we open, and I'll need to hold on to your student card until then." },
+        { "voice": "au_m1", "text": "My card? I need it to get into my residence." },
+        { "voice": "us_f2", "text": "Then a driver's license would do. Also, the binding's quite fragile, so please don't press it flat on a scanner." },
+        { "voice": "au_m1", "text": "Could I photograph the pages with my phone instead?" },
+        { "voice": "us_f2", "text": "That's fine. Just no flash, please." },
+        { "voice": "au_m1", "text": "Deal. Here's my license." }
+      ],
+      "questions": [
+        {
+          "q": "What does the librarian agree to do?",
+          "opts": [
+            "Make an exception to a usual library rule",
+            "Scan the maps that the student needs",
+            "Keep the atlas at the desk until ten",
+            "Open the library early the next day"
+          ],
+          "skill": "detail",
+          "why": "Reference books 'don't normally leave the building', but she allows an 'overnight exception' with conditions. She asks him not to scan the book, and the library opens at its usual time of nine."
+        },
+        {
+          "q": "What does the librarian imply about scanners?",
+          "opts": [
+            "They could damage the atlas.",
+            "They are too slow for large maps.",
+            "They cannot be used after hours.",
+            "They give clearer copies than phones."
+          ],
+          "skill": "inference",
+          "why": "She warns that 'the binding's quite fragile', so pressing the book flat on a scanner could break it. That is why she accepts photographs instead."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "zoology", "title": "More Than a Happy Sound",
+      "context": "Listen to part of a talk in a zoology class.",
+      "voice": "uk_m1",
+      "text": "So, purring. Everyone assumes they know what it means: a contented cat. And that's often true, but it isn't the whole story, and the full story is rather more interesting. Let's start with the mechanics, because for a long time nobody was quite sure how cats did it. The current explanation is that muscles in the larynx, the voice box, twitch very rapidly, dozens of times a second, which makes the vocal cords separate and snap together as air passes through. And crucially, this happens both when the cat breathes in and when it breathes out. That's why a purr sounds continuous, with no obvious gaps. Now, here's the complication. Cats also purr when they're injured, when they're giving birth, and sometimes even on the table at the vet. So clearly it's not simply a smile you can hear. A more useful way to think of it may be as a signal meaning something like stay close, or I'm no threat to you. Kittens start purring within days of birth, while they're nursing, and the mother purrs back. That's a moment when staying close really matters. There's also a more speculative idea, that the low vibrations might help bones and tissue to heal. It's an intriguing thought, but I'd file it under hypothesis for now. The evidence simply isn't there yet. Oh, and for the cat owners among you, one study found that some cats slip a higher-pitched cry into the purr when they want food. So, yes, you may well be being managed.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How cats purr and what purring may actually signal",
+            "Why kittens learn to purr earlier than other sounds",
+            "How cats use their voices to communicate with owners",
+            "Why vets consider purring a sign of injury in cats"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the mechanism of purring and then argues that it is better understood as a signal of closeness or no threat than as a sign of happiness. Owners and vets are mentioned only in passing."
+        },
+        {
+          "q": "According to the professor, why does a purr sound continuous?",
+          "opts": [
+            "It is produced as the cat breathes both in and out.",
+            "The vocal cords stay together during the whole purr.",
+            "The cat keeps its mouth closed while it is purring.",
+            "The sound comes from the chest rather than the throat."
+          ],
+          "skill": "detail",
+          "why": "The vibration happens 'both when the cat breathes in and when it breathes out', which is why there are 'no obvious gaps'. The vocal cords separate and snap together rather than staying closed."
+        },
+        {
+          "q": "Why does the professor mention that cats purr at the vet?",
+          "opts": [
+            "To show that purring does not always mean pleasure",
+            "To suggest that vets use purring to find injuries",
+            "To explain how purring may help bones to heal",
+            "To compare the purring of adult cats and kittens"
+          ],
+          "skill": "function",
+          "why": "Purring when injured, giving birth or at the vet is the 'complication' that shows it is 'not simply a smile you can hear'. The example challenges the idea that a purr means happiness."
+        },
+        {
+          "q": "What is the professor's attitude toward the idea that purring helps healing?",
+          "opts": [
+            "He finds it interesting but not yet proven.",
+            "He thinks it explains why injured cats purr.",
+            "He rejects it as a popular misunderstanding.",
+            "He believes recent studies have confirmed it."
+          ],
+          "skill": "attitude",
+          "why": "He calls it 'an intriguing thought' but would 'file it under hypothesis' because 'the evidence simply isn't there yet'. He neither accepts nor dismisses it."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "medicine", "title": "Seeing Through Skin",
+      "context": "Listen to part of a talk in a history of medicine class.",
+      "voice": "us_f1",
+      "text": "Okay, so last week we looked at how doctors examined patients before imaging existed, which was basically by touch and by listening. Today, the X-ray. It was discovered in eighteen ninety-five by the German physicist Wilhelm Roentgen, more or less by accident. He noticed a screen glowing on the other side of his lab while he was experimenting with a tube that was completely covered. Within months, doctors in many countries were using the new rays. So how does an X-ray image work? Think of it as a shadow rather than a photograph. The rays pass easily through soft tissue, like skin and muscle, but dense material, especially the calcium in bone, absorbs them. On the detector, the areas the rays reach turn dark, and the areas they can't reach stay pale. That's why bones show up white. It's also why X-rays are great for fractures but not much use for, say, a torn ligament. Now, the early years were, frankly, reckless. People didn't understand that the rays could damage living cells. Around the middle of the twentieth century, some shoe stores even had X-ray machines so that customers could look at their toes inside new shoes. Today we're far more careful. A single chest X-ray gives you roughly the radiation you'd absorb from natural sources over about ten days. Small, but not zero, which is why the rule is simple. Only take one when the result is actually going to change a decision.",
+      "questions": [
+        {
+          "q": "According to the professor, why do bones appear white on an X-ray image?",
+          "opts": [
+            "They block the rays from reaching the detector.",
+            "They reflect more light than the soft tissue does.",
+            "The rays pass through them faster than through skin.",
+            "The calcium in them glows when the rays strike it."
+          ],
+          "skill": "detail",
+          "why": "Dense material such as bone 'absorbs' the rays, so the areas behind it 'stay pale' while areas the rays reach turn dark. The image is a shadow, not a reflection."
+        },
+        {
+          "q": "What can be inferred about why X-rays are of little use for a torn ligament?",
+          "opts": [
+            "A ligament lets the rays pass through it like other soft tissue.",
+            "A ligament is too small to appear on an ordinary detector.",
+            "The rays could easily damage a ligament that is already torn.",
+            "A ligament contains more calcium than the bone around it."
+          ],
+          "skill": "inference",
+          "why": "Rays 'pass easily through soft tissue', so soft structures cast no clear shadow. The professor contrasts ligaments with fractures, implying that a ligament, unlike bone, does not block the rays."
+        },
+        {
+          "q": "Why does the professor mention shoe stores?",
+          "opts": [
+            "To illustrate how carelessly X-rays were once used",
+            "To show how quickly X-ray machines became cheaper",
+            "To explain how doctors first examined broken toes",
+            "To suggest that X-rays have uses outside medicine today"
+          ],
+          "skill": "function",
+          "why": "The example follows her comment that the early years were 'reckless' because people did not understand the danger. Using X-rays to check how shoes fit shows that lack of caution."
+        },
+        {
+          "q": "What principle does the professor give for using X-rays today?",
+          "opts": [
+            "An X-ray should be taken only if it will affect a decision.",
+            "An X-ray is safe as long as it covers no more than ten days.",
+            "Patients should avoid X-rays unless a bone is clearly broken.",
+            "Doctors should replace X-rays with other imaging methods."
+          ],
+          "skill": "detail",
+          "why": "She says the rule is to 'only take one when the result is actually going to change a decision'. Ten days describes the natural radiation a chest X-ray is equal to, not a safety limit."
+        }
+      ]
+    }
+  ]
+}

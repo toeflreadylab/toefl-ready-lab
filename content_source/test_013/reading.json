@@ -1,0 +1,413 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "architecture",
+      "text": "Frank Lloyd Wright believed that a building should seem to grow naturally out of its site. He [called] this idea organic architecture. His Prairie houses, [for] example, have low roofs and long [horizontal] lines that echo the [flat] landscape of the American Midwest. Wright [also] preferred local materials such as stone [and] wood, left as close as possible to their natural [state]. His [most] famous house, Fallingwater, stands directly [over] a waterfall in Pennsylvania, and the sound of the stream [fills] its rooms.",
+      "alt": { "7": ["style"], "8": ["more"] },
+      "why": [
+        "Past-tense verb in the pattern 'call something + name': he named the idea organic architecture.",
+        "Fixed expression 'for example', introducing the Prairie houses as an illustration.",
+        "Adjective describing lines that run level with the ground, matching 'low roofs' and a flat landscape.",
+        "The Midwest is known for level land; a 'flat landscape' is what low, horizontal lines would echo.",
+        "Adverb adding a second feature of Wright's approach after the first one.",
+        "Conjunction joining the two examples of local materials: stone and wood.",
+        "Collocation 'natural state': the materials were left much as they are found in nature.",
+        "Superlative before 'famous': Fallingwater is the best known of his houses.",
+        "Preposition of position: the house is built above the waterfall.",
+        "Present-tense verb for 'the sound'; a sound 'fills' a space."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "education",
+      "text": "The lecture is one of the oldest teaching methods still in use. Its name [comes] from a Latin word meaning [to] read. In medieval universities, books [were] copied by hand and were [therefore] rare and expensive. A teacher [would] read a text aloud and explain [it], while students wrote down as [much] as they could. When printing [made] books cheaper, critics asked [whether] lectures were still [needed], yet the format has survived to this day.",
+      "why": [
+        "Verb for the singular subject 'its name'; a word 'comes from' another language.",
+        "Infinitive marker: the Latin word means 'to read'.",
+        "Past plural form of 'be' in the passive 'were copied', agreeing with 'books'.",
+        "Linking adverb showing a result: copying by hand made books rare and expensive.",
+        "'Would' + base verb describes a repeated habit in the past.",
+        "Object pronoun referring back to 'a text'.",
+        "Fixed comparison 'as much as they could'.",
+        "Past-tense verb in the pattern 'make something cheaper'.",
+        "Conjunction introducing an indirect yes/no question after 'asked'.",
+        "Passive participle after 'were still'; critics wondered if lectures were necessary."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "transport",
+      "title": "Timetable posted at the Main Gate shuttle stop",
+      "body": "# Campus Shuttle: Main Gate to Riverside Research Park\nDeparts Main Gate | Arrives Research Park | Days\n7:30 a.m. | 7:50 a.m. | Mon–Fri\nEvery 30 minutes from 8:00 a.m. (last departure 4:00 p.m.) | 20 minutes later | Mon–Fri\n5:15 p.m. | 5:35 p.m. | Mon–Thu\n10:00 a.m. and 2:00 p.m. | 20 minutes later | Sat\n- Return trips leave the Research Park 10 minutes after each arrival.\n- During exam weeks (8–19 December), the shuttle follows the Saturday timetable every day, including weekdays.\n- Show your staff or student card when boarding. Visitors pay $2 in exact change.",
+      "questions": [
+        {
+          "q": "Which is the last shuttle a passenger can take from Main Gate on an ordinary Friday?",
+          "opts": [
+            "The 4:00 p.m. shuttle",
+            "The 5:15 p.m. shuttle",
+            "The 2:00 p.m. shuttle",
+            "The 7:30 a.m. shuttle"
+          ],
+          "skill": "detail",
+          "why": "On weekdays the shuttle runs every 30 minutes, with its last departure at 4:00 p.m. The 5:15 p.m. trip runs only Monday to Thursday, the 2:00 p.m. trip is not the last of the day, and the 7:30 a.m. trip is the first."
+        },
+        {
+          "q": "What can be inferred about the shuttle on Wednesday 10 December?",
+          "opts": [
+            "It will leave Main Gate only twice that day.",
+            "It will run every 30 minutes until 4:00 p.m.",
+            "It will make its last trip from Main Gate at 5:15 p.m.",
+            "It will carry visitors free of charge during exams."
+          ],
+          "skill": "inference",
+          "why": "10 December falls within exam weeks, when the shuttle 'follows the Saturday timetable every day', and on Saturdays it leaves Main Gate only at 10:00 a.m. and 2:00 p.m. Nothing suggests visitors stop paying."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "shopping",
+      "title": "Receipt from a home furnishings store",
+      "body": "# Nest & Timber Home Store\nItem | Qty | Price\nDesk lamp | 1 | $32.00\nBookshelf (flat-pack) | 1 | $89.00\nStorage baskets (CLEARANCE) | 3 | $21.00\nHome delivery | | $15.00\nTotal | | $157.00\nPaid by credit card on 4 September\n**Return policy:** Items in their original condition may be returned within 30 days for a refund to the original payment method. Between 31 and 60 days after purchase, we offer store credit only. Furniture that has been assembled cannot be returned. Clearance items are final sale. Delivery charges are not refundable.",
+      "questions": [
+        {
+          "q": "The customer brings back the unused desk lamp on 20 September. What will she receive?",
+          "opts": [
+            "$32.00 returned to her credit card",
+            "A store credit worth $32.00",
+            "$47.00, including part of the delivery",
+            "A replacement lamp but no money"
+          ],
+          "skill": "detail",
+          "why": "20 September is within 30 days of the 4 September purchase, so the lamp can be refunded 'to the original payment method', her credit card. Store credit applies only between 31 and 60 days, and delivery is never refunded."
+        },
+        {
+          "q": "The customer puts the bookshelf together and then finds that it is too tall for her room. What can she do?",
+          "opts": [
+            "Nothing, because it can no longer be returned",
+            "Return it for store credit within 60 days",
+            "Get a refund if she returns it within 30 days",
+            "Exchange it for clearance items of equal value"
+          ],
+          "skill": "inference",
+          "why": "Once the bookshelf has been built, it is 'furniture that has been assembled', which 'cannot be returned' at all, whatever the date. The 30-day and 60-day rules apply only to items still in their original condition."
+        },
+        {
+          "q": "If the customer returned the lamp and the unopened bookshelf a week after buying them, how much would she get back?",
+          "opts": [
+            "$121.00",
+            "$136.00",
+            "$142.00",
+            "$157.00"
+          ],
+          "skill": "detail",
+          "why": "Both items qualify for a full refund within 30 days: $32.00 + $89.00 = $121.00. The $15.00 delivery charge is not refundable, and the clearance baskets were not returned."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "business and marketing",
+      "title": "Reading Between the Stars",
+      "text": "Before buying a product online, most shoppers now check what other customers have written about it. Marketers describe this habit as a search for social proof: when we are uncertain, we tend to assume that the choices of many other people reflect useful knowledge. A single review, positive or negative, carries little weight, but hundreds of reviews seem to offer something close to a verdict.\n\nReviews are not, however, a neutral sample of opinion. Customers who were delighted or furious are far more likely to write something than those who were merely satisfied. As a result, the ratings for many products cluster at the two extremes, with relatively few in the middle, and an average star rating can conceal how divided buyers really are. Shoppers also pay surprisingly little attention to how many reviews an average is based on. A score of four and a half stars from six reviewers is far less reliable than a slightly lower score from six hundred, yet the first often looks more attractive.\n\nFor businesses, the lesson is that a few complaints need not be a disaster. Some marketers argue that a polite, practical reply to a negative review can even reassure future customers, since it shows that someone is listening.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, why do shoppers place trust in a large number of reviews?",
+          "opts": [
+            "They assume that many people's choices reflect real knowledge.",
+            "They know that marketers check every review before it appears.",
+            "They believe that negative reviews are usually written by rivals.",
+            "They find that a single review is usually the most honest one."
+          ],
+          "skill": "detail",
+          "why": "The passage explains social proof: 'when we are uncertain, we tend to assume that the choices of many other people reflect useful knowledge'. It says a single review carries little weight, and it does not mention checking by marketers or rivals."
+        },
+        {
+          "q": "The word \"verdict\" in the passage is closest in meaning to",
+          "opts": [
+            "judgment",
+            "warning",
+            "discount",
+            "guarantee"
+          ],
+          "skill": "vocabulary",
+          "why": "Hundreds of reviews together seem to offer 'something close to a verdict', that is, a final decision or judgment about the product."
+        },
+        {
+          "q": "Why does the author mention customers who were \"merely satisfied\"?",
+          "opts": [
+            "To explain why reviews do not reflect typical buyers' opinions",
+            "To show that most products disappoint the people who buy them",
+            "To suggest that satisfied buyers write the most reliable reviews",
+            "To argue that marketers should ignore the extreme ratings"
+          ],
+          "skill": "function",
+          "why": "Satisfied customers are less likely to write anything than delighted or furious ones, so reviews are 'not a neutral sample of opinion'. The author is explaining a bias, not claiming that products disappoint."
+        },
+        {
+          "q": "What can be inferred about a product with an average rating of three stars?",
+          "opts": [
+            "Its buyers may be sharply split instead of mildly content.",
+            "Most of its buyers found it acceptable but unremarkable.",
+            "Few of its buyers have bothered to write a review of it.",
+            "It has received fewer reviews than a five-star product."
+          ],
+          "skill": "inference",
+          "why": "Because ratings cluster at the extremes, 'an average star rating can conceal how divided buyers really are'. A middle average may hide many very high and very low scores, so assuming most buyers felt lukewarm is exactly the mistake the author warns about."
+        },
+        {
+          "q": "According to the passage, how might a polite reply to a complaint help a business?",
+          "opts": [
+            "It signals to later shoppers that the company pays attention.",
+            "It persuades the unhappy customer to remove the review.",
+            "It raises the product's average rating by several stars.",
+            "It reduces the number of reviews that shoppers have to read."
+          ],
+          "skill": "detail",
+          "why": "A polite, practical reply 'can even reassure future customers, since it shows that someone is listening'. The passage does not say the review is removed or that the rating changes."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "anthropology",
+      "title": "Crossing into Adulthood",
+      "text": "In almost every society, the move from childhood to adulthood is marked in some public way. In 1909 the ethnographer Arnold van Gennep proposed that such rites of passage, despite their enormous variety, tend to share a three-part structure. First, the young person is separated from his or her former status, sometimes by being physically removed from the household. Next comes a transitional period in which the person is neither child nor adult. Finally, he or she is welcomed back into the community with a new identity, new rights and new responsibilities.\n\nLater anthropologists, notably Victor Turner, paid special attention to the middle stage, which van Gennep had called liminal, from the Latin word for threshold. Turner observed that people who pass through this in-between state together often form unusually strong bonds, because the ordinary differences of rank between them are temporarily set aside.\n\nMany modern ceremonies keep the outline of this pattern even where its original meaning has faded. The quinceañera, celebrated for girls turning fifteen in much of Latin America, typically includes symbolic gifts and a formal dance with family members. In Japan, young adults gather each January for Coming of Age Day, often in traditional dress, and then return to everyday life with a changed public status.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what happens in the final stage of a rite of passage?",
+          "opts": [
+            "The person rejoins the community in a new role.",
+            "The person is taken away from the family home.",
+            "The person belongs to neither childhood nor adulthood.",
+            "The person chooses which responsibilities to accept."
+          ],
+          "skill": "detail",
+          "why": "In the last stage the person 'is welcomed back into the community with a new identity, new rights and new responsibilities'. Being removed from the household belongs to the first stage, and being neither child nor adult describes the middle one."
+        },
+        {
+          "q": "The word \"notably\" in the passage is closest in meaning to",
+          "opts": [
+            "especially",
+            "surprisingly",
+            "originally",
+            "occasionally"
+          ],
+          "skill": "vocabulary",
+          "why": "'Later anthropologists, notably Victor Turner' singles out Turner as the most important example, so 'notably' means 'especially' or 'in particular'."
+        },
+        {
+          "q": "According to Turner, why do people in the liminal stage often become close?",
+          "opts": [
+            "Their usual differences in status are suspended for a time.",
+            "They are separated from one another for long periods.",
+            "They are given new rights at the same moment.",
+            "They have been chosen because they share the same rank."
+          ],
+          "skill": "relationship",
+          "why": "Turner linked the strong bonds to the fact that 'the ordinary differences of rank between them are temporarily set aside'. New rights come only in the final stage, and the passage does not say participants are chosen by rank."
+        },
+        {
+          "q": "Why does the author mention the quinceañera and Coming of Age Day?",
+          "opts": [
+            "To show that present-day events still follow the old outline",
+            "To prove that van Gennep studied Latin America and Japan",
+            "To contrast ceremonies for girls with ceremonies for adults",
+            "To give examples of rites that lack a transitional stage"
+          ],
+          "skill": "function",
+          "why": "They follow the claim that 'many modern ceremonies keep the outline of this pattern'. They illustrate that claim; nothing is said about where van Gennep did his research."
+        },
+        {
+          "q": "What does the author imply about many modern coming-of-age ceremonies?",
+          "opts": [
+            "They keep a traditional form whose first purpose has weakened.",
+            "They have replaced the three stages with a single celebration.",
+            "They create stronger bonds than older rites of passage did.",
+            "They are now held mainly to please the participants' families."
+          ],
+          "skill": "inference",
+          "why": "The author says such ceremonies 'keep the outline of this pattern even where its original meaning has faded', so the structure remains while its original significance is weaker. Keeping the outline means the stages have not disappeared."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "psychology",
+      "text": "Psychologists often divide memory into two main systems. Short-term memory [holds] a small amount of information, such [as] a phone number, for [only] a short time. Unless the [information] is repeated or used, it [quickly] fades. Long-term memory, [by] contrast, can store a [huge] amount of material for many [years]. Information moves from short-term [to] long-term memory more easily when it is [connected] to something we already know.",
+      "alt": { "5": ["quietly"] },
+      "why": [
+        "Third-person singular verb for 'short-term memory'; a memory system 'holds' information.",
+        "Fixed expression 'such as', introducing an example.",
+        "Adverb limiting the time: the information stays for just a short while.",
+        "'The information' refers back to the information held in short-term memory.",
+        "Adverb of speed describing how the information fades.",
+        "Fixed expression 'by contrast', comparing long-term with short-term memory.",
+        "Adjective before 'amount' contrasting with the 'small amount' held in short-term memory.",
+        "Time noun after 'many'; long-term memory lasts a long time.",
+        "Pattern 'from one place to another': from short-term to long-term memory.",
+        "Passive participle in 'be connected to' something: new information linked to old knowledge."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "transport",
+      "title": "Weekend timetable for a lake water bus",
+      "body": "# Lakeview Water Bus: Weekend Service\nStop | First boat | Last boat | How often\nHarbor Square | 8:00 a.m. | 7:00 p.m. | Every 40 minutes\nMill Island | 8:15 a.m. | 7:15 p.m. | Every 40 minutes\nCedar Beach | 8:35 a.m. | 6:35 p.m. | Every 80 minutes\n- Single ticket: $4. Day pass: $10.\n- Dogs on a lead are welcome. Bicycles are not allowed on board.",
+      "questions": [
+        {
+          "q": "How often does the water bus stop at Cedar Beach?",
+          "opts": [
+            "Every 80 minutes",
+            "Every 40 minutes",
+            "Every 35 minutes",
+            "Every 15 minutes"
+          ],
+          "skill": "detail",
+          "why": "The Cedar Beach line of the timetable says 'Every 80 minutes'. The boats stop at Harbor Square and Mill Island twice as often."
+        },
+        {
+          "q": "Rosa plans to make three trips on the water bus on Saturday. What is the cheapest way for her to travel?",
+          "opts": [
+            "Buy a day pass",
+            "Buy three single tickets",
+            "Buy one single ticket",
+            "Buy two day passes"
+          ],
+          "skill": "inference",
+          "why": "Three single tickets would cost $12, but a day pass costs only $10, so the day pass is cheaper. One single ticket covers only one trip."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "food",
+      "title": "Menu board at a campus cafe",
+      "body": "# The Copper Kettle Cafe: Student Specials\nItem | Regular price | Student price\nSoup of the day with bread | $6.50 | $5.00\nToasted sandwich | $7.00 | $6.00\nCoffee or tea | $3.00 | $2.50\nMuffin | $3.50 | $3.00\n**Morning deal:** any hot drink and a muffin for $4.50, until 11 a.m.\n**Loyalty card:** get a stamp with every hot drink. Your tenth drink is free.\nShow a valid student card to get student prices. Student prices and the morning deal are available Monday to Friday only.",
+      "questions": [
+        {
+          "q": "Jae-won buys a coffee and a muffin at 10 a.m. on a Tuesday. How much does he pay?",
+          "opts": [
+            "$4.50",
+            "$5.50",
+            "$6.50",
+            "$2.50"
+          ],
+          "skill": "detail",
+          "why": "Before 11 a.m. on a weekday, the morning deal gives any hot drink and a muffin for $4.50, which is cheaper than the separate student prices ($5.50) or regular prices ($6.50)."
+        },
+        {
+          "q": "What is true about a customer who buys a toasted sandwich on a Sunday?",
+          "opts": [
+            "She will pay $7.00 even if she has a student card.",
+            "She will pay $6.00 if she shows a student card.",
+            "She will get a free coffee with the sandwich.",
+            "She will receive a stamp on her loyalty card."
+          ],
+          "skill": "inference",
+          "why": "Student prices are 'available Monday to Friday only', so on Sunday everyone pays the regular price of $7.00. Stamps are given only for hot drinks."
+        },
+        {
+          "q": "How can a customer get a free drink?",
+          "opts": [
+            "By collecting stamps for nine hot drinks",
+            "By ordering a muffin before 11 a.m.",
+            "By showing a student card on a weekday",
+            "By buying a soup of the day with bread"
+          ],
+          "skill": "detail",
+          "why": "Every hot drink earns a stamp, and 'your tenth drink is free', so after paying for nine drinks the next one costs nothing. The morning deal and student card only lower the price."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "music",
+      "text": "A film score is the original music written to accompany a motion picture. Even in the silent era, films were [rarely] shown without sound, since pianists or small orchestras [performed] live in the cinema. Modern composers often [rely] on recurring themes, [known] as leitmotifs, that become [associated] with a particular character [or] idea. Because most of this music [cannot] be heard by the characters themselves, it shapes the audience's emotions [without] [drawing] attention to [itself].",
+      "why": [
+        "Adverb of frequency: 'rarely shown without sound' means sound was almost always present.",
+        "Past-tense verb for musicians who played; 'performed live' is a common collocation.",
+        "Verb followed by 'on': composers 'rely on' themes, that is, depend on them.",
+        "Participle in the fixed phrase 'known as', introducing a technical term.",
+        "Past participle in 'become associated with', meaning linked in the listener's mind.",
+        "Conjunction offering a second possibility: a character or an idea.",
+        "Negative modal before 'be heard'; the characters do not hear the score.",
+        "Preposition before an -ing form showing that something does not happen.",
+        "Collocation 'draw attention to'; the -ing form follows 'without'.",
+        "Reflexive pronoun after 'drawing attention to', referring back to 'it' (the music)."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "economics",
+      "title": "When Users Attract Users",
+      "text": "Most products are worth the same to a buyer no matter how many other people own them; a loaf of bread is no tastier because a neighbor has bought one too. Some goods, however, become more valuable as their user base grows, a phenomenon economists call a network effect. The classic illustration is the telephone. A single telephone is useless, two allow one conversation, and every additional subscriber increases the number of possible connections for everyone already on the network.\n\nNetwork effects can also be indirect. Few people value a games console for its own sake, but a popular console attracts developers, whose games in turn attract more buyers. Payment cards work in a similar way, since shops accept the cards that shoppers carry and shoppers carry the cards that shops accept.\n\nThese dynamics help explain why some markets end up dominated by one or two firms. Once a network is large, a newcomer may struggle even if its product is technically superior, because customers would have to give up the connections that make the existing product useful. Economists describe customers in this position as locked in. For the same reason, firms entering such markets frequently accept heavy early losses, offering their service cheaply or free in the hope of reaching the size at which growth begins to sustain itself.",
+      "questions": [
+        {
+          "q": "Why does the author mention a loaf of bread?",
+          "opts": [
+            "To illustrate a good whose value is unaffected by other owners",
+            "To show that ordinary goods lose value when many people buy them",
+            "To suggest that food markets are dominated by a few large firms",
+            "To compare the price of everyday goods with that of telephones"
+          ],
+          "skill": "function",
+          "why": "The bread is 'no tastier because a neighbor has bought one too'. It represents the usual case, in which value does not depend on how many others own the product, before the author turns to goods for which it does."
+        },
+        {
+          "q": "According to paragraph 1, what happens when a new subscriber joins a telephone network?",
+          "opts": [
+            "Existing subscribers gain another person they can reach.",
+            "The cost of each call falls for the earlier subscribers.",
+            "The first two subscribers lose their single conversation.",
+            "The network becomes less useful to older subscribers."
+          ],
+          "skill": "detail",
+          "why": "Every additional subscriber 'increases the number of possible connections for everyone already on the network', so current users can now contact one more person. Prices are not discussed."
+        },
+        {
+          "q": "What can be inferred about indirect network effects from paragraph 2?",
+          "opts": [
+            "One group of users benefits when a different group grows.",
+            "They occur only in industries that make electronic products.",
+            "They are weaker than the direct effect seen with telephones.",
+            "Buyers value the product itself more than its complements."
+          ],
+          "skill": "inference",
+          "why": "In both examples, growth on one side helps the other side: more console buyers attract developers and vice versa, and more card users attract shops and vice versa. Payment cards show the effect is not limited to electronics, and no comparison of strength is made."
+        },
+        {
+          "q": "The word \"dominated\" in the passage is closest in meaning to",
+          "opts": [
+            "controlled",
+            "abandoned",
+            "regulated",
+            "divided"
+          ],
+          "skill": "vocabulary",
+          "why": "Markets 'dominated by one or two firms' are markets in which those firms have the most power and the largest share, that is, markets they control."
+        },
+        {
+          "q": "What can be inferred about a newcomer whose product is better than that of an established network?",
+          "opts": [
+            "Its quality alone may not persuade customers to switch.",
+            "It will soon win most customers if it charges a low price.",
+            "Customers will join it while keeping their old connections.",
+            "Economists expect it to replace the larger network eventually."
+          ],
+          "skill": "inference",
+          "why": "A newcomer 'may struggle even if its product is technically superior', because switching means giving up valuable connections. Low prices are only a hope of reaching a self-sustaining size, not a guarantee of success."
+        }
+      ]
+    }
+  ]
+}

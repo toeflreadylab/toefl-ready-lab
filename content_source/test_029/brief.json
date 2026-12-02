@@ -1,0 +1,172 @@
+{
+ "number": 29,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "physics",
+     "topic": "how microwaves heat food"
+    },
+    {
+     "discipline": "environmental science",
+     "topic": "water scarcity"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "a reminder about a deadline or renewal"
+    },
+    {
+     "format": "schedule",
+     "subject": "exam or tutoring session times"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "geography",
+     "topic": "rain shadows"
+    },
+    {
+     "discipline": "literature",
+     "topic": "the hero's journey"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "linguistics",
+     "topic": "dialects and accents"
+    }
+   ],
+   "daily": [
+    {
+     "format": "text_messages",
+     "subject": "a customer and a seller arranging a pickup"
+    },
+    {
+     "format": "webpage",
+     "subject": "a product or service comparison"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "geology",
+     "topic": "how diamonds form"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "computer science",
+     "topic": "recommendation systems"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and print shop employee",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "customer and bank clerk",
+     "situation": "a surprise opportunity"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a student union event host",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a library public address system",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "a correction of earlier information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "archaeology",
+     "topic": "the Antikythera mechanism"
+    },
+    {
+     "discipline": "technology",
+     "topic": "the transistor"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "student and exchange program coordinator",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a career center workshop leader",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "an opportunity with limited places"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and librarian",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "customer and bicycle mechanic",
+     "situation": "a misunderstanding about a rule or deadline"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "history",
+     "topic": "Roman aqueducts"
+    },
+    {
+     "discipline": "art history",
+     "topic": "Greek pottery painting"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the organizers of a conference whether student discounts or volunteer places are available",
+  "discussion": {
+   "course": "Environmental Policy",
+   "question": "whether individuals or governments bear more responsibility for reducing waste"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a volunteer at a marathon water station listening to the race official",
+  "interview_topic": "Mentors and role models"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

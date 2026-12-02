@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are helping at a science fair for children. Listen to the organizer and repeat what she says.",
+    "voice": "us_f2",
+    "sentences": [
+      "Name tags are on the front table.",
+      "Please wipe up any spills right away.",
+      "The judges will start visiting the tables after lunch.",
+      "Make sure an adult stays beside every experiment that uses heat.",
+      "If a child asks something you can't answer, just send them to the help desk.",
+      "The experiments that use baking soda need to stay on the plastic sheets by the door.",
+      "Before the parents arrive, could you make sure each display still has its name card and nothing's left plugged in?"
+    ]
+  },
+  "interview": {
+    "topic": "Technology at home",
+    "voice": "au_m1",
+    "intro": "Hi, and thanks for taking part in our study on how people use technology at home. I'll ask you four questions, and there are no right or wrong answers, so just tell me what you really think.",
+    "questions": [
+      {
+        "q": "First of all, which piece of technology do you use most at home, and what do you mainly use it for?",
+        "function": "personal experience",
+        "model": "The piece of technology I use most at home is definitely my laptop. I use it for almost everything related to my studies, like writing assignments, attending online lectures and doing research. But I also use it in the evenings to relax. I usually watch a series or video-call my family, who live in another city. I tried studying on a tablet once, but typing long essays was too slow, so I went back to the laptop. Honestly, if it broke, I think my whole week would fall apart.",
+        "stronger": "Without a doubt, it's my laptop. During the day it's basically my office: I write assignments on it, join online seminars, and keep all my reading organized in one place. In the evening it turns into my entertainment center, and twice a week it's how I video-call my parents, who live about four hours away. I did experiment with a tablet last year because it was lighter, but typing a long essay on a touchscreen was painfully slow, so I gave up on that fairly quickly. If I'm honest, I'm a little too dependent on it. When it needed a repair last spring, I spent three days feeling completely disorganized.",
+        "tips": [
+          "Name ONE device in your first sentence, then explain its main uses.",
+          "Mention both study and free-time uses to show range without listing too many things.",
+          "A short personal comment at the end ('if it broke, ...') makes the answer sound natural."
+        ]
+      },
+      {
+        "q": "Some people like to control their lights, heating or music with apps and voice assistants, while others prefer ordinary switches. Which approach appeals to you more, and for what reason?",
+        "function": "preference",
+        "model": "I prefer ordinary switches, to be honest. My roommate installed smart light bulbs that you control with an app, and at first it seemed fun. But very often the app was slow, or the internet went down, and then we couldn't turn the lights on at all. With a normal switch, you just press it and it works. I can see that smart devices are useful in some cases, for example for people who have difficulty moving around. But for me, simple is better, and I don't want to depend on an app for something so basic.",
+        "stronger": "Personally, I'd take an ordinary switch over an app any day. My roommate went through a phase of installing smart bulbs, and for about a week it felt very futuristic. Then reality set in. Every time the internet dropped, we were literally sitting in the dark, and asking a speaker to turn the lights on while someone else is talking to it just leads to confusion. A switch, on the other hand, never needs an update. That said, I don't think smart controls are pointless. For an elderly relative who struggles to get out of a chair, being able to adjust the heating by voice could make a real difference. It's just not something I need myself.",
+        "tips": [
+          "State your preference immediately and give one clear reason based on experience.",
+          "A short story about what went wrong (or right) is more convincing than general claims.",
+          "Show balance by naming a situation where the other option makes sense."
+        ]
+      },
+      {
+        "q": "Many families now have rules about screens at home, like no phones at the dinner table. Do you think rules like these are a good idea? Why or why not?",
+        "function": "opinion",
+        "model": "Yes, I think rules like these are a good idea, at least in some situations. When I was growing up, my parents didn't allow phones at dinner, and I remember that we talked a lot about our day. Now I notice that when my friends and I eat together, everyone checks their phone and the conversation keeps stopping. A simple rule makes it easier for everyone to put their phone away without feeling rude. However, I don't think the rules should be too strict, especially for teenagers, because they need to learn to control their screen time themselves.",
+        "stronger": "On the whole, I think they're a good idea, as long as they're limited to particular moments rather than the whole day. The dinner table is the obvious example. In my family, phones went into a basket before meals, and although I complained about it as a teenager, I now think it was one of the few times we really listened to each other. What I find interesting is that a rule takes the pressure off individuals. Nobody has to be the first to put their phone down. On the other hand, very strict rules can backfire, because teenagers simply find ways around them and never learn to manage their own habits. So I'd keep the rules few and clear.",
+        "tips": [
+          "Give a clear yes or no first, then support it with your own family or friends.",
+          "Explain WHY the rule works, not just that it works.",
+          "Add one limit or condition ('as long as...') to show balanced thinking."
+        ]
+      },
+      {
+        "q": "Looking ahead twenty years or so, how do you think technology will change the way people live at home, and do you think those changes will be mostly positive?",
+        "function": "prediction",
+        "model": "I think in twenty years most homes will be much more automated. For example, fridges might order food when it runs out, and heating systems will probably adjust themselves to save energy. Robots could also do more of the cleaning. Some of these changes will be positive, because they will save time and reduce energy use. But I'm a little worried about privacy, because all these devices collect information about us. Also, if everything is automatic, people might lose basic skills, like cooking. So I think the changes will be mostly positive, but only if we stay careful about how we use them.",
+        "stronger": "My guess is that the biggest change won't be dramatic robots but technology quietly disappearing into the house itself: heating that learns your routine, windows that darken on hot days, appliances that run when electricity is cheapest. Changes like these are likely to be positive, especially for energy use. Where I'm more doubtful is privacy. A home full of sensors is effectively a home full of data, and it isn't always clear who owns that data or what it's used for. There's also a risk that if everything is handled for us, we become helpless the moment something breaks. So overall I'm cautiously optimistic, but I think the benefits will depend heavily on regulation.",
+        "tips": [
+          "Make two or three concrete predictions rather than vague statements about 'more technology'.",
+          "Answer the second part of the question directly: positive, negative, or mixed.",
+          "Words such as 'probably', 'my guess is' and 'cautiously optimistic' help you speculate naturally."
+        ]
+      }
+    ]
+  }
+}

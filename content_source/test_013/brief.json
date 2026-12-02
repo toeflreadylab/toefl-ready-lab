@@ -1,0 +1,172 @@
+{
+ "number": 13,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "architecture",
+     "topic": "Frank Lloyd Wright's organic architecture"
+    },
+    {
+     "discipline": "education",
+     "topic": "the history of the lecture"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "a shuttle bus or ferry timetable"
+    },
+    {
+     "format": "receipt",
+     "subject": "a purchase with a return policy"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "business and marketing",
+     "topic": "customer reviews"
+    },
+    {
+     "discipline": "anthropology",
+     "topic": "coming-of-age ceremonies"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "psychology",
+     "topic": "short-term versus long-term memory"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "a shuttle bus or ferry timetable"
+    },
+    {
+     "format": "menu",
+     "subject": "a cafe menu with special offers"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "music",
+     "topic": "film scores"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "economics",
+     "topic": "network effects"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and career counselor",
+     "situation": "a scheduling conflict that needs a compromise"
+    },
+    {
+     "speakers": "two lab partners",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "customer and bicycle mechanic",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus shuttle driver",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "philosophy",
+     "topic": "utilitarianism"
+    },
+    {
+     "discipline": "physics",
+     "topic": "simple machines"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "customer and bicycle mechanic",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "a complaint handled politely"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a career center workshop leader",
+     "content": "an opportunity with limited places"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "customer and bank clerk",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "environmental science",
+     "topic": "circular economy"
+    },
+    {
+     "discipline": "geography",
+     "topic": "natural harbors"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "complain politely to the campus cafeteria about limited vegetarian options and suggest changes",
+  "discussion": {
+   "course": "Philosophy of Technology",
+   "question": "whether automation will create more jobs than it destroys"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new worker at the campus mail room listening to the supervisor",
+  "interview_topic": "Part-time work"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

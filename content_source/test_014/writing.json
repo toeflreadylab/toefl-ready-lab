@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Why are you in such a hurry?",
+      "pre": "I", "chunks": ["need", "to get", "to the bank", "before", "it closes"], "post": ".",
+      "sentence": "I need to get to the bank before it closes.",
+      "focus": "need + infinitive; time clause with 'before'",
+      "why": "'Need' is followed by a 'to' infinitive (need to get), and 'get to' a place means arrive there. The time clause 'before it closes' comes at the end."
+    },
+    {
+      "prompt": "Do you know where the seminar is being held?",
+      "pre": "I'm not sure", "chunks": ["which", "room", "it's", "in"], "post": ", sorry.",
+      "extra": ["is it"],
+      "sentence": "I'm not sure which room it's in, sorry.",
+      "focus": "embedded question with a final preposition",
+      "why": "Inside an embedded question the word order is subject + verb (it's), not question order (is it). In informal English the preposition 'in' can stay at the end of the clause."
+    },
+    {
+      "prompt": "Did you enjoy the play on Saturday?",
+      "pre": "It", "chunks": ["was", "far funnier", "than", "I had", "imagined"], "post": ".",
+      "sentence": "It was far funnier than I had imagined.",
+      "focus": "comparative with 'than' + past perfect",
+      "why": "'Far' strengthens the comparative 'funnier', and 'than' introduces the comparison. The speaker's idea of the play came before seeing it, so the past perfect 'had imagined' is used."
+    },
+    {
+      "prompt": "Why is the café in the science building closed?",
+      "pre": "It's", "chunks": ["being", "renovated", "until", "the end of", "the month"], "post": ".",
+      "extra": ["renovating"],
+      "sentence": "It's being renovated until the end of the month.",
+      "focus": "present continuous passive",
+      "why": "The café does not renovate itself; someone is working on it now, so the present continuous passive 'is being renovated' is needed. 'Renovating' would make the café the doer of the action."
+    },
+    {
+      "prompt": "Can you recommend a good place to study?",
+      "pre": "The reading room", "chunks": ["on", "the top floor", "is", "the quietest", "place", "I know"], "post": ".",
+      "sentence": "The reading room on the top floor is the quietest place I know.",
+      "focus": "superlative + relative clause without a pronoun",
+      "why": "The prepositional phrase 'on the top floor' describes the subject and comes straight after it. After the superlative 'the quietest place', the relative clause 'I know' can drop 'that'."
+    },
+    {
+      "prompt": "Have you decided about the summer job yet?",
+      "pre": "Not yet. I", "chunks": ["can't decide", "whether", "to accept", "the offer", "or not"], "post": ".",
+      "alt": [["can't decide", "whether", "or not", "to accept", "the offer"]],
+      "sentence": "Not yet. I can't decide whether to accept the offer or not.",
+      "focus": "whether + infinitive",
+      "why": "'Decide' can be followed by 'whether' + 'to' infinitive. 'Or not' can come at the end of the clause or directly after 'whether'."
+    },
+    {
+      "prompt": "Was your supervisor upset about the late report?",
+      "pre": "She", "chunks": ["told me", "not to", "worry", "about", "it too much"], "post": ".",
+      "extra": ["worrying"],
+      "sentence": "She told me not to worry about it too much.",
+      "focus": "reported command with a negative infinitive",
+      "why": "A reported instruction uses 'tell someone (not) to + base verb'. 'Not' goes before 'to', and the base form 'worry' is needed, not 'worrying'."
+    },
+    {
+      "prompt": "Do you go to the new gym very often?",
+      "pre": "If it", "chunks": ["weren't", "so crowded,", "I'd", "go there", "more often"], "post": ".",
+      "sentence": "If it weren't so crowded, I'd go there more often.",
+      "focus": "second conditional",
+      "why": "For an unreal present situation, the 'if' clause uses the past form ('weren't') and the main clause uses 'would' + base verb ('I'd go')."
+    },
+    {
+      "prompt": "Why did you switch to the other section of the course?",
+      "pre": "The professor", "chunks": ["who", "teaches it", "explains", "things", "much more", "clearly"], "post": ".",
+      "sentence": "The professor who teaches it explains things much more clearly.",
+      "focus": "defining relative clause; comparative adverb",
+      "why": "The relative clause 'who teaches it' follows the noun it describes, and then the main verb 'explains' follows. The object 'things' comes before the adverb phrase 'much more clearly'."
+    },
+    {
+      "prompt": "You left the conference early, didn't you?",
+      "pre": "Yes, and now I", "chunks": ["wish", "I had", "stayed", "for", "the final day"], "post": ".",
+      "sentence": "Yes, and now I wish I had stayed for the final day.",
+      "focus": "wish + past perfect",
+      "why": "To express regret about the past, 'wish' is followed by the past perfect (I had stayed). The prepositional phrase 'for the final day' completes the verb."
+    }
+  ],
+  "email": {
+    "scenario": "You are a student at your university. Every Wednesday evening, the library café hosts a free language exchange, where students meet to practice speaking each other's languages. You have been attending for two months and think it deserves more attention. You would like to write an article about it for the student newspaper, The Weekly Lantern. Write an email to the editor, Daniela Osei.",
+    "to": "Daniela Osei",
+    "subject_hint": "Article idea for the student newspaper",
+    "bullets": [
+      "Introduce yourself and the topic you would like to write about",
+      "Explain why readers would be interested in the article",
+      "Ask about the practical details of writing for the newspaper"
+    ],
+    "keywords": [
+      ["my name is", "student", "language exchange", "article", "write about", "introduce", "wednesday"],
+      ["readers", "interested", "useful", "free", "students", "meet", "practice", "attention"],
+      ["how long", "length", "deadline", "submit", "words", "photos", "when", "guidelines"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Article idea for The Weekly Lantern\n\nDear Ms. Osei,\n\nMy name is Farid Haddad, and I am a second-year engineering student. I am writing to ask whether you would be interested in an article about the language exchange that takes place every Wednesday evening in the library café.\n\nI have been going for two months, and it has helped my Spanish more than any class. I think many readers would find the article useful, because the exchange is free and open to everyone, yet a lot of students have never heard of it. I could also interview a few regular participants.\n\nCould you tell me how long the article should be and when I would need to submit it? I would also like to know whether I should provide my own photos.\n\nThank you for considering my idea.\n\nBest regards,\nFarid Haddad",
+    "why_effective": [
+      "The first paragraph introduces the writer and states the purpose of the email and the topic in one clear sentence.",
+      "The reason readers would care is specific: the event is free and open to all, but many students do not know about it.",
+      "A personal detail (improving his Spanish) makes the proposal convincing without becoming a long story.",
+      "The practical questions are grouped in one paragraph and are easy to answer: length, deadline and photos.",
+      "The tone is polite and formal, which suits writing to an editor the student has not met."
+    ],
+    "phrases": [
+      "I am writing to ask whether you would be interested in ...",
+      "I have been ... for ..., and it has ...",
+      "I think many readers would find ... useful, because ...",
+      "... yet a lot of students have never heard of it.",
+      "Could you tell me how long ... should be and when ...?",
+      "I would also like to know whether ...",
+      "Thank you for considering my idea."
+    ],
+    "pitfalls": [
+      "Writing the article itself in the email instead of proposing it briefly",
+      "Forgetting to ask any practical question, so the editor has nothing specific to reply to",
+      "Using a very casual tone ('Hey, can I write something?') with an editor you do not know"
+    ]
+  },
+  "discussion": {
+    "course": "Tourism Management",
+    "professor": "Doctor Esposito",
+    "prof_post": "This week we have been looking at overtourism. Some famous sites now receive so many visitors that local residents complain and the sites themselves are damaged. A few places have responded by limiting the number of people allowed in each day, while others prefer to keep access open and manage crowds in different ways. What is your view? Should popular tourist sites limit the number of visitors? Why or why not?",
+    "students": [
+      {
+        "name": "Aiko",
+        "post": "I think limits are necessary. When I visited a famous temple garden last year, it was so crowded that I could hardly see the plants, and the paths were badly worn. A daily limit protects the site for future visitors and also gives the people who do get in a much better experience."
+      },
+      {
+        "name": "Rafael",
+        "post": "I disagree. Limits mean that only people who book months ahead, or who can pay more, will ever see these places. Many local businesses also depend on large numbers of tourists. I think it is better to spread visitors out, for example by promoting quieter seasons and less famous sites nearby."
+      }
+    ],
+    "keywords": ["visitor limit", "overtourism", "crowds", "residents", "damage", "booking", "time slots", "fairness", "local economy", "off-season"],
+    "sample": "In my view, popular sites should limit visitors, but the way they do it matters a lot. I agree with Aiko that crowds can ruin both the place and the experience. However, Rafael makes a fair point about fairness, so I think the answer is not a simple daily cap but a system of timed entry. Machu Picchu, for instance, sells tickets for specific time slots, which spreads people across the day instead of letting everyone arrive at once. A system like this could also keep some tickets aside for local residents and for people who cannot plan months ahead. That way, the site is protected, but access does not depend only on money or early booking. Finally, timed tickets help local businesses too, because visitors who are not stuck in a queue have more time to eat and shop in the town.",
+    "why_effective": [
+      "The opening sentence gives a clear position and signals that the writer has a particular idea about how limits should work.",
+      "It engages with both classmates by name, accepting Aiko's concern and Rafael's point about fairness.",
+      "It adds a new idea that neither student raised: timed entry with tickets reserved for residents and late planners.",
+      "A concrete, real example (timed tickets at Machu Picchu) supports the proposal.",
+      "The last sentence answers Rafael's worry about local businesses, so the argument feels complete."
+    ],
+    "vocab": [
+      { "term": "overtourism", "meaning": "a situation in which too many tourists visit a place, causing problems" },
+      { "term": "a daily cap", "meaning": "a maximum number allowed each day" },
+      { "term": "timed entry", "meaning": "a system in which each ticket is valid for a particular time" },
+      { "term": "spread people out", "meaning": "make people arrive at different times or go to different places" },
+      { "term": "keep something aside", "meaning": "save part of something for a particular group or purpose" },
+      { "term": "the off-season", "meaning": "the time of year when fewer tourists travel" },
+      { "term": "a fair point", "meaning": "a reasonable argument that deserves to be accepted" }
+    ],
+    "structure_tip": "State your position → agree with one classmate's concern → respond to the other classmate's objection → propose a new solution with a real example → show how it answers the remaining worry.",
+    "pitfalls": [
+      "Describing your own holiday at length instead of answering whether sites should limit visitors",
+      "Repeating Aiko's or Rafael's argument in different words without adding a new idea",
+      "Inventing statistics about visitor numbers, which makes the response less convincing, not more"
+    ]
+  }
+}

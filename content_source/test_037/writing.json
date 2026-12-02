@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Why weren't you at the seminar this morning?",
+      "pre": "My alarm", "chunks": ["didn't", "go off,", "so I", "overslept"], "post": ".",
+      "sentence": "My alarm didn't go off, so I overslept.",
+      "focus": "phrasal verb in the negative; result clause with 'so'",
+      "why": "'Didn't' is followed by the base form of the phrasal verb 'go off'. The comma and 'so' introduce the result."
+    },
+    {
+      "prompt": "Do you know where the new study lounge is?",
+      "pre": "It's", "chunks": ["right", "next to", "the room", "where we", "had our exam"], "post": ".",
+      "sentence": "It's right next to the room where we had our exam.",
+      "focus": "relative clause with 'where'",
+      "why": "'Right' intensifies the preposition 'next to'. 'Where' begins a relative clause describing the place, followed by subject and verb."
+    },
+    {
+      "prompt": "Did the professor accept your late lab report?",
+      "pre": "She", "chunks": ["agreed", "to accept it", "as long as", "I handed it in", "by noon"], "post": ".",
+      "extra": ["accepting"],
+      "sentence": "She agreed to accept it as long as I handed it in by noon.",
+      "focus": "agree + to-infinitive; condition with 'as long as'",
+      "why": "'Agree' is followed by a to-infinitive, not an -ing form. 'As long as' introduces the condition, with the past tense after a past reporting verb."
+    },
+    {
+      "prompt": "What did the admissions officer ask you in the interview?",
+      "pre": "She", "chunks": ["wanted", "to know", "whether", "I had applied", "anywhere else"], "post": ".",
+      "extra": ["had I"],
+      "sentence": "She wanted to know whether I had applied anywhere else.",
+      "focus": "reported yes/no question with 'whether'",
+      "why": "A reported question keeps statement word order (subject before auxiliary), so 'had I' is wrong. 'Anywhere else' completes the clause after the verb."
+    },
+    {
+      "prompt": "Is the shuttle really faster than the city bus?",
+      "pre": "It's", "chunks": ["by far", "the quickest", "way to", "get downtown"], "post": "in the morning.",
+      "sentence": "It's by far the quickest way to get downtown in the morning.",
+      "focus": "superlative intensified by 'by far'; noun + to-infinitive",
+      "why": "'By far' comes before 'the' + superlative. 'Way' is followed by a to-infinitive that says what the way is for."
+    },
+    {
+      "prompt": "Have the survey results been published yet?",
+      "pre": "They", "chunks": ["are", "expected", "to be", "released", "next week"], "post": ".",
+      "sentence": "They are expected to be released next week.",
+      "focus": "passive reporting verb + passive infinitive",
+      "why": "'Are expected' is a passive reporting structure followed by the passive infinitive 'to be released'; the time phrase comes last."
+    },
+    {
+      "prompt": "Out of all the places you applied to, why did you end up here?",
+      "pre": "It was", "chunks": ["the only one", "that offered", "the program", "I was", "interested in"], "post": ".",
+      "sentence": "It was the only one that offered the program I was interested in.",
+      "focus": "defining relative clauses; preposition at the end of a clause",
+      "why": "'That offered' describes 'the only one'. The second relative clause omits its pronoun ('the program which I was interested in'), so the preposition 'in' moves to the end."
+    },
+    {
+      "prompt": "Would you sign up for the evening section of statistics?",
+      "pre": "I", "chunks": ["might", "if", "it", "didn't", "clash with", "my shifts"], "post": "at work.",
+      "sentence": "I might if it didn't clash with my shifts at work.",
+      "focus": "second conditional with a modal; ellipsis",
+      "why": "The main clause shortens 'I might sign up' to 'I might'. The unreal condition uses the past simple ('didn't clash') to talk about the present."
+    },
+    {
+      "prompt": "How did our debate team do at the regional finals?",
+      "pre": "Never", "chunks": ["have", "I", "seen", "a team", "argue", "so convincingly"], "post": ".",
+      "extra": ["saw"],
+      "sentence": "Never have I seen a team argue so convincingly.",
+      "focus": "negative inversion after 'Never'",
+      "why": "After a fronted negative adverb, the auxiliary comes before the subject ('have I seen'). 'See' + object + base verb gives 'seen a team argue'; the past form 'saw' cannot follow 'have'."
+    },
+    {
+      "prompt": "Did you follow the guest lecture on urban design?",
+      "pre": "", "chunks": ["Given", "how little", "I knew", "about the topic,", "I found it", "surprisingly clear"], "post": ".",
+      "sentence": "Given how little I knew about the topic, I found it surprisingly clear.",
+      "focus": "'given' + wh-clause as a concessive/reason clause; find + object + adjective",
+      "why": "'Given' introduces a clause that sets the background ('considering how little I knew'). The main clause uses 'find + it + adjective', with the adverb 'surprisingly' before the adjective."
+    }
+  ],
+  "email": {
+    "scenario": "Last semester you completed a research project on how much food is wasted in campus dining halls. Today you received an email from Professor Lindqvist, who is organizing the university's Undergraduate Research Fair next month, inviting you to present your project. You would like to accept. Write a reply to Professor Lindqvist.",
+    "to": "Professor Lindqvist",
+    "subject_hint": "Invitation to the Undergraduate Research Fair",
+    "bullets": [
+      "Accept the invitation and briefly describe what you plan to present",
+      "Ask about the format of the presentation",
+      "Ask whether the student who worked on the project with you can present too"
+    ],
+    "keywords": [
+      ["delighted", "accept", "thank you", "pleased", "food waste", "dining hall", "findings", "present"],
+      ["poster", "talk", "format", "minutes", "slides", "equipment", "projector", "how long"],
+      ["partner", "co-author", "classmate", "together", "worked with", "jointly", "both of us", "contribution"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Accepting your invitation to the Research Fair\n\nDear Professor Lindqvist,\n\nThank you very much for inviting me to present at the Undergraduate Research Fair. I am delighted to accept. I plan to present my project on food waste in campus dining halls, focusing on our main finding: almost a third of the waste came from oversized portions rather than from food that was never served.\n\nCould you tell me a little more about the format? I would like to know whether presenters prepare a poster or give a short talk, and if it is a talk, how many minutes we have and whether a projector will be available.\n\nI also carried out the project with my classmate, Joon-ho Park, who collected half of the data. Would it be possible for us to present together?\n\nI look forward to hearing from you.\n\nBest regards,\nAmina Diallo",
+    "why_effective": [
+      "The first paragraph thanks the professor and accepts clearly before giving any details.",
+      "The description of the project is short but specific, with one concrete finding that makes it sound interesting.",
+      "The questions about format are grouped in one paragraph and are precise (poster or talk, length, projector).",
+      "The request about the partner gives a reason (his share of the data), which makes it easy to say yes.",
+      "The tone stays polite and formal without being stiff."
+    ],
+    "phrases": [
+      "Thank you very much for inviting me to ...",
+      "I am delighted to accept.",
+      "I plan to present ..., focusing on ...",
+      "Could you tell me a little more about ...?",
+      "I would like to know whether ...",
+      "Would it be possible for us to ...?",
+      "I look forward to hearing from you."
+    ],
+    "pitfalls": [
+      "Asking the questions but forgetting to say clearly that you accept",
+      "Describing the whole project in detail so the email becomes too long",
+      "Asking whether a partner can join without explaining who the partner is or what they did"
+    ]
+  },
+  "discussion": {
+    "course": "Education Policy",
+    "professor": "Doctor Mensah",
+    "prof_post": "This week we are looking at general education requirements, the courses that every student must take regardless of major. Some universities require all undergraduates to study a foreign language for at least two semesters, while others have dropped the requirement to give students more freedom. Should universities require every student to study a foreign language? Why or why not?",
+    "students": [
+      {
+        "name": "Lucía",
+        "post": "I think the requirement should stay. Learning a language is not only about grammar; it teaches you how another culture sees the world. Many students would never choose a language course on their own, because it seems difficult, but those are exactly the students who gain the most from being pushed out of their comfort zone."
+      },
+      {
+        "name": "Ethan",
+        "post": "I disagree. Engineering and nursing students already have very full programs, and two semesters of a language can delay graduation. Also, two semesters is rarely enough to become useful in a language. Students would learn more from an extra course in their own field, or from a language they choose later when they actually need it."
+      }
+    ],
+    "keywords": ["foreign language", "requirement", "required", "culture", "semester", "major", "fluency", "career", "communication", "flexible"],
+    "sample": "I believe universities should require a foreign language, but the requirement should be more flexible than two standard semesters. Ethan is right that two semesters rarely make anyone fluent, and I understand why busy engineering students see it as a burden. However, I think fluency is the wrong way to measure the value. Even a basic course shows students how hard it is to express yourself in someone else's language, and that experience changes how they communicate with international classmates and colleagues. In my own case, after one year of Japanese I could barely order food, but I became much more patient with the exchange students in my lab, because I finally knew how they felt. To answer Ethan's concern, universities could allow students to take the language in the summer or online, or choose a course connected to their field, such as Spanish for health professionals. That way the requirement keeps its benefits without delaying graduation.",
+    "why_effective": [
+      "The opening sentence takes a clear position and adds a condition, so the answer is more precise than a simple yes or no.",
+      "It concedes Ethan's strongest point by name before explaining why it does not settle the question.",
+      "It adds a new idea that neither classmate raised: the value lies in empathy for people working in a second language, not in fluency.",
+      "A short personal example makes the idea concrete and believable.",
+      "It ends with practical solutions to the problem Ethan raised, which strengthens the writer's own position."
+    ],
+    "vocab": [
+      { "term": "a general education requirement", "meaning": "a course every student must take, whatever their major" },
+      { "term": "regardless of", "meaning": "without being affected by" },
+      { "term": "out of one's comfort zone", "meaning": "in a situation that feels unfamiliar or difficult" },
+      { "term": "a burden", "meaning": "something that is hard to carry or deal with" },
+      { "term": "fluent", "meaning": "able to speak a language easily and well" },
+      { "term": "delay graduation", "meaning": "make a student finish their degree later than planned" },
+      { "term": "keep its benefits", "meaning": "continue to have its good effects" }
+    ],
+    "structure_tip": "Give a clear position with a condition → concede a classmate's point by name → add your own new reason → support it with a short example → answer the classmate's concern with a practical suggestion.",
+    "pitfalls": [
+      "Repeating Lucía's point about culture without adding a new reason",
+      "Discussing whether languages are useful in general instead of whether they should be REQUIRED",
+      "Spending most of the response on a personal story and never returning to the question"
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+ "number": 3,
+ "tier": "intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "business and marketing",
+     "topic": "franchising"
+    },
+    {
+     "discipline": "anthropology",
+     "topic": "gift exchange"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a part-time job opening"
+    },
+    {
+     "format": "instructions",
+     "subject": "safety or care instructions"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "psychology",
+     "topic": "intrinsic and extrinsic motivation"
+    },
+    {
+     "discipline": "music",
+     "topic": "folk songs and oral tradition"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "economics",
+     "topic": "why cities specialize"
+    }
+   ],
+   "daily": [
+    {
+     "format": "text_messages",
+     "subject": "friends rearranging a meeting"
+    },
+    {
+     "format": "webpage",
+     "subject": "a product or service comparison"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "philosophy",
+     "topic": "free will"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "physics",
+     "topic": "heat transfer"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "two lab partners",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "two roommates",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus radio bulletin",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a student union event host",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "environmental science",
+     "topic": "renewable energy storage"
+    },
+    {
+     "discipline": "geography",
+     "topic": "the Arctic sea routes"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "two members of a student club",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a department secretary over an intercom",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a library public address system",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "an appointment that has to be rearranged"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "literature",
+     "topic": "translation challenges"
+    },
+    {
+     "discipline": "linguistics",
+     "topic": "the history of English spelling"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a neighbor in your apartment building to help solve a shared problem with recycling bins",
+  "discussion": {
+   "course": "Sociology",
+   "question": "whether a gap year before university is valuable"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a participant in a chemistry lab safety briefing listening to the lab instructor",
+  "interview_topic": "Daily routines"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

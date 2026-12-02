@@ -1,0 +1,172 @@
+{
+ "number": 23,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "aquaculture"
+    },
+    {
+     "discipline": "ecology",
+     "topic": "freshwater mussels as filters"
+    }
+   ],
+   "daily": [
+    {
+     "format": "social_post",
+     "subject": "a lost-and-found post"
+    },
+    {
+     "format": "text_messages",
+     "subject": "roommates dividing chores"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "architecture",
+     "topic": "acoustic design of concert halls"
+    },
+    {
+     "discipline": "education",
+     "topic": "bilingual education"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "business and marketing",
+     "topic": "the rise of supermarkets"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "how to use a shared machine"
+    },
+    {
+     "format": "social_post",
+     "subject": "an event recommendation or review"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "anthropology",
+     "topic": "food taboos"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "psychology",
+     "topic": "the Stroop effect"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "a problem with a payment or fee"
+    },
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "a scheduling conflict that needs a compromise"
+    },
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a club president at a meeting",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a voicemail from a department office",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "music",
+     "topic": "birdsong and music"
+    },
+    {
+     "discipline": "economics",
+     "topic": "inflation"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and career counselor",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "two members of a student club",
+     "situation": "one speaker changes their mind after new information"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "an opportunity with limited places"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "a surprise opportunity"
+    },
+    {
+     "speakers": "student and campus security officer",
+     "situation": "an appointment that has to be rearranged"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "philosophy",
+     "topic": "aesthetics and beauty"
+    },
+    {
+     "discipline": "physics",
+     "topic": "magnetism"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a professor to clarify the requirements of a group presentation",
+  "discussion": {
+   "course": "Transportation Studies",
+   "question": "whether self-driving cars should be allowed on public roads"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new member of a film society listening to the projectionist",
+  "interview_topic": "Health and sleep"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

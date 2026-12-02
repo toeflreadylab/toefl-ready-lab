@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "Why didn't you buy the textbook from the campus bookstore?",
+      "pre": "I", "chunks": ["found a copy", "online", "for half", "the price"], "post": ".",
+      "alt": [["found a copy", "for half", "the price", "online"]],
+      "sentence": "I found a copy online for half the price.",
+      "focus": "adverb and prepositional phrase placement",
+      "why": "The verb phrase 'found a copy' comes first, and the phrase 'for half the price' stays together. The adverb 'online' can sit before or after that phrase."
+    },
+    {
+      "prompt": "Is that the sofa you bought last week?",
+      "pre": "Yes, it's", "chunks": ["the one", "that I", "found", "at a charity shop"], "post": ".",
+      "extra": ["finding"],
+      "sentence": "Yes, it's the one that I found at a charity shop.",
+      "focus": "relative clause with 'the one that'",
+      "why": "'The one' is followed by a relative clause with its own subject and a past-tense verb ('that I found'), so the -ing form cannot be used."
+    },
+    {
+      "prompt": "What happened to the old lab computers?",
+      "pre": "They", "chunks": ["were", "donated", "to a", "local school", "last month"], "post": ".",
+      "alt": [["were", "donated", "last month", "to a", "local school"]],
+      "sentence": "They were donated to a local school last month.",
+      "focus": "past simple passive",
+      "why": "The passive is 'were' + past participle ('donated'). The time phrase 'last month' may come at the end or directly after the verb, but 'to a' must stay with 'local school'."
+    },
+    {
+      "prompt": "I'm thinking of selling my old laptop. Any advice?",
+      "pre": "You should", "chunks": ["find out", "how much", "similar models", "are selling", "for"], "post": ".",
+      "extra": ["do"],
+      "sentence": "You should find out how much similar models are selling for.",
+      "focus": "embedded question; stranded preposition",
+      "why": "After 'find out', the question keeps statement word order (subject + verb), so no 'do' is needed, and the preposition 'for' ends the clause."
+    },
+    {
+      "prompt": "Is it worth waiting for the end-of-season sale?",
+      "pre": "The longer", "chunks": ["you wait,", "the more", "you'll", "save", "in the end"], "post": ".",
+      "sentence": "The longer you wait, the more you'll save in the end.",
+      "focus": "double comparative 'the + comparative, the + comparative'",
+      "why": "Two parallel clauses, each opened by 'the' + a comparative, show that two changes happen together. The subject and verb follow each comparative."
+    },
+    {
+      "prompt": "What did the sales assistant tell you about the warranty?",
+      "pre": "She", "chunks": ["told me", "it would", "remain valid", "even if", "I resold it"], "post": ".",
+      "sentence": "She told me it would remain valid even if I resold it.",
+      "focus": "reported speech; 'even if' clause",
+      "why": "'Told' takes a personal object ('me'), and 'will' shifts to 'would' in reported speech. 'Even if' introduces the concession at the end."
+    },
+    {
+      "prompt": "Why did you stop shopping at the big chain stores?",
+      "pre": "I got tired of", "chunks": ["buying", "things", "that", "broke", "within a year"], "post": ".",
+      "extra": ["to buy"],
+      "sentence": "I got tired of buying things that broke within a year.",
+      "focus": "gerund after 'tired of'; relative clause",
+      "why": "A preposition ('of') must be followed by the -ing form, not an infinitive. The relative clause 'that broke within a year' follows the noun 'things'."
+    },
+    {
+      "prompt": "Did you know the bike had a cracked frame?",
+      "pre": "Had I", "chunks": ["known", "about the crack,", "I would", "never", "have bought it"], "post": ".",
+      "sentence": "Had I known about the crack, I would never have bought it.",
+      "focus": "inverted third conditional",
+      "why": "'Had I known' replaces 'If I had known'. The main clause then takes 'would' + 'never' + 'have' + past participle, with the adverb before 'have'."
+    },
+    {
+      "prompt": "Is it safe to use a second-hand helmet?",
+      "pre": "", "chunks": ["Once", "damaged,", "a helmet", "should", "never", "be reused"], "post": ".",
+      "sentence": "Once damaged, a helmet should never be reused.",
+      "focus": "reduced adverbial clause; passive with modal",
+      "why": "'Once damaged' is a reduced form of 'Once it has been damaged' and shares its subject with the main clause. The adverb 'never' sits between the modal and the passive verb."
+    },
+    {
+      "prompt": "Do people still repair things instead of replacing them?",
+      "pre": "Rarely", "chunks": ["do", "people", "bother", "to repair", "anything", "nowadays"], "post": ".",
+      "sentence": "Rarely do people bother to repair anything nowadays.",
+      "focus": "negative inversion after 'rarely'",
+      "why": "When a negative adverb such as 'rarely' opens the sentence, the auxiliary 'do' comes before the subject. The main verb 'bother' then takes an infinitive."
+    }
+  ],
+  "email": {
+    "scenario": "You are a graduate student. Professor Haddad, who chairs the department's Curriculum Review Committee, has invited you to join the committee this term. You are very busy and cannot accept. Write an email to Professor Haddad.",
+    "to": "Professor Haddad",
+    "subject_hint": "Invitation to the Curriculum Review Committee",
+    "bullets": [
+      "Thank the professor and politely decline the invitation, giving a reason",
+      "Suggest another student who could join the committee, and say why",
+      "Offer a different way in which you could help"
+    ],
+    "keywords": [
+      ["thank you", "invitation", "decline", "unable", "afraid", "thesis", "busy", "unfortunately"],
+      ["suggest", "recommend", "student", "would be", "well organized", "interested", "suitable"],
+      ["help", "notes", "survey", "feedback", "offer", "glad", "share"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Invitation to the Curriculum Review Committee\n\nDear Professor Haddad,\n\nThank you very much for thinking of me for the Curriculum Review Committee. I am honored by the invitation, but I am afraid I must decline. This term I am finishing my thesis and working as a teaching assistant, so I could not give the committee the time it deserves.\n\nMay I suggest Priya Raman instead? She is a second-year master's student who sits on the graduate council, and she is well organized. She has often said that first-year courses could be sequenced more sensibly, so I think she would be keen to take part.\n\nAlthough I cannot attend the meetings, I would be glad to share my notes from last year's student survey if they would be useful.\n\nThank you again for understanding.\n\nSincerely,\nDaniel Okoye",
+    "why_effective": [
+      "It opens with thanks before refusing, so the refusal sounds respectful rather than abrupt.",
+      "The reason (a thesis and a teaching job) is short and concrete, with no long apology.",
+      "The suggested student is named and described with two relevant qualities, which makes the recommendation useful.",
+      "The final offer shows goodwill by giving something the writer can actually do.",
+      "Each paragraph has one job, so the email is easy to read quickly."
+    ],
+    "phrases": [
+      "Thank you very much for thinking of me for ...",
+      "I am honored by the invitation, but I am afraid I must decline.",
+      "I could not give ... the time it deserves.",
+      "May I suggest ... instead?",
+      "I think she would be keen to take part.",
+      "I would be glad to share ... if they would be useful.",
+      "Thank you again for understanding."
+    ],
+    "pitfalls": [
+      "Refusing without a reason, or giving a long, over-detailed excuse",
+      "Naming another person without saying why that person would be a good choice",
+      "Forgetting to thank the professor for the invitation"
+    ]
+  },
+  "discussion": {
+    "course": "Consumer Behavior",
+    "professor": "Doctor Lindgren",
+    "prof_post": "This week we have been looking at how shoppers choose between new and used products. Online resale platforms have made second-hand goods easier to find than ever, and some people argue that communities and governments should actively encourage buying them instead of new items. Others reply that new purchases support jobs, drive innovation and offer greater reliability. Should buying second-hand goods be encouraged over buying new? Explain your reasoning.",
+    "students": [
+      {
+        "name": "Amara",
+        "post": "Yes, I think it should be encouraged. Making a new product uses raw materials and energy, while a used one already exists and only needs a new owner. Buying second-hand also saves money, which matters a great deal to students. If more people did it, we would waste far less."
+      },
+      {
+        "name": "Tomas",
+        "post": "I disagree. Many used items are worn out, unsafe or missing parts, and a new product usually comes with a warranty. Besides, shops and factories employ a lot of people. If everyone switched to used goods, those jobs and many new inventions could disappear."
+      }
+    ],
+    "keywords": ["second-hand", "waste", "warranty", "reliability", "resale", "afford", "durable", "safety", "repair", "landfill"],
+    "sample": "I agree with Amara that second-hand shopping deserves encouragement, but I would not call it better in every case. Tomas is right that safety matters: nobody should buy a used helmet or a child's car seat, because hidden damage cannot be seen. For furniture, clothes, books and tools, however, the picture is very different. These items often last for decades, and a second owner gets almost the same value at a fraction of the cost. I would add that the habit changes how people think. When I bought a used bicycle last year, I learned to repair it myself, and now I keep it running instead of replacing it at the first fault. Encouraging second-hand purchases should not mean abandoning new products. It should mean making used goods the first option people consider wherever safety is not at stake.",
+    "why_effective": [
+      "The opening sentence agrees with one classmate by name and immediately limits that agreement, which signals a nuanced position.",
+      "It takes Tomas's safety concern seriously and gives concrete examples, then shows where it does not apply.",
+      "The new idea, that buying used changes people's habits and teaches repair, is something neither student mentioned.",
+      "A short personal example about a used bicycle makes the abstract point believable.",
+      "The last two sentences state the exact policy the writer supports."
+    ],
+    "vocab": [
+      { "term": "second-hand", "meaning": "already owned and used by someone else before" },
+      { "term": "at a fraction of the cost", "meaning": "for much less money than the usual price" },
+      { "term": "a warranty", "meaning": "a written promise to repair or replace a product if it fails" },
+      { "term": "hidden damage", "meaning": "harm to an item that cannot be seen from the outside" },
+      { "term": "drive innovation", "meaning": "cause new ideas and products to be developed" },
+      { "term": "at stake", "meaning": "at risk of being lost or harmed" },
+      { "term": "keep something running", "meaning": "make sure a machine or object continues to work" }
+    ],
+    "structure_tip": "Agree or disagree with a classmate by name, limit your claim → give a reason with a concrete example → add a new idea → state your exact position in the last sentence.",
+    "pitfalls": [
+      "Repeating Amara's point about waste or Tomas's point about jobs without adding a new idea",
+      "Saying 'it depends' without ever stating what you think should be encouraged",
+      "Writing a list of advantages without a specific example"
+    ]
+  }
+}

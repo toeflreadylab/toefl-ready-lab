@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a new volunteer at the campus library. Listen to your supervisor and repeat what she says.",
+    "voice": "us_f1",
+    "sentences": [
+      "Please sign in at the front desk.",
+      "Your shift starts at nine o'clock.",
+      "Returned books go on the cart behind the counter.",
+      "If someone needs help, ask them what they're looking for.",
+      "Students who want a study room have to book it online first.",
+      "When the printer runs out of paper, there's more in the cabinet by the door.",
+      "Before you leave, make sure the returned books have been scanned and placed on the correct shelves."
+    ]
+  },
+  "interview": {
+    "topic": "Study habits",
+    "voice": "uk_m1",
+    "intro": "Thank you for taking part in our research study on how university students learn. I'm going to ask you a few questions about your study habits. Please answer as fully as you can.",
+    "questions": [
+      {
+        "q": "Let's start with something simple. Where do you usually study, and why do you like studying there?",
+        "function": "personal experience",
+        "model": "I usually study in the university library, on the third floor. The main reason is that it's really quiet there, so I can concentrate much better than at home. In my apartment, there are too many distractions, like my phone, my bed, and my roommates talking in the kitchen. Another reason is that when I see other students working hard around me, I feel more motivated to keep going. I also like that I can easily find the books I need. So, for me, the library is the best place, especially before exams.",
+        "stronger": "Most of the time, I study on the third floor of the university library, in a corner by the window. What I like about it is that it's a silent floor, so nobody's chatting or taking phone calls, and that really helps me focus. At home, I tend to get distracted. I'll start doing the dishes or checking messages instead of reading. There's also something motivating about being surrounded by people who are all working. It kind of pushes me to stay on task. And on a practical level, if I need a book or a printer, everything's right there. So unless the library's closed, that's where you'll find me.",
+        "tips": [
+          "Answer both parts: name the place, then give at least two reasons.",
+          "Add one concrete detail (which floor, what distracts you at home) so the answer does not sound memorized.",
+          "Finish with a short concluding sentence instead of stopping suddenly."
+        ]
+      },
+      {
+        "q": "Thanks. Now, do you prefer to study alone or with other people? Please explain why.",
+        "function": "preference",
+        "model": "I prefer to study alone most of the time. When I'm by myself, I can work at my own speed, and I can spend more time on the topics that are difficult for me. If I study with friends, we often start talking about other things, and we lose a lot of time. However, I think group study is useful before an exam. For example, last term my classmates and I met to practise explaining ideas to each other, and that helped me find the gaps in my knowledge. So, usually alone, but sometimes with a group.",
+        "stronger": "Generally, I'd say I'm more productive on my own. I can set my own pace, go back over the parts I find tricky, and I don't have to worry about slowing anyone down. When I study with friends, to be honest, the conversation tends to drift, and an hour disappears before we've done anything. That said, I do see the value of a group at certain moments. Just before an exam, for instance, I like getting together with two or three classmates and taking turns explaining concepts out loud. If I can't explain something clearly, I know I haven't really understood it. So it's mostly solo work, with a group session at the end.",
+        "tips": [
+          "State your preference in the first sentence, then support it.",
+          "Showing the other side briefly ('However...', 'That said...') makes the answer sound more mature, but return to your own preference at the end.",
+          "Use a short real example rather than general statements."
+        ]
+      },
+      {
+        "q": "Many students now use phones and laptops while they study. Do you think technology helps students learn, or does it mostly distract them?",
+        "function": "opinion",
+        "model": "I think technology can do both, but overall it helps students if they use it carefully. With a laptop, you can find information very quickly, watch a video that explains a difficult idea, and organize your notes. For example, when I didn't understand a statistics problem, I found a short online lesson that made it clear. On the other hand, phones are a big distraction because of messages and social media. In my opinion, the solution is simple. Students should turn off notifications while they study. Then they get the benefits without losing their attention.",
+        "stronger": "Honestly, I think it depends on how it's used, but on balance I'd say it helps. A laptop gives you instant access to explanations, practice questions, even recorded lectures you can pause and replay, which just wasn't possible a generation ago. When I was stuck on a statistics problem last term, a ten-minute video cleared it up faster than the textbook did. The danger, obviously, is distraction. A phone that buzzes every few minutes makes deep concentration almost impossible. But I see that as a problem of habits rather than of technology itself. If you silence notifications and keep only what you need open, the device becomes a tool instead of a temptation.",
+        "tips": [
+          "Choose a side, even if you mention both. 'On balance' and 'overall' are useful for this.",
+          "Give one benefit with an example and one risk, then say how the risk can be managed.",
+          "Do not spend the whole 45 seconds listing devices or apps; explain the effect on learning."
+        ]
+      },
+      {
+        "q": "Some people say that schools should teach students how to study, as a subject. Do you think that would be a good use of class time? Why or why not?",
+        "function": "evaluation",
+        "model": "Yes, I think it would be a good use of class time. Many students work hard, but they don't know effective methods, so they waste time. For example, they read the same page again and again instead of testing themselves. If schools taught study skills, like planning time and reviewing regularly, students would do better in every subject, not only one. Some people may say there is no room in the timetable. But I think a few lessons at the start of the year would be enough, and they would save time later.",
+        "stronger": "I do think so, yes. A surprising number of students put in long hours without ever being shown how learning actually works. They reread and highlight, which feels productive, when testing themselves or spacing out their review would be far more effective. If schools spent even a few lessons on that, the benefit would carry over to every other subject, so in a sense it would pay for itself. I can see the objection that the timetable's already crowded, and I wouldn't want it to become a full course with exams. But a short, practical unit at the start of the year seems like a sensible trade-off to me. It's teaching students how to use all the other hours better.",
+        "tips": [
+          "This question asks you to evaluate an idea: give a clear yes or no, then a reason that goes beyond your own experience.",
+          "Mention the most obvious objection (no time in the timetable) and answer it in one sentence.",
+          "Conditional sentences ('If schools taught..., students would...') are natural here and show range."
+        ]
+      }
+    ]
+  }
+}

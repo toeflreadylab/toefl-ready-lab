@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Can we get breakfast at the cafe on Sunday?",
+      "pre": "It", "chunks": ["doesn't", "open", "until", "ten", "o'clock"], "post": ".",
+      "sentence": "It doesn't open until ten o'clock.",
+      "focus": "present simple negative with 'until'",
+      "why": "The negative is formed with 'doesn't' + base verb, and 'until' introduces the time before which something does not happen."
+    },
+    {
+      "prompt": "What are you doing after class?",
+      "pre": "I'm", "chunks": ["going", "to meet", "my sister", "for", "lunch"], "post": ".",
+      "sentence": "I'm going to meet my sister for lunch.",
+      "focus": "'be going to' for plans",
+      "why": "A plan is expressed with 'be going to' + base verb; the object 'my sister' follows the verb, and the purpose phrase 'for lunch' comes last."
+    },
+    {
+      "prompt": "Is the new library better than the old one?",
+      "pre": "It's", "chunks": ["a lot", "bigger,", "but", "not as", "quiet"], "post": ".",
+      "sentence": "It's a lot bigger, but not as quiet.",
+      "focus": "comparative and 'not as ...'",
+      "why": "'A lot' strengthens the comparative 'bigger'; 'but' then introduces the contrast, and 'not as' comes before the plain adjective 'quiet'."
+    },
+    {
+      "prompt": "Is Professor Lin in her office?",
+      "pre": "Her assistant", "chunks": ["said", "she", "would be", "back", "at three"], "post": ".",
+      "sentence": "Her assistant said she would be back at three.",
+      "focus": "reported speech",
+      "why": "After the reporting verb 'said', the clause keeps statement order (subject + verb), and 'will' changes to 'would'. The time phrase comes at the end."
+    },
+    {
+      "prompt": "How was the hiking trip?",
+      "pre": "It was", "chunks": ["so cold", "that", "we", "came back", "early"], "post": ".",
+      "sentence": "It was so cold that we came back early.",
+      "focus": "so + adjective + that (result)",
+      "why": "'So' + adjective is followed by a 'that' clause giving the result; the adverb 'early' follows the verb 'came back'."
+    },
+    {
+      "prompt": "Can you tell me how to get to the stadium?",
+      "pre": "Sorry, I have", "chunks": ["no idea", "where", "the stadium", "is"], "post": ".",
+      "extra": ["does"],
+      "sentence": "Sorry, I have no idea where the stadium is.",
+      "focus": "embedded question",
+      "why": "After 'I have no idea', a question becomes a noun clause with statement order: question word + subject + verb. No auxiliary such as 'does' is used."
+    },
+    {
+      "prompt": "Do you know anyone who can help me with my timetable?",
+      "pre": "You should ask", "chunks": ["the woman", "who", "works", "at the", "help desk"], "post": ".",
+      "sentence": "You should ask the woman who works at the help desk.",
+      "focus": "relative clause with 'who'",
+      "why": "The relative clause 'who works at the help desk' comes directly after 'the woman', the person it describes; 'who' is the subject of 'works'."
+    },
+    {
+      "prompt": "Are you going to take the morning section?",
+      "pre": "I", "chunks": ["try", "to avoid", "taking", "classes", "before nine"], "post": ".",
+      "extra": ["take"],
+      "sentence": "I try to avoid taking classes before nine.",
+      "focus": "verb + infinitive, verb + gerund",
+      "why": "'Try' is followed by the infinitive 'to avoid', but 'avoid' must be followed by a gerund, so 'taking' is correct and the base form 'take' is not."
+    },
+    {
+      "prompt": "Should we print the handouts today?",
+      "pre": "They", "chunks": ["need", "to be", "printed", "before", "the meeting"], "post": ".",
+      "extra": ["printing"],
+      "sentence": "They need to be printed before the meeting.",
+      "focus": "passive infinitive",
+      "why": "The handouts do not print themselves, so the passive infinitive is needed: 'need' + 'to be' + past participle. 'Printing' cannot follow 'to be' with this meaning."
+    },
+    {
+      "prompt": "Why don't you join the choir?",
+      "pre": "I would", "chunks": ["join", "if", "I", "didn't have", "so much", "homework"], "post": ".",
+      "sentence": "I would join if I didn't have so much homework.",
+      "focus": "second conditional",
+      "why": "For an unreal present situation, the main clause uses 'would' + base verb and the 'if' clause uses the past simple. 'So much' comes before the uncountable noun 'homework'."
+    }
+  ],
+  "email": {
+    "scenario": "You rent an apartment near your university. On Monday evening, the refrigerator in your kitchen stopped working, and it has now been broken for three days. Write an email to your landlord, Mr. Novak.",
+    "to": "Mr. Novak",
+    "subject_hint": "Broken refrigerator",
+    "bullets": [
+      "Describe what is wrong with the refrigerator",
+      "Explain how the problem is affecting you",
+      "Ask when it will be repaired"
+    ],
+    "keywords": [
+      ["refrigerator", "fridge", "stopped working", "broken", "not cooling", "since monday", "warm", "checked"],
+      ["food", "throw away", "spoiled", "cannot store", "cook", "eat out", "expensive", "inconvenient"],
+      ["when", "repair", "fix", "replace", "technician", "as soon as possible", "at home", "available"]
+    ],
+    "register": "semi-formal",
+    "sample": "Subject: Refrigerator not working in Apartment 4B\n\nDear Mr. Novak,\n\nI am the tenant in Apartment 4B, and I am writing to let you know that my refrigerator has stopped working. Since Monday evening it has not been cooling at all, although the light inside still comes on. I have checked the plug and the temperature setting, but nothing has changed.\n\nAs a result, I have had to throw away most of my fresh food, and I cannot store anything that needs to be kept cold. This is difficult for me because I usually cook at home.\n\nCould you please tell me when someone will be able to repair or replace it? I am at home every afternoon after three, and I am happy for a technician to come in while I am out.\n\nThank you for your help.\n\nKind regards,\nAmira Haddad",
+    "why_effective": [
+      "The opening sentence says who the writer is and what the problem is, so the landlord understands the purpose at once.",
+      "The description is specific (when it stopped, what still works, what has already been tried), which helps the landlord decide what kind of repair is needed.",
+      "The effect on the writer is explained briefly and calmly, without sounding angry.",
+      "The request is a clear, polite question, and the writer makes the repair easier by saying when a technician can come.",
+      "The tone is polite and businesslike from the greeting to the closing, which suits a message to a landlord."
+    ],
+    "phrases": [
+      "I am writing to let you know that ...",
+      "... has stopped working",
+      "As a result, I have had to ...",
+      "Could you please tell me when ...?",
+      "I am happy for ... to ...",
+      "Thank you for your help."
+    ],
+    "pitfalls": [
+      "Complaining at length but never actually asking when the repair will happen",
+      "Writing only 'the fridge is broken' without saying what exactly is wrong or since when",
+      "Using an angry or demanding tone, which makes a quick and friendly solution less likely"
+    ]
+  },
+  "discussion": {
+    "course": "Film Studies",
+    "professor": "Doctor Lindqvist",
+    "prof_post": "This week we are looking at how films reach their audiences. Over the past fifteen years, streaming services have changed the way most people watch movies. Some critics argue that they have given viewers and filmmakers more choice than ever. Others believe they are weakening the tradition of going to the cinema and narrowing the kinds of films that get made. In your opinion, have streaming services been good for cinema overall? Why or why not?",
+    "students": [
+      {
+        "name": "Mateo",
+        "post": "I think they have been good. Before streaming, I could only see whatever was playing at the two theaters in my town, which was mostly big action films. Now I can watch documentaries and films from Korea, Iran, or Brazil on the same evening I hear about them. More people are seeing more kinds of films, and that is healthy for cinema."
+      },
+      {
+        "name": "Ingrid",
+        "post": "I'm not so sure. A film is designed for a big screen and a dark room with no interruptions. At home, people pause, check their phones, and give up after twenty minutes. Small independent theaters in my city are also closing because audiences stay home. If the shared experience disappears, something important about cinema is lost."
+      }
+    ],
+    "keywords": ["streaming", "cinema", "theater", "audience", "choice", "big screen", "independent", "filmmakers", "experience", "budget"],
+    "sample": "I believe streaming services have been good for cinema overall, although not in every way. Mateo is right that viewers now have far more choice, but I would add that filmmakers benefit too. A director without famous actors or a large budget used to struggle to get a film into theaters at all. Today, a small film can find its audience online, even if that audience is spread across many countries. For example, I recently watched a low-budget drama from Georgia that never played in any cinema near me, and I later recommended it to several friends. I understand Ingrid's concern about theaters closing, and I agree that watching on a phone is not the same. However, people still go to the cinema for films that deserve a big screen. In my view, streaming has not replaced the theater. It has simply given more films a chance to be seen.",
+    "why_effective": [
+      "The position is clear from the first sentence, and the phrase 'although not in every way' shows balanced thinking without weakening it.",
+      "It builds on Mateo's post instead of repeating it: he wrote about viewers, and the response adds the new point that filmmakers benefit as well.",
+      "A short, specific personal example (a low-budget film found online) makes the argument concrete.",
+      "It treats Ingrid's objection fairly, agrees with part of it, and then explains why it does not change the conclusion.",
+      "The final two sentences restate the position in fresh words, so the response ends strongly."
+    ],
+    "vocab": [
+      { "term": "a low-budget film", "meaning": "a film made with very little money" },
+      { "term": "find an audience", "meaning": "reach the people who will enjoy something" },
+      { "term": "struggle to do something", "meaning": "find it very hard to do something" },
+      { "term": "the shared experience", "meaning": "the feeling of doing something together with other people" },
+      { "term": "an independent theater", "meaning": "a small cinema that is not part of a large company" },
+      { "term": "deserve a big screen", "meaning": "be good or impressive enough to be watched in a cinema" },
+      { "term": "overall", "meaning": "when everything is considered together" }
+    ],
+    "structure_tip": "State your position → build on one classmate's idea with a new point → give a specific example → answer the other classmate's concern → finish with a one-sentence conclusion.",
+    "pitfalls": [
+      "Listing the names of streaming services or favorite films instead of making an argument",
+      "Agreeing with both students equally, so that the reader cannot tell what you think",
+      "Repeating Mateo's point about choice without adding a new reason or example"
+    ]
+  }
+}

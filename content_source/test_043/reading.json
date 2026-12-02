@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "astronomy",
+      "text": "A black hole is a region of space where gravity is so intense that nothing, not even light, can escape. Its outer boundary [is] known as the event horizon. Anything that [crosses] this surface is cut off [from] the rest of the universe, because [escaping] would require traveling faster [than] light. To a distant [observer], however, a falling object never [quite] appears to reach the horizon; [its] image simply grows dimmer and [redder] until it [vanishes] from view.",
+      "why": [
+        "A verb is needed in the passive 'is known as'; the subject 'its outer boundary' is singular.",
+        "Singular verb after 'anything that'; an object passes through, or crosses, a boundary.",
+        "Fixed pattern 'cut off from' something.",
+        "Gerund subject of 'would require'; getting out again is escaping.",
+        "Comparative 'faster' must be followed by 'than'.",
+        "A person watching from far away is an observer; a noun is needed after 'a distant'.",
+        "'Never quite' means 'not completely': the object seems to get close but not to arrive.",
+        "Possessive determiner referring back to 'a falling object'.",
+        "Comparative adjective joined by 'and' to 'dimmer'; light from the object shifts toward red.",
+        "Singular verb after 'it'; something that disappears from sight vanishes from view."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "chemistry",
+      "text": "Pure carbon occurs in several forms whose properties could hardly be more different. In diamond, each atom [is] bonded to four neighbors in a rigid three-dimensional [network], which accounts for [its] exceptional hardness. Graphite, by [contrast], consists of flat sheets of atoms [arranged] in hexagons; the sheets [slide] over one another easily, [making] graphite soft enough to [serve] as pencil lead. A single such sheet, [known] as graphene, is remarkably strong for its [thickness].",
+      "why": [
+        "Passive 'is bonded'; the subject 'each atom' is singular.",
+        "Atoms linked in all directions form a network; a singular noun follows 'a rigid three-dimensional'.",
+        "Possessive referring to diamond, whose hardness is being explained.",
+        "Fixed expression 'by contrast', introducing a form with opposite properties.",
+        "Past participle in a reduced relative clause: atoms that are arranged in hexagons.",
+        "Plural verb for 'the sheets'; layers that move easily over each other slide.",
+        "Participle clause giving the result of the sliding sheets: 'making graphite soft'.",
+        "'Soft enough to' + base verb; 'serve as' means 'be used as'.",
+        "Reduced passive 'known as', introducing the name of the single sheet.",
+        "'Strong for its thickness' compares strength with how thin the sheet is; a noun is needed after 'its'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "instrument loans",
+      "title": "Care card attached to a loaned cello",
+      "body": "# Music Department Instrument Loan: Caring for Your Cello\n- Keep the cello in its case whenever it is not being played, and never leave it in a car, even briefly.\n- Store it away from radiators and outside walls; sudden changes in temperature or humidity can crack the wood.\n- Loosen the bow hair after every session, but do not slacken the strings.\n- Wipe rosin dust from the strings and body with the dry cloth provided. Never use polish or water.\n- If a string breaks or the bridge shifts, do not attempt a repair yourself. Bring the instrument to Room 112 on Tuesdays or Thursdays, 2:00 to 5:00 p.m.\nDamage resulting from failure to follow these instructions will be charged to the borrower; ordinary wear will not.",
+      "questions": [
+        {
+          "q": "What should a borrower do if the cello's bridge moves out of position?",
+          "opts": [
+            "Leave it as it is and take the cello to the department",
+            "Slacken the strings slightly before carrying the cello to Room 112",
+            "Wipe the area with the dry cloth and allow the bridge to settle",
+            "Push the bridge back carefully, then report the problem in person"
+          ],
+          "skill": "detail",
+          "why": "The card says that if 'the bridge shifts, do not attempt a repair yourself' but bring the instrument to Room 112. Loosening the strings is specifically ruled out, and pushing the bridge back would be a repair."
+        },
+        {
+          "q": "Which borrower would most likely be charged by the department?",
+          "opts": [
+            "One whose cello cracked after being kept beside a heater",
+            "One whose strings have worn thin through months of daily practice",
+            "One who loosened the bow hair at the end of each rehearsal",
+            "One who brought a cello with a broken string to Room 112"
+          ],
+          "skill": "inference",
+          "why": "Storing the cello near a radiator breaks an instruction and can crack the wood, so the damage is the borrower's responsibility. Worn strings count as ordinary wear, which is not charged, and the other two borrowers followed the instructions."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "campus transportation",
+      "title": "Instructions on the Transportation Office website",
+      "body": "# How to Apply for a Secure Bike Locker\nLockers in the North and East parking structures are allocated by lottery each semester.\n1. Log in to the Transportation portal and select **Locker Lottery** before 11:59 p.m. on August 28.\n2. Enter your bike's make, color and serial number. Applications without a serial number will not be entered.\n3. Rank both locations in order of preference. Listing only one location does not improve your chances there, but you will then not be considered for the other.\n4. Results are emailed on September 2. Successful applicants must pay the $45 semester fee within 72 hours, or the locker passes to the next person on the waiting list.\nUnsuccessful applicants remain on the waiting list until October 1.",
+      "questions": [
+        {
+          "q": "What happens to an application that does not include a serial number?",
+          "opts": [
+            "It is left out of the lottery.",
+            "It is placed on the waiting list.",
+            "It is returned to the applicant to complete by August 28.",
+            "It is considered for one location rather than both."
+          ],
+          "skill": "detail",
+          "why": "Step 2 states that 'applications without a serial number will not be entered', meaning they take no part in the lottery. Nothing suggests they are returned or placed on the waiting list."
+        },
+        {
+          "q": "A student ranks only the East structure on her application. What follows from this?",
+          "opts": [
+            "She cannot be offered a North locker, even if one is free.",
+            "Her chances of receiving an East locker are somewhat higher.",
+            "Her application will be rejected because it is incomplete.",
+            "She will be placed on both waiting lists until October 1."
+          ],
+          "skill": "inference",
+          "why": "Step 3 says listing one location does not improve the chances there, 'but you will then not be considered for the other'. The application is still valid, so it is not rejected."
+        },
+        {
+          "q": "A student learns on September 2 that she has won a locker, but she does not pay until September 6. What will most likely have happened?",
+          "opts": [
+            "Her locker may have gone to someone else.",
+            "She will have been charged a late fee in addition to the $45.",
+            "Her locker will have been moved to the other parking structure.",
+            "She will have been entered automatically in next semester's lottery."
+          ],
+          "skill": "inference",
+          "why": "The fee must be paid within 72 hours of the results, which have passed by September 6; otherwise 'the locker passes to the next person on the waiting list'. No late fee or transfer is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "biology",
+      "title": "The Chemistry of Autumn Color",
+      "text": "The green of a summer leaf comes from chlorophyll, the pigment that captures light for photosynthesis. Chlorophyll is fragile, however, and must be continually rebuilt. As days shorten in autumn, deciduous trees stop replacing it and begin dismantling it instead, withdrawing nitrogen and other valuable nutrients from the leaf into the branches for reuse the following spring.\n\nAs the green fades, yellow and orange carotenoids are unmasked. These pigments are not new; they have been present in the leaf all summer, concealed by the more abundant chlorophyll. Reds and purples are another matter. Anthocyanins, the pigments responsible for them, are manufactured afresh in many species at precisely the moment the leaf is about to be shed, a puzzling expense for an organ the tree is discarding.\n\nOne widely supported explanation is that anthocyanins act as a sunscreen. While nutrients are being withdrawn, the weakened photosynthetic machinery is vulnerable to damage from bright light, particularly on cold mornings, and a red screen may protect it long enough for the salvage to be completed. This would account for the familiar observation that the most brilliant displays follow runs of sunny days and chilly nights. Whether the hypothesis holds for every species, though, remains debated.",
+      "questions": [
+        {
+          "q": "According to the passage, why do yellow and orange colors appear in autumn?",
+          "opts": [
+            "Pigments that were already in the leaf become visible.",
+            "The tree produces them to take over from the chlorophyll it has removed.",
+            "Cold nights cause the remaining chlorophyll to change into other pigments.",
+            "They are formed from the nitrogen that the tree is withdrawing."
+          ],
+          "skill": "detail",
+          "why": "Carotenoids 'are not new'; they have been in the leaf all summer, hidden by chlorophyll, and appear when the green fades. It is the red anthocyanins, not the carotenoids, that are newly made."
+        },
+        {
+          "q": "The word \"unmasked\" in the passage is closest in meaning to",
+          "opts": [
+            "revealed",
+            "produced",
+            "intensified",
+            "dissolved"
+          ],
+          "skill": "vocabulary",
+          "why": "The next sentence explains that these pigments were 'concealed' all summer, so when the chlorophyll fades they are revealed, not produced."
+        },
+        {
+          "q": "Why does the author describe the production of anthocyanins as \"a puzzling expense\"?",
+          "opts": [
+            "The tree spends resources on a leaf it is about to lose.",
+            "Anthocyanins cost more to make than the carotenoids do.",
+            "Only a small number of tree species are able to make them.",
+            "The pigments interfere with the withdrawal of nutrients."
+          ],
+          "skill": "function",
+          "why": "The pigments are made 'at precisely the moment the leaf is about to be shed', so building something new in an organ being discarded seems wasteful. The passage says 'many species' make them and does not compare their cost with that of carotenoids."
+        },
+        {
+          "q": "According to the sunscreen hypothesis, what would most likely happen to a leaf that could not produce anthocyanins in autumn?",
+          "opts": [
+            "The tree would recover fewer of its nutrients before the leaf fell.",
+            "The leaf would remain green for several weeks longer than usual.",
+            "The yellow and orange pigments in the leaf would not appear.",
+            "The leaf would be shed earlier, before the nights turned cold."
+          ],
+          "skill": "inference",
+          "why": "The red screen is thought to protect the weakened leaf 'long enough for the salvage to be completed'; without it, light damage could cut the withdrawal of nutrients short. Carotenoids are already present and would still appear."
+        },
+        {
+          "q": "What does the author imply about the sunscreen hypothesis?",
+          "opts": [
+            "It is well supported but may not apply to all trees.",
+            "It has been contradicted by observations of autumn weather.",
+            "It is the only explanation that researchers take seriously.",
+            "It accounts for yellow leaves better than it does for red ones."
+          ],
+          "skill": "inference",
+          "why": "The author calls it 'widely supported' and shows that it fits the weather pattern of vivid autumns, but adds that whether it 'holds for every species' is still debated. The weather observation supports rather than contradicts it."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "sociology",
+      "title": "The Quiet Power of Norms",
+      "text": "Social norms are the unwritten rules that govern ordinary conduct: facing forward in an elevator, lowering one's voice in a library, waiting one's turn in a line. Unlike laws, they are rarely codified and are enforced not by police or courts but by the people around us, through a raised eyebrow, a pointed silence or, occasionally, open rebuke.\n\nResearchers find it useful to distinguish two kinds. Descriptive norms concern what most people actually do; injunctive norms concern what people believe ought to be done. The two usually coincide but need not. A campaign complaining that \"everyone\" drops litter may inadvertently strengthen the descriptive norm it hopes to undermine, signaling that littering is commonplace even as it condemns it.\n\nPerhaps most curious is that a norm can survive even when few people privately endorse it. If each member of a group assumes that the others support a practice, everyone conforms and the assumption appears confirmed. Social scientists call this pluralistic ignorance. It helps explain why norms that seem firmly entrenched sometimes collapse with surprising speed: once a few individuals deviate openly and suffer no penalty, others discover that their private doubts were widely shared all along.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, how do social norms differ from laws?",
+          "opts": [
+            "They are upheld informally by the people around us.",
+            "They are limited to public places such as libraries and elevators.",
+            "They are written down in detail but seldom actually enforced.",
+            "They carry heavier penalties because they are deeply felt."
+          ],
+          "skill": "detail",
+          "why": "Norms are 'rarely codified' and are enforced 'not by police or courts but by the people around us', through looks, silences or rebukes. The places listed are only examples, and norms are not written down."
+        },
+        {
+          "q": "The word \"inadvertently\" in the passage is closest in meaning to",
+          "opts": [
+            "unintentionally",
+            "temporarily",
+            "considerably",
+            "deliberately"
+          ],
+          "skill": "vocabulary",
+          "why": "The campaign strengthens the very norm 'it hopes to undermine', so it does so without meaning to, that is, unintentionally. 'Deliberately' is the opposite."
+        },
+        {
+          "q": "What can be inferred about the anti-litter campaign described in the second paragraph?",
+          "opts": [
+            "It may make the behavior it condemns appear normal.",
+            "It fails because most people do not think littering is wrong.",
+            "It works mainly by making individual litterers feel ashamed.",
+            "It mistakes an injunctive norm for a formal regulation."
+          ],
+          "skill": "inference",
+          "why": "By saying that 'everyone' drops litter, the campaign signals that littering is 'commonplace', strengthening the descriptive norm even while it condemns the act. People's disapproval of littering is not in question."
+        },
+        {
+          "q": "According to the passage, what keeps a privately unpopular norm in place?",
+          "opts": [
+            "Each member's mistaken belief about what the others think",
+            "The rebukes directed at anyone who questions the practice in private",
+            "The active endorsement of the norm by most of the group",
+            "Written rules that the members have agreed to obey"
+          ],
+          "skill": "relationship",
+          "why": "Under pluralistic ignorance, each person 'assumes that the others support a practice', so everyone conforms. The norm survives 'even when few people privately endorse it', so most members do not actually support it."
+        },
+        {
+          "q": "Which situation best illustrates the process described in the final sentence of the passage?",
+          "opts": [
+            "Two employees begin leaving on time without criticism, and soon colleagues who resented staying late do so too.",
+            "A city introduces a fine for littering after residents complain about the state of its parks.",
+            "A poster states how many residents already recycle, and recycling in the area increases.",
+            "A student who talks during an exam is glared at by the classmates sitting nearby."
+          ],
+          "skill": "inference",
+          "why": "The final sentence describes a norm collapsing when a few people break it openly without penalty and others realize their doubts were shared. Leaving on time without criticism fits exactly; the poster example concerns descriptive norms, and the glaring student shows enforcement, not collapse."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "agriculture and food science",
+      "text": "Seed banks store seeds so that plant varieties are not lost forever. The seeds [are] carefully dried and then [kept] in freezers, [where] they can survive [for] decades. Every few years, some are [planted] to check that they [still] grow. Many seed banks focus [on] old crop varieties that farmers [no] longer use, because these plants [may] carry useful traits, such as resistance [to] disease or drought.",
+      "why": [
+        "Passive 'are dried'; the subject 'the seeds' is plural.",
+        "Past participle joined by 'and then' to 'dried': the seeds are kept in freezers.",
+        "Relative adverb referring to a place, the freezers.",
+        "'For decades' expresses how long they survive.",
+        "Passive 'are planted': seeds are put in soil to see whether they grow.",
+        "'Still' means 'even now, after years of storage'.",
+        "Fixed pattern 'focus on' something.",
+        "Fixed expression 'no longer', meaning 'not any more'.",
+        "Modal verb before the base form 'carry', showing possibility.",
+        "Fixed pattern 'resistance to' something."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "housing",
+      "title": "Advertisement on a student housing board",
+      "body": "# Room Available Near Campus from January 1\nFurnished single room in a quiet three-bedroom house on Alder Street, a ten-minute walk from the main gate.\n- $650 per month, heating and Wi-Fi included; electricity shared\n- Kitchen and bathroom shared with two graduate students\n- Washing machine, but no dryer\n- No smoking and no pets\n- Minimum stay: six months\nTo arrange a viewing, text Farida at 555-0148 after 5 p.m. on weekdays or at any time on weekends.",
+      "questions": [
+        {
+          "q": "What is included in the monthly rent?",
+          "opts": [
+            "Heating and internet",
+            "All bills, including electricity",
+            "Use of a washer and dryer",
+            "Weekly cleaning of the kitchen"
+          ],
+          "skill": "detail",
+          "why": "The rent includes 'heating and Wi-Fi'; electricity is shared separately, and the house has no dryer."
+        },
+        {
+          "q": "What can be inferred about the room?",
+          "opts": [
+            "It would not suit someone who needs it for only one semester.",
+            "It is in a house that is shared with undergraduate students.",
+            "It can be viewed only on Saturdays and Sundays.",
+            "It is offered without any furniture."
+          ],
+          "skill": "inference",
+          "why": "The minimum stay is six months, which is longer than a single semester. The other tenants are graduate students, viewings are possible on weekday evenings too, and the room is furnished."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "campus services",
+      "title": "Page on the Campus Print Center website",
+      "body": "# Which Printing Option Is Right for You?\nService | Self-Service | Staffed Counter | Online Order\nBlack-and-white page | 8 cents | 10 cents | 9 cents\nColor page | 35 cents | 40 cents | 30 cents\nBinding | not available | $4 | $5\nReady | immediately | within 2 hours | next working day\nOnline orders are collected from the Staffed Counter. Self-service printers accept your student card only; the counter also takes cash and credit cards. Posters can be printed at the counter only.",
+      "questions": [
+        {
+          "q": "What is the cheapest way to print color pages?",
+          "opts": [
+            "Ordering them online",
+            "Using a self-service printer",
+            "Asking at the staffed counter",
+            "Printing them as posters"
+          ],
+          "skill": "detail",
+          "why": "Color pages cost 30 cents online, compared with 35 cents at the self-service printers and 40 cents at the counter."
+        },
+        {
+          "q": "A student needs a bound copy of her report later the same day. What should she do?",
+          "opts": [
+            "Have it printed at the counter",
+            "Order it online before noon",
+            "Use a self-service printer",
+            "Bind it herself after printing"
+          ],
+          "skill": "detail",
+          "why": "Self-service printing offers no binding, and online orders are ready only the next working day. The counter binds documents and has them ready within two hours."
+        },
+        {
+          "q": "What can be inferred about a student who has only cash with him?",
+          "opts": [
+            "He cannot use the self-service printers.",
+            "He must place an online order instead.",
+            "He will pay 8 cents for each black-and-white page.",
+            "He can print only in black and white."
+          ],
+          "skill": "inference",
+          "why": "Self-service printers 'accept your student card only', so cash cannot be used there; the counter, however, takes cash. The 8-cent price applies only to self-service."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "ecology",
+      "text": "Scavengers, animals that feed largely on the remains of other creatures, are often regarded with distaste, yet they perform an indispensable service. By consuming carcasses [rapidly], vultures and other carrion feeders [prevent] the accumulation of decaying [matter] and return nutrients [to] the soil. Their [digestive] systems are remarkably [acidic], allowing [them] to tolerate bacteria that [would] sicken most other animals. Where vulture populations have [declined] steeply, carcasses linger longer and [attract] feral dogs, which can spread disease to people.",
+      "why": [
+        "Adverb describing how carcasses are consumed; speed is what prevents decay from building up.",
+        "Plural verb for 'vultures and other carrion feeders'; they stop, or prevent, an accumulation.",
+        "'Decaying matter' is the collocation for rotting organic material.",
+        "'Return something to' a place; nutrients go back to the soil.",
+        "Adjective before 'systems'; the systems that process food are digestive systems.",
+        "Adjective after 'remarkably'; strong stomach acid is what kills bacteria.",
+        "Object pronoun after 'allowing', referring to the scavengers.",
+        "Modal in a hypothetical relative clause: bacteria that would make other animals ill.",
+        "Past participle after 'have'; populations that have fallen steeply have declined.",
+        "Plural verb for 'carcasses', joined by 'and' to 'linger'; carcasses draw, or attract, dogs."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "architecture",
+      "title": "The Roman Arch",
+      "text": "The arch was not a Roman invention. Builders in Mesopotamia and Egypt had used it centuries earlier, and the Etruscans, Rome's neighbors, employed it in city gates. What the Romans did was to exploit its possibilities with a consistency and on a scale that no earlier civilization had attempted.\n\nA masonry arch is composed of wedge-shaped blocks called voussoirs, the central one being the keystone. Because each block presses against its neighbors, the load from above is converted largely into compression, a force that stone resists extremely well, rather than into tension, which it resists poorly. The arch cannot stand, however, until it is complete. During construction the voussoirs had to rest on centering, a temporary wooden framework that was removed only once the keystone had been set.\n\nNor does the finished arch merely push downward. It also thrusts outward at its base, and unless that thrust is contained, the supports spread and the structure fails. Roman engineers met the problem with massive piers or, more elegantly, by setting arches side by side, so that the outward push of each was counteracted by that of its neighbor. The long arcades of aqueducts owe their form as much to this logic as to aesthetic preference.",
+      "questions": [
+        {
+          "q": "Why does the author begin by stating that the arch was not a Roman invention?",
+          "opts": [
+            "To place the Romans' achievement in how they used the arch",
+            "To argue that Etruscan engineering was more advanced than Rome's",
+            "To explain why Roman arches looked like those built in Egypt",
+            "To suggest that the Romans copied the arch without understanding it"
+          ],
+          "skill": "function",
+          "why": "After denying that the Romans invented the arch, the author says their contribution was to 'exploit its possibilities' consistently and on an unprecedented scale. No comparison of skill or appearance is made."
+        },
+        {
+          "q": "According to the passage, why is it an advantage that an arch converts its load mainly into compression?",
+          "opts": [
+            "Stone withstands squeezing far better than pulling.",
+            "Compression reduces the total weight the arch must bear.",
+            "It allows the arch to stand before the keystone is in place.",
+            "It removes the need to cut the blocks into wedge shapes."
+          ],
+          "skill": "detail",
+          "why": "Compression is 'a force that stone resists extremely well', whereas stone resists tension 'poorly'. The load is converted, not reduced, and the arch cannot stand until it is complete."
+        },
+        {
+          "q": "What can be inferred about centering?",
+          "opts": [
+            "It was needed because an unfinished arch cannot hold itself up.",
+            "It stayed in place permanently to resist the arch's outward thrust.",
+            "It was built of stone so that it could carry the heavy keystone.",
+            "It was a Roman technique that earlier arch builders did not know."
+          ],
+          "skill": "inference",
+          "why": "The arch 'cannot stand ... until it is complete', so the blocks had to rest on a temporary framework until the keystone was set. The centering was wooden and was removed, and the passage does not say who first used it."
+        },
+        {
+          "q": "The word \"counteracted\" in the passage is closest in meaning to",
+          "opts": [
+            "offset",
+            "amplified",
+            "transmitted",
+            "concealed"
+          ],
+          "skill": "vocabulary",
+          "why": "When arches stand side by side, the outward push of one is balanced, or offset, by the push of its neighbor in the opposite direction."
+        },
+        {
+          "q": "What does the author imply about the arcades of Roman aqueducts?",
+          "opts": [
+            "Their rows of arches had a structural purpose as well as a visual one.",
+            "They were built chiefly because the Romans admired how they looked.",
+            "They needed more massive piers than single arches usually did.",
+            "They carried water more efficiently than solid walls could have."
+          ],
+          "skill": "inference",
+          "why": "The author says arcades owe their form 'as much to this logic as to aesthetic preference': neighboring arches cancel each other's outward thrust. Setting arches side by side is presented as an alternative to massive piers, and water flow is not discussed."
+        }
+      ]
+    }
+  ]
+}

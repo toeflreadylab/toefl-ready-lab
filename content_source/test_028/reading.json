@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "sociology",
+      "text": "Rumors are unverified stories that pass from person to person. They spread [fastest] when a topic is both important to [people] and ambiguous, [because] uncertainty creates a demand [for] explanation. As a rumor [travels], it usually becomes [shorter] and simpler: details that [seem] unimportant are dropped, [while] a few striking ones are [sharpened]. Each retelling also nudges the story [toward] what listeners already expect, which is why rumors often reveal more about a community's anxieties than about actual events.",
+      "why": [
+        "Superlative adverb after 'spread': the sentence names the conditions under which rumors move most quickly.",
+        "Plural noun after 'important to'; a topic matters to people.",
+        "Conjunction introducing the reason: uncertainty explains why ambiguous topics spread rumors.",
+        "Collocation 'a demand for' something.",
+        "Third-person singular verb for 'a rumor'; stories travel from person to person.",
+        "Comparative adjective paired with 'and simpler'; dropping details makes a story shorter.",
+        "Verb in the relative clause 'details that seem unimportant'.",
+        "Conjunction contrasting what happens to unimportant details with what happens to striking ones.",
+        "Past participle in the passive 'are sharpened', the opposite of being dropped: striking details are made more prominent.",
+        "Preposition of direction after 'nudges the story'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "agriculture and food science",
+      "text": "Rotational grazing divides a pasture into several smaller paddocks. Livestock [graze] one paddock intensively for a [short] period and are then [moved] to the next, [leaving] the first to recover. During this [rest], grasses regrow their leaves [and] rebuild the root reserves [that] continuous grazing would deplete. Manure is also spread more [evenly] across the land. Supporters [claim] that well-managed rotation can [increase] the number of animals a farm supports, although results vary considerably with climate and soil.",
+      "why": [
+        "Plural verb for 'livestock'; animals graze, that is, eat grass, in a paddock.",
+        "Adjective before 'period'; intensive grazing lasts only a brief time before the animals move on.",
+        "Past participle in the passive 'are then moved to the next'.",
+        "Participle clause showing the result of moving the animals: the first paddock is left to recover.",
+        "Noun after 'this', referring to the recovery period just mentioned.",
+        "Conjunction joining two verbs for 'grasses': regrow ... and rebuild.",
+        "Relative pronoun introducing the clause that describes the reserves.",
+        "Adverb after 'spread more'; rotation distributes manure equally over the land.",
+        "Plural verb followed by a that-clause, reporting what supporters say.",
+        "Base verb after 'can'; the claim is that a farm can support more animals."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "tutoring",
+      "title": "Schedule posted outside a university math help center",
+      "body": "# Math Help Center: Exam-Period Drop-In Tutoring, December 2–13\nDay | Time | Course | Room\nMon | 10:00–12:00 | Calculus I | Hart 115\nMon | 2:00–4:00 | Statistics | Hart 115\nTue | 1:00–3:00 | Linear Algebra | Library 3B\nWed | 10:00–12:00 | Calculus I | Hart 115\nThu | 4:00–6:00 | Statistics | Library 3B\nFri | 9:00–11:00 | Calculus II | Hart 115\n- Sessions run in both weeks. Seats are first come, first served (20 per room).\n- Bring the specific problems you are stuck on. Tutors cannot discuss take-home exam questions.\n- From December 9, Library 3B sessions move to Hart 210, as the library is reserving that room for silent study.\n- In the second week, Calculus II help is by appointment only. Book at the Hart Hall front desk.",
+      "questions": [
+        {
+          "q": "A student wants help with statistics on Thursday, December 12. Where should he go?",
+          "opts": [
+            "Hart 210",
+            "Library 3B",
+            "Hart 115",
+            "The Hart Hall front desk"
+          ],
+          "skill": "inference",
+          "why": "Thursday statistics tutoring is normally in Library 3B, but from December 9 those sessions 'move to Hart 210'. December 12 falls in the second week, so the session is in Hart 210. Hart 115 hosts the Monday statistics session."
+        },
+        {
+          "q": "What can be inferred about a student who wants Calculus II help on Friday, December 13?",
+          "opts": [
+            "She will need to arrange a time with the center beforehand.",
+            "She can simply arrive at nine and wait for a free seat.",
+            "She should go to Hart 210 rather than to Hart 115.",
+            "She will not be able to get any help with that course."
+          ],
+          "skill": "inference",
+          "why": "December 13 is in the second week, when 'Calculus II help is by appointment only', so dropping in will not work and she must book in advance. Only Library 3B sessions move to Hart 210, and help is still available, just not on a drop-in basis."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "shopping",
+      "title": "Receipt from a campus store",
+      "body": "# Campus Co-op Store\nReceipt 40817, September 14, 3:42 p.m.\nItem | Qty | Amount\nGraphing calculator TX-90 | 1 | $119.00\nUSB-C cable, 2 m | 1 | $14.50\nLab notebook | 2 | $9.00\nMember discount (5%) | | –$7.13\nTotal paid by card | | $135.37\n**Return policy**\n- Unopened items: full refund to the original card within 30 days, with this receipt.\n- Opened electronics: exchange within 14 days, and only if faulty.\n- Notebooks or other paper products that have been written in cannot be returned.\n- Textbooks bought before September 20 may be returned within 45 days.",
+      "questions": [
+        {
+          "q": "Ten days after buying it, the customer opens the calculator. It works properly, but she decides she would prefer a different model. What will most likely happen if she takes it back?",
+          "opts": [
+            "The store will decline to take it back.",
+            "She will receive a full refund to her card.",
+            "She will be allowed to swap it for another model.",
+            "She will get store credit minus her member discount."
+          ],
+          "skill": "inference",
+          "why": "Once opened, electronics can only be exchanged 'if faulty', and a full refund applies only to unopened items. A working calculator that has been opened therefore cannot be returned or exchanged. Store credit is not mentioned at all."
+        },
+        {
+          "q": "According to the return policy, which purchases can never be returned?",
+          "opts": [
+            "Paper items that someone has written in",
+            "Electronic items that have been opened",
+            "Any item bought with a member discount",
+            "Accessories such as cables and chargers"
+          ],
+          "skill": "detail",
+          "why": "The policy says notebooks or other paper products 'that have been written in cannot be returned'. Opened electronics can still be exchanged if faulty, and nothing excludes discounted items or cables."
+        },
+        {
+          "q": "What can be inferred about the 45-day return period?",
+          "opts": [
+            "It does not apply to anything on this receipt.",
+            "It lets the customer return the calculator until late October.",
+            "It applies only to purchases made after September 20.",
+            "It is available only to customers who are co-op members."
+          ],
+          "skill": "inference",
+          "why": "The longer period covers only textbooks, and the receipt lists a calculator, a cable and notebooks, none of which is a textbook. The period is for textbooks bought before September 20, not after, and membership is not mentioned as a condition."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "ecology",
+      "title": "Engineers of the Floodplain",
+      "text": "Few animals other than humans reshape their surroundings as thoroughly as the beaver. By felling trees and packing branches with mud across a stream, a family of beavers can turn a narrow channel into a broad pond within a single season. The animals' motive is protection: deep water lets them reach their lodge through underwater entrances that predators cannot easily follow.\n\nThe consequences, however, extend well beyond the pond. Because the dam slows the current, sediment that would have been carried downstream settles behind it, and water seeps sideways into the surrounding soil, raising the water table. A single dam is leaky and temporary, but a series of them along a valley spreads water across the floodplain, creating a patchwork of wetlands, side channels and meadows that supports far more species than a single fast stream.\n\nThis influence becomes most visible in its absence. When beavers were trapped in enormous numbers for the fur trade, many North American streams lost their dams. Freed to run fast and straight, the water cut deeper channels, and adjacent meadows dried out. Some land managers now try to reverse this by building simple imitation dams that encourage beavers to return, an approach that treats an animal, rather than machinery, as the main tool of restoration.",
+      "questions": [
+        {
+          "q": "According to the passage, why do beavers build dams?",
+          "opts": [
+            "To create water deep enough to keep their homes safe",
+            "To trap the sediment that makes nearby soil fertile",
+            "To slow floods that would otherwise wash away their lodges",
+            "To raise the water table so that their food trees grow"
+          ],
+          "skill": "detail",
+          "why": "The first paragraph states that 'the animals' motive is protection': deep water lets them enter the lodge underwater, where predators cannot easily follow. Trapped sediment and a higher water table are side effects described later, not the beavers' purpose."
+        },
+        {
+          "q": "What does the second paragraph suggest about the effect of beavers on a valley?",
+          "opts": [
+            "It depends largely on how many dams are built along it.",
+            "It lasts only as long as the first dam remains standing.",
+            "It reduces the number of species the stream can support.",
+            "It is greatest where the stream is already slow and wide."
+          ],
+          "skill": "inference",
+          "why": "A single dam is 'leaky and temporary', but 'a series of them along a valley' spreads water across the floodplain and creates varied habitats, so the scale of the effect depends on the number of dams. The paragraph says the result supports more species, not fewer."
+        },
+        {
+          "q": "Why does the author say that the beaver's influence \"becomes most visible in its absence\"?",
+          "opts": [
+            "To introduce evidence from what happened after beavers disappeared",
+            "To suggest that beaver dams are difficult to find in most valleys",
+            "To argue that the fur trade did little lasting harm to streams",
+            "To explain why scientists did not study beavers until recently"
+          ],
+          "skill": "function",
+          "why": "The sentence opens a paragraph describing how streams changed once trapping removed beavers: channels deepened and meadows dried out. The loss reveals what the animals had been doing. Nothing suggests the fur trade was harmless or that dams are hard to find."
+        },
+        {
+          "q": "The word \"adjacent\" in the passage is closest in meaning to",
+          "opts": [
+            "neighboring",
+            "distant",
+            "fertile",
+            "lowland"
+          ],
+          "skill": "vocabulary",
+          "why": "The meadows that dried out were those next to the deepening channels, that is, neighboring meadows. 'Distant' is the opposite, and 'fertile' describes a quality the text does not mention here."
+        },
+        {
+          "q": "What can be inferred about the imitation dams mentioned in the last paragraph?",
+          "opts": [
+            "They are meant to start a process that the animals then continue.",
+            "They hold back more water than dams built by beavers themselves.",
+            "They were first built by trappers during the fur trade period.",
+            "They require heavy equipment and years of construction work."
+          ],
+          "skill": "inference",
+          "why": "The imitation dams 'encourage beavers to return', and the approach treats the animal as 'the main tool of restoration', so the human-built structures are only a starting point. The dams are described as simple, which rules out heavy equipment, and no comparison of water volume is made."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "architecture",
+      "title": "A Dome That Lightens as It Rises",
+      "text": "Completed in the second century under the emperor Hadrian, the Pantheon in Rome still carries the largest dome of unreinforced concrete in the world, more than forty-three meters across. That it has stood for nearly two thousand years is remarkable, because concrete, though very strong when squeezed, is weak when pulled apart, and the weight of a dome tends to push its lower part outward.\n\nThe Roman builders addressed this problem less by making the structure stronger than by making it lighter where lightness mattered most. The aggregate mixed into the concrete changes with height: dense stone near the base gives way, higher up, to porous volcanic rock such as pumice. The inner surface is cut into rows of recessed panels, known as coffers, which remove material without seriously weakening the shell, and the dome becomes considerably thinner toward its crown.\n\nAt the very top, there is no crown at all. An open circle about eight meters wide, the oculus, admits most of the building's daylight. Leaving out the highest point of a dome might seem reckless, yet a ring of tiles set around the opening is held firmly in compression and keeps the shape stable. The oculus, in other words, is less a gap in the design than part of its solution.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, why is the survival of the dome remarkable?",
+          "opts": [
+            "Its material copes poorly with the stretching forces a dome creates.",
+            "Concrete was a new and untested material in Hadrian's time.",
+            "It has never been repaired since the second century.",
+            "Its diameter is larger than any dome built since then."
+          ],
+          "skill": "detail",
+          "why": "Concrete is 'weak when pulled apart', and a dome's weight 'tends to push its lower part outward', creating exactly the kind of force concrete resists badly. The passage does not claim the dome was never repaired or that concrete was new."
+        },
+        {
+          "q": "Why does the author say the builders worked \"less by making the structure stronger than by making it lighter\"?",
+          "opts": [
+            "To name the principle behind the techniques described next",
+            "To criticize the Romans for using weaker materials than needed",
+            "To contrast the Pantheon with domes built in later centuries",
+            "To suggest that the dome is less durable than it appears"
+          ],
+          "skill": "function",
+          "why": "The sentence states a general strategy, and the rest of the paragraph and the next one give examples of it: lighter aggregate higher up, coffers, a thinner crown and finally the oculus. No criticism or comparison with later domes is made."
+        },
+        {
+          "q": "The word \"porous\" in the passage is closest in meaning to",
+          "opts": [
+            "full of tiny holes",
+            "extremely hard",
+            "dark in color",
+            "easily carved"
+          ],
+          "skill": "vocabulary",
+          "why": "Porous rock such as pumice contains many small air spaces, which is why it is lighter than the dense stone used near the base. Its hardness, color and ease of carving are not the point of the contrast."
+        },
+        {
+          "q": "What can be inferred about the coffers?",
+          "opts": [
+            "They reduce the load that the lower dome has to carry.",
+            "They were added long after the dome was completed.",
+            "They make the shell thicker as it nears the crown.",
+            "They allow additional daylight to enter the building."
+          ],
+          "skill": "inference",
+          "why": "The coffers 'remove material' as part of the strategy of making the dome lighter, so they reduce the weight pressing on the lower part. The shell becomes thinner, not thicker, toward the crown, and the light comes from the oculus."
+        },
+        {
+          "q": "What does the author suggest about the oculus?",
+          "opts": [
+            "It helps keep the dome stable instead of endangering it.",
+            "It was a risky feature that later builders had to reinforce.",
+            "It was left open because the Romans could not close the top.",
+            "It matters chiefly for the light rather than the structure."
+          ],
+          "skill": "inference",
+          "why": "The final sentence calls the oculus 'part of its solution', and the ring of tiles around it in compression keeps the shape stable. The author admits it 'might seem reckless' only to reject that impression; no later reinforcement is mentioned."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "education",
+      "text": "A literacy campaign is an organized effort to teach large numbers of adults to read and write. Such campaigns [usually] rely on volunteers, [such] as students and teachers, who [travel] to villages or neighborhoods [where] schools are few. Lessons use simple materials [linked] to daily life, like [letters], prices and local news. Classes [are] often held in the evening [because] adults have jobs and families during the day. Successful campaigns [also] provide [books] afterward, so that new readers keep practicing.",
+      "why": [
+        "Adverb of frequency before the verb 'rely'.",
+        "Fixed expression 'such as', introducing examples of volunteers.",
+        "Plural verb in the relative clause 'who travel to villages'.",
+        "Relative adverb referring to the places (villages or neighborhoods).",
+        "Past participle: materials linked, or connected, to daily life.",
+        "Plural noun in a list of everyday reading material with 'prices' and 'local news'.",
+        "Plural verb in the passive 'are often held'.",
+        "Conjunction giving the reason classes are in the evening.",
+        "Adverb adding a further feature of successful campaigns.",
+        "Plural noun: new readers need something to read after the campaign ends."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "campus dining",
+      "title": "Subject: RE: Charged twice at Maple Café",
+      "body": "From: Dining Services\nTo: Arjun Mehta\n\nDear Arjun,\n\nThank you for telling us about the double charge on your meal card on October 3. We checked our records, and you are right: our card reader recorded the same purchase twice. We have put $8.75 back on your card, and it should appear within two working days.\n\nTo apologize, we have also attached a voucher for one free drink at any campus café. It is valid until the end of November.\n\nKind regards,\nLin Okafor\nDining Services",
+      "questions": [
+        {
+          "q": "Why did Lin Okafor write to Arjun?",
+          "opts": [
+            "To confirm that an error will be corrected",
+            "To ask Arjun for proof of his purchase",
+            "To explain why meal card prices have risen",
+            "To tell Arjun that the café will close in November"
+          ],
+          "skill": "purpose",
+          "why": "Lin agrees that the card reader charged Arjun twice and says the money has been put back on his card. No proof is requested, and November is only when the voucher expires."
+        },
+        {
+          "q": "What else will Arjun receive besides the money?",
+          "opts": [
+            "A free drink at a campus café",
+            "A new meal card in the mail",
+            "A discount on his next meal",
+            "A free meal at Maple Café"
+          ],
+          "skill": "detail",
+          "why": "The email includes 'a voucher for one free drink at any campus café'. It is a drink, not a meal, and it can be used at any café, not only Maple Café."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "equipment loans",
+      "title": "Page on a university media lab website",
+      "body": "# Media Lab Equipment Loans\nStudents can borrow cameras, microphones and tripods free of charge.\n- Show your student card at the front desk.\n- Most items can be kept for 3 days. Cameras must be returned after 2 days.\n- You can renew an item once online, unless another student has reserved it.\n- Late returns: for each day an item is late, you cannot borrow anything for one week.\n- Check that all parts are in the bag before you leave the desk. You must pay for missing parts.\nThe Media Lab is closed on Sundays. Items due on a Sunday may be returned on Monday morning.",
+      "questions": [
+        {
+          "q": "How long can a student keep a camera?",
+          "opts": [
+            "Two days",
+            "Three days",
+            "One week",
+            "Until Monday morning"
+          ],
+          "skill": "detail",
+          "why": "Most items can be kept for three days, but 'cameras must be returned after 2 days'. Monday morning applies only to items due on a Sunday."
+        },
+        {
+          "q": "A student returns a microphone two days late. What will happen?",
+          "opts": [
+            "She will not be able to borrow equipment for two weeks.",
+            "She will have to pay for two days of late use.",
+            "She will lose the right to renew items online.",
+            "She will be banned from borrowing for one week."
+          ],
+          "skill": "inference",
+          "why": "For each day an item is late, the student cannot borrow anything for one week, so two days late means two weeks. No late fee is mentioned; payment applies only to missing parts."
+        },
+        {
+          "q": "What should students do before leaving the front desk with an item?",
+          "opts": [
+            "Make sure nothing is missing from the bag",
+            "Renew the item on the website",
+            "Pay a small fee for the loan",
+            "Reserve the item for another day"
+          ],
+          "skill": "detail",
+          "why": "The page says, 'Check that all parts are in the bag before you leave the desk.' Loans are free of charge, and renewing happens later, online."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "business and marketing",
+      "text": "Market research is the systematic gathering of information about consumers and competitors. Firms [conduct] it to reduce the [uncertainty] that surrounds launching a product. Surveys can [capture] what customers say they want, [yet] stated preferences often [diverge] from actual behavior, [since] respondents may wish to appear [rational] or generous. For this [reason], many companies supplement questionnaires [with] observation, analyzing purchase records or watching how people [navigate] a shop.",
+      "why": [
+        "Plural verb taking the object 'it' (market research); firms conduct research.",
+        "Noun after 'the' that research is meant to reduce; launching a product involves not knowing how it will sell.",
+        "Base verb after 'can'; surveys record, or capture, what people say.",
+        "Conjunction meaning 'but', introducing a contrast with what surveys show.",
+        "Plural verb followed by 'from': what people say differs from what they do.",
+        "Conjunction giving the reason why stated preferences differ from behavior.",
+        "Adjective paired with 'generous'; respondents want to seem sensible and logical.",
+        "Fixed expression 'for this reason'.",
+        "Collocation 'supplement X with Y'.",
+        "Verb in the clause 'how people navigate a shop', meaning find their way around it."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "anthropology",
+      "title": "Borrowing Without Copying",
+      "text": "Anthropologists use the term diffusion for the spread of cultural traits, such as tools, foods, beliefs and techniques, from one society to another. Some scholars in the early twentieth century pushed the idea to an extreme, arguing that most major inventions had arisen only once and then radiated outward. That view has long been abandoned; the archaeological record shows that agriculture, for instance, emerged independently in several regions. Yet borrowing is undeniably pervasive, and its mechanics turn out to be subtler than simple transfer.\n\nTraits rarely travel intact. A society tends to adopt what fits its existing practices and to reshape the rest, often stripping an item of the meanings it carried at home. Sometimes only an idea crosses the boundary, while its form is reinvented locally, a process the anthropologist Alfred Kroeber called stimulus diffusion. The classic illustration is the syllabary that Sequoyah devised for the Cherokee language in the early nineteenth century. Aware that English speakers could record speech on paper, though unable to read English himself, he created a system in which some characters resemble Roman letters yet stand for entirely different sounds.\n\nCases like this blur any neat division between invention and imitation. What diffused was not a script but a possibility.",
+      "questions": [
+        {
+          "q": "Why does the author mention that agriculture emerged independently in several regions?",
+          "opts": [
+            "To give evidence against the belief that most inventions arose only once",
+            "To show that farming spread more quickly than other cultural traits",
+            "To suggest that early-twentieth-century scholars studied farming closely",
+            "To explain why borrowing between societies is so widespread"
+          ],
+          "skill": "function",
+          "why": "The example follows the claim that 'most major inventions had arisen only once' and supports the statement that this view 'has long been abandoned'. It is not about the speed of spread or the reasons for borrowing."
+        },
+        {
+          "q": "The word \"pervasive\" in the passage is closest in meaning to",
+          "opts": [
+            "widespread",
+            "deliberate",
+            "temporary",
+            "controversial"
+          ],
+          "skill": "vocabulary",
+          "why": "Even though extreme diffusionism was rejected, the author insists that borrowing is 'undeniably pervasive', that is, found everywhere. Nothing suggests it is intentional, short-lived or disputed."
+        },
+        {
+          "q": "According to the second paragraph, what often happens when a society adopts a trait from another?",
+          "opts": [
+            "The trait loses some of the significance it originally had.",
+            "The trait is copied exactly so that it can be traded later.",
+            "The trait replaces the society's existing practices entirely.",
+            "The trait is rejected unless its original meaning is kept."
+          ],
+          "skill": "detail",
+          "why": "A society often strips an item 'of the meanings it carried at home', and traits 'rarely travel intact'. Societies adopt what fits their existing practices rather than abandoning those practices."
+        },
+        {
+          "q": "What can be inferred about the resemblance between some Cherokee characters and Roman letters?",
+          "opts": [
+            "It does not mean that Sequoyah adopted the English writing system.",
+            "It shows that Sequoyah had learned to read English before he began.",
+            "It made the Cherokee syllabary easy for English speakers to read.",
+            "It proves that the syllabary was created without any outside contact."
+          ],
+          "skill": "inference",
+          "why": "The characters look like Roman letters but 'stand for entirely different sounds', and Sequoyah could not read English, so the similarity is only one of shape. He was, however, aware of English writing, so the syllabary was not created without contact."
+        },
+        {
+          "q": "The final sentence of the passage implies that what passed to Sequoyah was",
+          "opts": [
+            "the knowledge that speech could be written down",
+            "a set of written symbols with their sound values",
+            "a method for teaching English to Cherokee speakers",
+            "the skill of reading documents written in English"
+          ],
+          "skill": "inference",
+          "why": "'Not a script but a possibility' means that what spread was the realization that speech can be recorded, while the writing system itself was invented locally. The symbols' sounds were his own, and he could not read English."
+        }
+      ]
+    }
+  ]
+}

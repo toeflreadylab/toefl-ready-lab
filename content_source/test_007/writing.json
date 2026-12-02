@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Why is the cafeteria so crowded today?",
+      "pre": "", "chunks": ["The food", "is", "free", "for", "new students"], "post": "today.",
+      "sentence": "The food is free for new students today.",
+      "focus": "subject + be + adjective + prepositional phrase",
+      "why": "The subject 'the food' comes first, then the verb 'is' and the adjective 'free'; 'for new students' says who the food is free for."
+    },
+    {
+      "prompt": "Have you been to the new art museum yet?",
+      "pre": "No, but", "chunks": ["I'm", "planning", "to visit", "it"], "post": "this weekend.",
+      "extra": ["visiting"],
+      "sentence": "No, but I'm planning to visit it this weekend.",
+      "focus": "plan + to-infinitive",
+      "why": "The verb 'plan' is followed by a to-infinitive, so 'to visit' is correct and 'visiting' is not. The object 'it' comes straight after the verb."
+    },
+    {
+      "prompt": "Who is that woman talking to Professor Lin?",
+      "pre": "She's the", "chunks": ["student", "who", "won", "the essay", "prize"], "post": "last year.",
+      "sentence": "She's the student who won the essay prize last year.",
+      "focus": "defining relative clause with 'who'",
+      "why": "The relative pronoun 'who' follows the noun it describes ('student') and is the subject of its own verb 'won'."
+    },
+    {
+      "prompt": "Is it OK to bring snacks into the library?",
+      "pre": "You're", "chunks": ["not", "allowed", "to eat", "anywhere", "inside"], "post": "the building.",
+      "sentence": "You're not allowed to eat anywhere inside the building.",
+      "focus": "be allowed to + base verb",
+      "why": "The passive pattern is 'be (not) allowed to' + base verb. 'Anywhere inside the building' tells us where the rule applies."
+    },
+    {
+      "prompt": "How was the history exam this morning?",
+      "pre": "It wasn't", "chunks": ["as", "difficult", "as", "the last one"], "post": ".",
+      "sentence": "It wasn't as difficult as the last one.",
+      "focus": "not as + adjective + as",
+      "why": "Comparisons of equality use 'as + adjective + as'. In the negative, 'not as difficult as' means 'easier than'."
+    },
+    {
+      "prompt": "What did your advisor say about your schedule?",
+      "pre": "She", "chunks": ["told me", "to drop", "one", "of my", "classes"], "post": ".",
+      "extra": ["dropping"],
+      "sentence": "She told me to drop one of my classes.",
+      "focus": "reported command: tell + object + to-infinitive",
+      "why": "A reported instruction uses 'tell someone to do something', so 'to drop' follows 'told me'. 'One of my classes' is the object of 'drop'."
+    },
+    {
+      "prompt": "Are you coming to the jazz concert on Friday?",
+      "pre": "I would", "chunks": ["go", "if", "I", "didn't have", "to work"], "post": ".",
+      "sentence": "I would go if I didn't have to work.",
+      "focus": "second conditional",
+      "why": "For an imagined present situation, the main clause uses 'would' + base verb and the if-clause uses the past simple ('didn't have to')."
+    },
+    {
+      "prompt": "Has my package arrived yet?",
+      "pre": "Yes, it", "chunks": ["was", "delivered", "to", "the front", "desk"], "post": "this morning.",
+      "extra": ["delivering"],
+      "sentence": "Yes, it was delivered to the front desk this morning.",
+      "focus": "past simple passive",
+      "why": "The package did not deliver itself, so the passive 'was' + past participle 'delivered' is needed. 'Delivering' would make the package the one doing the action."
+    },
+    {
+      "prompt": "Why didn't you take the bus this morning?",
+      "pre": "It", "chunks": ["was", "so", "crowded", "that", "I", "decided to walk"], "post": ".",
+      "sentence": "It was so crowded that I decided to walk.",
+      "focus": "so + adjective + that clause",
+      "why": "'So + adjective' is followed by a that-clause giving the result: the bus was very crowded, and the result was walking."
+    },
+    {
+      "prompt": "Do you know why the guest lecture was cancelled?",
+      "pre": "Nobody", "chunks": ["has", "explained", "why", "it", "was", "cancelled"], "post": ".",
+      "sentence": "Nobody has explained why it was cancelled.",
+      "focus": "embedded question after a present perfect verb",
+      "why": "After 'explained', the question 'why' keeps statement word order (subject 'it' before 'was'), so 'why was it cancelled' is not possible here."
+    }
+  ],
+  "email": {
+    "scenario": "You are the treasurer of the International Film Society at your university. You have just accepted a part-time job, and your new work shifts are at the same time as the club's weekly meetings and screenings. Write an email to the club president, Amira Haddad.",
+    "to": "Amira Haddad",
+    "subject_hint": "Stepping down as treasurer",
+    "bullets": [
+      "Explain why you need to step down from your role",
+      "Offer to help the person who will replace you",
+      "Suggest when you could meet to hand over your work"
+    ],
+    "keywords": [
+      ["step down", "resign", "leave", "job", "shift", "work", "schedule", "same time"],
+      ["help", "show", "train", "replace", "take over", "new treasurer", "explain", "support"],
+      ["meet", "available", "free", "monday", "wednesday", "afternoon", "next week", "hand over"]
+    ],
+    "register": "semi-formal",
+    "sample": "Subject: Stepping down as treasurer\n\nDear Amira,\n\nI'm sorry to tell you that I need to step down as treasurer of the Film Society at the end of this month. I've just started a part-time job at the campus bookstore, and my shifts are on Tuesday and Thursday evenings, which is exactly when we hold our meetings and screenings.\n\nI really don't want to leave the club in a difficult position, so I'd be glad to help whoever takes over. I could show them how I keep the budget spreadsheet and introduce them to the Student Union staff who approve our spending.\n\nWould it be possible to meet next week to hand everything over? I'm free on Monday or Wednesday afternoon after three.\n\nThank you for understanding. I've really enjoyed working with you.\n\nBest wishes,\nSofia Mendes",
+    "why_effective": [
+      "The first sentence states the main news clearly, and the reason (a job whose shifts clash with club meetings) follows immediately.",
+      "The offer of help is concrete: it names two tasks the new treasurer will need to learn.",
+      "The suggested meeting times are specific, so the president can reply quickly.",
+      "The tone is friendly but polite, which suits an email to a club president the writer knows well.",
+      "The closing thanks the president and ends the role on a positive note."
+    ],
+    "phrases": [
+      "I'm sorry to tell you that I need to ...",
+      "which is exactly when ...",
+      "I really don't want to leave the club in a difficult position",
+      "I'd be glad to help whoever takes over",
+      "Would it be possible to meet ... to hand everything over?",
+      "Thank you for understanding."
+    ],
+    "pitfalls": [
+      "Explaining the new job at length and forgetting to offer help with the handover",
+      "Offering help in general terms ('let me know if you need anything') without saying what you could do",
+      "Sounding too casual ('Hey, can't do treasurer anymore') for a role with real responsibilities"
+    ]
+  },
+  "discussion": {
+    "course": "Agricultural Science",
+    "professor": "Doctor Nakamura",
+    "prof_post": "This week we have been studying how food gets from farms to our plates. Some people argue that we should eat mainly food grown near where we live, because it supports local farmers and needs less transport. Others say that trade lets each region grow what it grows best, which keeps food cheaper and more varied. What do you think? Should people try to eat mainly locally produced food? Why or why not?",
+    "students": [
+      {
+        "name": "Fatima",
+        "post": "I think we should. When I buy vegetables at the farmers' market, the money goes straight to the family who grew them, not to a big company. The food is also fresher because it was picked a day or two ago. If more people shopped this way, small farms near our cities would have a better chance to survive."
+      },
+      {
+        "name": "Lucas",
+        "post": "I'm not convinced. In a cold country, eating only local food would mean very few fruits and vegetables in winter, or growing them in heated greenhouses, which uses a lot of energy. I also read that transport is only a small part of food's total environmental impact. Price and variety matter too, especially for students on a budget."
+      }
+    ],
+    "keywords": ["local", "farmers", "transport", "season", "price", "variety", "greenhouse", "trade", "fresh", "budget"],
+    "sample": "I think people should eat local food when it is in season, but not try to eat only local food all year. Lucas is right that heated greenhouses can use more energy than shipping vegetables from a warmer place, so a strict local diet in winter does not really help the environment. However, I think there is another benefit that neither classmate mentioned: depending on several nearby farms makes a city's food supply more secure. Last winter, for example, a snowstorm closed the main highway to my town for several days, and some imported products disappeared from the shelves, but the local market still had eggs, potatoes and apples. A mix of local and imported food protects us when one supply chain has problems. So my suggestion is simple. Buy local in summer and autumn, when it is fresh and cheap, and choose imported food when local options are poor.",
+    "why_effective": [
+      "The first sentence gives a clear, balanced position rather than a simple yes or no.",
+      "It refers to Lucas by name and accepts his strongest point, which shows real engagement with the discussion.",
+      "It adds a new idea (food security from having several supply sources) that neither student raised.",
+      "A short personal example makes the new idea concrete and believable.",
+      "It ends with a practical conclusion that follows logically from the argument."
+    ],
+    "vocab": [
+      { "term": "in season", "meaning": "available naturally at a particular time of year" },
+      { "term": "supply chain", "meaning": "the series of steps by which a product reaches the buyer" },
+      { "term": "secure", "meaning": "safe and not likely to fail" },
+      { "term": "imported", "meaning": "brought in from another country" },
+      { "term": "on a budget", "meaning": "with a limited amount of money to spend" },
+      { "term": "a strict diet", "meaning": "a way of eating that follows a rule with no exceptions" },
+      { "term": "have a better chance to survive", "meaning": "be more likely to continue to exist" }
+    ],
+    "structure_tip": "State a clear (possibly balanced) position → agree or disagree with one classmate by name → add a new reason → support it with a short example → finish with a practical conclusion.",
+    "pitfalls": [
+      "Repeating Fatima's point about fresh food in different words without adding anything new",
+      "Using statistics you cannot remember accurately instead of a simple real example",
+      "Arguing for one side so strongly that you ignore the obvious problem of winter or cost"
+    ]
+  }
+}

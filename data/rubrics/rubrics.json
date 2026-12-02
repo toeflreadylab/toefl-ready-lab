@@ -1,0 +1,82 @@
+{
+  "disclaimer": "These rubrics are the practice-estimate rubrics used by this application. They are modelled on the publicly described aims of the TOEFL iBT (2026) tasks and on the CEFR, but they are not ETS's proprietary scoring rubrics, and every score produced with them is an estimate, not an official ETS score.",
+  "scale": [
+    { "band": 6, "cefr": "C2", "legacy": "114-120", "meaning": "Fully operational academic English; complex texts and speech handled with ease." },
+    { "band": 5.5, "cefr": "C1", "legacy": "107-113", "meaning": "Very strong; occasional slips only." },
+    { "band": 5, "cefr": "C1", "legacy": "95-106", "meaning": "Effective academic English across most tasks." },
+    { "band": 4.5, "cefr": "B2", "legacy": "86-94", "meaning": "Good independent user; some difficulty with the most complex material." },
+    { "band": 4, "cefr": "B2", "legacy": "72-85", "meaning": "Independent user in familiar academic situations." },
+    { "band": 3.5, "cefr": "B1", "legacy": "58-71", "meaning": "Handles straightforward texts and everyday academic situations." },
+    { "band": 3, "cefr": "B1", "legacy": "44-57", "meaning": "Basic independent user; main points of clear input." },
+    { "band": 2.5, "cefr": "A2", "legacy": "34-43", "meaning": "Short, simple texts and exchanges on familiar topics." },
+    { "band": 2, "cefr": "A2", "legacy": "24-33", "meaning": "Limited; relies on simple, familiar language." },
+    { "band": 1.5, "cefr": "A1", "legacy": "12-23", "meaning": "Very limited." },
+    { "band": 1, "cefr": "A1", "legacy": "0-11", "meaning": "Little evidence of proficiency." }
+  ],
+  "email": {
+    "task": "Write an Email (7 minutes). Scored 0-5.",
+    "criteria": [
+      { "key": "task", "name": "Task fulfilment", "weight": 0.36, "what": "All three required points are addressed, each with a relevant detail; the purpose is clear." },
+      { "key": "organization", "name": "Organisation and coherence", "weight": 0.16, "what": "Greeting, purpose statement, logical paragraphs, closing and sign-off; ideas are linked." },
+      { "key": "tone", "name": "Register and politeness", "weight": 0.12, "what": "Tone suits the reader (formal to a professor or office); requests are polite; no slang." },
+      { "key": "grammar", "name": "Grammar and accuracy", "weight": 0.2, "what": "Accurate sentences with some variety; errors do not obscure meaning." },
+      { "key": "vocabulary", "name": "Vocabulary", "weight": 0.16, "what": "Precise, varied, appropriate word choice; little repetition." }
+    ],
+    "levels": [
+      { "score": 5, "desc": "Fully successful: every point addressed and developed; clear, well organised, appropriate tone; very few minor errors." },
+      { "score": 4, "desc": "Generally successful: all points addressed, some less developed; mostly appropriate tone; some errors that do not affect meaning." },
+      { "score": 3, "desc": "Partly successful: one point missing or underdeveloped, or noticeable lapses in tone or organisation; errors occasionally obscure meaning." },
+      { "score": 2, "desc": "Mostly unsuccessful: two points missing or very short response; frequent errors." },
+      { "score": 1, "desc": "Very limited response with little relevant content." },
+      { "score": 0, "desc": "No response, or a response unrelated to the task." }
+    ]
+  },
+  "discussion": {
+    "task": "Write for an Academic Discussion (10 minutes). Scored 0-5.",
+    "criteria": [
+      { "key": "task", "name": "Relevance and contribution", "weight": 0.38, "what": "A clear position that answers the professor's question; at least one reason developed with a specific example; adds something new and engages with classmates." },
+      { "key": "organization", "name": "Organisation and coherence", "weight": 0.2, "what": "Position stated early; reasons follow logically; linking expressions; brief conclusion." },
+      { "key": "grammar", "name": "Grammar and range", "weight": 0.22, "what": "Accurate and varied structures (subordinate clauses, conditionals, relative clauses)." },
+      { "key": "vocabulary", "name": "Vocabulary", "weight": 0.2, "what": "Precise, idiomatic, topic-appropriate vocabulary used naturally." }
+    ],
+    "levels": [
+      { "score": 5, "desc": "A relevant, very clearly expressed contribution; well elaborated with explanations and examples; effective range of structure and precise vocabulary; almost no errors." },
+      { "score": 4, "desc": "A relevant contribution, adequately elaborated; easy to follow; some minor errors in grammar or word choice." },
+      { "score": 3, "desc": "A mostly relevant contribution, but parts are missing, unclear or not developed; noticeable errors." },
+      { "score": 2, "desc": "Limited contribution: little elaboration, many errors or reliance on wording copied from the prompt." },
+      { "score": 1, "desc": "An ineffective attempt; very little relevant content." },
+      { "score": 0, "desc": "No response, or off-topic." }
+    ]
+  },
+  "repeat": {
+    "task": "Listen and Repeat (7 sentences). Each scored 0-5.",
+    "criteria": [
+      { "key": "accuracy", "name": "Accuracy and completeness", "weight": 0.7, "what": "Every word reproduced in the right order without additions or substitutions." },
+      { "key": "fluency", "name": "Fluency and delivery", "weight": 0.3, "what": "Starts promptly; natural pace; no long pauses; clear and intelligible." }
+    ],
+    "levels": [
+      { "score": 5, "desc": "The full sentence repeated exactly, fluently and intelligibly." },
+      { "score": 4, "desc": "One small word missing or changed, meaning intact; fluent." },
+      { "score": 3, "desc": "A few words missing or changed; meaning mostly kept; some hesitation." },
+      { "score": 2, "desc": "Around half of the sentence reproduced; meaning partly lost." },
+      { "score": 1, "desc": "Only a few words reproduced." },
+      { "score": 0, "desc": "No response." }
+    ]
+  },
+  "interview": {
+    "task": "Take an Interview (4 questions, 45 seconds each, no preparation). Each scored 0-5.",
+    "criteria": [
+      { "key": "delivery", "name": "Delivery (fluency and pronunciation)", "weight": 0.34, "what": "Steady pace, few hesitations, clear pronunciation, natural rhythm and intonation." },
+      { "key": "language", "name": "Language use (grammar and vocabulary)", "weight": 0.33, "what": "Accurate, varied grammar and precise vocabulary." },
+      { "key": "development", "name": "Topic development", "weight": 0.33, "what": "Answers the question directly; reason plus specific example; coherent; uses most of the 45 seconds." }
+    ],
+    "levels": [
+      { "score": 5, "desc": "Fully answers the question with clear, well-developed ideas; fluent and intelligible; effective range of grammar and vocabulary; minor errors only." },
+      { "score": 4, "desc": "Answers the question with mostly developed ideas; generally fluent; some errors or hesitations that do not affect meaning." },
+      { "score": 3, "desc": "Relevant but limited development; noticeable pauses or pronunciation problems; errors sometimes affect meaning." },
+      { "score": 2, "desc": "Very limited content; frequent hesitation; errors often obscure meaning." },
+      { "score": 1, "desc": "Very little speech or largely unintelligible." },
+      { "score": 0, "desc": "No response or unrelated to the question." }
+    ]
+  }
+}

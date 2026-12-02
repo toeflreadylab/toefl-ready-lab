@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Who has the key to the storage room now?",
+      "pre": "I", "chunks": ["gave it", "to the", "teaching assistant", "before", "I left"], "post": ".",
+      "sentence": "I gave it to the teaching assistant before I left.",
+      "focus": "simple past with a time clause",
+      "why": "The verb 'gave' takes the object 'it' and then 'to' + the person. The time clause 'before I left' comes at the end."
+    },
+    {
+      "prompt": "Is the bookstore open in the evenings?",
+      "pre": "I think it", "chunks": ["stays open", "later", "than", "the library"], "post": "does.",
+      "extra": ["more"],
+      "sentence": "I think it stays open later than the library does.",
+      "focus": "comparative adverb with 'than'",
+      "why": "'Later' is already a comparative form, so 'more' cannot be added. 'Than' introduces the second part of the comparison, ending with the auxiliary 'does'."
+    },
+    {
+      "prompt": "What did the librarian ask you?",
+      "pre": "She wanted to know", "chunks": ["whether", "I had", "returned", "the books", "on time"], "post": ".",
+      "extra": ["had I"],
+      "sentence": "She wanted to know whether I had returned the books on time.",
+      "focus": "embedded yes/no question with 'whether'",
+      "why": "A reported yes/no question is introduced by 'whether' and uses statement word order (I had returned), not question order (had I)."
+    },
+    {
+      "prompt": "Why is the main entrance closed?",
+      "pre": "It's", "chunks": ["being", "repainted,", "so", "we have to", "use the side door"], "post": ".",
+      "sentence": "It's being repainted, so we have to use the side door.",
+      "focus": "present continuous passive",
+      "why": "'Is being' + past participle describes an action in progress done by someone else. 'So' then introduces the result."
+    },
+    {
+      "prompt": "Are you still planning to apply for the internship?",
+      "pre": "I've", "chunks": ["decided", "to wait", "until", "I finish", "my degree"], "post": ".",
+      "sentence": "I've decided to wait until I finish my degree.",
+      "focus": "decide + to-infinitive; present tense after 'until'",
+      "why": "'Decide' is followed by a to-infinitive (to wait). After 'until', the present simple is used even though the time is in the future."
+    },
+    {
+      "prompt": "Which professor are you taking for history?",
+      "pre": "I'm taking the one", "chunks": ["whose", "lectures", "everyone", "keeps", "recommending"], "post": ".",
+      "sentence": "I'm taking the one whose lectures everyone keeps recommending.",
+      "focus": "relative clause with 'whose'; keep + -ing",
+      "why": "'Whose' links 'the one' to the lectures that belong to that professor. 'Keep' is followed by the -ing form to show a repeated action."
+    },
+    {
+      "prompt": "Did your advisor approve your course plan?",
+      "pre": "She told me", "chunks": ["not to", "take", "more than", "four courses", "next term"], "post": ".",
+      "extra": ["don't"],
+      "sentence": "She told me not to take more than four courses next term.",
+      "focus": "reported command: tell + object + not to-infinitive",
+      "why": "A negative instruction is reported with 'tell someone not to' + base verb. 'Don't' is used only in direct speech."
+    },
+    {
+      "prompt": "Have you started the reading for tomorrow?",
+      "pre": "I've", "chunks": ["hardly", "had", "time", "to", "look at it"], "post": ".",
+      "sentence": "I've hardly had time to look at it.",
+      "focus": "position of 'hardly' with the present perfect",
+      "why": "'Hardly' goes between the auxiliary 'have' and the past participle 'had'. 'Time' is followed by a to-infinitive."
+    },
+    {
+      "prompt": "Would you take the job in Toronto?",
+      "pre": "If", "chunks": ["they offered", "me", "more money,", "I would", "seriously consider it"], "post": ".",
+      "sentence": "If they offered me more money, I would seriously consider it.",
+      "focus": "second conditional",
+      "why": "For an imagined situation, the 'if' clause uses the past simple (offered) and the main clause uses 'would' + base verb. 'Offer' takes two objects: me and more money."
+    },
+    {
+      "prompt": "Why wasn't Ana at the meeting?",
+      "pre": "She", "chunks": ["must have", "mixed up", "the dates,", "since", "she's never late"], "post": ".",
+      "sentence": "She must have mixed up the dates, since she's never late.",
+      "focus": "modal perfect for deduction",
+      "why": "'Must have' + past participle expresses a confident guess about the past. 'Since' introduces the reason for the guess."
+    }
+  ],
+  "email": {
+    "scenario": "You are a university student who volunteers on Saturdays at the Maple Grove Community Center. You have noticed that many local children come to the center after school to do their homework, but there is nobody to help them. Several of your classmates have said they would like to tutor. Write an email to the director of the center, Ms. Ferreira.",
+    "to": "Ms. Ferreira",
+    "subject_hint": "Proposal for a volunteer tutoring program",
+    "bullets": [
+      "Describe the tutoring program you have in mind",
+      "Explain how the program would benefit the children or the center",
+      "Suggest a next step for starting the program"
+    ],
+    "keywords": [
+      ["tutoring", "tutor", "program", "volunteers", "classmates", "sessions", "homework", "subjects"],
+      ["benefit", "help", "children", "families", "afford", "confidence", "grades", "support"],
+      ["meet", "meeting", "discuss", "start", "next week", "available", "trial", "free"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Proposal for a volunteer tutoring program\n\nDear Ms. Ferreira,\n\nMy name is Samira Haddad, and I have helped at the center's Saturday reading club since September. I am writing to propose a free after-school tutoring program run by students from Northfield University.\n\nSeveral of my classmates would like to tutor children in math, science and English for one or two hours a week. Sessions could take place in the lounge on Tuesday and Thursday afternoons, when many children already come in to do their homework.\n\nThe program would give extra support to children whose families cannot afford private lessons, and it could attract more families to the center's other activities.\n\nIf you like the idea, I would be happy to meet you to discuss the details, such as how volunteers would be checked. I am free next Monday or Wednesday after three.\n\nKind regards,\nSamira Haddad",
+    "why_effective": [
+      "The writer introduces herself and her connection to the center before stating the purpose in one clear sentence.",
+      "The program is described concretely: who would tutor, which subjects, how often, where and when.",
+      "The benefits are linked both to the children and to the center itself, which matters to a director.",
+      "She anticipates a practical concern (checking volunteers) and offers specific times to meet.",
+      "The tone is polite and formal without being stiff, and each paragraph covers one point."
+    ],
+    "phrases": [
+      "My name is ..., and I have ... since ...",
+      "I am writing to propose ...",
+      "Sessions could take place ...",
+      "The program would give extra support to ...",
+      "If you like the idea, I would be happy to ...",
+      "I am free next ... or ... after ..."
+    ],
+    "pitfalls": [
+      "Describing the problem at length but never explaining how the program would actually work",
+      "Forgetting to suggest a concrete next step, such as a meeting or a trial period",
+      "Using an informal tone ('Hey, I had a cool idea') with a director you know only slightly"
+    ]
+  },
+  "discussion": {
+    "course": "Economics",
+    "professor": "Doctor Ramírez",
+    "prof_post": "Over the past few years, millions of office workers have moved to working from home, and many companies now offer remote or hybrid arrangements. This affects not only workers but also city centers, housing markets and local businesses. Some economists argue that remote work makes the economy more efficient; others worry about its hidden costs. Should remote work remain the norm for office jobs? Why or why not?",
+    "students": [
+      {
+        "name": "Keiko",
+        "post": "I think it should. Remote work saves employees hours of commuting every week, and that time and money can go into other things. Companies also benefit, because they can hire talented people who live far away instead of only those near the office. To me, it is simply a more efficient way to organize work."
+      },
+      {
+        "name": "Emeka",
+        "post": "I disagree. Young employees learn a lot just by watching experienced colleagues, and that is hard to do over video calls. There is also an economic cost for cities. When offices are empty, the cafes, shops and transport services that depend on office workers lose customers and may close."
+      }
+    ],
+    "keywords": ["remote work", "commute", "productivity", "city center", "housing", "local businesses", "hybrid", "employees", "costs", "training"],
+    "sample": "In my view, remote work should remain the norm, but companies need to plan for the problems Emeka describes. One benefit nobody has mentioned yet is the effect on housing. When people no longer have to live near a downtown office, they can move to smaller towns where rent is much lower. My cousin, for example, left an expensive apartment in Vancouver for a town three hours away, and she now spends far less on housing while doing the same job. If many people do this, it could reduce pressure on big-city housing markets and bring new customers to small-town businesses. I agree with Emeka that new employees need guidance, but that does not require five days a week in an office. Companies could hold regular in-person training days for junior staff. That way, they keep the efficiency Keiko talks about without losing the learning.",
+    "why_effective": [
+      "The opening sentence states a clear position and immediately shows awareness of the opposing view.",
+      "It adds a new economic idea, the effect on housing markets, which neither classmate raised.",
+      "A short, believable personal example makes the housing argument concrete.",
+      "It engages with both classmates by name, accepting Emeka's concern and offering a practical solution.",
+      "The final sentence ties the argument together by connecting the solution back to Keiko's point."
+    ],
+    "vocab": [
+      { "term": "the norm", "meaning": "the usual or expected way of doing something" },
+      { "term": "hybrid arrangement", "meaning": "a system in which employees work partly at home and partly in the office" },
+      { "term": "housing market", "meaning": "the buying, selling and renting of homes in an area" },
+      { "term": "reduce pressure on", "meaning": "make demand or difficulty less intense" },
+      { "term": "junior staff", "meaning": "employees who are new or at a low level in a company" },
+      { "term": "hidden costs", "meaning": "disadvantages or expenses that are not obvious at first" },
+      { "term": "in person", "meaning": "physically present, not online" }
+    ],
+    "structure_tip": "State your position → add a new reason your classmates did not mention → support it with a concrete example → respond to the opposing classmate with a solution → finish by linking back to the discussion.",
+    "pitfalls": [
+      "Repeating Keiko's point about commuting without adding a new reason",
+      "Writing only about personal comfort instead of the wider economic effects the professor asks about",
+      "Ignoring Emeka's concerns, which makes the argument seem one-sided"
+    ]
+  }
+}

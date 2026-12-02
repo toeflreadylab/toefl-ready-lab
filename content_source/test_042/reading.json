@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "literature",
+      "text": "An epistolary novel tells its story through documents produced by its characters, most often letters. Because each letter is [written] by a single character, readers see events only [through] that person's eyes and must piece [together] the truth from partial and sometimes [conflicting] accounts. The form [flourished] in the eighteenth century, [when] letter writing was a central part of [daily] life. Its intimacy is [also] its limitation: a novelist cannot [easily] describe scenes that no correspondent [witnessed].",
+      "why": [
+        "Passive 'is written by'; letters are written, and the agent 'by a single character' follows.",
+        "'See events through someone's eyes' is the fixed expression for a limited point of view.",
+        "Phrasal verb 'piece together', meaning to build up a whole from fragments.",
+        "Adjective joined to 'partial' by 'and sometimes'; accounts that disagree are conflicting.",
+        "Past tense verb for 'the form'; a genre that was popular and successful flourished.",
+        "Relative adverb after a time expression ('the eighteenth century, when ...').",
+        "'Daily life' is the collocation for ordinary, everyday existence.",
+        "Adverb placed after 'is': the same feature is at the same time a limitation.",
+        "Adverb modifying 'describe'; 'cannot easily' means it is difficult to do.",
+        "Past tense verb in a relative clause; scenes that nobody saw are scenes nobody witnessed."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "linguistics",
+      "text": "Politeness theory examines how speakers protect the social standing of the people they address. A request, for [example], is often softened by [framing] it as a question about the listener's [ability] rather than as a direct [command]. Speakers may also add hedges [that] leave the listener room to [refuse]. What counts as [polite], however, varies [considerably] between cultures: an indirect request that [sounds] courteous in one language can seem evasive or [even] insincere in another.",
+      "why": [
+        "Fixed expression 'for example', set off by commas.",
+        "Gerund after 'by'; to present something in a particular way is to frame it.",
+        "Noun after 'the listener's'; a question such as 'Could you ...?' asks about ability.",
+        "The opposite of a request phrased as a question is a direct order, or command.",
+        "Relative pronoun introducing a clause that describes 'hedges'.",
+        "Base verb after 'room to'; hedges let the listener say no, that is, refuse.",
+        "Adjective after 'counts as'; the topic of the paragraph is what is polite.",
+        "Adverb of degree modifying 'varies'; the differences between cultures are large.",
+        "Singular verb in a relative clause, followed by an adjective: 'sounds courteous'.",
+        "'Or even' introduces a stronger judgment than 'evasive'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "academic events",
+      "title": "Subject: Invitation: dinner for our visiting translator (please reply by October 14)",
+      "body": "From: Farida Rahimi, Department of Comparative Literature\nTo: Graduate students, Translation Studies stream\n\nDear all,\n\nThe department is hosting a dinner for our visiting translator, Ines Kovač, on Thursday, October 23, at 7 p.m. in the Senate Room, Hollis House. Seating is limited to 18. Students presenting at Friday's colloquium have priority; remaining seats will be allocated in the order in which replies arrive.\n\nPlease reply by noon on Tuesday, October 14, noting any dietary requirements. If you accept and later find you cannot attend, tell me at least 48 hours beforehand, as the caterer bills us for every confirmed place.\n\nPartners may join only if seats remain once all students have been placed. Please mention a guest in your reply rather than bringing one unannounced.\n\nBest wishes,\nFarida",
+      "questions": [
+        {
+          "q": "What can be inferred about a student who is not presenting at the colloquium?",
+          "opts": [
+            "An early reply will improve the student's chances of a seat.",
+            "The student may attend only if accompanied by a partner.",
+            "The student must wait for presenters to reply before answering.",
+            "The student is invited to the colloquium but not to the dinner."
+          ],
+          "skill": "inference",
+          "why": "Presenters have priority, and 'remaining seats will be allocated in the order in which replies arrive', so other students who reply quickly are more likely to get a place. Partners are admitted only after students, not as a condition of a student's attendance."
+        },
+        {
+          "q": "Why does Farida ask people who withdraw to let her know at least two days in advance?",
+          "opts": [
+            "The department is charged for each place that has been confirmed.",
+            "The visiting translator wishes to know in advance who is coming.",
+            "The Senate Room has to be booked again two days before the event.",
+            "Students who withdraw late will lose their priority at future events."
+          ],
+          "skill": "detail",
+          "why": "She gives the reason directly: 'the caterer bills us for every confirmed place'. Nothing is said about the translator's wishes, the room booking or future events."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "catering",
+      "title": "Order form on a campus catering website",
+      "body": "# Greenleaf Kitchen: Campus Catering Order Form\nOrders must be placed at least three working days before the event. Minimum of 10 servings per item.\nItem | Price per serving | Notes\nMezze platter | $6.50 | Vegan; contains sesame\nChicken shawarma wraps | $8.00 | Halal\nLentil and squash soup | $4.75 | Vegetarian; served hot\nFruit and pastry tray | $5.25 | Contains nuts\n\n**Conditions**\nDelivery anywhere on campus is free for orders over $150; otherwise a $20 fee applies. Hot items can be supplied only to rooms with a power outlet for the warmer. Orders cancelled less than 48 hours before the event are charged at 50%. Student clubs paying through a university account receive 10% off the food total, but club orders do not qualify for free delivery, whatever their size.",
+      "questions": [
+        {
+          "q": "A student club pays through its university account for an order worth $240. How much will it pay for delivery?",
+          "opts": [
+            "$20, as club orders are excluded from free delivery",
+            "Nothing, because the order is well above $150",
+            "$18, since the club's 10% reduction applies to the fee as well",
+            "$10, because half the fee is waived for student clubs"
+          ],
+          "skill": "inference",
+          "why": "Club orders 'do not qualify for free delivery, whatever their size', so the standard $20 fee applies even though the order is over $150. The 10% discount is stated to apply to the food total, not the fee, and no half fee is mentioned."
+        },
+        {
+          "q": "Which item can be served to guests who eat no animal products and are allergic to nuts?",
+          "opts": [
+            "The mezze platter",
+            "The lentil and squash soup",
+            "The fruit and pastry tray",
+            "The chicken shawarma wraps"
+          ],
+          "skill": "detail",
+          "why": "Only the mezze platter is labeled vegan, and it contains sesame, not nuts. The soup is only vegetarian, which does not rule out dairy, and the tray contains nuts."
+        },
+        {
+          "q": "An event planned for noon on Friday is called off at 9 a.m. on Thursday. What will the customer be charged?",
+          "opts": [
+            "Half the value of the order",
+            "Nothing, as notice was given a day early",
+            "The full value, since the food is already prepared",
+            "Only the delivery fee for the order"
+          ],
+          "skill": "inference",
+          "why": "Thursday at 9 a.m. is only 27 hours before the event, which is less than 48 hours, so the cancellation is 'charged at 50%'. A day's notice is not enough to avoid the charge."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geology",
+      "title": "Dunes in Motion",
+      "text": "A sand dune may look like a fixed feature of the landscape, but most dunes are traveling, sometimes by tens of meters a year. The movement is not that of a solid body. Rather, the dune is continually dismantled on one side and rebuilt on the other, so that the form advances while individual grains spend most of their time at rest.\n\nWind seldom carries sand grains high into the air; most travel in short hops, a process called saltation, striking the surface and dislodging others as they land. On the gentle windward slope, this traffic carries sand up to the crest. Beyond it, sheltered from the wind, grains settle and accumulate until the steep leeward face becomes unstable and slips in a small avalanche. Each avalanche adds a thin, inclined layer to the downwind side, and the dune creeps forward.\n\nBecause a tall dune contains far more sand than a low one, it must shift a greater volume to advance the same distance; small dunes therefore tend to overtake larger ones. The inclined layers, meanwhile, can outlast the dune itself. Preserved in ancient sandstones as cross-bedding, they record the direction of winds that blew millions of years ago.",
+      "questions": [
+        {
+          "q": "Why does the author state that a dune's movement \"is not that of a solid body\"?",
+          "opts": [
+            "To stress that the dune is taken apart and rebuilt as it goes",
+            "To explain why dunes rarely move more than a few meters a year",
+            "To suggest that the grains within a dune are constantly moving",
+            "To contrast dunes with landforms that stay permanently in place"
+          ],
+          "skill": "function",
+          "why": "The next sentence explains the remark: the dune is 'continually dismantled on one side and rebuilt on the other'. The passage says grains are mostly at rest and that dunes may travel tens of meters a year."
+        },
+        {
+          "q": "The word \"dislodging\" in the passage is closest in meaning to",
+          "opts": [
+            "knocking loose",
+            "burying",
+            "slowing down",
+            "sorting by size"
+          ],
+          "skill": "vocabulary",
+          "why": "Grains that land strike the surface and set other grains in motion, that is, they knock them loose from where they were lying."
+        },
+        {
+          "q": "According to paragraph 2, what causes the small avalanches on a dune?",
+          "opts": [
+            "Sand piles up on the sheltered side until the slope gives way.",
+            "Wind blowing over the crest strikes the steep face directly.",
+            "Hopping grains strike the leeward face and knock it loose.",
+            "The gentle windward slope grows too steep for grains to climb."
+          ],
+          "skill": "detail",
+          "why": "Beyond the crest, 'sheltered from the wind, grains settle and accumulate until the steep leeward face becomes unstable'. The leeward face is protected from the wind, and saltation is described on the windward side."
+        },
+        {
+          "q": "What can be inferred about two dunes of different heights driven by the same wind?",
+          "opts": [
+            "The lower dune will travel the greater distance in a given time.",
+            "The taller dune will move faster because it catches more of the wind.",
+            "Both will advance at the same rate, since the wind acting on them is equal.",
+            "The lower dune must lose its sand to the taller one before it can move."
+          ],
+          "skill": "inference",
+          "why": "A tall dune 'must shift a greater volume to advance the same distance', which is why small dunes 'tend to overtake larger ones'. The smaller dune therefore covers more ground in the same period."
+        },
+        {
+          "q": "What does the passage imply about cross-bedding found in an ancient sandstone?",
+          "opts": [
+            "The tilt of its layers reveals which way the wind once blew.",
+            "Its thickness shows how tall the original dune grew before it stopped.",
+            "It forms only where a small dune has overtaken a larger one.",
+            "It proves that ancient winds were stronger than those of today."
+          ],
+          "skill": "inference",
+          "why": "The inclined layers are laid down on the downwind side of a dune, so their slope preserves the wind's direction; the passage says they 'record the direction of winds'. Nothing is said about dune height or wind strength."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "computer science",
+      "title": "The Logic of the Crowd",
+      "text": "Crowdsourcing divides a large task into many small ones and distributes them, usually over the internet, to people who are neither employed nor vetted by whoever posts the work. Its appeal lies in tasks that remain easy for humans but difficult for software: judging whether an image shows a galaxy of a particular shape, say, or whether two scanned signatures match.\n\nThe obvious objection is that anonymous contributors will be careless or mistaken. Designers seldom try to eliminate such errors at the source. Instead, they assign each item to several contributors and combine the answers, on the reasoning that independent mistakes tend to scatter while correct judgments converge. Many systems also slip in test items whose answers are already known and give greater weight to contributors who handle them well.\n\nThe safeguard has a precondition that is easily overlooked: independence. If contributors can see one another's answers, or share the same misleading cue, their errors cease to cancel out and instead reinforce one another, so that a confident majority may be confidently wrong. Redundancy, in other words, protects against noise, not against bias. Aggregation multiplies the value of independent judgment; it cannot manufacture it.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, which kind of task is crowdsourcing best suited to?",
+          "opts": [
+            "One that people find simple but software finds hard",
+            "One that requires contributors with specialist training",
+            "One that cannot easily be split into smaller parts",
+            "One in which a single expert's judgment is decisive"
+          ],
+          "skill": "detail",
+          "why": "Its appeal 'lies in tasks that remain easy for humans but difficult for software'. Contributors are not vetted, so specialist training is not assumed, and the method depends on dividing work into small parts."
+        },
+        {
+          "q": "The word \"vetted\" in the passage is closest in meaning to",
+          "opts": [
+            "screened",
+            "paid",
+            "trained",
+            "contacted"
+          ],
+          "skill": "vocabulary",
+          "why": "To vet people is to check them carefully before accepting them; the contributors are not screened by those who post the work. 'Paid' is close to 'employed', a separate word in the sentence."
+        },
+        {
+          "q": "Why do designers assign each item to several contributors?",
+          "opts": [
+            "So that scattered errors are outweighed by answers that agree",
+            "So that careless contributors can be found and removed",
+            "So that contributors can review and correct one another's answers",
+            "So that large tasks are completed much more quickly"
+          ],
+          "skill": "purpose",
+          "why": "They combine the answers 'on the reasoning that independent mistakes tend to scatter while correct judgments converge'. Contributors seeing each other's answers is exactly what the third paragraph warns against."
+        },
+        {
+          "q": "Which practice would most clearly undermine the safeguard discussed in paragraph 3?",
+          "opts": [
+            "Showing contributors a running tally of earlier answers",
+            "Allowing some contributors to answer far more items than others",
+            "Mixing items with known answers in among the real ones",
+            "Accepting contributors who make random errors now and then"
+          ],
+          "skill": "inference",
+          "why": "The safeguard depends on independence, and it fails 'if contributors can see one another's answers'. Random errors are the 'noise' that redundancy handles well, and known-answer items are part of the design."
+        },
+        {
+          "q": "What does the author mean by saying that aggregation \"cannot manufacture\" independent judgment?",
+          "opts": [
+            "Pooling answers helps only if they were reached separately.",
+            "A crowd is generally less reliable than one trained expert.",
+            "Software will eventually replace human contributors entirely.",
+            "Contributors need to be paid more to make careful judgments."
+          ],
+          "skill": "inference",
+          "why": "Combining answers 'multiplies the value' of independence but cannot create it: if the judgments were not independent to begin with, pooling them only reinforces shared errors. The author does not compare crowds with experts."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "archaeology",
+      "text": "Some of the oldest known musical instruments are flutes made from bone. Archaeologists have found examples in caves in southern Germany [that] are more than thirty-five thousand [years] old. The flutes were carved [from] the wing [bones] of large birds and from mammoth ivory, and [each] has a row of finger [holes]. Researchers have [made] copies of them and [found] that they can play [several] different notes. This suggests that music was already an [important] part of human life.",
+      "why": [
+        "Relative pronoun introducing a clause that describes the examples.",
+        "'Thirty-five thousand years old' states an age.",
+        "'Carved from' a material; it parallels 'from mammoth ivory' later in the sentence.",
+        "Birds' wings contain bones; a plural noun is needed after 'the wing'.",
+        "Singular determiner before the singular verb 'has': every flute has holes.",
+        "'Finger holes' are the openings a player covers with the fingers.",
+        "Past participle after 'have'; to 'make copies' is the collocation.",
+        "Second past participle joined by 'and': researchers discovered, or found, something.",
+        "Determiner before the plural 'different notes', meaning more than two.",
+        "Adjective before 'part'; music mattered, so it was an important part of life."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "fundraising",
+      "title": "Flyer in the student union building",
+      "body": "# Used Book and Record Sale\n**Organized by the Campus Radio Club**\n**Friday, March 14, 10 a.m. to 4 p.m., Student Union Lobby**\n- Paperbacks $1, hardcovers $3, vinyl records $5\n- After 2 p.m.: fill a bag with anything for $10\n- Cash only, please\nAll money raised goes toward new microphones for our studio.\nWant to donate? Drop off books or records at the radio station office, Room 112, by Wednesday, March 12.",
+      "questions": [
+        {
+          "q": "What will the money from the sale be used for?",
+          "opts": [
+            "Equipment for the club's studio",
+            "Repairs to the Student Union lobby",
+            "New books for the campus library",
+            "Advertising for the radio station"
+          ],
+          "skill": "purpose",
+          "why": "The flyer says that all money raised 'goes toward new microphones for our studio'. The lobby is only where the sale takes place."
+        },
+        {
+          "q": "What can be inferred about shoppers who come after 2 p.m.?",
+          "opts": [
+            "They can get many items for one price.",
+            "They can pay by card instead of cash.",
+            "They can drop off books to donate.",
+            "They will find that the records are gone."
+          ],
+          "skill": "inference",
+          "why": "After 2 p.m. shoppers can 'fill a bag with anything for $10', so several items cost one fixed amount. The sale is cash only, and donations must be dropped off by Wednesday."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "library services",
+      "title": "Sign on the library's laptop lending lockers",
+      "body": "# Laptop Lending Lockers (Library, Level 2)\n1. Tap your student card on the screen to start.\n2. Choose a laptop. The door of its locker will open automatically.\n3. Unplug the laptop and close the door firmly.\nBorrowing and renewing are free. Laptops returned late are charged $2 per hour.\nLoans last 4 hours. If no one is on the waiting list, you may tap your card at any locker to renew your loan for another 4 hours.\nNever leave a laptop unattended. Staff at the help desk can lend you a charger or headphones.",
+      "questions": [
+        {
+          "q": "What must users do before they can borrow a laptop?",
+          "opts": [
+            "Identify themselves with their card",
+            "Ask a staff member to open a locker",
+            "Collect a charger from the help desk",
+            "Pay for the hours they plan to use it"
+          ],
+          "skill": "detail",
+          "why": "Step one is to 'tap your student card on the screen to start'. The lockers open automatically, chargers are optional, and borrowing is free."
+        },
+        {
+          "q": "When does a user have to pay?",
+          "opts": [
+            "When a laptop is brought back after the loan has ended",
+            "When a loan is renewed for another four hours",
+            "When a charger is borrowed from the help desk",
+            "When the user joins the waiting list"
+          ],
+          "skill": "detail",
+          "why": "'Borrowing and renewing are free. Laptops returned late are charged $2 per hour.' Nothing suggests that chargers cost money."
+        },
+        {
+          "q": "What should a user probably do if the loan is ending and other students are on the waiting list?",
+          "opts": [
+            "Return the laptop to a locker",
+            "Tap the card again to renew the loan",
+            "Pay a small fee for an extra hour",
+            "Ask the help desk for a different laptop"
+          ],
+          "skill": "inference",
+          "why": "A loan may be renewed only 'if no one is on the waiting list', so when others are waiting, the user should bring the laptop back. Keeping it would lead to late charges."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "technology",
+      "text": "Additive manufacturing, popularly called three-dimensional printing, builds an object layer by layer from a digital model. This reverses the [logic] of conventional machining, [which] removes material from a solid [block] until only the desired shape [remains]. Because no cutting tool needs to [reach] the interior, designers can produce [hollow] lattices and internal channels that would [otherwise] be impossible to fabricate. The [technique] is less suited to mass production, [however], since printing each part [individually] is slow compared with molding.",
+      "why": [
+        "Noun after 'reverses the'; what is reversed is the underlying principle, or logic, of the older method.",
+        "Non-defining relative pronoun after a comma, referring to 'conventional machining'.",
+        "'A solid block' of material is what machining starts from.",
+        "Singular verb after 'only the desired shape': what is left at the end remains.",
+        "Base verb after 'needs to'; a tool must get to, or reach, the inside of an object.",
+        "Adjective before 'lattices'; structures with empty space inside are hollow.",
+        "'Would otherwise' introduces what would be true without the new method.",
+        "Singular noun after 'The', referring back to additive manufacturing as a method.",
+        "Contrast marker set off by commas, introducing a drawback after the advantages.",
+        "Adverb after 'each part'; parts printed one at a time are made individually."
+      ],
+      "alt": { "3": ["blank"] }
+    },
+    {
+      "type": "academic",
+      "topic": "history",
+      "title": "Who Invented Paper?",
+      "text": "Chinese official histories attribute the invention of paper to Cai Lun, a court official who in 105 CE presented the emperor with sheets made from tree bark, hemp, old rags and fishing nets. For centuries the attribution went unchallenged, and Cai Lun was venerated in some regions as the patron of papermakers.\n\nArchaeology has complicated the story. Excavations in northwestern China have yielded fragments of paper from tombs and garrison sites dated, in some cases, two centuries or more before Cai Lun's lifetime. Most of this early material is coarse, and some of it seems to have served for wrapping rather than writing. What Cai Lun can more plausibly be credited with, then, is refining an existing craft and, perhaps more consequentially, securing it official recognition.\n\nThat recognition mattered because the Han state ran on documents. Bamboo strips, the standard writing surface, were bulky, while silk was prohibitively costly for routine records. A cheap, light medium suited the needs of a vast administration, and its adoption probably owed as much to bureaucratic demand as to any single technical advance. The tidy story of a lone inventor, in short, compresses a long process into a memorable moment, much as histories of other technologies tend to do.",
+      "questions": [
+        {
+          "q": "The word \"venerated\" in the passage is closest in meaning to",
+          "opts": [
+            "revered",
+            "imitated",
+            "remembered",
+            "employed"
+          ],
+          "skill": "vocabulary",
+          "why": "To be venerated as a patron is to be honored with deep respect, that is, revered. 'Remembered' is weaker: it does not express the respect implied by the word."
+        },
+        {
+          "q": "What can be inferred from the remark that much early paper was coarse and that some was used for wrapping?",
+          "opts": [
+            "It had not yet become a convenient surface for writing.",
+            "It was made from different plants than Cai Lun's paper.",
+            "It was produced by soldiers rather than by craftsmen.",
+            "It has been dated to the wrong period by archaeologists."
+          ],
+          "skill": "inference",
+          "why": "The remark leads to the conclusion that Cai Lun refined 'an existing craft': the earlier material existed but was rough and not always used for writing. The passage does not question the dating or say who made it."
+        },
+        {
+          "q": "What does the author suggest about Cai Lun's most significant contribution?",
+          "opts": [
+            "It may have been more institutional than technical.",
+            "It lay in discovering that bark could be made into sheets.",
+            "It was invented by officials hoping to please the emperor.",
+            "It went unrecognized until the tombs were excavated."
+          ],
+          "skill": "inference",
+          "why": "Besides refining the craft, he secured it 'official recognition', which the author calls 'perhaps more consequentially', and the next paragraph explains why that recognition mattered to the state."
+        },
+        {
+          "q": "According to paragraph 3, why was a new writing material valuable to the Han state?",
+          "opts": [
+            "Existing materials were too bulky or too costly for routine records.",
+            "Silk was needed in growing quantities for trade with other states.",
+            "Bamboo was becoming scarce as forests were cleared for farms.",
+            "Officials wanted records that could not be easily altered."
+          ],
+          "skill": "detail",
+          "why": "Bamboo strips 'were bulky, while silk was prohibitively costly for routine records', so a cheap, light medium suited a large administration. Trade, scarcity and forgery are not mentioned."
+        },
+        {
+          "q": "How does the author regard the story of a single inventor of paper?",
+          "opts": [
+            "As a common simplification that hides a gradual process",
+            "As a later fabrication with no basis in the historical record",
+            "As accurate for China but misleading for other technologies",
+            "As an account that archaeology has now entirely confirmed"
+          ],
+          "skill": "attitude",
+          "why": "The story 'compresses a long process into a memorable moment, much as histories of other technologies tend to do'. The author does not call it pure invention, since official histories really do credit Cai Lun, and archaeology has complicated rather than confirmed it."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "campus facilities",
+      "text": "For the life of me, I can't remember where I parked the car this morning.",
+      "opts": ["Did you come in by the north gate or the south one?", "I parked mine right next to the library.", "Your memory's always been better than mine.", "Parking costs four dollars an hour now."],
+      "skill": "inference",
+      "why": "'For the life of me, I can't...' stresses that the speaker has tried hard and failed to remember. A question that helps narrow down where the car might be is the useful reply. The others talk about the listener's own parking, memory in general, or prices."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "group work",
+      "text": "I'm not convinced the library is the ideal spot for a group rehearsal.",
+      "opts": ["Fair point. Shall we book a seminar room instead?", "It has the largest collection in the city.", "I'm convinced the rehearsal went really well.", "The group meets there every other Tuesday."],
+      "skill": "inference",
+      "why": "The speaker is politely objecting to the library because a rehearsal would be noisy there. The reply accepts the objection and proposes an alternative. The other replies pick up 'library', 'convinced' and 'group' without addressing the concern."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "everyday requests",
+      "text": "Mind if I borrow your charger? Mine's finally given up on me.",
+      "opts": ["Go ahead. Just leave it on my desk afterwards.", "I don't mind giving it up for a week or two.", "Charging usually takes a couple of hours.", "Don't give up. You've nearly finished."],
+      "skill": "purpose",
+      "why": "'Mind if I borrow...?' asks for permission, and 'given up on me' means her charger has stopped working. Granting permission with a small condition is the natural answer. The distractors misuse 'give up'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "travel plans",
+      "text": "I thought you'd be halfway to Toronto for that conference by now.",
+      "opts": ["It got pushed back to next month.", "Yes, Toronto's a great city to visit.", "I'm about halfway through my paper.", "It's about four hours away by train."],
+      "skill": "inference",
+      "why": "The speaker is surprised that the listener has not left yet. Explaining that the conference was postponed accounts for it. The other replies do not explain why the listener has not gone."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus jobs",
+      "text": "Running orientation week single-handed is a pretty tall order, isn't it?",
+      "opts": ["It is, so I've asked two volunteers to help out.", "Yes, it's the tallest building on the campus.", "I ordered everything last week, actually.", "Orientation week begins on the twentieth."],
+      "skill": "inference",
+      "why": "'A tall order' is a task that is very hard to achieve, and 'single-handed' means alone. Agreeing and explaining how the load will be shared answers the concern. The distractors take 'tall' and 'order' literally or give a date."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "coursework",
+      "text": "There's no way that essay's due tomorrow, is there?",
+      "opts": ["I'm afraid so. Have a look at the course page.", "There's a way through the park, yes.", "I'll lend you my essay tomorrow.", "I wrote mine on the bus this morning."],
+      "skill": "inference",
+      "why": "'There's no way..., is there?' shows that the speaker hopes the deadline is wrong. The reply confirms the bad news and points to where it can be checked. The others echo 'way' and 'tomorrow' or ignore the question."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "deadlines",
+      "text": "We could always ask Professor Haddad for an extension.",
+      "opts": ["Worth a try, though she's strict about deadlines.", "She always asked for one, didn't she?", "The extension cable is under the desk by the window.", "We could, but it's always been on Mondays."],
+      "skill": "inference",
+      "why": "The speaker suggests requesting more time. The reply agrees that it is worth trying but warns that it may not work. 'Extension' does not refer to a cable here."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "events",
+      "text": "I thought Samir was taking care of the projector for the workshop.",
+      "opts": ["He was, but he got called into work. I'll pick it up.", "The workshop starts at ten, as far as I know.", "Yes, he takes very good care of his things.", "So did I. It was a great film."],
+      "skill": "inference",
+      "why": "The speaker is surprised that the projector is not yet arranged. The reply explains what changed and who will deal with it now. 'Taking care of' means being responsible for a task, not looking after possessions."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "moving house",
+      "text": "Those boxes look a lot heavier than they really are, believe me.",
+      "opts": ["Oh good. Then I'll take two at once.", "I believe they're about ten kilos each.", "They look much lighter from over here.", "Yes, I've already looked inside them."],
+      "skill": "inference",
+      "why": "The speaker is reassuring the listener that the boxes are light. Deciding to carry two at once shows the listener has understood. The distractors echo 'look' and 'believe' or contradict what was said."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "timetables",
+      "text": "Honestly, the new timetable's a bit of a mixed bag.",
+      "opts": ["True. Fewer early starts, but more evening classes.", "Which bag did you put it in?", "Honestly, I liked the old one better.", "It's printed on the back page of the student handbook."],
+      "skill": "inference",
+      "why": "'A mixed bag' means something with both good and bad points. The reply names one advantage and one drawback. Preferring the old timetable outright ignores the balanced judgment, and the others take 'bag' literally or give a location."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "campus services",
+      "text": "The jury's still out on whether the library's new late hours will stick.",
+      "opts": ["Let's hope so. The late opening's been a lifesaver.", "I didn't know you'd been called for jury duty.", "The library opens at eight, as far as I know.", "Yes, they stuck the notice on the main door."],
+      "skill": "inference",
+      "why": "'The jury's still out' means that no decision has been made yet, here about keeping the longer opening hours. Hoping they stay, with a reason, is the natural response. The others take 'jury' and 'stick' literally or give an unrelated time."
+    },
+    {
+      "type": "conversation", "topic": "train ticket",
+      "context": "Listen to a conversation at the ticket office of a train station.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. I'd like to move my ticket to Glasgow from the two fifteen to the five forty, please." },
+        { "voice": "uk_m1", "text": "Let's have a look. Ah, this is an advance fare. Those can only be changed until six in the evening the day before you travel." },
+        { "voice": "us_f1", "text": "Really? The website said you could change a ticket any time before departure." },
+        { "voice": "uk_m1", "text": "That's for flexible tickets. Yours is a saver. It's in the small print on your confirmation, I'm afraid." },
+        { "voice": "us_f1", "text": "So the ticket's just wasted?" },
+        { "voice": "uk_m1", "text": "Not at all. It's still valid on the two fifteen. Or I can upgrade it to a flexible fare. That's eighteen pounds today, and then the change costs nothing." },
+        { "voice": "us_f1", "text": "Hmm. If I take the two fifteen, I'll have to walk out of my meeting halfway through." },
+        { "voice": "uk_m1", "text": "Your call. The five forty's a lot quieter, if that helps." },
+        { "voice": "us_f1", "text": "Go on, then. I've waited three weeks for that meeting. Eighteen pounds is nothing next to that." }
+      ],
+      "questions": [
+        {
+          "q": "What had the woman misunderstood?",
+          "opts": [
+            "She thought a rule for one type of ticket applied to hers as well.",
+            "She thought her train left at five forty rather than two fifteen.",
+            "She thought the change had to be made by six the day before.",
+            "She thought she had already paid for a flexible ticket online."
+          ],
+          "skill": "inference",
+          "why": "The website's promise of changes 'any time before departure' applies to flexible tickets, but hers is a saver fare with a stricter rule. She knows her train times, and the six o'clock rule is what the agent tells her, not what she believed."
+        },
+        {
+          "q": "Why does the woman decide to pay the extra charge?",
+          "opts": [
+            "She would rather not cut her meeting short.",
+            "The later train will be much less crowded.",
+            "Her saver ticket can no longer be used at all.",
+            "The agent tells her the price will rise tomorrow."
+          ],
+          "skill": "detail",
+          "why": "Taking the earlier train would mean leaving her meeting halfway through, and she has 'waited three weeks for that meeting'. The quieter train is only a minor point the agent adds, and her ticket is still valid on the two fifteen."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "student records",
+      "context": "Listen to a conversation between a student and an assistant in the registrar's office.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi. My record says I failed Organic Chemistry Lab, section B. But I've never set foot in section B." },
+        { "voice": "us_f2", "text": "Let me pull it up. Okay, it shows you enrolled in B and never attended." },
+        { "voice": "au_m1", "text": "Right, because I switched to section D in the first week. I've been going to D all term, and I got an A minus there." },
+        { "voice": "us_f2", "text": "I see a grade for section D, but no enrollment behind it. So the switch was never processed. Did you fill in a change form?" },
+        { "voice": "au_m1", "text": "I didn't. The instructor said she'd sort it out. I've got her email saying she approved it." },
+        { "voice": "us_f2", "text": "That helps, but I can't accept a forwarded email. It has to come to this office from her university account." },
+        { "voice": "au_m1", "text": "And then the fail disappears?" },
+        { "voice": "us_f2", "text": "Once we have it, I'll move you into D, and the A minus replaces the fail, usually within two days." }
+      ],
+      "questions": [
+        {
+          "q": "What is the cause of the student's problem?",
+          "opts": [
+            "His move to a different section was never officially recorded.",
+            "He attended the wrong section of the lab for the whole term.",
+            "His instructor entered his grade under another student's name.",
+            "He missed too many lab sessions after changing sections."
+          ],
+          "skill": "detail",
+          "why": "He changed from section B to section D, but 'the switch was never processed', so the record still has him in B with no attendance. He did attend D, the section he had chosen."
+        },
+        {
+          "q": "What will the student most likely do next?",
+          "opts": [
+            "Ask his instructor to write to the office herself",
+            "Fill in a change form and return it in two days",
+            "Forward the instructor's email to the assistant",
+            "Start attending the lab sessions in section B"
+          ],
+          "skill": "prediction",
+          "why": "The assistant cannot accept a forwarded email; the approval must come 'from her university account', so the student needs the instructor to send it directly. Forwarding it himself is exactly what will not work."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "shared grocery order",
+      "context": "Listen to a conversation between two students who live in the same residence.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Marco, can I mention something about the grocery order while we wait?" },
+        { "voice": "us_m1", "text": "Sure. Is something missing again?" },
+        { "voice": "uk_f1", "text": "Not missing, exactly. The last two orders charged me for oat milk, and I don't drink it." },
+        { "voice": "us_m1", "text": "Oh no. That's Chloe's. The app splits anything without a name equally between everyone on the list." },
+        { "voice": "uk_f1", "text": "I guessed it was something like that. It's only a few dollars, but it adds up." },
+        { "voice": "us_m1", "text": "No, you're completely right. I'll send you the money back tonight." },
+        { "voice": "uk_f1", "text": "Thanks. Is there a way to stop it happening again?" },
+        { "voice": "us_m1", "text": "If everyone adds their own items, the app tags them automatically. I'll ask the group to do that from now on instead of texting me lists." },
+        { "voice": "uk_f1", "text": "Perfect. Oh, here's our bus." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's complaint?",
+          "opts": [
+            "She has been paying for an item that someone else uses.",
+            "Something she ordered has not been delivered twice in a row.",
+            "The man has stopped including her items in the order.",
+            "The app charges a fee each time an order is placed."
+          ],
+          "skill": "detail",
+          "why": "She has been charged for oat milk that she does not drink; it belongs to Chloe. She says that nothing is exactly missing."
+        },
+        {
+          "q": "What does the man plan to change about the way orders are made?",
+          "opts": [
+            "Each person will put their own items into the app.",
+            "Each person will pay him separately for every order.",
+            "He will divide the total equally among all the residents.",
+            "He will collect everyone's lists by text before ordering."
+          ],
+          "skill": "detail",
+          "why": "He says that if everyone adds their own items the app tags them, and he will ask the group to do that 'instead of texting me lists'. Splitting equally is what caused the problem."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "air travel",
+      "context": "Listen to an announcement at a departure gate in an airport.",
+      "voice": "au_m1",
+      "text": "Good afternoon, passengers on flight four one two to Lisbon. A correction to our earlier announcement. We told you that passengers connecting in Lisbon would need to collect their bags and check them in again. That was wrong, and I apologize for the confusion. Your bags are checked all the way through to your final destination, so you can go straight to your connecting gate. However, you will still need to pass through passport control in Lisbon, so please allow at least fifty minutes between flights. If your connection is shorter than that, see one of us at the desk before boarding, and we'll do what we can.",
+      "questions": [
+        {
+          "q": "What was incorrect in the earlier announcement?",
+          "opts": [
+            "That connecting passengers had to recheck their bags",
+            "That the flight would depart from a different gate",
+            "That passengers had to go through passport control in Lisbon",
+            "That connecting flights would leave from a separate terminal"
+          ],
+          "skill": "detail",
+          "why": "The speaker says the earlier statement that connecting passengers 'would need to collect their bags and check them in again' was wrong. Passport control is still required, so that part was not a mistake."
+        },
+        {
+          "q": "Who should speak to the staff at the desk?",
+          "opts": [
+            "Passengers with less than fifty minutes to make a connection",
+            "Passengers who have already collected their bags",
+            "Passengers whose final destination is Lisbon",
+            "Passengers who need help finding passport control"
+          ],
+          "skill": "detail",
+          "why": "Travelers are told to allow at least fifty minutes, and 'if your connection is shorter than that, see one of us at the desk before boarding'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student union event",
+      "context": "Listen to the host of an event at a student union.",
+      "voice": "us_f1",
+      "text": "Hi, everyone, and welcome to quiz night. Quick change to the rules this term. Last time a couple of teams were, let's say, getting a little help from the internet, so tonight all phones go into the envelopes on your tables, sealed, before the first round. If an envelope's been opened when we collect the answer sheets, that team loses the round. Now, we know some of you are on call for work or have family who might need you. If that's you, keep your phone, set it to silent, and sit at one of the tables along the back wall, where our volunteers can see you. Okay. Round one starts in five minutes.",
+      "questions": [
+        {
+          "q": "Why has the rule about phones been introduced?",
+          "opts": [
+            "Some players looked up answers during an earlier quiz.",
+            "Phones ringing disturbed the quiz on several occasions.",
+            "Teams have been taking photos of the answer sheets.",
+            "Volunteers found it hard to collect the sheets on time."
+          ],
+          "skill": "inference",
+          "why": "The host says some teams were 'getting a little help from the internet', a polite way of saying they searched for answers on their phones. Noise and photos are not mentioned."
+        },
+        {
+          "q": "What must people who need to keep their phones do?",
+          "opts": [
+            "Sit where the volunteers can see them",
+            "Seal their phones in an envelope after each round",
+            "Hand their phones to a volunteer at the back",
+            "Tell the host before every round begins"
+          ],
+          "skill": "detail",
+          "why": "People who are on call may keep their phones on silent but must 'sit at one of the tables along the back wall, where our volunteers can see you'. They do not hand the phones over."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "rail travel",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "uk_m1",
+      "text": "Your attention, please. This is a correction to an earlier announcement about the ten forty service to Brighton, departing from platform four. We said that this train would call at all stations. In fact, today it will not stop at Hassocks or Burgess Hill. Passengers for those two stations should instead take the ten fifty-two stopping service from platform two, which arrives at Hassocks at eleven thirty-one. Tickets for the ten forty will be accepted on that train. Passengers travelling to Brighton itself are not affected and should board the ten forty as planned. We apologize for any inconvenience this may cause.",
+      "questions": [
+        {
+          "q": "What has changed about the ten forty train?",
+          "opts": [
+            "It will now pass through two stations without stopping.",
+            "It will now depart from platform two instead of four.",
+            "It will now terminate before it reaches Brighton.",
+            "It will now leave twelve minutes later than planned."
+          ],
+          "skill": "detail",
+          "why": "The earlier announcement said it would call at all stations, but 'today it will not stop at Hassocks or Burgess Hill'. It still leaves from platform four and goes to Brighton."
+        },
+        {
+          "q": "What can be inferred about a passenger going to Burgess Hill who already has a ticket for the ten forty?",
+          "opts": [
+            "The passenger can use the same ticket on a later train.",
+            "The passenger will need to buy a new ticket for platform two.",
+            "The passenger should travel to Brighton and come back.",
+            "The passenger will reach Burgess Hill before eleven."
+          ],
+          "skill": "inference",
+          "why": "Burgess Hill passengers are told to take the ten fifty-two, and 'tickets for the ten forty will be accepted on that train', so no new ticket is needed."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "climate and weather", "title": "Trade Winds and the Age of Sail",
+      "context": "Listen to part of a talk in a climate science class.",
+      "voice": "us_m2",
+      "text": "So, the trade winds. Over most of the tropics, near the surface, the wind blows steadily from the east and slightly toward the equator. Why? Start at the equator itself. The sun heats the air there strongly, it rises, and up high it flows away toward the poles. Around thirty degrees north and south, that air sinks again and flows back toward the equator along the surface. Now, if the Earth didn't spin, that return flow would come straight from the north or south. But because the planet rotates beneath it, the moving air gets deflected, and it ends up blowing from the east. Hence the steady northeasterlies and southeasterlies. Oh, and a quick aside about the name. People assume trade winds are named after commerce. Actually, an older meaning of trade was a track or a regular course, and a wind that blew trade blew steadily in one direction. Commerce came along later, though sailors certainly profited. Think about what this meant before engines. If you wanted to cross the Atlantic from Europe, you'd sail south first, down toward the Canary Islands, pick up the trades, and let them carry you west. Coming home, the trades are dead against you. So what did sailors do? They swung north, into the middle latitudes, where the prevailing winds blow from the west, and rode those back. The ocean, in other words, had invisible roads, and they weren't the shortest routes on the map.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How a steady pattern of winds arises and how sailors used it to plan their routes",
+            "Why sailing ships stopped crossing the Atlantic once engines were invented",
+            "How heat at the poles drives winds toward the equator in both hemispheres",
+            "Why merchant ships preferred to sail by way of the Canary Islands"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains how heating, sinking air and the Earth's rotation produce the trade winds, then shows how sailors used them and the westerlies to cross the Atlantic. The Canary Islands are one detail of that explanation."
+        },
+        {
+          "q": "According to the professor, why do the trade winds blow from the east rather than straight from the north or south?",
+          "opts": [
+            "The rotation of the Earth turns the moving air aside.",
+            "The air rising at the equator pulls it toward the west.",
+            "It meets the westerly winds of the middle latitudes.",
+            "It is heated unevenly as it crosses the open ocean."
+          ],
+          "skill": "detail",
+          "why": "Without rotation the return flow would come straight from the north or south, but 'because the planet rotates beneath it, the moving air gets deflected' and ends up blowing from the east."
+        },
+        {
+          "q": "Why does the professor mention the older meaning of the word trade?",
+          "opts": [
+            "To correct a common belief about where the name of the winds comes from",
+            "To show that merchants were the first to understand the winds",
+            "To explain why sailors chose to avoid the middle latitudes",
+            "To suggest that the winds change direction over long periods"
+          ],
+          "skill": "function",
+          "why": "He says people 'assume trade winds are named after commerce', and then explains that the name really refers to a steady course. The aside corrects that assumption."
+        },
+        {
+          "q": "What can be inferred about a ship sailing back to Europe from the Caribbean?",
+          "opts": [
+            "It would take a longer route to catch favorable winds.",
+            "It would follow the same path it took on the outward voyage.",
+            "It would travel close to the equator to avoid the westerly winds.",
+            "It would have to wait for the trade winds to change direction."
+          ],
+          "skill": "inference",
+          "why": "On the way home the trades are 'dead against you', so sailors swung north to ride the westerlies, and the professor adds that these invisible roads 'weren't the shortest routes on the map'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "zoology", "title": "How Sea Turtles Find Their Way",
+      "context": "Listen to part of a talk in a zoology class.",
+      "voice": "uk_f1",
+      "text": "Picture a loggerhead turtle hatching on a beach in Florida. It's a few centimeters long, it has never seen the ocean, and within minutes it has to find it. How? The first cue is light. On a natural beach, the horizon over the sea is brighter than the land behind, with its dunes and vegetation, so the hatchlings head for the brightness. Which, incidentally, is why lights from beachfront buildings are such a problem. Hatchlings crawl toward the street instead. Once they're in the water, they switch cues. They swim into the waves, which near the shore are rolling in from the open sea, so that takes them away from land. After that, things get more interesting. The Earth's magnetic field isn't the same everywhere. Its strength varies, and so does the angle at which the field lines meet the surface. Together, those two features give many locations a kind of signature. In experiments, researchers placed young turtles in tanks and surrounded them with magnetic fields matching particular points along the edge of the North Atlantic current system. The turtles turned in directions that, in the real ocean, would have kept them inside the current. Not bad for an animal that had never been there. And there's evidence that adult females, returning to nest decades later, use the magnetic signature of their home beach, which may explain why nesting sites shift slightly as the field itself slowly drifts.",
+      "questions": [
+        {
+          "q": "What is the main topic of the talk?",
+          "opts": [
+            "The series of cues that sea turtles rely on to navigate at different stages",
+            "The reasons why loggerhead turtles choose Florida beaches for nesting",
+            "The damage that coastal buildings do to the habitats of sea turtles",
+            "The methods scientists use to measure the Earth's magnetic field"
+          ],
+          "skill": "main_idea",
+          "why": "The professor follows a turtle from the beach, where it uses light, to the shallows, where it uses waves, and then to the open ocean and adulthood, where it uses the magnetic field. Lighting and the experiment are parts of that account."
+        },
+        {
+          "q": "According to the professor, what helps a hatchling to find the sea?",
+          "opts": [
+            "The sky above the water is brighter than the land.",
+            "The sound of the waves carries across the beach.",
+            "The sand becomes cooler closer to the water.",
+            "The beach slopes gently down toward the sea."
+          ],
+          "skill": "detail",
+          "why": "'The horizon over the sea is brighter than the land behind', so the hatchlings head toward the brightness. Waves become the cue only once they are in the water."
+        },
+        {
+          "q": "Why does the professor describe the experiment with the tanks?",
+          "opts": [
+            "To show that hatchlings respond to the magnetic fields of unvisited places",
+            "To show that turtles in tanks lose their sense of direction without waves",
+            "To explain how researchers discovered that the Earth's magnetic field drifts",
+            "To argue that turtles raised in captivity cannot survive in the open ocean"
+          ],
+          "skill": "function",
+          "why": "The young turtles, exposed to fields matching points along the current, turned in directions that would keep them in it, which the professor calls impressive 'for an animal that had never been there'."
+        },
+        {
+          "q": "What does the professor imply about the nesting sites of adult females?",
+          "opts": [
+            "Their location may follow gradual changes in the magnetic field.",
+            "They are chosen according to how dark the beach is at night.",
+            "They are found by following the same currents used by hatchlings.",
+            "They have stayed in exactly the same places for centuries."
+          ],
+          "skill": "inference",
+          "why": "If females find home using its magnetic signature, then as 'the field itself slowly drifts', the spot matching that signature moves too, which 'may explain why nesting sites shift slightly'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "campus life",
+      "text": "Are you saving this chair for anyone, or is it free?",
+      "opts": ["It's free. Help yourself.", "I saved some money last year.", "No, it cost a lot.", "My friend sat there yesterday."],
+      "skill": "purpose",
+      "why": "The speaker wants to know if the chair can be used. Saying it is free and inviting the speaker to take it answers the request. The distractors confuse 'saving' and 'free' with money."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "shopping",
+      "text": "What time does the campus bookshop open on Saturdays?",
+      "opts": ["Not until ten, I'm afraid.", "It's next to the bank.", "I bought three novels there.", "On Sundays it's closed."],
+      "skill": "purpose",
+      "why": "The question asks for a time on Saturdays. Only the first reply gives one. The others give a place, a past purchase, or information about a different day."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "events",
+      "text": "Could you give me a hand moving these tables into the hall?",
+      "opts": ["Sure. I'll take that end.", "The hall is really big.", "I moved here last year.", "My hands are cold."],
+      "skill": "purpose",
+      "why": "'Give me a hand' means help. Agreeing and taking one end of a table accepts the request. The distractors react to 'hand', 'hall' and 'moving'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "lost items",
+      "text": "I can't find my student card anywhere this morning.",
+      "opts": ["Could it be in your other jacket?", "It costs five dollars.", "I found the morning lecture boring.", "Cards are sold downstairs."],
+      "skill": "inference",
+      "why": "The speaker has lost something and needs help. Suggesting a place to look is the helpful reply. The others pick up 'find', 'card' and 'morning'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "class trips",
+      "text": "So how was the class trip to the science museum?",
+      "opts": ["Better than I expected, actually.", "We went on the big yellow bus, actually.", "It's open until six.", "I'd like to go there."],
+      "skill": "inference",
+      "why": "'How was...?' asks for an opinion of the experience. The reply gives one. 'We went by bus' answers 'how did you get there', a different question."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "meetings",
+      "text": "Would you rather meet before lunch or after it?",
+      "opts": ["After suits me better.", "I'm not hungry yet.", "We met last Friday.", "Lunch is in the cafeteria."],
+      "skill": "purpose",
+      "why": "The speaker offers a choice of two times. Choosing one of them answers the question. The others respond to 'lunch' or 'meet' only."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "office equipment",
+      "text": "The printer on this floor has run out of paper again.",
+      "opts": ["There's a box in the cupboard.", "I printed it last night.", "This floor is very quiet.", "Yes, it's a new printer."],
+      "skill": "inference",
+      "why": "The remark points to a problem that needs fixing. Saying where more paper is kept solves it. The others echo 'printer' and 'floor'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "classes",
+      "text": "Do you want to walk over to the lecture together?",
+      "opts": ["Sure, let me grab my bag.", "I walked there yesterday.", "It starts at nine.", "It's a good lecture."],
+      "skill": "purpose",
+      "why": "This is an invitation. The reply accepts it and asks for a moment to get ready. The others give past information, a time, or an opinion."
+    },
+    {
+      "type": "conversation", "topic": "photo contest",
+      "context": "Listen to a conversation between two students waiting at a bus stop.",
+      "turns": [
+        { "voice": "au_f1", "text": "Diego, are you entering the photography club contest? I've got till the end of the month, so I'm taking pictures all weekend." },
+        { "voice": "us_m1", "text": "Hana, didn't you see the email? They moved the deadline. It's this Sunday at midnight now." },
+        { "voice": "au_f1", "text": "This Sunday? Why?" },
+        { "voice": "us_m1", "text": "The judges are away next month, so they need the photos early." },
+        { "voice": "au_f1", "text": "Oh no. Well, at least I can send three photos." },
+        { "voice": "us_m1", "text": "Actually, that changed too. It's one photo per person this year." },
+        { "voice": "au_f1", "text": "Just one? That makes it harder. I've got about twenty good ones from the trip to the lake." },
+        { "voice": "us_m1", "text": "Then you don't need to take new ones. Just pick your favorite." },
+        { "voice": "au_f1", "text": "You're right. I'll go through them tonight and choose." },
+        { "voice": "us_m1", "text": "Good luck. Send it early, though. The website gets slow at the end." }
+      ],
+      "questions": [
+        {
+          "q": "What did the woman misunderstand about the contest?",
+          "opts": [
+            "When the photos had to be sent in",
+            "Where the judges would see the photos",
+            "Which club was running the contest",
+            "What kind of photos were allowed"
+          ],
+          "skill": "detail",
+          "why": "She thought she had until the end of the month, but the deadline is now this Sunday at midnight. She also expected to send three photos, but that is about the number, not the type."
+        },
+        {
+          "q": "What will the woman probably do tonight?",
+          "opts": [
+            "Choose one picture from the lake trip",
+            "Take new photos for the contest",
+            "Email the club about the new rules",
+            "Send three photos to the judges"
+          ],
+          "skill": "prediction",
+          "why": "She already has about twenty good photos from the lake, and she says, 'I'll go through them tonight and choose.' Only one photo is allowed."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "lab work",
+      "context": "Listen to a conversation between two lab partners in a chemistry course.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Nadia, can I ask you a big favor? Could you do Thursday's measurements on your own?" },
+        { "voice": "us_f2", "text": "On my own? The whole set? Why?" },
+        { "voice": "uk_m1", "text": "I've got a job interview on Thursday afternoon. I only found out this morning." },
+        { "voice": "us_f2", "text": "Congratulations! Okay, I can do it. But then you write the results section of the report." },
+        { "voice": "uk_m1", "text": "That's fair. When do you need it?" },
+        { "voice": "us_f2", "text": "By Sunday night, so I have time to check it before Tuesday." },
+        { "voice": "uk_m1", "text": "No problem. And I'll set up all the equipment on Wednesday, so it's ready for you." },
+        { "voice": "us_f2", "text": "Great. Just ask the lab assistant first. We're not supposed to leave things out overnight." },
+        { "voice": "uk_m1", "text": "Good point. I'll ask her tomorrow." }
+      ],
+      "questions": [
+        {
+          "q": "What does the woman ask the man to do in return?",
+          "opts": [
+            "Write one part of the report",
+            "Take the measurements next week",
+            "Check the whole report on Tuesday",
+            "Go to the interview on Wednesday"
+          ],
+          "skill": "detail",
+          "why": "She agrees to do the measurements alone 'but then you write the results section of the report'. She is the one who will check it."
+        },
+        {
+          "q": "Why should the man speak to the lab assistant?",
+          "opts": [
+            "To get permission to leave the equipment out",
+            "To explain that he will miss Thursday's class",
+            "To ask for more time to finish the report",
+            "To book a different lab for Thursday"
+          ],
+          "skill": "inference",
+          "why": "He plans to set up the equipment on Wednesday for Thursday, but students are 'not supposed to leave things out overnight', so he needs the assistant to allow it."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "lab session",
+      "context": "Listen to a lab instructor speaking to a class.",
+      "voice": "us_m2",
+      "text": "Before we start today, a change for next week. Our session will not be in Lab Three, because the fume hoods in this room are being serviced, and we can't do the next experiment safely without them. We'll be in Lab Six instead, on the ground floor of the east building. Also, please note the new start time. Another class has Lab Six at four, so we'll begin at one thirty, half an hour earlier than usual, and finish by three thirty. If the earlier start is a problem because of another class, email me by Friday, and I'll find you a place in the Wednesday group.",
+      "questions": [
+        {
+          "q": "Why is next week's session moving to a different lab?",
+          "opts": [
+            "Equipment needed for safety is being checked.",
+            "Another class has booked Lab Three.",
+            "Lab Six is closer to the east building.",
+            "The next experiment needs more space."
+          ],
+          "skill": "detail",
+          "why": "The fume hoods in Lab Three 'are being serviced', and the experiment cannot be done safely without them. It is Lab Six, not Lab Three, that another class uses at four."
+        },
+        {
+          "q": "What should a student who has another class at one thirty do?",
+          "opts": [
+            "Write to the instructor before the end of the week",
+            "Come to the session half an hour late",
+            "Ask a classmate to share notes afterwards",
+            "Go to Lab Six at four o'clock instead"
+          ],
+          "skill": "detail",
+          "why": "Students with a problem with the earlier start should 'email me by Friday', and the instructor will move them to the Wednesday group."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trip safety",
+      "context": "Listen to a professor at the beginning of a geography lecture.",
+      "voice": "uk_f1",
+      "text": "Good morning. Before we begin, a reminder about Thursday's field visit to the coast. We'll be walking on wet rocks, and they are very slippery. So you must wear closed shoes with a good grip, such as trainers or walking boots. Sandals and flip-flops are not allowed. If you arrive in them, I'm afraid you won't be able to leave the bus, and you'll miss the visit. Please also bring a waterproof jacket, because the weather can change quickly. We leave from the main gate at eight fifteen, so don't be late.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To explain what students must wear on a trip",
+            "To change the date of a field visit",
+            "To describe the rocks students will study",
+            "To ask students to book seats on a bus"
+          ],
+          "skill": "purpose",
+          "why": "The professor focuses on the shoes students must wear on the wet rocks and adds a jacket. The date and place stay the same."
+        },
+        {
+          "q": "What will happen to a student who wears sandals on Thursday?",
+          "opts": [
+            "The student will have to stay on the bus.",
+            "The student will be given boots to wear.",
+            "The student will walk on the beach only.",
+            "The student will have to go back to campus."
+          ],
+          "skill": "detail",
+          "why": "Students who arrive in sandals 'won't be able to leave the bus', so they will miss the visit."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "presentations",
+      "text": "This draft is a far cry from the rough notes you showed me last week.",
+      "opts": ["Thanks. I rewrote almost every section over the weekend.", "Sorry, I really didn't mean to upset you.", "I'll show you the notes again next week.", "So you think I should go back to the notes?"],
+      "skill": "inference",
+      "why": "'A far cry from' means very different from; contrasting the draft with rough notes implies that it has improved a great deal. Thanking the speaker and explaining the effort fits. Going back to the notes reverses the compliment, and the apology misreads 'cry'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "exams",
+      "text": "Whether the field trip goes ahead is anyone's guess until they find a driver.",
+      "opts": ["Then I won't pack my bag just yet.", "My guess is that it's about two hours away.", "Great, so it's definitely going ahead.", "I guessed the answer to that one too."],
+      "skill": "inference",
+      "why": "'Anyone's guess' means that nobody knows, so the trip is uncertain. Holding off on packing shows the listener has understood. Concluding that it is definitely going ahead reverses the meaning, and the others play on 'guess'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "reading",
+      "text": "Let's not reinvent the wheel. Last year's survey questions will do fine.",
+      "opts": ["Fair enough, as long as we update the dates.", "I didn't know the wheel needed fixing.", "The survey takes about ten minutes to finish.", "So you'd like me to write new questions?"],
+      "skill": "inference",
+      "why": "'Don't reinvent the wheel' means do not waste effort creating something that already exists. Agreeing to reuse the questions with a small update fits. Offering to write new questions reverses the suggestion."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "rehearsals",
+      "text": "Your report's solid overall, though it's a little thin on evidence in places.",
+      "opts": ["Which sections would you say need more support?", "I'll print it on thicker paper next time.", "So you think it's ready to hand in as it is?", "Thanks, I kept it short on purpose."],
+      "skill": "inference",
+      "why": "'Thin on evidence' is a polite criticism: some claims are not well supported. Asking which parts need more support responds constructively. Concluding that the report is ready ignores the criticism, and the others misread 'thin'."
+    },
+    {
+      "type": "conversation", "topic": "bicycle repair",
+      "context": "Listen to a conversation between a customer and a mechanic in a bicycle shop.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi. I'm thinking about trading this bike in for something lighter. The hill up to campus is killing me every morning." },
+        { "voice": "uk_m1", "text": "Mind if I have a look first? Hmm. Your tyres are practically flat. When did you last pump them up?" },
+        { "voice": "us_f2", "text": "Honestly? When I bought it." },
+        { "voice": "uk_m1", "text": "That's half your problem right there. Soft tyres drag terribly. And your easiest gear isn't very easy." },
+        { "voice": "us_f2", "text": "So a lighter bike wouldn't help?" },
+        { "voice": "uk_m1", "text": "It'd shave off a couple of kilos, but you weigh a lot more than the bike does. For a fraction of the price, I can fit a cassette with a bigger sprocket at the back, so you can spin up the hill instead of grinding." },
+        { "voice": "us_f2", "text": "I came in to spend money, and you're talking me out of it." },
+        { "voice": "uk_m1", "text": "Try the cheap fix for a month. If you still hate the hill, come back and we'll talk new bikes." },
+        { "voice": "us_f2", "text": "Deal. Pump the tyres while you're at it?" }
+      ],
+      "questions": [
+        {
+          "q": "Why does the mechanic doubt that a lighter bike would solve the customer's problem?",
+          "opts": [
+            "The few kilos saved would matter little compared with her own weight.",
+            "Lighter bikes are less comfortable on the steep roads around the campus.",
+            "Her current bike is already lighter than most models in the shop.",
+            "A new bike would still need its tyres and gears adjusted for the hill."
+          ],
+          "skill": "inference",
+          "why": "He says a lighter bike would 'shave off a couple of kilos, but you weigh a lot more than the bike does', so the saving hardly matters. He does not compare comfort or say her bike is already light."
+        },
+        {
+          "q": "What does the customer mean when she says the mechanic is \"talking her out of it\"?",
+          "opts": [
+            "She is surprised that he is steering her away from a bigger purchase.",
+            "She thinks he is trying to sell her something she does not need.",
+            "She is annoyed that he will not order the bike she wants.",
+            "She suspects that the repair will cost more than he says."
+          ],
+          "skill": "inference",
+          "why": "She came in 'to spend money' on a new bike, and he is recommending a much cheaper fix, which she finds unexpected. She then agrees to try it, so she is not annoyed or suspicious."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "career services",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. I'd like to book one of the mock interviews with the alumni volunteers. The finance ones, if possible." },
+        { "voice": "au_f1", "text": "Ah. Those went within an hour, I'm afraid. We've only got six volunteers from finance, and forty-odd students wanted them." },
+        { "voice": "us_m2", "text": "Is there a waiting list?" },
+        { "voice": "au_f1", "text": "There is, and I'll put you on it. You're number eleven, though, so I wouldn't hold my breath." },
+        { "voice": "us_m2", "text": "Eleven. Great." },
+        { "voice": "au_f1", "text": "Here's the thing. People drop out the day before far more often than you'd think. If you can come at short notice, tick this box, and I'll call you before anyone who can't." },
+        { "voice": "us_m2", "text": "So I could jump the queue?" },
+        { "voice": "au_f1", "text": "In a manner of speaking. Meanwhile, there's a group workshop on Thursday on answering technical questions. It's not one on one, but it'll take the edge off." },
+        { "voice": "us_m2", "text": "Sign me up for both, then." }
+      ],
+      "questions": [
+        {
+          "q": "What does the counselor imply about the student's chances from the waiting list?",
+          "opts": [
+            "They are poor unless he can come at very short notice.",
+            "They are good, because many students drop out early.",
+            "They depend on how well he does at the workshop.",
+            "They will improve if more volunteers join next year."
+          ],
+          "skill": "inference",
+          "why": "At number eleven she says 'I wouldn't hold my breath', but she adds that students who can come at short notice will be called first, which is his realistic way to get a slot. The workshop has nothing to do with the list."
+        },
+        {
+          "q": "Why does the counselor recommend the Thursday workshop?",
+          "opts": [
+            "It offers useful practice while he waits for an interview.",
+            "It is required before students can do a mock interview.",
+            "It will be run by the alumni volunteers from finance.",
+            "It gives priority on the waiting list to those who attend."
+          ],
+          "skill": "detail",
+          "why": "She suggests it 'meanwhile', saying that although it is 'not one on one' it will 'take the edge off', meaning it will help him prepare. It is not a requirement and does not affect the list."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "medicine and health", "title": "Posture and Screens",
+      "context": "Listen to part of a talk in a health sciences class.",
+      "voice": "au_m1",
+      "text": "You've probably seen the headlines about so-called text neck. The claim goes like this: tilt your head down to look at a phone, and the load on your neck multiplies, so a generation of students is heading for spinal trouble. Now, part of that is real. Your head is heavy, and the further forward it tips, the harder the muscles at the back of your neck have to work to hold it. But the dramatic numbers you see quoted mostly come from mathematical models, not from measuring people's spines over years. And when researchers have actually looked for a link between how people hold their phones and whether they report neck pain, the results have been, let's say, underwhelming. So should we just ignore posture? Not quite. Here's the reframing I'd offer. The trouble usually isn't one particular position. It's staying in any position for too long. Muscles that hold a fixed load without a break get tired, and tired muscles get sore. That applies to sitting bolt upright, too, by the way. There's a saying among physiotherapists that your best posture is your next posture. In other words, the goal isn't to find the one correct way of sitting and freeze there. It's to change position often. Stand up between readings, shift your screen, look up at the far wall now and then. Boring advice, I know, but the evidence for it is a good deal sturdier than the scary headlines.",
+      "questions": [
+        {
+          "q": "What is the professor's main point?",
+          "opts": [
+            "Holding any position for a long time matters more than finding a perfect one.",
+            "Looking down at a phone causes lasting damage to the spine of young people.",
+            "Sitting upright is the most effective way to prevent pain in the neck.",
+            "Mathematical models of the neck are more reliable than surveys of pain."
+          ],
+          "skill": "main_idea",
+          "why": "He argues that 'the trouble usually isn't one particular position. It's staying in any position for too long', and recommends changing position often. He questions the alarming spinal claims and says that sitting upright for too long also causes trouble."
+        },
+        {
+          "q": "What is the professor's attitude toward the headlines about text neck?",
+          "opts": [
+            "He thinks they exaggerate a small truth beyond what the evidence shows.",
+            "He thinks they are accurate but have come too late to change habits.",
+            "He thinks they are entirely wrong about the weight of the human head.",
+            "He thinks they should focus on adults rather than on students."
+          ],
+          "skill": "attitude",
+          "why": "He accepts that 'part of that is real', since tipping the head forward makes the neck muscles work harder, but says the dramatic figures come from models and that studies of actual pain are 'underwhelming'."
+        },
+        {
+          "q": "According to the professor, why do neck muscles become sore?",
+          "opts": [
+            "They tire from supporting a load for a long time without rest.",
+            "They are stretched too far when the head is held upright.",
+            "They weaken when people stop looking at the far wall.",
+            "They are damaged by sudden changes from one position to another."
+          ],
+          "skill": "detail",
+          "why": "'Muscles that hold a fixed load without a break get tired, and tired muscles get sore.' Changing position is his remedy, not a cause of damage."
+        },
+        {
+          "q": "Why does the professor quote the saying \"your best posture is your next posture\"?",
+          "opts": [
+            "To sum up the idea that moving regularly matters more than any single position",
+            "To admit that physiotherapists disagree about which posture is healthiest",
+            "To suggest that students' posture will naturally improve as they get older",
+            "To warn that changing position too often can be as harmful as sitting still"
+          ],
+          "skill": "function",
+          "why": "He explains the saying at once: the goal is not 'to find the one correct way of sitting and freeze there' but 'to change position often'. The saying condenses his main recommendation."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "astronomy", "title": "What Causes the Seasons",
+      "context": "Listen to part of a talk in an introductory astronomy class.",
+      "voice": "us_f1",
+      "text": "If I asked a hundred people why it's hotter in summer, I suspect most would say the Earth is closer to the Sun then. It sounds reasonable. It's also wrong, and there's a simple way to see it. The Earth is actually closest to the Sun in early January. Right in the middle of the northern winter. And besides, when it's summer in Canada, it's winter in Argentina. If distance were the cause, both hemispheres would warm up together. So what is going on? The answer is tilt. The Earth's axis leans at about twenty-three and a half degrees, and it keeps pointing the same way in space as we travel around the Sun. For part of the year the northern half leans toward the Sun, and for the other part it leans away. Leaning toward the Sun does two things. First, sunlight arrives at a steeper angle. Think of a flashlight. Shine it straight down at a table and you get a small, bright circle. Tilt it, and the same light spreads over a bigger, dimmer patch. Second, the days get longer, so there are more hours of heating and fewer hours of cooling. I should add, the axis does wobble very slowly, over about twenty-six thousand years. But that's a story for another day. For a single year, the tilt is essentially fixed. And the orbit? It's so close to a circle that the change in distance barely matters.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why the tilt of the Earth, not its distance from the Sun, causes the seasons",
+            "Why the Earth's orbit is much closer to a perfect circle than most people would assume",
+            "How the slow wobble of the Earth's axis changes the seasons over time",
+            "How the seasons in Canada and Argentina differ in length and strength"
+          ],
+          "skill": "main_idea",
+          "why": "The professor rejects the distance explanation and then explains how the tilted axis changes the angle of sunlight and the length of days. The wobble is explicitly set aside, and the orbit's shape is a final remark."
+        },
+        {
+          "q": "Why does the professor point out that the Earth is closest to the Sun in early January?",
+          "opts": [
+            "To provide evidence against a common explanation of the seasons",
+            "To explain why winters in the north are milder than in the past",
+            "To show that the Earth's axis points toward the Sun in January",
+            "To suggest that January is the warmest month in most places"
+          ],
+          "skill": "function",
+          "why": "If being closer to the Sun caused summer, January would be warm in the north, but it is 'right in the middle of the northern winter'. The fact disproves the popular distance explanation."
+        },
+        {
+          "q": "What does the flashlight comparison illustrate?",
+          "opts": [
+            "Slanting light is spread over a larger area and heats it less.",
+            "Light travels a shorter distance when the Sun is low in the sky.",
+            "The Sun appears brighter in winter because the air is clearer.",
+            "Longer days allow the ground to absorb more heat from the Sun."
+          ],
+          "skill": "detail",
+          "why": "A tilted flashlight spreads 'the same light ... over a bigger, dimmer patch', just as slanting sunlight warms the ground less. Longer days are the second, separate effect."
+        },
+        {
+          "q": "Based on the talk, what would most likely happen if the Earth's axis were not tilted?",
+          "opts": [
+            "Most places would have little seasonal change over the year.",
+            "Both hemispheres would have summer at the same time.",
+            "The seasons would be caused mainly by the wobble of the axis.",
+            "Every place on Earth would have the same temperature."
+          ],
+          "skill": "inference",
+          "why": "The seasons come from each hemisphere leaning toward or away from the Sun, and the change in distance 'barely matters', so without tilt there would be almost no seasonal variation. Temperatures would still differ between places."
+        }
+      ]
+    }
+  ]
+}

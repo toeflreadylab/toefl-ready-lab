@@ -1,0 +1,172 @@
+{
+ "number": 18,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "ecology",
+     "topic": "rewilding projects"
+    },
+    {
+     "discipline": "architecture",
+     "topic": "natural ventilation"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a service offered by a student (tutoring, repairs)"
+    },
+    {
+     "format": "schedule",
+     "subject": "a shuttle bus or ferry timetable"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "education",
+     "topic": "museum education"
+    },
+    {
+     "discipline": "business and marketing",
+     "topic": "brand loyalty"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "anthropology",
+     "topic": "nomadic herding"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a service offered by a student (tutoring, repairs)"
+    },
+    {
+     "format": "text_messages",
+     "subject": "roommates dividing chores"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "psychology",
+     "topic": "first impressions"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "music",
+     "topic": "the blues scale"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "student and housing officer",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "student and bookstore clerk",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a sports coach before practice",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a campus gym announcement",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a campus gym announcement",
+     "content": "a correction of earlier information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "economics",
+     "topic": "barter and the origin of money"
+    },
+    {
+     "discipline": "philosophy",
+     "topic": "skepticism"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "customer and bicycle mechanic",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus safety officer",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a sports coach before practice",
+     "content": "a change of time or place with a reason"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and coach",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "student and print shop employee",
+     "situation": "an appointment that has to be rearranged"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "physics",
+     "topic": "why ice floats"
+    },
+    {
+     "discipline": "environmental science",
+     "topic": "wind farms"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "invite a guest speaker from a local company to talk to your student club",
+  "discussion": {
+   "course": "Management",
+   "question": "whether leaders are born or made"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new research assistant in a psychology lab listening to the lab manager",
+  "interview_topic": "Volunteering"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

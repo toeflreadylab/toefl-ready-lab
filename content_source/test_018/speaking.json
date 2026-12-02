@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just started work as a research assistant in a psychology lab. Listen to the lab manager and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Welcome to the memory lab.",
+      "Your desk is by the window.",
+      "Please sign the confidentiality form before you start.",
+      "Participants usually arrive about ten minutes before their session.",
+      "Read the instructions aloud exactly as they're written, so everyone hears the same words.",
+      "If someone wants to stop partway through, let them leave without asking why.",
+      "At the end of each day, save the data files on the secure server rather than on your own laptop."
+    ]
+  },
+  "interview": {
+    "topic": "Volunteering",
+    "voice": "uk_m1",
+    "intro": "Thanks for taking part in our study on volunteering and community life. I'm going to ask you four questions. Please answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To start with, have you ever done any volunteer work, and if so, what did you do and how often did you do it?",
+        "function": "personal experience",
+        "model": "Yes, I have. Last year I volunteered at a food bank near my university. I went every Saturday morning for about three hours. My job was mostly sorting donations, checking the dates on cans and packets, and then packing boxes for families. Sometimes I also helped at the front desk, where people came to pick up their food. At first I did it because a friend asked me to join her, but after a few weeks I really started to enjoy it. The other volunteers were friendly, and it felt good to do something useful at the weekend.",
+        "stronger": "I have, yes. For most of last year I spent Saturday mornings at a food bank a few streets from campus. The work itself was pretty unglamorous: sorting donations, throwing out anything past its date and packing boxes for families to collect. Every now and then I was put on the front desk, which I actually preferred, because you got to chat with the people coming in. To be honest, I only signed up because a friend dragged me along, but it grew on me surprisingly quickly. There was a real sense of teamwork, and by Saturday lunchtime I always felt I'd done something worthwhile with my week.",
+        "tips": [
+          "Answer all three parts: whether you have volunteered, what you did and how often.",
+          "If you have never volunteered, say so and describe something similar, such as helping a neighbor or a school event.",
+          "One short comment on how you felt about it makes the answer more personal."
+        ]
+      },
+      {
+        "q": "Thanks. Some people prefer to volunteer regularly with one organization, while others prefer one-off events like a beach clean-up. Which would you choose, and why?",
+        "function": "preference",
+        "model": "I would choose to volunteer regularly with one organization. The main reason is that you can actually learn the job and become more useful over time. At a one-day event, you spend a lot of time just finding out what to do. Also, when you go every week, you get to know the other volunteers and the people you are helping, and that makes it more meaningful. For example, at the food bank I started to recognize the same families. Of course, one-off events are good for busy people. But for me, regular volunteering is more rewarding.",
+        "stronger": "If I had to pick, I'd go for something regular with one organization. For me, the biggest advantage is that you actually get good at it. At a one-off event, half the morning disappears while someone explains where the gloves are and what you're supposed to do. When you turn up every week, you build up know-how, and the staff can trust you with more responsibility. There's a social side too: you get to know the regulars and the people you're helping, which makes the whole thing feel less anonymous. That said, I can see the appeal of one-off events for people with unpredictable schedules. They're a great way to try volunteering without committing yourself.",
+        "tips": [
+          "State your choice in the first sentence so the listener knows your position immediately.",
+          "Give two different reasons, for example skills and relationships, rather than repeating one idea.",
+          "Briefly mention who the other option suits before you finish."
+        ]
+      },
+      {
+        "q": "Some schools now require students to complete a certain number of volunteer hours before they can graduate. Do you think that requirement makes sense?",
+        "function": "opinion",
+        "model": "I think it's a good idea in principle, but it depends on how it is organized. On the positive side, many students would never try volunteering if it wasn't required, and some of them discover that they really enjoy it. It also teaches skills like teamwork and responsibility. However, if students only do it to get the hours, they might not take it seriously, and the organizations may not really benefit. So I believe schools should give students a wide choice of projects, so that they can find something they actually care about.",
+        "stronger": "I'm broadly in favor, but the details matter a lot. The strongest argument for it is that plenty of students would simply never think of volunteering otherwise, and some of them end up loving it. I've seen classmates go in reluctantly and carry on long after they'd done their hours. The risk, though, is that it turns into a box-ticking exercise. If people are just watching the clock, the charity ends up supervising volunteers who don't want to be there, which isn't much help to anyone. So I'd say make it compulsory, but give students a genuine choice of projects and ask them to reflect on what they did, rather than just counting hours.",
+        "tips": [
+          "A qualified answer such as 'yes, but it depends on how it is done' is fine if you explain the condition clearly.",
+          "Think about the effect on both the students and the organizations they help.",
+          "Finish with a concrete suggestion for how the requirement could work well."
+        ]
+      },
+      {
+        "q": "Looking ahead, some people predict that as more work becomes automated, people will have more free time and volunteering will become much more common. How likely do you think that is?",
+        "function": "prediction",
+        "model": "I think it is possible, but I'm not sure it will happen automatically. If people really do have more free time, some of them will probably use it to help their communities, especially retired people. However, free time doesn't always lead to volunteering. Many people might spend it on entertainment, like streaming or games. Also, if automation means that some people lose their jobs, they may be more worried about money than about volunteering. So I believe volunteering might grow a little, but only if communities and governments make it easy and attractive for people to take part.",
+        "stronger": "I'd say it's possible, but far from guaranteed. In theory, more free time should mean more people available to help, and we already see that with retired people, who make up a large share of volunteers in many places. But free time doesn't automatically turn into good deeds. A lot of it could simply be absorbed by streaming and scrolling. There's also the question of who actually gets the extra time. If automation leaves some people without secure work, they'll be focused on paying the bills, not on giving their time away. So my guess is that volunteering will only really grow if organizations make it easy to join and genuinely flexible, so that it fits around people's lives.",
+        "tips": [
+          "Use language of probability ('possible', 'far from guaranteed', 'my guess is') rather than stating the future as fact.",
+          "Consider more than one group of people, since automation may affect them differently.",
+          "End by naming a condition that would make the prediction more likely to come true."
+        ]
+      }
+    ]
+  }
+}

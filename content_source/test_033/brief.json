@@ -1,0 +1,172 @@
+{
+ "number": 33,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "biology",
+     "topic": "coral reef symbiosis"
+    },
+    {
+     "discipline": "sociology",
+     "topic": "the third place"
+    }
+   ],
+   "daily": [
+    {
+     "format": "webpage",
+     "subject": "a product or service comparison"
+    },
+    {
+     "format": "schedule",
+     "subject": "a shuttle bus or ferry timetable"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "soil health"
+    },
+    {
+     "discipline": "ecology",
+     "topic": "wetlands as natural filters"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "architecture",
+     "topic": "vernacular architecture"
+    }
+   ],
+   "daily": [
+    {
+     "format": "text_messages",
+     "subject": "a customer and a seller arranging a pickup"
+    },
+    {
+     "format": "instructions",
+     "subject": "how to use a shared machine"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "education",
+     "topic": "homework research"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "business and marketing",
+     "topic": "crowdfunding"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "student and career counselor",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a student union event host",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "a deadline reminder with consequences"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "anthropology",
+     "topic": "oral storytelling traditions"
+    },
+    {
+     "discipline": "psychology",
+     "topic": "the bystander effect"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and department secretary",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "student and librarian",
+     "situation": "a request that is first refused, then an alternative is offered"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a career center workshop leader",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a cafeteria announcement",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and department secretary",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "a surprise opportunity"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "music",
+     "topic": "the origins of jazz"
+    },
+    {
+     "discipline": "economics",
+     "topic": "game theory basics"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a classmate you do not know well to share notes from a lecture you missed",
+  "discussion": {
+   "course": "Media Studies",
+   "question": "whether social media has improved or harmed the quality of public discussion"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new volunteer at a hospital reception desk listening to the supervisor",
+  "interview_topic": "Creativity"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

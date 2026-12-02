@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a new assistant in a university biology greenhouse. Listen to the head gardener and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Wash your hands before you touch anything.",
+      "The orchid room is kept very humid.",
+      "Please don't move the labelled trays on the middle bench.",
+      "Whatever you do, never prop the outer door open for long.",
+      "If the display climbs above thirty degrees, open the roof vents and call me.",
+      "The seedlings that have yellowing leaves are probably getting too much water, not too little.",
+      "Not until the plants in the propagation tunnel have hardened off should anyone move them out into the open beds."
+    ]
+  },
+  "interview": {
+    "topic": "Generational differences",
+    "voice": "us_m2",
+    "intro": "Thank you for joining this study on how different generations see the world. I'm going to ask you four questions, and there are no right or wrong answers, so please tell me what you genuinely think.",
+    "questions": [
+      {
+        "q": "To start, can you describe one everyday habit that differs between you and your parents or grandparents? What do you notice most about that difference?",
+        "function": "personal experience",
+        "model": "One clear difference is how we keep in touch. My grandparents prefer a phone call or a visit, and they find it strange that I send a short message instead. I usually text my friends and family because it's quick and I can reply whenever I have time. My grandmother says a call shows you really care, and I understand that. What I notice most is that she gives people her full attention, while I often do two things at once. So I've started calling her more often, and I actually enjoy it.",
+        "stronger": "The most obvious difference is how we stay in touch. My grandparents still believe that a phone call or a visit is the proper way to show you care, and they find it faintly odd that I'd rather send a quick message and reply when it suits me. What strikes me most, though, isn't the technology but the attention behind it. When my grandmother talks to someone, she does nothing else, whereas I'm usually half-listening while checking something on my phone. That made me a bit uncomfortable, so I've started calling her every Sunday, and I've realized that I look forward to it far more than I expected.",
+        "tips": [
+          "Pick one habit and develop it; do not list several differences.",
+          "Go beyond the surface difference by saying what it shows about attitudes or values.",
+          "A short personal change or reflection at the end makes the answer sound natural."
+        ]
+      },
+      {
+        "q": "When you need advice about something important, do you usually turn to someone older or to people your own age? What leads you to that choice?",
+        "function": "preference",
+        "model": "It depends on the problem, but for big decisions I usually ask someone older, like my aunt or a former teacher. They've seen similar situations before, so they can warn me about problems I might not expect. Friends my own age are better for everyday things, like which courses are easy or how to deal with a roommate, because they're going through the same thing right now. But with decisions about careers or money, I think experience matters more than similar circumstances, so I go to older people first.",
+        "stronger": "For anything with long-term consequences, I'd go to someone older, usually my aunt or a former teacher. They've watched similar decisions play out over many years, so they can point out risks I wouldn't think to ask about. For everyday questions, such as which professor explains things well or how to handle a difficult roommate, I'd rather ask people my own age, because they're dealing with exactly the same things right now. So my choice depends on the type of problem. When the cost of a mistake is high, I put experience ahead of shared circumstances, even if the advice is sometimes less comfortable to hear.",
+        "tips": [
+          "State your choice early, then give the reason that actually decides it.",
+          "Contrast the two groups of people to show you have thought about both.",
+          "Name a specific kind of problem for each, such as careers versus daily student life."
+        ]
+      },
+      {
+        "q": "Older and younger people often seem to hold different attitudes toward work and loyalty to an employer. Why do you think that gap exists?",
+        "function": "explanation",
+        "model": "I think it comes mostly from different experiences. Many older workers began their careers when companies offered stable jobs and a pension, so staying for decades made sense and was rewarded. Younger people have seen companies cut jobs quickly, and many work on short contracts, so they don't expect long-term loyalty in return. As a result, they're more willing to change jobs for better pay or conditions. It doesn't mean younger people care less about work. They just realize that loyalty has to go both ways.",
+        "stronger": "In my view, the gap comes largely from what each group has seen happen. Many older workers started out when a company would reward decades of service with security and a pension, so staying put was a sensible bargain. Younger people have grown up watching firms cut staff overnight, and plenty of them work on short contracts, so they've learned not to count on loyalty being returned. That makes switching jobs for better pay or conditions look like prudence rather than disloyalty. I'd add that it isn't a difference in work ethic. It's a difference in what the deal used to be and what it is now.",
+        "tips": [
+          "Give a cause, not just a description: explain WHY the attitudes differ.",
+          "Contrast the two situations with specific details such as pensions and short contracts.",
+          "A neat closing sentence that reframes the issue makes the answer sound complete."
+        ]
+      },
+      {
+        "q": "Some people say that talk of generational conflict is mostly stereotype and overstates real differences. To what extent do you find that argument convincing?",
+        "function": "evaluation",
+        "model": "I find it partly convincing. Stereotypes are common, like saying young people are lazy or old people can't use technology, and those are clearly unfair. In my family, my grandfather uses a tablet every day, and my cousin works two jobs. Still, I think some differences are real, because people grow up in different conditions, such as the cost of housing or the technology available. So I'd say the differences exist, but they're smaller than the stereotypes suggest, and people within a generation are very different from one another.",
+        "stronger": "I'd say it's convincing up to a point. Labels such as lazy youth or technophobic elders are largely caricature, and my own family contradicts them: my grandfather video-calls everyone from his tablet, while my cousin juggles two jobs to pay rent. Yet I wouldn't dismiss the idea altogether, because people raised amid different economic conditions, housing costs or technologies can end up with genuinely different expectations. The mistake is to treat those averages as if they described every individual. Within any age group, the variation is usually greater than the gap between groups, so I'd call generational differences real but overstated.",
+        "tips": [
+          "Answer 'to what extent' with a measured position, such as 'up to a point', not with a flat yes or no.",
+          "Use a real example from your family or friends to challenge the stereotype.",
+          "Finish by summarizing your position in one balanced sentence."
+        ]
+      }
+    ]
+  }
+}

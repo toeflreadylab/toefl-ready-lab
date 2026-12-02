@@ -1,0 +1,802 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "course selection",
+      "text": "I'd steer clear of the early-morning lab section if I were you.",
+      "opts": ["Why? Is the instructor that tough?", "I steered the boat into the lab once.", "Yes, the mornings are clear this week.", "The section meets on the third floor."],
+      "skill": "inference",
+      "why": "To 'steer clear of' something is to avoid it, so the speaker is giving a warning. Asking for the reason behind the advice is the natural reply. The others pick up 'steer', 'clear' and 'section' in unrelated senses."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "food",
+      "text": "Fancy grabbing a bite before the lecture, or are you pushed for time?",
+      "opts": ["I've got twenty minutes, so something quick.", "I pushed the door, but it wouldn't open.", "The lecture was fascinating, thanks.", "Yes, I bit my tongue by accident."],
+      "skill": "purpose",
+      "why": "This is an invitation to eat, with an excuse offered in case the listener is short of time ('pushed for time'). The correct reply accepts with a time limit. The lecture has not happened yet, so it cannot have been fascinating."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "group work",
+      "text": "Our group project's turning into a bit of a free-for-all.",
+      "opts": ["Maybe someone needs to take charge.", "Great, I love getting things for free.", "It's open to all students, I think.", "Then turn it in by Friday."],
+      "skill": "inference",
+      "why": "A 'free-for-all' is a disorganized situation with no one in control. Suggesting that someone lead the group responds to that complaint. The distractors take 'free' and 'all' literally or echo 'turning'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "advice",
+      "text": "I wouldn't put too much stock in what that review site says.",
+      "opts": ["Fair enough. I'll ask around instead.", "They're out of stock until next week.", "I put it on the site yesterday.", "No, I haven't reviewed for the test."],
+      "skill": "inference",
+      "why": "To 'put stock in' something is to trust it, so the speaker is saying the site is unreliable. Accepting this and choosing another source is appropriate. The others misread 'stock', 'put' and 'review'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "travel",
+      "text": "Talk about cutting it close. I made the train with about ten seconds to spare.",
+      "opts": ["Lucky you. I'd have been a nervous wreck.", "Cut it in half, then, and share it.", "The station is close to the train.", "Ten seconds isn't long enough to talk."],
+      "skill": "inference",
+      "why": "'Talk about cutting it close' is an exclamation about almost being too late, not an invitation to talk. Reacting to the speaker's narrow escape fits. The distractors treat 'cutting', 'close' and 'talk' literally."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classes",
+      "text": "I'm not sure the professor's argument quite holds water, to be honest.",
+      "opts": ["Which part doesn't convince you?", "Better bring an umbrella, then.", "Yes, the bottle's leaking a bit.", "He held it for about an hour."],
+      "skill": "inference",
+      "why": "An argument that does not 'hold water' is weak or unconvincing. Asking which part seems weak engages with the criticism. The distractors respond to 'water' and 'holds' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "writing",
+      "text": "You might want to run your essay past the writing center before you hand it in.",
+      "opts": ["Good idea. Are they open this evening?", "I ran past the center this morning.", "I handed it to the center last week.", "It's about two thousand words long."],
+      "skill": "purpose",
+      "why": "'You might want to' is a polite suggestion, and to 'run something past' someone is to ask for their opinion on it. Accepting and asking a practical question fits. The others misread 'run past' or answer a question nobody asked."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus facilities",
+      "text": "Looks like the photocopier on this floor has finally given up the ghost.",
+      "opts": ["Great. And I need forty copies by noon.", "I didn't see any ghost up there.", "Then I'll give it up as well.", "It copied the whole thing for free."],
+      "skill": "inference",
+      "why": "A machine that has 'given up the ghost' has stopped working for good. The correct reply reacts with ironic frustration at the bad timing. The distractors take 'ghost' and 'given up' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "deadlines",
+      "text": "I could've sworn the essay was due Friday, not Wednesday.",
+      "opts": ["Me too. Let's check the syllabus.", "Please don't swear in the library.", "Wednesday's when I usually swim.", "It was due on a Friday last year."],
+      "skill": "inference",
+      "why": "'I could've sworn' means the speaker was sure of something that now seems wrong. Sharing the confusion and proposing to check the facts is appropriate. 'Swear' here has nothing to do with bad language."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "seminars",
+      "text": "Between you and me, I think the new seminar leader's a bit out of her depth.",
+      "opts": ["She did seem lost on the statistics part.", "The pool's much deeper at that end.", "No, she sat between the two of us.", "She left at about three, I think."],
+      "skill": "inference",
+      "why": "Someone 'out of their depth' lacks the knowledge to handle a situation. The correct reply agrees cautiously with an example. 'Between you and me' marks a confidential remark, not a seating position."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "study groups",
+      "text": "I'm going to have to bow out of Saturday's study session, I'm afraid.",
+      "opts": ["That's a shame. Has something come up?", "Don't be afraid. It's only a study session.", "Then I'll bring my violin bow.", "It starts at ten on Saturday."],
+      "skill": "purpose",
+      "why": "To 'bow out' is to withdraw from something, and 'I'm afraid' signals polite regret. Expressing disappointment and asking the reason fits. The distractors misread 'afraid' and 'bow'."
+    },
+    {
+      "type": "conversation", "topic": "hiking club",
+      "context": "Listen to a conversation between two members of a university hiking club.",
+      "turns": [
+        { "voice": "us_f2", "text": "Kenji, you've led more of these trips than anyone. Which trail would you pick for the beginners' hike on the twenty-sixth?" },
+        { "voice": "au_m1", "text": "Not the ridge, whatever you do. It looks great in photos, but there's no shelter up there, and by late October you'd be racing the light." },
+        { "voice": "us_f2", "text": "I was afraid you'd say that. The lake loop just seems a bit tame, though." },
+        { "voice": "au_m1", "text": "Tame's no bad thing with first-timers. Half of them will turn up in brand-new boots." },
+        { "voice": "us_f2", "text": "Fair point. Blisters by the second kilometer." },
+        { "voice": "au_m1", "text": "Exactly. Here's what I'd do. Take the loop, but add the side trail up to the falls. It's only an extra forty minutes, and it's the bit people end up posting about." },
+        { "voice": "us_f2", "text": "Oh, that's clever. Is it steep?" },
+        { "voice": "au_m1", "text": "A little at the end, but there's a handrail. You'd still be back at the van well before dusk." },
+        { "voice": "us_f2", "text": "Sold. I'll redo the route sheet tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man advise against the ridge trail?",
+          "opts": [
+            "It is exposed and would be hard to finish before dark.",
+            "It is too steep for anyone wearing brand-new boots.",
+            "It has become less popular with photographers lately.",
+            "It is closed to university groups at the end of October."
+          ],
+          "skill": "inference",
+          "why": "He says 'there's no shelter up there' and that in late October 'you'd be racing the light', meaning daylight would run out. He actually says the ridge looks great in photos."
+        },
+        {
+          "q": "What does the woman decide to do?",
+          "opts": [
+            "Lead the easier route with an added side trip",
+            "Take the ridge trail but turn back earlier",
+            "Ask the beginners to break in their boots first",
+            "Let the man lead the hike in her place"
+          ],
+          "skill": "prediction",
+          "why": "He suggests taking the lake loop 'but add the side trail up to the falls', and she replies 'Sold' and plans to redo the route sheet."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "library loans",
+      "context": "Listen to a conversation between a student and a librarian.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I'm returning this book, and the system says I owe eighteen dollars? I've only had it since Monday." },
+        { "voice": "uk_f1", "text": "Let me see. Ah, this one's from course reserve. Those go out for three hours, not three days." },
+        { "voice": "us_m1", "text": "Three hours? The sticker on the spine says three-day loan." },
+        { "voice": "uk_f1", "text": "Does it? Oh, you're right. That's an old label. Reserve switched to hourly loans in September, and everything was meant to be relabeled." },
+        { "voice": "us_m1", "text": "So am I still paying?" },
+        { "voice": "uk_f1", "text": "No, that's our mistake, not yours. I'll clear the charge, and I'll check the rest of that shelf." },
+        { "voice": "us_m1", "text": "Thanks. Though honestly, three hours isn't much use for a book this long." },
+        { "voice": "uk_f1", "text": "That's rather the point, I'm afraid. It's so the whole class gets a turn. But you're allowed to scan one chapter on the copier upstairs." },
+        { "voice": "us_m1", "text": "Okay, that I can work with." }
+      ],
+      "questions": [
+        {
+          "q": "What caused the misunderstanding?",
+          "opts": [
+            "An out-of-date label showed the wrong loan period.",
+            "The system charged him for someone else's book.",
+            "He mixed up the reserve shelf and the main collection.",
+            "He misread the date printed on his loan receipt."
+          ],
+          "skill": "detail",
+          "why": "The spine said 'three-day loan', but that was 'an old label' from before reserve 'switched to hourly loans'. The book did come from reserve, and no receipt is mentioned."
+        },
+        {
+          "q": "What does the librarian suggest to make the book more useful to him?",
+          "opts": [
+            "Copying a section of it on a machine upstairs",
+            "Asking his professor for a personal copy",
+            "Borrowing it again at the end of the day",
+            "Requesting a longer loan at the front desk"
+          ],
+          "skill": "detail",
+          "why": "She says he is 'allowed to scan one chapter on the copier upstairs'. She defends the short loan period rather than offering to extend it."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "references",
+      "context": "Listen to a conversation between a student and a professor during office hours.",
+      "turns": [
+        { "voice": "au_f1", "text": "Professor Mensah, thanks for seeing me. I'm applying for a summer research program in marine ecology, and I was hoping you'd write me a reference." },
+        { "voice": "us_m2", "text": "In principle, I'd be glad to. You were in my intro course last spring, weren't you?" },
+        { "voice": "au_f1", "text": "That's right. I got an A, and I came to most of your office hours." },
+        { "voice": "us_m2", "text": "You did, I remember. The thing is, with three hundred students, I can say you did well, but not a lot more. Letters like that don't carry much weight." },
+        { "voice": "au_f1", "text": "Oh. I hadn't thought of it that way." },
+        { "voice": "us_m2", "text": "Has anyone seen you do hands-on work? A lab instructor, say?" },
+        { "voice": "au_f1", "text": "Well, Doctor Ruiz supervised my field project on the tide pools." },
+        { "voice": "us_m2", "text": "Then she should be your first choice. If they want two letters, I'll happily be the second. Send me your statement and a summary of that project, so I've got something concrete to say." },
+        { "voice": "au_f1", "text": "I'll email them tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the professor hesitant to be the student's main referee?",
+          "opts": [
+            "He knows too little about her work to write in detail.",
+            "Her grade in his course is lower than the program expects.",
+            "He does not usually write letters for summer programs.",
+            "He doubts that she is ready for research in marine ecology."
+          ],
+          "skill": "inference",
+          "why": "In a class of three hundred he 'can say you did well, but not a lot more', and such letters 'don't carry much weight'. She received an A, so her grade is not the problem."
+        },
+        {
+          "q": "What will the student probably send the professor?",
+          "opts": [
+            "An account of a project she carried out",
+            "A letter that Doctor Ruiz has written",
+            "A copy of her transcript from last spring",
+            "The deadline for the program's applications"
+          ],
+          "skill": "prediction",
+          "why": "He asks for 'your statement and a summary of that project', and she promises to email them. Doctor Ruiz's letter would go to the program, not to him."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "research participation",
+      "context": "Listen to an announcement made by an invigilator before an exam.",
+      "voice": "uk_m1",
+      "text": "Good morning. Before I hand out the papers, one brief item that has nothing to do with today's exam. The psychology department is recruiting students for a study on how people recall information under time pressure. It takes about forty minutes, it runs next week, and participants receive a twenty-dollar bookstore voucher. They need only twelve people, and places go strictly in the order that names are written down. The sign-up sheet is on the table by the exit, not here at the front, so please don't come forward now. You may add your name only once you've handed in your script and are on your way out. Right. Phones off and in your bags, please.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To inform students of a chance to join a study",
+            "To explain the rules for handing in exam scripts",
+            "To advertise a promotion at the campus bookstore",
+            "To find volunteers to help supervise the exam"
+          ],
+          "skill": "purpose",
+          "why": "Most of the announcement concerns a psychology study that is recruiting participants. The voucher is the reward for taking part, not a store promotion."
+        },
+        {
+          "q": "What does the invigilator imply about students who want to take part?",
+          "opts": [
+            "Those who leave the exam early have the best chance of a place.",
+            "They will be selected at random from the names on the sheet.",
+            "They should write their names on their exam scripts instead.",
+            "They must tell the invigilator before the exam has begun."
+          ],
+          "skill": "inference",
+          "why": "Places go 'strictly in the order that names are written down', and names can be added only when leaving after handing in the script, so the first to finish can sign first."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "exam safety",
+      "context": "Listen to an announcement made by an invigilator before an exam.",
+      "voice": "au_f1",
+      "text": "Okay, everyone, eyes up here for a moment. The fire alarm system in this hall is being serviced today, and although we've been told no tests are planned during this session, I'm required to tell you what happens if it does go off. Stop writing straight away and turn your paper face down. Leave everything, bags included, where it is. Exit by the side doors, not the main entrance, which now leads into the construction zone. We'll gather on the lawn beside the library. And this is the important bit. You're still under exam conditions out there. No talking and no phones, because if it turns out to be a false alarm, we'll come back in and carry on, with the lost time added on.",
+      "questions": [
+        {
+          "q": "Why should students avoid the main entrance if the alarm sounds?",
+          "opts": [
+            "It opens onto an area where building work is taking place.",
+            "It will be locked while the alarm system is being serviced.",
+            "It leads in the opposite direction from the library lawn.",
+            "It is kept clear for staff who are carrying the exam papers."
+          ],
+          "skill": "detail",
+          "why": "Students must use the side doors because the main entrance 'now leads into the construction zone'. Nothing is said about locks or staff."
+        },
+        {
+          "q": "Why must students stay silent while they are outside?",
+          "opts": [
+            "They may have to go back in and finish the same exam.",
+            "Talking could stop them from hearing further instructions.",
+            "The invigilators will need to take attendance on the lawn.",
+            "Students in a hall nearby will still be taking an exam."
+          ],
+          "skill": "relationship",
+          "why": "They remain under exam conditions 'because if it turns out to be a false alarm, we'll come back in and carry on'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "thesis submission",
+      "context": "Listen to a voicemail message from a university department office.",
+      "voice": "us_f1",
+      "text": "Hi, this message is for Tomasz Wilk. This is Grace from the History Department office. I called yesterday about your thesis submission, and I'm afraid I gave you some wrong information. I said you could hand in a single bound copy at our front desk. In fact, the graduate school changed the procedure this year. Everything's submitted electronically now, through the student portal, and no printed copy is needed. The deadline hasn't moved. It's still five p.m. on the fourteenth. One thing that is new, though: your supervisor has to approve the upload before it counts as submitted, so I'd leave a few days' margin. Sorry for the confusion. Call me back on extension four two one if you have any questions.",
+      "questions": [
+        {
+          "q": "What was wrong with the information the caller gave the day before?",
+          "opts": [
+            "It described a way of submitting that is no longer used.",
+            "It gave a deadline that was later than the real one.",
+            "It named the wrong office for handing in the thesis.",
+            "It said that two printed copies would be required."
+          ],
+          "skill": "detail",
+          "why": "She had said he could hand in a bound copy, but submission is now electronic and 'no printed copy is needed'. The deadline 'hasn't moved'."
+        },
+        {
+          "q": "Why does the caller recommend leaving a few days' margin?",
+          "opts": [
+            "Another person must approve the upload before it counts.",
+            "The student portal is often unavailable near deadlines.",
+            "Preparing a bound copy can take longer than expected.",
+            "The graduate school may bring the deadline forward."
+          ],
+          "skill": "inference",
+          "why": "The supervisor 'has to approve the upload before it counts as submitted', so a last-minute upload might not be approved in time."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "economics", "title": "Lending Without Collateral",
+      "context": "Listen to part of a talk in an economics class.",
+      "voice": "us_m2",
+      "text": "Okay, so picture this. You're a woman in a village who weaves baskets, and you need, say, thirty dollars for materials. No bank will touch you. You've got no collateral, nothing they could seize if you didn't pay, and processing a loan that small costs the bank more than it would earn. So where do you go? Traditionally, to a moneylender, at interest rates that can be eye-watering. Microfinance set out to fill that gap. The best-known pioneer is Muhammad Yunus, who began lending small sums in Bangladesh in the nineteen seventies and went on to found the Grameen Bank. And the clever part wasn't really the size of the loans. It was group lending. Borrowers form small groups, and if one member defaults, the others lose access to future credit. So, in effect, your neighbors replace the collateral. They keep an eye on each other, and repayment rates turned out to be remarkably high. Now, for years microfinance was sold as a way out of poverty, full stop. Yunus shared the Nobel Peace Prize in two thousand six. But when economists ran careful randomized trials in several countries, the results were, well, sobering. Some borrowers did expand their businesses. On average, though, household incomes didn't rise much. Which doesn't make it a failure. It makes it a useful financial tool rather than a cure.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why microfinance arose, how it worked, and what later research found",
+            "Why moneylenders are able to charge more interest than banks",
+            "How the Grameen Bank differed from one country to another",
+            "Why randomized trials are the best way to study poverty"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the gap microfinance filled, the group-lending mechanism, and the sobering results of later trials. Moneylenders and trials are parts of the story, not its focus."
+        },
+        {
+          "q": "According to the professor, what made group lending work?",
+          "opts": [
+            "Members had their own reasons to see that the others repaid.",
+            "Groups could combine their savings to offer as collateral.",
+            "Loans made to groups were larger than individual loans.",
+            "Banks charged groups lower interest than single borrowers."
+          ],
+          "skill": "detail",
+          "why": "If one member defaults, 'the others lose access to future credit', so neighbors 'keep an eye on each other' and in effect 'replace the collateral'."
+        },
+        {
+          "q": "Why does the professor begin by describing a woman who weaves baskets?",
+          "opts": [
+            "To show why ordinary banks turned away a certain kind of borrower",
+            "To explain how Muhammad Yunus first became interested in lending",
+            "To illustrate a business that microfinance helped to expand",
+            "To point out that most microfinance borrowers were craftworkers"
+          ],
+          "skill": "function",
+          "why": "The example sets up the problem: she has no collateral, and a tiny loan costs a bank more to process than it earns, so 'no bank will touch you'."
+        },
+        {
+          "q": "What is the professor's view of microfinance?",
+          "opts": [
+            "It has real value but not the power to end poverty once claimed for it.",
+            "It has caused more harm than good to the borrowers it was meant to help.",
+            "It succeeded in Bangladesh but has failed everywhere else it was tried.",
+            "It fully deserves the praise that it received in its early years."
+          ],
+          "skill": "attitude",
+          "why": "He calls the trial results 'sobering' but says this 'doesn't make it a failure'; it is 'a useful financial tool rather than a cure'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "philosophy", "title": "Existence Before Essence",
+      "context": "Listen to part of a talk in a philosophy class.",
+      "voice": "uk_m1",
+      "text": "Right, existentialism. The slogan you'll see everywhere is Jean-Paul Sartre's: existence precedes essence. What on earth does that mean? Sartre's own illustration is a paper knife, the kind people once used to open letters. Before anyone made one, a craftsman had the idea of it: what it's for, how it should look. Its purpose, its essence, came first, and the object came after. Human beings, Sartre says, are the opposite case. There's no blueprint we were made to fit, so we exist first, and we only become something through what we choose to do. That sounds liberating, and it is, but Sartre insists it's also a burden. We are, in his phrase, condemned to be free. We can't hand responsibility for our choices over to human nature, or our upbringing, or anyone else. And because that's uncomfortable, we're constantly tempted by what he calls bad faith, pretending we have no choice. His famous example is a café waiter whose movements are just a little too precise, too eager, as if he were playing at being a waiter. He's treating his role as a fixed essence, something he simply is, rather than something he's choosing moment by moment. Now, I should add that critics have asked whether Sartre underestimates how much our circumstances really do constrain us. Keep that question in mind for Thursday's reading.",
+      "questions": [
+        {
+          "q": "Why does the professor mention a paper knife?",
+          "opts": [
+            "To give an example of an object whose purpose came before it",
+            "To show how people's tools have changed over the centuries",
+            "To illustrate the kind of work Sartre thought was meaningful",
+            "To explain why Sartre compared human beings to craftsmen"
+          ],
+          "skill": "function",
+          "why": "A craftsman had the idea of the knife first: 'its purpose, its essence, came first, and the object came after'. Humans are presented as 'the opposite case'."
+        },
+        {
+          "q": "According to the professor, what does Sartre mean by saying we are condemned to be free?",
+          "opts": [
+            "We cannot pass responsibility for our choices to anything else.",
+            "We are punished whenever we make choices that harm others.",
+            "Our freedom is limited by the way we were brought up.",
+            "Only a few people have the courage to use their freedom."
+          ],
+          "skill": "detail",
+          "why": "The professor explains that 'we can't hand responsibility for our choices over to human nature, or our upbringing, or anyone else'. Upbringing is something we cannot blame, not a limit Sartre accepts."
+        },
+        {
+          "q": "What does the professor imply about the café waiter?",
+          "opts": [
+            "He behaves as if his job determined what he is.",
+            "He is unusually skilled at work that he enjoys.",
+            "He pretends to be a waiter in order to fool customers.",
+            "He really has no choice about the work he does."
+          ],
+          "skill": "inference",
+          "why": "The waiter treats 'his role as a fixed essence, something he simply is', which is bad faith. For Sartre he always has a choice, so claiming he has none is the very pretense being criticized."
+        },
+        {
+          "q": "What will the class probably think about while doing Thursday's reading?",
+          "opts": [
+            "Whether Sartre gives enough weight to the limits set by circumstances",
+            "Whether other philosophers have found better examples than Sartre's",
+            "How the idea of bad faith applies to jobs other than waiting tables",
+            "Why Sartre chose the slogan that existence precedes essence"
+          ],
+          "skill": "prediction",
+          "why": "He mentions the criticism that Sartre 'underestimates how much our circumstances really do constrain us' and tells students to 'keep that question in mind for Thursday's reading'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "classrooms",
+      "text": "Excuse me, is anyone using this chair, or could I borrow it?",
+      "opts": ["Go ahead. My friend just left.", "I borrowed a book this morning.", "Yes, it's a very comfortable chair.", "I'm using the stairs today."],
+      "skill": "purpose",
+      "why": "The speaker is asking politely to take a chair. The correct reply gives permission and explains why the chair is free. The others echo 'borrow', 'chair' and 'using'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "transport",
+      "text": "Why don't we share a taxi to the airport?",
+      "opts": ["Good idea. It'll be cheaper for both of us.", "Because it was raining all day.", "I can't share my notes, sorry.", "The airport is very busy today."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a question about a reason. Accepting the suggestion is the natural reply. Giving a reason with 'because' misunderstands it."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus services",
+      "text": "I've turned my bag inside out, and my student card's still missing.",
+      "opts": ["Did you check the pocket of your coat?", "I turned it off an hour ago.", "It's missing a page, I think.", "Yes, it's a very big bag."],
+      "skill": "inference",
+      "why": "The speaker has lost something and needs help. Suggesting where to look is helpful. The distractors repeat 'turned', 'missing' and 'bag' without responding to the problem."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "directions",
+      "text": "How long would it take me to walk over to the stadium?",
+      "opts": ["About twenty minutes, I'd say.", "It's a very long stadium.", "I walked there last Sunday.", "The game starts at seven."],
+      "skill": "purpose",
+      "why": "'How long would it take' asks about time. Only the first reply gives a length of time for the walk."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "residence life",
+      "text": "Would you mind turning your music down a little?",
+      "opts": ["Oh, sorry. I didn't think you could hear it.", "I'll turn left at the corner.", "I turned it on this morning.", "It's my favorite song too."],
+      "skill": "purpose",
+      "why": "'Would you mind...?' is a polite request. An apology shows the listener will lower the volume. The other replies misuse 'turn' or ignore the request."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "careers",
+      "text": "Did you end up going to the career fair?",
+      "opts": ["No, I had to work that afternoon.", "It ends at five o'clock.", "It was fair, I suppose.", "I'm hoping to study nursing."],
+      "skill": "inference",
+      "why": "'Did you end up going' asks whether the listener finally went. The correct reply says no and gives a reason. The others misunderstand 'end' and 'fair'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "food",
+      "text": "This soup is far too salty for me.",
+      "opts": ["Shall I ask them to bring something else?", "I'll pass you the salt.", "Yes, it's a kind of soup.", "It's too far for me to walk."],
+      "skill": "inference",
+      "why": "The speaker is complaining about the food. Offering to get something else helps. Passing the salt would make things worse, and 'far' here means 'much', not distance."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "classes",
+      "text": "I'm running late. Can you save me a seat?",
+      "opts": ["Sure, I'll put my bag on it.", "I went running yesterday.", "You can save money that way.", "It's late in the evening."],
+      "skill": "purpose",
+      "why": "The speaker asks the listener to keep a seat free. Agreeing and explaining how fits. The distractors use 'running', 'save' and 'late' in other senses."
+    },
+    {
+      "type": "conversation", "topic": "study rooms",
+      "context": "Listen to a conversation between a student and a librarian.",
+      "turns": [
+        { "voice": "us_f2", "text": "Excuse me, I booked study room six for two o'clock, but there's a group in there, and they won't leave." },
+        { "voice": "au_m1", "text": "I'm sorry about that. Can I see your booking?" },
+        { "voice": "us_f2", "text": "Here, on my phone. Two until four." },
+        { "voice": "au_m1", "text": "Yes, that's definitely yours. Let me check. Hmm, they had the room until one thirty, so they should have left half an hour ago." },
+        { "voice": "us_f2", "text": "I did ask them, but they said they were almost finished." },
+        { "voice": "au_m1", "text": "I'll have a word with them. But it might take them a while to pack up. Would you like room nine instead? It's free all afternoon, and it's a bit bigger." },
+        { "voice": "us_f2", "text": "Bigger would actually help. There are five of us." },
+        { "voice": "au_m1", "text": "Great. I'll move your booking now, and you can stay until five if you like." },
+        { "voice": "us_f2", "text": "Thank you. That's really kind." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's problem?",
+          "opts": [
+            "Other students are using a room that she reserved.",
+            "Her booking has disappeared from the library system.",
+            "The room she booked is too small for her group.",
+            "She cannot find where study room six is."
+          ],
+          "skill": "main_idea",
+          "why": "She booked room six for two o'clock, but 'there's a group in there, and they won't leave'. Her booking is still in the system."
+        },
+        {
+          "q": "What does the librarian offer her?",
+          "opts": [
+            "A larger room for a longer time",
+            "A room in a different library",
+            "A booking for the next afternoon",
+            "A seat in the main reading area"
+          ],
+          "skill": "detail",
+          "why": "He offers room nine, which is 'a bit bigger', and says she 'can stay until five', an hour later than her original booking."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "club event",
+      "context": "Listen to a conversation between two members of a student cooking club.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hey, Amara, bad news. I just got an email from the student union. We can't use the main hall for the bake sale on Thursday." },
+        { "voice": "uk_f1", "text": "What? Why not? We booked it weeks ago." },
+        { "voice": "us_m1", "text": "They need it for extra exam seating. They said sorry, but exams come first." },
+        { "voice": "uk_f1", "text": "Great. And the posters all say main hall." },
+        { "voice": "us_m1", "text": "I know. They offered us the space by the cafeteria entrance instead, same day and time." },
+        { "voice": "uk_f1", "text": "Actually, that might be better. Everyone walks past there at lunch." },
+        { "voice": "us_m1", "text": "True. But it's smaller, so we'd only get two tables instead of four." },
+        { "voice": "uk_f1", "text": "Then let's bake less and sell out faster. I'll print some new posters tonight." },
+        { "voice": "us_m1", "text": "And I'll tell the others to make half as much." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the club use the main hall?",
+          "opts": [
+            "It is needed for exams.",
+            "They forgot to book it.",
+            "It is being repainted.",
+            "It is too small for them."
+          ],
+          "skill": "detail",
+          "why": "The student union needs the hall 'for extra exam seating'. The club had booked it weeks before."
+        },
+        {
+          "q": "What will the woman do?",
+          "opts": [
+            "Make new posters",
+            "Book the hall for another day",
+            "Bake twice as many cakes",
+            "Ask for four tables"
+          ],
+          "skill": "prediction",
+          "why": "She says, 'I'll print some new posters tonight', because the old ones name the main hall. They plan to bake less, not more."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "residence rules",
+      "context": "Listen to an orientation leader speaking to new students.",
+      "voice": "us_f2",
+      "text": "Okay, everyone, one more thing before we start the campus tour. There's a new rule in all the residence halls this year. You can't keep any cooking appliances in your bedroom. That means no toaster, no rice cooker and no hot plate. The reason is safety. Last year the fire alarms went off at night more than twenty times. There is one exception. Kettles are allowed, as long as they switch off automatically. Every floor has a shared kitchen, and it's open twenty-four hours. If you've already brought something that isn't allowed, you can store it at the front desk until the winter break.",
+      "questions": [
+        {
+          "q": "What is the new rule about?",
+          "opts": [
+            "Which kitchen equipment students may keep in their rooms",
+            "When students may use the shared kitchen on each floor",
+            "How students should leave the building during an alarm",
+            "Where students can buy kettles that switch off safely"
+          ],
+          "skill": "main_idea",
+          "why": "Students 'can't keep any cooking appliances' in their bedrooms, except automatic kettles. The kitchen is open twenty-four hours, so its hours are not restricted."
+        },
+        {
+          "q": "What can students do with appliances that are not allowed?",
+          "opts": [
+            "Leave them at the front desk for a while",
+            "Keep using them until the winter break",
+            "Put them in the shared kitchen on their floor",
+            "Return them to the shop for a refund"
+          ],
+          "skill": "detail",
+          "why": "Students 'can store it at the front desk until the winter break'. They cannot keep using the items in their rooms."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "astronomy trip",
+      "context": "Listen to a bulletin on a campus radio station.",
+      "voice": "au_f1",
+      "text": "You're listening to Campus Radio, and here's some news for anyone interested in the night sky. On Friday the twenty-first, the physics department is offering a free evening visit to the Hillcrest Observatory, just outside the city. A bus will leave from the main library at seven p.m. and come back at around eleven. There are only thirty places, so you'll need to be quick. Online sign-up opens on Wednesday at nine a.m., and last year every place was gone in under an hour. Remember to dress warmly, because it gets cold on the hill at night. If the sky is cloudy, the visit will move to the following Friday.",
+      "questions": [
+        {
+          "q": "Why does the speaker mention last year?",
+          "opts": [
+            "To show that students should sign up as early as possible",
+            "To explain why the bus will come back later than usual",
+            "To point out that the visit used to cost money",
+            "To remind students that the hill gets cold at night"
+          ],
+          "skill": "function",
+          "why": "Last year 'every place was gone in under an hour', which shows that the thirty places will fill quickly."
+        },
+        {
+          "q": "What will happen if the sky is cloudy on the twenty-first?",
+          "opts": [
+            "The visit will take place one week later.",
+            "The bus will leave the library at eleven.",
+            "The visit will be moved to a Wednesday.",
+            "Only thirty students will be able to go."
+          ],
+          "skill": "detail",
+          "why": "The speaker says that 'if the sky is cloudy, the visit will move to the following Friday', a week later."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "exams",
+      "text": "I'd take anything Professor Hale says about the final with a pinch of salt.",
+      "opts": ["Oh? Does he tend to exaggerate?", "I'll add a little more salt, then.", "He said it's on the twelfth.", "I took the final last semester."],
+      "skill": "inference",
+      "why": "To take something 'with a pinch of salt' is not to believe it completely. Asking whether the professor overstates things responds to that warning. The others take 'salt' literally or simply repeat information."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "housemates",
+      "text": "Nice of you to finally grace us with your presence.",
+      "opts": ["Sorry, sorry. My bus broke down.", "Thanks, it's a lovely present.", "Grace couldn't make it today.", "I finally finished the reading too."],
+      "skill": "inference",
+      "why": "The remark is sarcastic: the speaker is complaining that the listener has arrived late. Apologizing and giving a reason answers the implied criticism. The others mishear 'presence' as 'present' or take 'grace' as a name."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "hospitality",
+      "text": "I wouldn't say no to a coffee, if you're making one.",
+      "opts": ["Coming right up. Milk, no sugar?", "Okay, I won't say anything.", "I'm making a speech tomorrow.", "No, I don't drink coffee either."],
+      "skill": "purpose",
+      "why": "'I wouldn't say no to' is an indirect way of accepting or asking for something. Offering to make the coffee responds to that hint. The others misread 'say no' and 'making'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "trips",
+      "text": "Had I known the trip would be this pricey, I'd have sat it out.",
+      "opts": ["Still, you can't say the views weren't worth it.", "Then let's find somewhere to sit down.", "Yes, I knew it would be cheap.", "The trip leaves on Saturday."],
+      "skill": "inference",
+      "why": "The inverted conditional expresses regret about a trip the speaker has already taken: he would not have gone. Pointing to a compensation consoles him. 'Sat it out' means 'not taken part', not sitting down."
+    },
+    {
+      "type": "conversation", "topic": "exam preparation",
+      "context": "Listen to a conversation between two students in a study group.",
+      "turns": [
+        { "voice": "us_m1", "text": "So, are you coming to Halvorsen's review session on Monday?" },
+        { "voice": "au_f1", "text": "Honestly, I wasn't planning on it. Those things are usually just the lecture slides on fast-forward." },
+        { "voice": "us_m1", "text": "That's what I assumed too, but my cousin took the course last year. Apparently Halvorsen more or less walked them through the essay question." },
+        { "voice": "au_f1", "text": "Walked them through it how? He's hardly going to hand out the question." },
+        { "voice": "us_m1", "text": "No, but he spent half the session on one theme, and lo and behold, that was the essay." },
+        { "voice": "au_f1", "text": "Huh. Could've been a fluke." },
+        { "voice": "us_m1", "text": "Could have. But she said the people who skipped it were kicking themselves." },
+        { "voice": "au_f1", "text": "Okay, now you've got me rattled. What time is it?" },
+        { "voice": "us_m1", "text": "Four, in the big lecture theater. I'll save you a seat." },
+        { "voice": "au_f1", "text": "Make it two. I'm dragging Priya along as well." }
+      ],
+      "questions": [
+        {
+          "q": "Why was the woman originally planning to skip the session?",
+          "opts": [
+            "She expected it to repeat what the lectures had covered.",
+            "She thought the professor would be handing out the question.",
+            "She had already arranged to study with Priya that afternoon.",
+            "She believed the essay theme had been announced in class."
+          ],
+          "skill": "inference",
+          "why": "She says such sessions are 'usually just the lecture slides on fast-forward', meaning a quick repeat of familiar material. She rejects the idea that the question would be handed out."
+        },
+        {
+          "q": "What makes the woman change her mind?",
+          "opts": [
+            "Hearing that an earlier session pointed toward the exam topic",
+            "Learning that attendance at the session will be recorded",
+            "Discovering that the professor will distribute a model essay",
+            "Being told that the session is shorter than she had thought"
+          ],
+          "skill": "detail",
+          "why": "The man reports that last year Halvorsen spent half the session on one theme, 'and lo and behold, that was the essay', and that students who missed it regretted it."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "residence kitchen",
+      "context": "Listen to a conversation between two students in a residence kitchen.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Right, that's the last of the chips. I'll just tip this oil down the sink." },
+        { "voice": "us_f2", "text": "Whoa, hang on. You really can't do that." },
+        { "voice": "uk_m1", "text": "Course I can. I'll run the hot tap after it. It's what my dad always does." },
+        { "voice": "us_f2", "text": "Hot water just carries it further down the pipe. Then it cools and sets like candle wax." },
+        { "voice": "uk_m1", "text": "Sounds a bit dramatic. It's only half a pan." },
+        { "voice": "us_f2", "text": "Half a pan every week adds up. Last spring the drain on this floor backed up completely, and maintenance billed all twelve of us for the plumber. Forty dollars each." },
+        { "voice": "uk_m1", "text": "Forty dollars? Seriously?" },
+        { "voice": "us_f2", "text": "Seriously. And next time they'll charge whoever's responsible." },
+        { "voice": "uk_m1", "text": "Okay, point taken. So what do I do with it?" },
+        { "voice": "us_f2", "text": "Let it cool, pour it into a jar, and there's a grease bin by the recycling." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the man at first think pouring the oil away was harmless?",
+          "opts": [
+            "He believed running hot water after it would prevent problems.",
+            "He thought the drain on the floor had recently been repaired.",
+            "He knew the building had a special bin for kitchen grease.",
+            "He assumed the oil would stay liquid once it had cooled."
+          ],
+          "skill": "inference",
+          "why": "He says he will 'run the hot tap after it', as his father does, which shows he trusted hot water to clear the oil. He learns about the grease bin only at the end."
+        },
+        {
+          "q": "What finally persuades the man?",
+          "opts": [
+            "Learning that residents once had to pay for a blocked drain",
+            "Seeing that the oil in the pan has already started to set",
+            "Being told that his father's habit had damaged their pipes",
+            "Discovering that the grease bin is right next to the sink"
+          ],
+          "skill": "inference",
+          "why": "He shrugs off the explanation about wax-like fat as 'a bit dramatic' and gives in only after hearing that everyone was billed forty dollars and that the culprit will be charged next time."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "physics", "title": "Timing the Untimeable",
+      "context": "Listen to part of a talk in a physics class.",
+      "voice": "us_f1",
+      "text": "So how do you measure something that crosses this room in, what, a hundred-millionth of a second? Galileo tried the obvious approach. Two people some distance apart, each with a covered lantern. One uncovers a lamp, the other uncovers theirs the instant they see it, and you time the round trip. The result? Nothing measurable. What he was really timing was human reaction, though he did conclude that light, if not instantaneous, was extraordinarily fast. The first real evidence came from the sky. In the sixteen seventies, the Danish astronomer Ole Rømer noticed that eclipses of one of Jupiter's moons came a little early when Earth was nearer to Jupiter and ran late when it was farther away. The light simply had farther to travel. Notice what that means. He showed that the speed was finite before anyone could put a reliable number on it. Then in eighteen forty-nine, Hippolyte Fizeau brought the measurement down to earth. He sent a beam through the gaps of a spinning toothed wheel to a mirror about eight kilometers away. Spin the wheel at just the right rate, and the returning light hits a tooth instead of a gap, and everything goes dark. From the speed of the wheel, he got a figure within about five percent of today's value. And here's the twist. Since nineteen eighty-three, we haven't measured the speed of light at all. We use it to define the meter. So its value is now exact, by definition.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How the speed of light was gradually determined, and its status today",
+            "Why astronomers were better equipped than physicists to measure light",
+            "How Galileo's lantern experiment was later improved by Fizeau",
+            "Why the length of the meter has changed several times since then"
+          ],
+          "skill": "main_idea",
+          "why": "The professor moves from Galileo's failed attempt through Rømer and Fizeau to the fact that the speed now defines the meter. Fizeau's method is not presented as an improvement of the lanterns."
+        },
+        {
+          "q": "According to the professor, what did Galileo's experiment actually measure?",
+          "opts": [
+            "How quickly people could react to a signal",
+            "How far a lantern's light could be seen",
+            "How long light took to cross a short distance",
+            "How fast a covered lamp could be uncovered"
+          ],
+          "skill": "detail",
+          "why": "She says 'what he was really timing was human reaction'. The travel time of the light itself was too small to detect."
+        },
+        {
+          "q": "What point does the professor make about Rømer's observations?",
+          "opts": [
+            "They proved light takes time to travel without giving a precise speed.",
+            "They provided the first figure close to the value accepted today.",
+            "They showed that Jupiter's moons move faster when nearer to Earth.",
+            "They were confirmed by Galileo using lanterns some years later."
+          ],
+          "skill": "inference",
+          "why": "She stresses that 'he showed that the speed was finite before anyone could put a reliable number on it'. The figure close to today's value came from Fizeau."
+        },
+        {
+          "q": "What does the professor imply about measuring the speed of light today?",
+          "opts": [
+            "No experiment could now change its official value.",
+            "Modern instruments still disagree about its value.",
+            "Fizeau's figure is still used in most calculations.",
+            "It is measured using the length of the meter."
+          ],
+          "skill": "inference",
+          "why": "Since the meter is defined by the speed of light, 'its value is now exact, by definition', so a measurement would refine the meter rather than the speed; the meter depends on light, not the reverse."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "environmental science", "title": "What Matters on the Plate",
+      "context": "Listen to part of a talk in an environmental science class.",
+      "voice": "au_m1",
+      "text": "Ask people how to shrink the carbon footprint of their dinner, and nine times out of ten you'll hear eat local. It's intuitive. Food miles feel like the obvious culprit. But when you actually add up the emissions, from the farm right through to the supermarket shelf, transport usually turns out to be a small slice, often under a tenth of the total. What dominates is what happens on the farm. Take beef. Cattle are ruminants, so their digestion releases methane, a potent greenhouse gas, and they need vast amounts of land, which in some regions means clearing forest. So a steak raised down the road can easily carry a bigger footprint than lentils shipped halfway round the world. Now, there's a catch, and it's a revealing one. A large review published in twenty eighteen pooled data from tens of thousands of farms and found enormous variation between producers of the same food. The worst beef farms emitted many times more than the best. Even so, and this is the bit people don't like hearing, the lowest-impact beef still came out well above plant proteins such as peas. One genuine exception to the transport rule, by the way: anything that travels by air. Fresh berries flown in out of season, say. Shipping by sea is remarkably efficient. Air freight is not. So if you remember one thing, what you eat generally matters far more than where it comes from.",
+      "questions": [
+        {
+          "q": "What is the professor's main point?",
+          "opts": [
+            "The type of food usually matters more than how far it travels.",
+            "Local food has a smaller footprint than most people assume.",
+            "Shipping food by sea produces surprisingly large emissions.",
+            "Choosing the right beef farm makes beef as clean as peas."
+          ],
+          "skill": "main_idea",
+          "why": "He argues that transport is 'a small slice' and ends: 'what you eat generally matters far more than where it comes from'. He calls sea shipping 'remarkably efficient'."
+        },
+        {
+          "q": "According to the professor, why does beef have such a large footprint?",
+          "opts": [
+            "Cattle release methane and require a great deal of land.",
+            "Beef is usually shipped long distances by air freight.",
+            "Cattle are fed on lentils and peas grown far away.",
+            "Most beef comes from the worst-performing farms."
+          ],
+          "skill": "detail",
+          "why": "Their digestion 'releases methane', and they 'need vast amounts of land', sometimes cleared forest. Air freight is mentioned only for berries."
+        },
+        {
+          "q": "Why does the professor mention the review published in twenty eighteen?",
+          "opts": [
+            "To concede wide variation between farms without losing his point",
+            "To prove that the location of a farm determines the size of its footprint",
+            "To argue that consumers should buy beef only from the cleanest farms",
+            "To show that earlier studies had overstated the emissions from cattle"
+          ],
+          "skill": "function",
+          "why": "He calls the variation 'a catch', but adds that even 'the lowest-impact beef still came out well above plant proteins', so his conclusion stands."
+        },
+        {
+          "q": "What can be inferred about fresh berries flown in out of season?",
+          "opts": [
+            "Their transport may account for much of their footprint.",
+            "They have a smaller footprint than berries grown locally.",
+            "They are normally sent by sea in order to save money.",
+            "They release methane while they are being stored."
+          ],
+          "skill": "inference",
+          "why": "They are 'a genuine exception to the transport rule' because air freight is inefficient, so for them transport is a major part of the emissions."
+        }
+      ]
+    }
+  ]
+}

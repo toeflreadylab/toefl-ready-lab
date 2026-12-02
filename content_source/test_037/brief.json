@@ -1,0 +1,172 @@
+{
+ "number": 37,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "linguistics",
+     "topic": "writing systems"
+    },
+    {
+     "discipline": "geology",
+     "topic": "mineral crystals"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "a weekly timetable of club activities"
+    },
+    {
+     "format": "text_messages",
+     "subject": "friends rearranging a meeting"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "computer science",
+     "topic": "simulations in science"
+    },
+    {
+     "discipline": "archaeology",
+     "topic": "satellite archaeology"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "technology",
+     "topic": "digital photography"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a call for volunteers"
+    },
+    {
+     "format": "memo",
+     "subject": "a new procedure for staff or volunteers"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "history",
+     "topic": "the history of time zones"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "art history",
+     "topic": "public murals"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "a misunderstanding about a rule or deadline"
+    },
+    {
+     "speakers": "student and registrar's assistant",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "two students at a bus stop",
+     "situation": "a complaint handled politely"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an airport gate announcement",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a student union event host",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a train station announcement",
+     "content": "a correction of earlier information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "climate and weather",
+     "topic": "trade winds and sailing"
+    },
+    {
+     "discipline": "zoology",
+     "topic": "the navigation of sea turtles"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two students at a bus stop",
+     "situation": "a misunderstanding about a rule or deadline"
+    },
+    {
+     "speakers": "two lab partners",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "customer and bicycle mechanic",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "student and career counselor",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "medicine and health",
+     "topic": "posture and screens"
+    },
+    {
+     "discipline": "astronomy",
+     "topic": "what causes the seasons"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "respond to an invitation to present at a student research fair, accepting and asking questions",
+  "discussion": {
+   "course": "Education Policy",
+   "question": "whether universities should require all students to study a foreign language"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student in a public-speaking workshop listening to the coach",
+  "interview_topic": "Lifelong learning"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

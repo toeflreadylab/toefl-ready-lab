@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "everyday requests",
+      "text": "Do you mind if I turn the heating down? It's boiling in here.",
+      "opts": ["Go ahead. I was starting to sweat myself.", "Yes, water boils at a hundred degrees.", "The heating bill came this morning.", "The heater's next to the door."],
+      "skill": "purpose",
+      "why": "'Do you mind if...?' asks for permission, and 'Go ahead' grants it while agreeing that the room is too warm. The other replies pick up 'boiling', 'heating' and 'down' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "laboratory",
+      "text": "I can't make head or tail of these lab instructions.",
+      "opts": ["Want me to go through them with you?", "The lab has a new head of department.", "Let's toss a coin, then. Heads or tails?", "They're printed on both sides, yes."],
+      "skill": "inference",
+      "why": "'Can't make head or tail of something' means you cannot understand it at all. Offering to explain the instructions responds to that problem; the other replies take 'head' and 'tail' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "housing",
+      "text": "So how's the new apartment working out?",
+      "opts": ["Great, apart from the noisy neighbors.", "I work out three times a week.", "It's on Pine Street, near campus.", "We moved everything in by truck."],
+      "skill": "inference",
+      "why": "'How's it working out?' asks how satisfactory something has turned out to be. Only the first reply gives an opinion of the apartment; 'work out' is misheard as exercise, and the others answer where or how."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "scholarships",
+      "text": "Didn't the scholarship deadline get pushed back?",
+      "opts": ["Yes, to the end of next month.", "No, I pushed it to the back.", "The scholarship's very generous.", "I got back on Tuesday night."],
+      "skill": "inference",
+      "why": "The negative question checks whether the deadline was postponed. The first reply confirms it and gives the new date; the others play on 'pushed' and 'back'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "course selection",
+      "text": "I'm thinking of buying a used laptop to save money. Any thoughts?",
+      "opts": ["Just check the battery before you pay.", "I used mine every day last term.", "It's about to start raining.", "Thoughts are free, as they say."],
+      "skill": "inference",
+      "why": "The speaker is asking for advice about a purchase. Warning them to check the battery is a practical, helpful answer; the others echo 'used' and 'thoughts' without giving any advice."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "coursework",
+      "text": "Don't tell me you're still writing that lab report.",
+      "opts": ["Just the conclusion left, I promise.", "I'll tell you about it tomorrow.", "It's mostly about soil samples.", "Yes, I'm still at the same address."],
+      "skill": "inference",
+      "why": "'Don't tell me...' expresses surprise that the report is not finished yet. Saying only the conclusion is left answers it; the other replies take 'tell' literally or answer a different question."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "making plans",
+      "text": "Want to grab some lunch, or are you swamped?",
+      "opts": ["I'm buried in work. Maybe tomorrow?", "I'll have the soup, please.", "No, I never learned to swim.", "I grabbed it off the table."],
+      "skill": "inference",
+      "why": "'Swamped' means very busy. The first reply declines because of work and suggests another day; the others confuse 'swamped' with swimming or take 'grab' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "exams",
+      "text": "The professor said we could bring notes into the exam, right?",
+      "opts": ["Only one page of them, I think.", "Yes, she wrote me a lovely note.", "I always take notes in pencil.", "She's a really good professor."],
+      "skill": "inference",
+      "why": "The speaker is checking a rule about the exam. The first reply confirms it with a limit; the others react to 'notes' and 'professor' without answering."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus facilities",
+      "text": "I've lost track of how many times this printer has jammed today.",
+      "opts": ["We should report it to the front desk.", "The running track is behind the gym.", "I'd love some strawberry jam.", "About twenty pages, I think."],
+      "skill": "inference",
+      "why": "The speaker is complaining that the printer keeps failing. Suggesting that they report it is a sensible response; the others respond to 'track' and 'jammed' as different words."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "library",
+      "text": "Could you keep an eye on my laptop while I get a coffee?",
+      "opts": ["Sure, take your time.", "My eyes are fine, thanks.", "I'd rather have tea, actually.", "It's a new model, isn't it?"],
+      "skill": "purpose",
+      "why": "'Keep an eye on' means watch or look after. The first reply agrees to the favor; the others take 'eye' literally or respond as if offered a coffee."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "There's no way I'm finishing this reading by Monday.",
+      "opts": ["Just focus on the first two chapters, then.", "The way to the library is on the left.", "I finished mine on Monday too.", "Reading is my favorite hobby."],
+      "skill": "inference",
+      "why": "'There's no way' means it is impossible. Advice on what to prioritize responds to that worry; the others misuse 'way', 'Monday' and 'reading'."
+    },
+    {
+      "type": "conversation", "topic": "registration",
+      "context": "Listen to a conversation between a student and an academic advisor.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, Elena. Thanks for seeing me. The registration system keeps blocking me from Statistics Two. It says I'm missing a prerequisite, but I passed Statistics One last year." },
+        { "voice": "uk_f1", "text": "Let me have a look. Ah, I see. You took Statistics One at Lakeview Community College, before you transferred here?" },
+        { "voice": "us_m1", "text": "Right, that's where I took it." },
+        { "voice": "uk_f1", "text": "That's the issue. Transfer credits show up on your record, but the system doesn't link them to prerequisites automatically." },
+        { "voice": "us_m1", "text": "So I can't take the course?" },
+        { "voice": "uk_f1", "text": "No, you can. I just need to enter an override. It usually takes about a day to go through." },
+        { "voice": "us_m1", "text": "Registration closes tomorrow at noon, though." },
+        { "voice": "uk_f1", "text": "Then I'll do it right now and mark it urgent. Try again this evening, and if it still won't let you in, email me directly." },
+        { "voice": "us_m1", "text": "That's a relief. Thanks so much." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the student unable to register for the course?",
+          "opts": [
+            "The system does not recognize a course he took elsewhere.",
+            "He did not pass the required course at his old college.",
+            "All of the places in the course have already been taken.",
+            "The registration period for the course has already ended."
+          ],
+          "skill": "detail",
+          "why": "The advisor explains that transfer credits appear on his record but the system 'doesn't link them to prerequisites automatically'. He did pass the course, and registration closes only tomorrow."
+        },
+        {
+          "q": "What will the student probably do this evening?",
+          "opts": [
+            "Try once more to sign up for the course",
+            "Send the advisor a copy of his transcript",
+            "Contact the community college's office",
+            "Choose a different course to replace it"
+          ],
+          "skill": "prediction",
+          "why": "The advisor enters the override at once and tells him, 'Try again this evening.' Emailing her is only the plan if it still fails, and no transcript is needed."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "volunteering",
+      "context": "Listen to a conversation between two volunteers at a charity fun run.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hey, Grace, are you still collecting T-shirt sizes from the runners?" },
+        { "voice": "au_f1", "text": "Yeah, I figured I'd finish the list by Friday. That's when the order goes to the printer, isn't it?" },
+        { "voice": "us_m2", "text": "That's what I thought too, but Daniela just told me the printer needs it by five o'clock today." },
+        { "voice": "au_f1", "text": "Today? You're kidding. I've only got about half the sizes." },
+        { "voice": "us_m2", "text": "Apparently they're closing early for a long weekend." },
+        { "voice": "au_f1", "text": "Well, I can't ring two hundred people before five." },
+        { "voice": "us_m2", "text": "What if we just order mediums for everyone who's missing? Most people take a medium anyway." },
+        { "voice": "au_f1", "text": "People will complain, though. How about this: I send one email to everyone now and ask them to reply within two hours. Anyone who doesn't answer gets a medium." },
+        { "voice": "us_m2", "text": "That's fair. I'll help you go through the replies." }
+      ],
+      "questions": [
+        {
+          "q": "What problem do the volunteers have?",
+          "opts": [
+            "The T-shirt order is due sooner than they expected.",
+            "The printer has made the shirts in the wrong sizes.",
+            "Many runners have asked to change their shirt sizes.",
+            "Daniela has misplaced the list of runners' sizes."
+          ],
+          "skill": "main_idea",
+          "why": "Both believed the order was due on Friday, but the printer 'needs it by five o'clock today' because it is closing early. Nothing has been printed yet, and the list is incomplete rather than lost."
+        },
+        {
+          "q": "What does the woman decide to do?",
+          "opts": [
+            "Give runners a short time to reply before ordering",
+            "Telephone every runner who has not yet replied",
+            "Order medium shirts for all of the runners",
+            "Ask the printer to wait until Friday for the list"
+          ],
+          "skill": "detail",
+          "why": "She will email everyone asking for a reply 'within two hours', and only those who do not answer get a medium. She rejects ordering mediums for everyone and says she cannot phone two hundred people."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "coursework",
+      "context": "Listen to a conversation between two classmates after a lecture.",
+      "turns": [
+        { "voice": "us_f1", "text": "So, are you coming to the review session on Thursday night?" },
+        { "voice": "uk_m1", "text": "Probably not. I've got a football match. And to be honest, I'm skipping Friday's quiz too." },
+        { "voice": "us_f1", "text": "Skipping it? Why?" },
+        { "voice": "uk_m1", "text": "Professor Grant drops our lowest quiz score, doesn't she? So a missed one just gets dropped." },
+        { "voice": "us_f1", "text": "That's not quite what she said today. The lowest score's dropped only if you've taken every quiz." },
+        { "voice": "uk_m1", "text": "Wait, really? I always zone out at the end of her lectures." },
+        { "voice": "us_f1", "text": "She was pretty clear. Miss one and it counts as a zero, and nothing gets dropped." },
+        { "voice": "uk_m1", "text": "Well, that changes things. I already did badly on the one in week two." },
+        { "voice": "us_f1", "text": "Exactly. Take Friday's, and the week two score disappears." },
+        { "voice": "uk_m1", "text": "Right. Maybe I'll give the match a miss and come on Thursday after all." }
+      ],
+      "questions": [
+        {
+          "q": "What had the man misunderstood?",
+          "opts": [
+            "When a quiz score is allowed to be dropped",
+            "Which day of the week the next quiz is on",
+            "What time the review session will begin",
+            "How many quizzes the course will include"
+          ],
+          "skill": "detail",
+          "why": "He thought a missed quiz would simply be the score that is dropped, but the professor said the lowest score is dropped 'only if you've taken every quiz'."
+        },
+        {
+          "q": "What does the man imply when he says that changes things?",
+          "opts": [
+            "He now plans to take Friday's quiz.",
+            "He thinks the professor changed the rule.",
+            "He wants his week two quiz regraded.",
+            "He is going to play in the match instead."
+          ],
+          "skill": "inference",
+          "why": "Once he learns that a missed quiz counts as zero and that taking every quiz would remove his poor week two score, his plan to skip the quiz no longer makes sense. He even decides to skip the match for the review."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "transport",
+      "context": "Listen to an announcement on a campus shuttle bus.",
+      "voice": "au_m1",
+      "text": "Morning, folks, this is your driver on the Route Four shuttle. Before we get to the main campus, a quick bit of news. The Transport Office is trying out a new electric shuttle next Saturday morning, and they're looking for passengers to ride along and give feedback. It takes about an hour, and everyone who takes part gets a free monthly bus pass. There are only fifteen seats, though, and they'll go to the first fifteen people who sign up at the Transport Office in Hartley Hall. You can't do it online, I'm afraid, so you'll need to go in person. The office opens at eight thirty, so if you're keen, I wouldn't leave it till the afternoon.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To invite riders to take part in a trial of a new shuttle",
+            "To announce a change to the Route Four weekend timetable",
+            "To explain how riders can buy a monthly bus pass online",
+            "To warn riders that Saturday morning service is canceled"
+          ],
+          "skill": "purpose",
+          "why": "The driver explains that the Transport Office wants passengers to test an electric shuttle and give feedback. The monthly pass is a reward for taking part, and sign-up cannot be done online."
+        },
+        {
+          "q": "What does the driver suggest about the places on the trial ride?",
+          "opts": [
+            "They are likely to be taken early in the day.",
+            "They will be given out on the shuttle itself.",
+            "They can be reserved online after eight thirty.",
+            "They are open only to regular Route Four riders."
+          ],
+          "skill": "inference",
+          "why": "Places go to the first fifteen people, the office opens at eight thirty, and he advises, 'I wouldn't leave it till the afternoon', which suggests the places will go quickly."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports center",
+      "context": "Listen to an announcement in a campus gym.",
+      "voice": "us_f2",
+      "text": "Attention, everyone in the Fieldhouse. Because of a broken pump, the swimming pool will be closed from tomorrow until at least next Wednesday. All swimming classes this week are canceled. If you've paid for a class, a credit will be added to your account automatically, so there's no need to come to the front desk. During the closure, lap swimmers can use the pool at Westbrook Community Center free of charge. Just show your campus gym card at their reception. The hot tub runs on a separate system, so it's still open as normal. We'll post updates on the screens in the lobby.",
+      "questions": [
+        {
+          "q": "What should someone who paid for a canceled class do?",
+          "opts": [
+            "Nothing, since the money will be credited automatically",
+            "Ask for a cash refund at the Fieldhouse front desk",
+            "Show their gym card at Westbrook to get a refund",
+            "Sign up again for the same class next Wednesday"
+          ],
+          "skill": "detail",
+          "why": "The speaker says a credit 'will be added to your account automatically, so there's no need to come to the front desk'. The gym card is shown at Westbrook to swim there, not to get a refund."
+        },
+        {
+          "q": "What can be inferred about the hot tub?",
+          "opts": [
+            "The broken pump does not affect it.",
+            "It will close next Wednesday for repairs.",
+            "Only lap swimmers are allowed to use it.",
+            "It has moved to the community center."
+          ],
+          "skill": "inference",
+          "why": "The hot tub 'runs on a separate system, so it's still open as normal', so the pump that has closed the pool does not affect it."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student union",
+      "context": "Listen to an announcement at a student union event.",
+      "voice": "uk_f1",
+      "text": "Hi, everyone, and thanks for coming out tonight. Before the band starts, one quick announcement. Next Friday we're holding our International Food Fair in the main hall, and we're inviting student clubs to run a stall. If your club wants to take part, there are a couple of conditions. Every stall needs at least two members who've completed the free food safety course, which you can do online in about an hour. And because the hall's kitchen is tiny, all dishes have to be prepared in advance. There's no cooking on site, although you can keep food warm. Applications close on Tuesday at midnight, and the form is on the Student Union website.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To invite clubs to apply to run a stall at a food fair",
+            "To introduce the band that is about to play tonight",
+            "To advertise a cooking course for student club members",
+            "To announce that the main hall's kitchen is reopening"
+          ],
+          "skill": "purpose",
+          "why": "The speaker invites student clubs to run a stall at the International Food Fair and explains the conditions and deadline. The safety course is a requirement, not the subject of the announcement."
+        },
+        {
+          "q": "What must a club do in order to take part?",
+          "opts": [
+            "Make sure two members have finished a safety course",
+            "Cook all its dishes in the main hall's kitchen",
+            "Bring at least two members to tonight's concert",
+            "Hand in a paper application by Tuesday afternoon"
+          ],
+          "skill": "detail",
+          "why": "'Every stall needs at least two members who've completed the free food safety course.' There is no cooking on site, and applications are made online until Tuesday at midnight."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "education", "title": "More Than a Tutor",
+      "context": "Listen to part of a talk in an education class.",
+      "voice": "us_m2",
+      "text": "Okay, today let's look at mentoring. And let's start with the word itself. Mentor was a character in Homer's Odyssey, an old friend Odysseus leaves in charge of his household. Later on, the goddess Athena disguises herself as Mentor to guide Odysseus's young son. So from the very start, the idea was an experienced person guiding a less experienced one. Now, how is that different from tutoring? A tutor helps you with a subject, say, calculus. A mentor helps you with, well, the bigger picture: settling into a new school, planning a career, coping with setbacks. The relationship is the point, not the content. Schools often set up formal programs that pair new teachers or first-year students with someone more experienced. These can work well, but here's the catch. A pairing on paper doesn't guarantee a connection. If the two people have nothing in common, or meet once and never again, not much happens. That's why a lot of programs now let participants have a say in who they're matched with. Oh, and something people tend to overlook: mentors get something out of it too. Explaining how you do your job forces you to think about why you do it that way. So who benefits more, the mentor or the mentee? I'd say it depends on how seriously both of them take it.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What mentoring involves and what helps it succeed",
+            "How Homer's Odyssey shaped modern teacher training",
+            "Why tutoring is more useful to students than mentoring",
+            "How schools choose which subjects tutors should teach"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines mentoring, contrasts it with tutoring, explains why some pairings fail and notes the benefits for mentors. The Odyssey only explains where the word comes from."
+        },
+        {
+          "q": "Why does the professor mention calculus?",
+          "opts": [
+            "To give an example of the help a tutor provides",
+            "To show that mentors must be experts in math",
+            "To name a course where mentoring is common",
+            "To suggest that calculus is hard for new students"
+          ],
+          "skill": "function",
+          "why": "He says, 'A tutor helps you with a subject, say, calculus,' to contrast subject help with a mentor's help with 'the bigger picture'."
+        },
+        {
+          "q": "According to the professor, why do some formal mentoring pairs achieve little?",
+          "opts": [
+            "The two people never form a real connection.",
+            "The mentors have too little teaching experience.",
+            "The programs continue for far too many years.",
+            "The participants are given too much choice."
+          ],
+          "skill": "detail",
+          "why": "'A pairing on paper doesn't guarantee a connection'; if the two have nothing in common or meet only once, 'not much happens'. Giving participants a say is presented as a solution, not a cause."
+        },
+        {
+          "q": "What does the professor imply about mentors?",
+          "opts": [
+            "They can improve their own work by reflecting on it.",
+            "They usually gain less than the people they guide.",
+            "They should always be chosen by the school itself.",
+            "They need formal training before they can begin."
+          ],
+          "skill": "inference",
+          "why": "Explaining your job 'forces you to think about why you do it that way', which implies that mentors learn about their own practice. He says who benefits more depends on both people, not that mentors gain less."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "business and marketing", "title": "Working Apart Together",
+      "context": "Listen to part of a talk in a business class.",
+      "voice": "au_f1",
+      "text": "Right, so last week we talked about how teams are structured. Today I want to look at teams that never actually share an office. Remote teams. For a company, the appeal is obvious. You can hire the best person for the job whether they live down the road or on another continent, and you spend less on office space. But, and it's a big but, remote work changes how information moves. Think about a normal office. You overhear a colleague on the phone, you bump into someone in the kitchen, and you pick up all sorts of things nobody actually meant to tell you. Remote teams lose most of that. So what do the successful ones do? First, they write things down. Decisions, plans, the reasons behind them, all in one place everyone can find. Second, they're deliberate about time. If your team is spread across, say, Sydney and London, there might be only an hour or two a day when everyone's awake and working. Good managers protect those hours for real discussion and leave routine updates to messages people can read later. And third, and this surprises some students, many fully remote companies spend serious money flying everyone in to meet face to face once or twice a year. Is that a contradiction? Not really. Trust is easier to build in person, and once it's built, it holds up remarkably well at a distance.",
+      "questions": [
+        {
+          "q": "What is the main topic of the talk?",
+          "opts": [
+            "How remote teams make up for not sharing an office",
+            "Why companies are spending less on office buildings",
+            "How managers in Sydney and London plan their hours",
+            "Why remote employees are hired from other continents"
+          ],
+          "skill": "main_idea",
+          "why": "After naming the benefits of remote teams, the professor explains what they lose and describes three things successful teams do about it. Office costs and time zones are supporting details."
+        },
+        {
+          "q": "Why does the professor talk about overhearing a colleague and meeting someone in the kitchen?",
+          "opts": [
+            "To illustrate the casual information remote workers miss",
+            "To show that office workers are often interrupted",
+            "To explain why offices need more shared kitchens",
+            "To suggest that phone calls should be kept private"
+          ],
+          "skill": "function",
+          "why": "These examples show how people in an office 'pick up all sorts of things nobody actually meant to tell you', which, she says, remote teams lose."
+        },
+        {
+          "q": "According to the professor, how do good managers use the few hours when the whole team is working?",
+          "opts": [
+            "They keep them for real discussion.",
+            "They use them for routine updates.",
+            "They hold training sessions in them.",
+            "They let staff choose how to use them."
+          ],
+          "skill": "detail",
+          "why": "Good managers 'protect those hours for real discussion and leave routine updates to messages people can read later'."
+        },
+        {
+          "q": "What is the professor's view of remote companies that fly staff in to meet each other?",
+          "opts": [
+            "It is a sensible investment in trust.",
+            "It wastes the money saved on offices.",
+            "It shows that remote work has failed.",
+            "It should replace written records."
+          ],
+          "skill": "attitude",
+          "why": "She asks whether it is a contradiction and answers 'Not really', because trust is easier to build in person and then 'holds up remarkably well at a distance'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "library",
+      "text": "Excuse me, do you know where the restrooms are?",
+      "opts": ["Yes, just down the hall on your left.", "I rested for about an hour.", "They were cleaned this morning.", "No, I don't know the rest of them."],
+      "skill": "purpose",
+      "why": "The speaker is asking for a location. Only the reply that points down the hall gives one; the others echo the sounds of 'restrooms' or talk about cleaning."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "What time does the lecture finish today?",
+      "opts": ["Around four, I think.", "In Room ten, upstairs.", "It's about modern history.", "Yes, it's finished now."],
+      "skill": "purpose",
+      "why": "'What time' asks for a time, and only 'Around four' gives one. The others answer where, what, or a yes or no question."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "classes",
+      "text": "Could I borrow your charger? My phone's about to die.",
+      "opts": ["Sure. Plug it in over there.", "The phone's in the drawer.", "It's about to start raining.", "I died laughing yesterday."],
+      "skill": "purpose",
+      "why": "This is a request to borrow something. 'Sure. Plug it in over there' agrees and says where to use it; the other replies echo 'phone', 'about to' and 'die' without responding."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "Where can I pick up a campus map?",
+      "opts": ["At the welcome desk, by the door.", "It shows every building.", "I picked up the books.", "Yes, I'm a bit lost."],
+      "skill": "purpose",
+      "why": "'Where' asks for a place, and only the welcome desk is a place. The others describe the map, echo 'pick up', or answer yes or no."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "jobs",
+      "text": "How was the film you went to see on Sunday?",
+      "opts": ["Slow at first, but the ending was great.", "It's showing at seven tomorrow.", "I went there by train.", "Yes, I like films."],
+      "skill": "purpose",
+      "why": "'How was it?' asks for an opinion of something that has already happened. The first reply gives one; the film has already been seen, so 'tomorrow' does not fit."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "studying",
+      "text": "Would you like to join our study group?",
+      "opts": ["I'd love to. When do you meet?", "Yes, I studied a lot last night.", "The group photo looks great.", "It's in the library, I think."],
+      "skill": "purpose",
+      "why": "This is an invitation. 'I'd love to' accepts it and asks a natural follow-up question."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "classes",
+      "text": "Sorry I'm late. The bus never came.",
+      "opts": ["Don't worry. We've only just started.", "The bus stop is right outside.", "Yes, I'm often late too.", "It's a really good bus."],
+      "skill": "inference",
+      "why": "The speaker is apologizing. The natural reply accepts the apology and reassures them; the others talk about the bus or lateness in general."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "food",
+      "text": "The cafeteria's run out of sandwiches again.",
+      "opts": ["Let's get pizza across the street, then.", "I'd like two sandwiches, please.", "Good, it's open again.", "It's out on the left."],
+      "skill": "inference",
+      "why": "The speaker reports a problem: no sandwiches. Suggesting somewhere else to eat solves it; ordering sandwiches ignores the problem."
+    },
+    {
+      "type": "conversation", "topic": "bookstore",
+      "context": "Listen to a conversation between a student and a bookstore clerk.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi. I bought this textbook here yesterday, but I think it's the wrong one." },
+        { "voice": "au_m1", "text": "Let me see. This is the third edition of Biology Basics. Which one do you need?" },
+        { "voice": "us_f2", "text": "My professor said the fourth edition. And the sign on the shelf said fourth, too." },
+        { "voice": "au_m1", "text": "Oh, I'm sorry. Someone must have put the books on the wrong shelf. Do you have your receipt?" },
+        { "voice": "us_f2", "text": "Yes, here it is." },
+        { "voice": "au_m1", "text": "Thanks. The fourth edition costs five dollars more, but since it was our mistake, you don't have to pay the difference." },
+        { "voice": "us_f2", "text": "Oh, that's kind. Do you have it in stock?" },
+        { "voice": "au_m1", "text": "We do. I'll get one from the back for you now." }
+      ],
+      "questions": [
+        {
+          "q": "What is the student's problem?",
+          "opts": [
+            "She was sold an older edition of the book.",
+            "She has lost the receipt for her book.",
+            "Her new book has some pages missing.",
+            "She was charged twice for the same book."
+          ],
+          "skill": "main_idea",
+          "why": "She bought the third edition, but her professor wants the fourth. She has her receipt, and nothing is said about damage or a double charge."
+        },
+        {
+          "q": "Why doesn't the student have to pay five dollars more?",
+          "opts": [
+            "The store made the mistake.",
+            "She is a student at the college.",
+            "The fourth edition is on sale.",
+            "She paid in cash yesterday."
+          ],
+          "skill": "detail",
+          "why": "The clerk says, 'since it was our mistake, you don't have to pay the difference.' The books had been put on the wrong shelf."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "volunteering",
+      "context": "Listen to a conversation between two volunteers at a museum open day.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi, Ken. Are you heading home?" },
+        { "voice": "us_m1", "text": "Yeah, my shift's over. I'm just going to leave my badge at the front desk." },
+        { "voice": "us_f1", "text": "Oh, wait. We're supposed to give the badges back to Sunil in the office." },
+        { "voice": "us_m1", "text": "Really? I thought the front desk was fine." },
+        { "voice": "us_f1", "text": "It was last year. This year they want them in the office so they can count them." },
+        { "voice": "us_m1", "text": "I see. Is the office still open? It's almost five." },
+        { "voice": "us_f1", "text": "It closes at five, so you'd better hurry." },
+        { "voice": "us_m1", "text": "Okay, I'm going right now. Thanks, Rosa." }
+      ],
+      "questions": [
+        {
+          "q": "What did the man plan to do with his badge?",
+          "opts": [
+            "Leave it at the front desk",
+            "Take it home with him",
+            "Give it to Rosa to return",
+            "Keep it for his next shift"
+          ],
+          "skill": "detail",
+          "why": "He says he is 'going to leave my badge at the front desk', which was the rule last year but not this year."
+        },
+        {
+          "q": "What will the man probably do next?",
+          "opts": [
+            "Hurry to the office before it closes",
+            "Wait at the front desk for Mr. Patel",
+            "Ask Rosa to count the badges for him",
+            "Return his badge the next morning"
+          ],
+          "skill": "prediction",
+          "why": "The office closes at five, Rosa tells him to hurry, and he says, 'I'm going right now.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "class schedule",
+      "context": "Listen to a professor at the start of a lecture.",
+      "voice": "uk_f1",
+      "text": "Good morning, everyone. Before we begin, there's a change for next week. Our Thursday class won't be in this room, because the heating system in this building is being repaired and the room will be closed all day. Instead, we'll meet in Room one oh five in the Carter Building, just across the street. The time is changing too. We'll start at ten thirty, not ten, because the room is booked until then. Please tell anyone who isn't here today. I'll also put the details on the course website this afternoon.",
+      "questions": [
+        {
+          "q": "Why will next Thursday's class be in a different room?",
+          "opts": [
+            "The heating in the building is being repaired.",
+            "The class has grown too big for the usual room.",
+            "The professor has another meeting at ten.",
+            "The Carter Building has better equipment."
+          ],
+          "skill": "detail",
+          "why": "The usual room will be closed 'because the heating system in this building is being repaired'."
+        },
+        {
+          "q": "What time will next Thursday's class start?",
+          "opts": [
+            "At ten thirty",
+            "At ten o'clock",
+            "At one o'clock",
+            "At eleven thirty"
+          ],
+          "skill": "detail",
+          "why": "The professor says, 'We'll start at ten thirty, not ten, because the room is booked until then.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "dining",
+      "context": "Listen to an announcement in a campus cafeteria.",
+      "voice": "us_m1",
+      "text": "Attention, students. The Main Street Cafeteria will close early today, at two p.m., because of a staff training session. It will open again tomorrow morning at seven as usual. If you want dinner on campus this evening, the North Hall Cafe will be open until nine p.m., and your meal card works there too. Students with a dinner plan can also get a free drink with their meal at North Hall tonight. We're sorry for any trouble this may cause.",
+      "questions": [
+        {
+          "q": "Why is the cafeteria closing early today?",
+          "opts": [
+            "The staff are having a training session.",
+            "The kitchen equipment needs to be repaired.",
+            "The North Hall Cafe needs extra workers.",
+            "Very few students eat dinner there."
+          ],
+          "skill": "detail",
+          "why": "The cafeteria closes at two p.m. 'because of a staff training session'."
+        },
+        {
+          "q": "What can students with a dinner plan get at North Hall tonight?",
+          "opts": [
+            "A free drink with their meal",
+            "A new meal card at no cost",
+            "A discount on breakfast tomorrow",
+            "A free dessert after nine p.m."
+          ],
+          "skill": "detail",
+          "why": "'Students with a dinner plan can also get a free drink with their meal at North Hall tonight.'"
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "grades",
+      "text": "I wouldn't hold your breath waiting for the grades to come out.",
+      "opts": ["So it could be a while yet?", "Don't worry, I can breathe fine.", "They came out really well, then.", "I'll wait outside his office."],
+      "skill": "inference",
+      "why": "'Don't hold your breath' means don't expect something to happen soon. Checking that the grades may take a long time shows the idiom was understood; the others take it literally or assume the grades are out."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "group work",
+      "text": "You could have told me the meeting had been moved.",
+      "opts": ["Sorry, I assumed someone else had.", "Yes, I could tell you were busy.", "It moved to the third floor.", "I'll tell you when it's over."],
+      "skill": "inference",
+      "why": "'You could have told me' is a complaint about something that did not happen. An apology with an explanation is the appropriate response; giving the new location ignores the criticism."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "study abroad",
+      "text": "I'm still on the fence about applying for the exchange program.",
+      "opts": ["What's holding you back?", "Careful you don't fall off.", "The fence was painted last week.", "I've already applied for you."],
+      "skill": "inference",
+      "why": "'On the fence' means undecided. Asking what is stopping the speaker invites them to explain their doubts; the other replies take 'fence' literally or ignore the indecision."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "exams",
+      "text": "Talk about bad timing. The library's closing for repairs the week before my exam.",
+      "opts": ["Can't you study in the student lounge?", "Sure, what's on your mind?", "The exam's about three hours long.", "Yes, the timing couldn't be better."],
+      "skill": "inference",
+      "why": "'Talk about bad timing' is an exclamation of frustration, not an invitation to talk. Suggesting another place to study responds to the problem; agreeing that the timing is good reverses the meaning."
+    },
+    {
+      "type": "conversation", "topic": "housing",
+      "context": "Listen to a conversation between a tenant and her landlord.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Nadia, your lease runs out at the end of June, so I wanted to see what you're thinking." },
+        { "voice": "us_f2", "text": "Honestly, I'm a bit torn. I might be moving away for a job, but I won't hear until August." },
+        { "voice": "uk_m1", "text": "Well, you've got two options. Sign for another year at forty dollars more a month, or go month to month." },
+        { "voice": "us_f2", "text": "And what's month to month?" },
+        { "voice": "uk_m1", "text": "A hundred more than you're paying now. But you'd only need to give me thirty days' notice." },
+        { "voice": "us_f2", "text": "So if I sign the lease and then get the job, I'm stuck." },
+        { "voice": "uk_m1", "text": "Not necessarily. You could find someone to take over the lease, as long as I approve them. But that would be up to you to arrange." },
+        { "voice": "us_f2", "text": "That sounds like a real hassle in the middle of a move. I think I'd rather pay extra for a couple of months and keep my options open." },
+        { "voice": "uk_m1", "text": "Fair enough. I'll draw up the paperwork." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the woman unsure what to do?",
+          "opts": [
+            "She may soon be leaving the area for work.",
+            "She thinks the new rent is far too high.",
+            "She is planning to share with a roommate.",
+            "She wants to move to a larger apartment."
+          ],
+          "skill": "detail",
+          "why": "She is 'torn' because she 'might be moving away for a job' but will not find out until August. She does not object to the price as such."
+        },
+        {
+          "q": "What does the woman decide to do?",
+          "opts": [
+            "Accept a higher rent in exchange for flexibility",
+            "Sign a new lease and find a replacement if needed",
+            "Move out of the apartment at the end of June",
+            "Ask for a lower rent until she hears in August"
+          ],
+          "skill": "inference",
+          "why": "She says she would 'rather pay extra for a couple of months and keep my options open', which means choosing the more expensive month-to-month option. She rejects finding someone to take over a lease as too much hassle."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank clerk.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi, I'd like to rent a safe deposit box. Just a small one, for some documents." },
+        { "voice": "us_f1", "text": "I'm sorry, all our small boxes are taken at the moment. I can put you on the waiting list, but it's running at about three months." },
+        { "voice": "au_m1", "text": "Three months? That's longer than I'd hoped. I'm going overseas in a few weeks." },
+        { "voice": "us_f1", "text": "We do have a couple of large boxes free, but they're about twice the price." },
+        { "voice": "au_m1", "text": "Twice? For a handful of papers, that seems a bit steep." },
+        { "voice": "us_f1", "text": "Another option is our Riverside branch. It opened recently, so they've still got small boxes." },
+        { "voice": "au_m1", "text": "Riverside's a bit out of my way, but I'd only need to go there once or twice. Can you reserve one for me?" },
+        { "voice": "us_f1", "text": "I can't reserve it from here, but I'll call them now and let them know you're coming." },
+        { "voice": "au_m1", "text": "Great. And could you put me on your waiting list here too, just in case?" },
+        { "voice": "us_f1", "text": "Of course." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man not want a large box?",
+          "opts": [
+            "He feels the price is too high for his needs.",
+            "He thinks it would not be secure enough.",
+            "He would have to wait three months for it.",
+            "It is only available at the Riverside branch."
+          ],
+          "skill": "detail",
+          "why": "Large boxes are 'about twice the price', and he says that for 'a handful of papers, that seems a bit steep'. The three-month wait applies to small boxes at this branch."
+        },
+        {
+          "q": "What will the man most likely do?",
+          "opts": [
+            "Rent a small box at a different branch",
+            "Wait three months for a box at this branch",
+            "Take a large box until a small one is free",
+            "Put off his trip overseas for a few weeks"
+          ],
+          "skill": "inference",
+          "why": "He agrees to go to Riverside, where small boxes are available, and the clerk will call ahead. He joins the waiting list only 'just in case', since he leaves in a few weeks."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "anthropology", "title": "No Single Menu",
+      "context": "Listen to part of a talk in an anthropology class.",
+      "voice": "au_m1",
+      "text": "Okay, so you've probably seen diet books promising to feed you the way our ancestors ate. The assumption is that there was one hunter-gatherer diet. Mostly meat, right? Well, the evidence tells a much messier story. Take two well-studied groups. Traditional Inuit communities in the Arctic lived largely on fish, seals and other animal foods, simply because for much of the year there was hardly any plant food to gather. Now compare the Hadza of Tanzania, who still forage today. Their diet shifts with the seasons: meat when hunting is good, berries at certain times of year, tubers dug out of the ground, baobab fruit, and, a real favorite, honey. In some seasons, honey makes up a surprisingly large share of what they eat. So which of these is the ancestral diet? Neither. Or both, if you like. The point is that humans are remarkably flexible eaters. And here's something that's easy to miss. Meat gets the attention, partly because hunting makes a good story, but hunts often fail. Tubers are a lot less exciting, but they're there when the hunter comes home empty-handed. They're the safety net. So if someone tells you there's one natural human diet, I'd be, well, a little suspicious.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "Hunter-gatherer diets varied a great deal with local conditions.",
+            "The Hadza eat a healthier diet than traditional Inuit communities.",
+            "Early humans relied on meat far more than on any plant foods.",
+            "Modern diet books describe ancestral eating fairly accurately."
+          ],
+          "skill": "main_idea",
+          "why": "Using the Inuit and the Hadza, the professor argues that there was no single hunter-gatherer diet and that 'humans are remarkably flexible eaters'. He questions, rather than supports, the diet books' claims."
+        },
+        {
+          "q": "According to the professor, why did traditional Inuit diets consist mostly of animal foods?",
+          "opts": [
+            "Very few plants could be gathered for much of the year.",
+            "Hunting in the Arctic was unusually reliable and safe.",
+            "Animal foods were easier to store through the winter.",
+            "Plant foods were thought to be less valuable than meat."
+          ],
+          "skill": "detail",
+          "why": "They ate mainly animal foods 'simply because for much of the year there was hardly any plant food to gather'."
+        },
+        {
+          "q": "Why does the professor call tubers a safety net?",
+          "opts": [
+            "They supply food when a hunt is unsuccessful.",
+            "They protect foragers from eating harmful plants.",
+            "They can be dug up only in the safest seasons.",
+            "They are the Hadza's single favorite food."
+          ],
+          "skill": "function",
+          "why": "Tubers are 'there when the hunter comes home empty-handed', so they guarantee food when hunting fails. Honey, not tubers, is described as a favorite."
+        },
+        {
+          "q": "What is the professor's attitude toward diet books based on how ancestors ate?",
+          "opts": [
+            "He doubts the assumption they are built on.",
+            "He thinks they are useful for most readers.",
+            "He believes they focus too much on honey.",
+            "He finds them accurate about Arctic peoples."
+          ],
+          "skill": "attitude",
+          "why": "He says the evidence 'tells a much messier story' than one ancestral diet and ends by saying he would be 'a little suspicious' of claims about a single natural diet."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "psychology", "title": "Testing the Wrong Way",
+      "context": "Listen to part of a talk in a psychology class.",
+      "voice": "us_f2",
+      "text": "Let's move on to confirmation bias, which is, put simply, our tendency to look for, notice and remember information that supports what we already believe. There's a classic demonstration of this by the psychologist Peter Wason. He gave people three numbers, two, four, six, and told them the sequence followed a rule. Their job was to discover the rule by suggesting other sets of three numbers, and after each one, he'd tell them whether it fit. Most people quickly decided the rule was something like even numbers going up by two. So they'd test eight, ten, twelve. Yes. Twenty, twenty-two, twenty-four. Yes. Feeling confident, they'd announce their rule, and they'd be wrong. The actual rule was simply any three numbers in increasing order. Now, what's interesting is what people didn't do. They hardly ever tried a set that might prove them wrong, like one, two, three, or six, four, two. Every test they chose was one they expected to pass. And this isn't about intelligence. These were perfectly bright people. It's that confirming feels like progress. You might think this only happens with puzzles, but the same pattern shows up when we read the news, judge a job candidate, or, yes, interpret the results of our own experiments. Which is exactly why scientists are trained to ask, what result would show that I'm wrong?",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "A tendency to favor evidence that fits our beliefs",
+            "A method for solving number puzzles more quickly",
+            "The reasons some people are better at math tests",
+            "The way job candidates are judged in interviews"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines confirmation bias, illustrates it with Wason's number task and shows that it appears in everyday life and science. Job interviews are one brief example."
+        },
+        {
+          "q": "According to the professor, why did most participants fail to discover the rule?",
+          "opts": [
+            "They tested only sets they expected to fit.",
+            "They were not told whether their sets fit.",
+            "They gave up before testing enough sets.",
+            "They found the actual rule too complex."
+          ],
+          "skill": "detail",
+          "why": "People 'hardly ever tried a set that might prove them wrong'; 'every test they chose was one they expected to pass'. They were told whether each set fit, and the real rule was very simple."
+        },
+        {
+          "q": "Why does the professor point out that the participants were bright people?",
+          "opts": [
+            "To show that the error is not due to a lack of ability",
+            "To explain why they found the rule so quickly",
+            "To suggest that the task was designed for experts",
+            "To argue that only intelligent people show the bias"
+          ],
+          "skill": "function",
+          "why": "She says, 'this isn't about intelligence', and explains instead that 'confirming feels like progress'. The remark rules out the idea that the mistake comes from being unintelligent."
+        },
+        {
+          "q": "What would the professor most likely advise a researcher who is testing a theory?",
+          "opts": [
+            "Look for results that could show the theory is false",
+            "Repeat the experiments that have already succeeded",
+            "Avoid reading news reports about the research",
+            "Ask colleagues to suggest a more complex theory"
+          ],
+          "skill": "inference",
+          "why": "She ends by saying scientists are trained to ask 'what result would show that I'm wrong?', which means actively seeking disconfirming evidence rather than repeating successful tests."
+        }
+      ]
+    }
+  ]
+}

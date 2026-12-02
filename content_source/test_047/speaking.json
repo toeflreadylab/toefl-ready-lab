@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking part in a first-aid workshop on campus. Listen to the trainer and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Make sure the area is safe first.",
+      "Then kneel down right beside the person.",
+      "Tap their shoulders and ask loudly whether they can hear you.",
+      "If there's no answer, shout for somebody to phone for help.",
+      "Tilt the head back gently so that the airway stays open while you check.",
+      "Anyone who's breathing normally should be rolled onto their side, with the top knee bent.",
+      "Keep checking their breathing every minute or so until help arrives, even if they seem to be recovering."
+    ]
+  },
+  "interview": {
+    "topic": "Success and failure",
+    "voice": "au_f1",
+    "intro": "Thanks for joining us today. We're putting together a podcast about how young people think about success and failure, and I'd love to hear your views. There are no right or wrong answers.",
+    "questions": [
+      {
+        "q": "To start with, could you tell me about something you've achieved recently that you feel proud of, even if it's something quite small?",
+        "function": "personal experience",
+        "model": "Recently I finished my first ten-kilometer run. It isn't a big achievement for many people, but for me it was important. A year ago I could hardly run for ten minutes without stopping. I followed a simple training plan, three times a week, and slowly increased the distance. There were weeks when I wanted to give up, especially when it was cold and dark in the mornings. But on the day of the race, I crossed the finish line without walking once. I felt really proud, because I had set a goal and kept going until I reached it.",
+        "stronger": "Last month I gave a presentation in my economics seminar without reading from my notes, which might not sound like much, but it was a real milestone for me. I've always been quite nervous about public speaking, so I used to cling to a script and hardly look up. This time I practiced the talk out loud with a friend about five times and trimmed my notes down to a few key words. On the day, my hands were still shaking at the start, but after the first minute I relaxed and even answered a couple of tricky questions. My professor said it was the clearest talk of the session, and I left feeling that I'd finally got past something that had held me back for years.",
+        "tips": [
+          "Choose one specific achievement and describe it in a little detail rather than listing several.",
+          "Explain why it matters to you; the question asks why you feel proud, not just what happened.",
+          "Use past tenses consistently and add one detail about the effort it took."
+        ]
+      },
+      {
+        "q": "Think about a time when something didn't go the way you'd planned. What happened, and what, if anything, did you learn from it?",
+        "function": "personal experience",
+        "model": "Last year I applied for a part-time job at a bookstore that I really wanted, and I didn't get it. I was quite disappointed, because I thought the interview went well. Later, I asked the manager for feedback, and she told me that another candidate had more experience with customers. At first I felt a bit annoyed, but then I realized she was right. So I started volunteering at a community center on weekends, where I deal with people every day. A few months later, I got a job at a café. I learned that failing once is not the end, especially if you ask why.",
+        "stronger": "In my first year I entered a student design competition and was convinced my project would at least make the shortlist. It didn't, and honestly, I was crushed for a few days. What turned it around was reading the judges' comments. They said my idea was original, but I hadn't tested it with real users, so it looked good on paper but wasn't practical. That stung, because it was true. The following year I built a much simpler prototype, asked about twenty classmates to try it, and changed it based on what they said. It still didn't win, but it came second. The main lesson for me was that disappointment is useful only if you're willing to look closely at why it happened.",
+        "tips": [
+          "Tell the story briefly, then spend at least a third of your answer on what you learned.",
+          "Show a change in your feelings or behavior, for example from disappointment to action.",
+          "Phrases such as 'What turned it around was...' help you move from the problem to the lesson."
+        ]
+      },
+      {
+        "q": "Some people believe schools should give fewer prizes and rankings because they make students afraid of failing. Do you agree, or do you think competition is helpful?",
+        "function": "opinion",
+        "model": "I partly agree. Some competition can be helpful, because it motivates students to work harder and shows them what they are good at. For example, when my school had a science fair with prizes, many students put in extra effort. However, I think rankings for everything are a bad idea. If students are always compared with each other, the weaker ones may stop trying because they think they can never win. In my opinion, schools should reward improvement as well as top results. That way, everyone has a chance to feel successful, and fewer students will be afraid of making mistakes.",
+        "stronger": "I think the problem isn't competition itself but how much of school life it takes over. A little competition can be energizing. When my school held a debating tournament, people prepared far more seriously than they would have for an ordinary class. But when every test result is turned into a ranking, students start to see mistakes as something to hide rather than something to learn from. I've seen classmates choose easy topics just to protect their grades. So I'd keep a few competitions where students opt in, and for everyday work I'd focus on feedback and personal progress. That way the students who enjoy competing still have the chance, while the others aren't constantly reminded where they stand.",
+        "tips": [
+          "Take a clear position, even a partial one such as 'competition is useful in some situations but not others'.",
+          "Give one concrete example from your own school experience.",
+          "Finish with a practical suggestion about what schools should actually do."
+        ]
+      },
+      {
+        "q": "People often say we learn more from failure than from success. Do you think that's really true, or is it something people just say to make themselves feel better?",
+        "function": "evaluation",
+        "model": "I think it is partly true. When something goes wrong, we usually think carefully about the reasons, and that can teach us a lot. When we succeed, we often just feel happy and don't ask why it worked. However, I don't think failure always teaches us something. If people fail again and again, they may lose confidence and stop trying. Also, some people blame others instead of learning. So I would say failure can be a good teacher, but only if we reflect on it honestly. Otherwise, it is just a painful experience, and the saying is only a comfort.",
+        "stronger": "I think there's real truth in it, but only under certain conditions. Failure forces you to stop and ask what went wrong, whereas success tends to make you assume you got everything right, even when you were partly lucky. In that sense, failure can be a better teacher. The catch is that it only teaches you if you're in a position to reflect on it. Someone who fails repeatedly with no support may simply conclude they're not good enough, which is the opposite of learning. So I'd say the saying is half true. Failure offers more information, but whether anyone benefits depends on feedback, time and a bit of self-honesty. Without those, it's just a comforting phrase.",
+        "tips": [
+          "Evaluate the claim rather than just agreeing: say when it is true and when it is not.",
+          "Compare failure and success directly, for example by explaining why success can hide luck.",
+          "Use cautious language such as 'only under certain conditions' or 'half true' to show balanced judgment."
+        ]
+      }
+    ]
+  }
+}

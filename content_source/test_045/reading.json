@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "technology",
+      "text": "The zipper joins two edges of fabric by means of rows of small interlocking teeth. As a slider [moves] upward, it [presses] the teeth of the two rows [together] so that each one [fits] between two teeth on the [opposite] side. An early version was patented in the 1890s, [but] it jammed so often that it [found] few buyers. A more [reliable] design appeared in the 1910s, yet for [years] it was used mainly on boots and tobacco pouches [rather] than on clothing.",
+      "why": [
+        "Singular present verb for 'a slider'; the slider travels, or moves, upward.",
+        "Singular verb with the object 'the teeth'; the slider pushes, or presses, them together.",
+        "'Press things together' is the pattern; the two rows are joined.",
+        "Singular verb for 'each one'; a tooth 'fits between' two others.",
+        "The two rows face each other, so the teeth belong to the 'opposite' side.",
+        "Conjunction introducing a contrast: patented, yet unsuccessful.",
+        "Past tense verb; a product that 'found few buyers' sold badly.",
+        "Comparative 'more' + adjective; the improved design jammed less, so it was more dependable.",
+        "'For years' gives a long, unspecified period of time.",
+        "Fixed expression 'rather than', contrasting boots and pouches with clothing."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "history",
+      "text": "For most of history, postal networks existed to serve rulers rather than ordinary people. The ancient Persian Empire, [for] example, maintained relay [stations] along its royal roads, where fresh horses and riders [waited] to carry official messages [onward]. Private letters, by [contrast], had to be [entrusted] to merchants or travelers [heading] in the right direction. Even [after] public mail services appeared in Europe, postage [remained] expensive and was usually [paid] by the person receiving the letter.",
+      "why": [
+        "Fixed expression 'for example', set off by commas.",
+        "Plural noun after 'relay'; places where riders changed horses are 'relay stations'.",
+        "Past tense verb; fresh riders stood ready, or waited, to take over.",
+        "Adverb of direction: messages were carried further along the road.",
+        "Fixed expression 'by contrast', turning from official to private letters.",
+        "Passive infinitive 'to be' + past participle; letters were handed over, or entrusted, to someone.",
+        "Participle describing the travelers: going, or heading, in a direction.",
+        "Time conjunction; 'even after' introduces a later period in which the problem continued.",
+        "Past tense linking verb before the adjective 'expensive'.",
+        "Passive 'was paid by'; the cost of postage was paid by the recipient."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "community services",
+      "title": "Posts on a neighborhood community board",
+      "body": "# Harrow Park Neighbours: Community Board\n**Leilani K.**\nDoes anyone know whether the Saturday repair café at the Elm Street hall is still running? I've got a lamp with a dodgy switch and a jacket with a broken zip. Their page hasn't been updated since spring.\n**Tomasz B.**\nStill going, but it moved to the library basement in September. First Saturday of the month only now, 10 till 1.\n**Ama O.**\nWent last month. Fair warning: electrical items are only looked at until 11, because that's when the volunteer electrician has to leave. Clothing repairs run all morning, and they'll teach you to do the job yourself rather than just doing it for you.\n**Leilani K.**\nBrilliant, thanks both. I'll make sure I'm there on the dot, then.",
+      "questions": [
+        {
+          "q": "Why does Leilani decide to arrive as soon as the repair café opens?",
+          "opts": [
+            "Her lamp can only be seen to in the first hour.",
+            "The café now meets on just one Saturday a month.",
+            "Clothing repairs take the whole morning to complete.",
+            "The new room in the library basement is easy to miss."
+          ],
+          "skill": "inference",
+          "why": "Ama explains that electrical items are looked at only until 11, when the electrician leaves; the café opens at 10, so Leilani must come early for the lamp. The monthly schedule is true but does not explain the early arrival, and clothing repairs are available all morning."
+        },
+        {
+          "q": "What can be inferred about the repair café's own page?",
+          "opts": [
+            "It probably still gives the old location.",
+            "It lists the hours of the volunteer electrician.",
+            "It was set up by members of this community board.",
+            "It now announces sessions on every Saturday."
+          ],
+          "skill": "inference",
+          "why": "The page has not been updated since spring, but the café moved in September, so it most likely shows the Elm Street hall. Nothing indicates who runs the page or that it gives the electrician's hours."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "sports facilities",
+      "title": "Subject: Re: Late cancellation fee",
+      "body": "From: Westbrook Sports Centre, Customer Services\nTo: Rafael Mendes\n\nDear Rafael,\n\nThank you for your message about the $8 fee charged when you cancelled your squash court booking for 4 November. Our system recorded the cancellation at 10:52 for an 11:00 slot, which falls within the two-hour period in which fees normally apply. Having checked the facilities log, however, I can confirm that the lighting on that court was faulty that morning, so the court could not have been used in any case. I have therefore refunded the fee to your account; please allow three to five working days for it to appear.\n\nYou also asked about cancelling online. Bookings can now be cancelled in our app at any time up to the start of the slot, although the fee rules themselves are unchanged.\n\nKind regards,\nPriya Nair",
+      "questions": [
+        {
+          "q": "Why has the fee been refunded?",
+          "opts": [
+            "The booking could not have gone ahead anyway.",
+            "Rafael cancelled more than two hours in advance.",
+            "The cancellation was made through the new app.",
+            "The fee rules were changed after Rafael booked."
+          ],
+          "skill": "detail",
+          "why": "The faulty lighting meant 'the court could not have been used in any case', so charging for the late cancellation would be unfair. Rafael actually cancelled eight minutes before the slot, and the rules are said to be unchanged."
+        },
+        {
+          "q": "What does Priya imply about Rafael's cancellation?",
+          "opts": [
+            "On an ordinary day it would have incurred the fee.",
+            "It was recorded at the wrong time by the system.",
+            "It was the reason the court lighting was checked.",
+            "It should have been sent to the facilities team."
+          ],
+          "skill": "inference",
+          "why": "She says the cancellation 'falls within the two-hour period in which fees normally apply'; only the faulty lighting made the case exceptional. She does not question the recorded time."
+        },
+        {
+          "q": "If Rafael uses the app to cancel a booking thirty minutes before it starts, what will most likely happen?",
+          "opts": [
+            "He will be charged the usual late fee.",
+            "The app will refuse to accept the cancellation.",
+            "No fee will apply, since the app is now allowed.",
+            "The fee will reach his account within five days."
+          ],
+          "skill": "inference",
+          "why": "The app accepts cancellations 'up to the start of the slot', but 'the fee rules themselves are unchanged', so a cancellation inside two hours is still charged. The three-to-five-day period concerns this particular refund."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "art history",
+      "title": "From Backdrop to Subject",
+      "text": "For much of the history of European art, landscape was a setting rather than a subject. In Renaissance altarpieces, hills and rivers filled the space behind sacred figures, and painters were admired for the stories they told rather than for their scenery. When the French Royal Academy codified a hierarchy of genres in the seventeenth century, it placed history painting at the summit and relegated landscape to a place near the bottom of the scale.\n\nYet the hierarchy recorded official prestige more faithfully than it did the market. In the Dutch Republic at roughly the same time, a prosperous urban middle class bought paintings in large numbers, and views of dunes, rivers and broad skies sold readily. Painters specialized accordingly, turning out landscapes for buyers they would never meet rather than on commission for a particular patron.\n\nThe genre's later rise owed something to technology as well as to taste. The collapsible metal paint tube, patented in 1841, allowed artists to carry prepared colors outdoors and to complete works in front of their subject. Painting out of doors, or en plein air, encouraged close attention to fleeting effects of light, a preoccupation that the Impressionists would place at the center of their art.",
+      "questions": [
+        {
+          "q": "Why does the author mention Renaissance altarpieces?",
+          "opts": [
+            "To show landscape serving as a background to the main subject",
+            "To show that religious painting was ranked above landscape by the Academy",
+            "To explain why landscape painters were admired for their storytelling",
+            "To give an early example of landscapes painted out of doors"
+          ],
+          "skill": "function",
+          "why": "In the altarpieces, scenery 'filled the space behind sacred figures', which illustrates the opening claim that landscape was once 'a setting rather than a subject'. The Academy's ranking comes later and concerns history painting, not altarpieces."
+        },
+        {
+          "q": "The word \"relegated\" in the passage is closest in meaning to",
+          "opts": [
+            "demoted",
+            "attached",
+            "restored",
+            "compared"
+          ],
+          "skill": "vocabulary",
+          "why": "Landscape was assigned 'a place near the bottom of the scale', that is, put in a lower position, or demoted."
+        },
+        {
+          "q": "What does the author imply about the hierarchy of genres?",
+          "opts": [
+            "It was a poor guide to what buyers actually wanted.",
+            "It was openly rejected by painters in the Dutch Republic.",
+            "It was devised mainly to protect the market for history painting.",
+            "It ranked landscape higher in Holland than it did in France."
+          ],
+          "skill": "inference",
+          "why": "The hierarchy recorded 'official prestige more faithfully than it did the market', and Dutch buyers eagerly bought the supposedly lowly landscapes. Nothing says Dutch painters rejected the scheme or that it differed from country to country."
+        },
+        {
+          "q": "What can be inferred about many Dutch landscape painters of the period?",
+          "opts": [
+            "They painted without knowing who would buy a given work.",
+            "They had trained at the French Royal Academy before turning to landscape.",
+            "They preferred to work on commission for wealthy individual patrons.",
+            "They found landscapes harder to sell than other kinds of picture."
+          ],
+          "skill": "inference",
+          "why": "They produced landscapes 'for buyers they would never meet rather than on commission', so the eventual purchaser was unknown while they worked. The passage says landscapes 'sold readily'."
+        },
+        {
+          "q": "According to the passage, how did the paint tube contribute to the rise of landscape?",
+          "opts": [
+            "It made finishing a picture outdoors practical.",
+            "It made prepared colors affordable for middle-class buyers.",
+            "It gave painters brighter pigments than they had used before.",
+            "It allowed artists to copy the methods of the Impressionists."
+          ],
+          "skill": "relationship",
+          "why": "The tube let artists 'carry prepared colors outdoors and complete works in front of their subject'. Cost and brightness are not mentioned, and the Impressionists came after the invention."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "climate and weather",
+      "title": "The Making of a Tornado",
+      "text": "Tornadoes are among the most violent phenomena in the atmosphere, yet the conditions that give rise to them are, taken individually, fairly ordinary. The strongest tornadoes usually develop from supercells, long-lived thunderstorms that contain a deep and persistently rotating updraft. Two ingredients are needed for such storms. One is instability: warm, humid air near the ground lying beneath cooler, drier air, so that rising air keeps accelerating upward. The other is wind shear, a change in wind speed and direction with height.\n\nShear on its own produces rotation about a horizontal axis, rather like a pencil rolled between two palms. When a powerful updraft lifts part of this spinning air, it tilts the rotation upright, creating a broad vortex within the storm known as a mesocyclone.\n\nAt this point, however, the explanation becomes less secure. Most mesocyclones never produce a tornado, and forecasters cannot yet say reliably which ones will. Field campaigns that surrounded storms with mobile radar have drawn attention to downdrafts on the storm's rear flank, which may help to concentrate rotation near the ground. Even so, the decisive step, in which a vortex several kilometers wide tightens into a funnel a few hundred meters across, remains one of meteorology's open questions.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what does instability contribute to a supercell?",
+          "opts": [
+            "It keeps rising air gaining speed.",
+            "It alters the direction of the wind at greater heights.",
+            "It cools the humid air that lies close to the ground.",
+            "It turns horizontal rotation into vertical rotation."
+          ],
+          "skill": "detail",
+          "why": "Instability means warm, humid air lies beneath cooler air, 'so that rising air keeps accelerating upward'. A change of wind direction with height is shear, and tilting the rotation is the work of the updraft."
+        },
+        {
+          "q": "The word \"persistently\" in the passage is closest in meaning to",
+          "opts": [
+            "continuously",
+            "violently",
+            "occasionally",
+            "visibly"
+          ],
+          "skill": "vocabulary",
+          "why": "A supercell is 'long-lived', and its updraft keeps rotating over a long period, that is, continuously."
+        },
+        {
+          "q": "Why does the author mention a pencil rolled between two palms?",
+          "opts": [
+            "To help readers picture the spin that shear creates",
+            "To explain how an updraft tilts spinning air upright",
+            "To compare the width of a funnel with that of a mesocyclone",
+            "To show why rotation weakens as it nears the ground"
+          ],
+          "skill": "function",
+          "why": "The comparison illustrates 'rotation about a horizontal axis' produced by shear, as palms moving in opposite directions spin a pencil lying flat. The tilting by the updraft is described in the next sentence."
+        },
+        {
+          "q": "What can be inferred about a thunderstorm in which a mesocyclone has formed?",
+          "opts": [
+            "It may well pass without producing a tornado.",
+            "It will produce a tornado unless the upper air is dry.",
+            "It can be identified only after a tornado has touched down.",
+            "It lacks the wind shear that tornadoes need in order to form."
+          ],
+          "skill": "inference",
+          "why": "'Most mesocyclones never produce a tornado', so the presence of one is no guarantee. Dry upper air is one of the ingredients, not something that prevents tornadoes, and the mesocyclone itself results from shear."
+        },
+        {
+          "q": "What does the author suggest about current knowledge of how tornadoes form?",
+          "opts": [
+            "Its weakest point is the very last stage of the process.",
+            "Mobile radar has now answered most of the outstanding questions.",
+            "The early stages are less well understood than the final one.",
+            "Research has turned its attention away from supercells."
+          ],
+          "skill": "inference",
+          "why": "The ingredients and the formation of a mesocyclone are explained confidently, but 'the decisive step', the tightening into a funnel, 'remains one of meteorology's open questions'. Radar campaigns have only pointed to a possible factor."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "zoology",
+      "text": "Dolphins sleep in an unusual way. Instead of losing consciousness completely, they [rest] one half of the brain at a [time] while the other half remains [awake]. This [allows] them to keep swimming and to [rise] to the surface to breathe, [which] they must do on purpose. During [such] periods, the eye on the [opposite] side to the resting half often [stays] closed. Later, the two [halves] switch roles.",
+      "why": [
+        "Plural verb after 'they' with the object 'one half of the brain'; the brain half sleeps, or rests.",
+        "Fixed expression 'one at a time'; here 'one half at a time'.",
+        "Adjective after 'remains', the opposite of resting or sleeping.",
+        "Singular verb for 'this'; 'allow someone to do something'.",
+        "Base verb after 'to'; dolphins go up, or rise, to the surface.",
+        "Relative pronoun referring back to the whole idea of breathing.",
+        "'Such periods' refers back to the periods of half-brain sleep just described.",
+        "The eye is on the other, or opposite, side from the resting half.",
+        "Singular verb for 'the eye' before the adjective 'closed'.",
+        "Plural noun after 'the two'; the two halves of the brain change places."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "housing",
+      "title": "Sign above the washing machines in a student residence",
+      "body": "# How to Use the Shared Washing Machines, Lindqvist House\n- Tap your residence card on the reader. Each wash costs $2.50, taken from your card balance.\n- Choose a program. Use Quick 30 only for lightly worn clothes.\n- Add detergent to the drawer marked II. One capful is enough.\n- Collect your laundry within 15 minutes of the end of the cycle. After that, other residents may move it to the tables.\n- If a machine shows error E4, do not restart it. Report it on the residence app.",
+      "questions": [
+        {
+          "q": "What should a resident do if a machine shows error E4?",
+          "opts": [
+            "Report the problem in the app",
+            "Restart the machine with Quick 30",
+            "Tap the card on the reader again",
+            "Move the laundry to the tables"
+          ],
+          "skill": "detail",
+          "why": "The sign says not to restart a machine showing E4 but to 'report it on the residence app'. Moving laundry to the tables concerns clothes left too long."
+        },
+        {
+          "q": "What may happen if a resident leaves clean clothes in a machine for an hour?",
+          "opts": [
+            "Another resident may take them out.",
+            "The resident will pay for a second wash.",
+            "The machine will show an error message.",
+            "The clothes will be washed again on Quick 30."
+          ],
+          "skill": "inference",
+          "why": "Laundry should be collected within 15 minutes; 'after that, other residents may move it to the tables'. No extra charge or error is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "housing",
+      "title": "Subject: Re: Request for a quieter room",
+      "body": "From: Housing Office\nTo: Hamid Rahimi\n\nDear Hamid,\n\nThank you for your email asking to move to a quieter room. I'm sorry that the noise from the music practice rooms below your floor has been a problem.\n\nAt the moment there are no empty single rooms in Carver Hall. However, a single room on the fifth floor of Maple Court will be free from March 1. The rent is $40 a month higher than for your current room.\n\nIf you would like it, please reply by February 20. If I do not hear from you by then, I will offer it to another student and add your name to the waiting list for Carver Hall.\n\nIn the meantime, the practice rooms will now close at 10 p.m. instead of midnight.\n\nBest wishes,\nGrace Obi",
+      "questions": [
+        {
+          "q": "Why did Grace write to Hamid?",
+          "opts": [
+            "To answer his request to change rooms",
+            "To complain about noise in Carver Hall",
+            "To tell him that his rent is going up",
+            "To ask him to use the practice rooms less"
+          ],
+          "skill": "purpose",
+          "why": "Grace thanks Hamid for 'asking to move to a quieter room' and tells him what is available. The higher rent applies only to the new room, not to his current one."
+        },
+        {
+          "q": "What is true about the room in Maple Court?",
+          "opts": [
+            "It is more expensive than Hamid's room.",
+            "It is a double room on the fifth floor.",
+            "It is available for Hamid immediately.",
+            "It is right above the practice rooms."
+          ],
+          "skill": "detail",
+          "why": "The rent 'is $40 a month higher than for your current room'. It is a single room and will be free only from March 1."
+        },
+        {
+          "q": "What will happen if Hamid does not reply by February 20?",
+          "opts": [
+            "He will go on a list for a room in Carver Hall.",
+            "He will move to Maple Court on March 1.",
+            "The practice rooms will close at midnight again.",
+            "Grace will call him to ask what he wants."
+          ],
+          "skill": "detail",
+          "why": "If Grace does not hear from him, she 'will offer it to another student and add your name to the waiting list for Carver Hall'. The earlier closing time of the practice rooms does not depend on his reply."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "medicine and health",
+      "text": "Modern prosthetic limbs increasingly aim to restore sensation as well as movement. Myoelectric hands, for example, are [controlled] by electrical signals [recorded] from muscles in the [residual] limb, which the wearer learns to [contract] in distinct patterns. Even sophisticated devices, [however], are often [abandoned], partly [because] users cannot feel what they are [holding]. Researchers have [therefore] begun to stimulate the remaining nerves, [allowing] wearers to sense how firmly an object is gripped.",
+      "why": [
+        "Passive 'are' + past participle followed by 'by electrical signals'; the hands are operated, or controlled, by them.",
+        "Reduced passive relative ('which are recorded'); the signals are picked up and measured from the muscles.",
+        "'Residual limb' is the medical term for the part of the limb that remains after amputation.",
+        "'Learn to' + base verb; muscles tighten, or contract.",
+        "Contrast marker set off by commas: the devices are advanced, yet they are rejected.",
+        "Passive 'are often' + past participle; users stop wearing, or abandon, the devices.",
+        "Conjunction introducing the reason for abandonment.",
+        "Present continuous after 'what they are'; the hand is gripping, or holding, an object.",
+        "Adverb of result: the lack of feeling explains the new research.",
+        "Participle clause expressing result: the stimulation lets wearers sense grip."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "astronomy",
+      "title": "The Birth of Stars",
+      "text": "Stars form within giant molecular clouds, cold and comparatively dense regions of interstellar gas and dust. Such a cloud is supported against its own gravity by internal pressure, turbulence and magnetic fields. Only where a region grows dense enough for gravity to prevail does collapse begin, a threshold known as the Jeans criterion, after the physicist James Jeans. What tips a region past that threshold is often external: the shock wave from a nearby supernova, say, or the compression that occurs when clouds collide.\n\nCollapse does not proceed tidily. A large cloud fragments as it contracts, which is why stars tend to be born in clusters rather than singly. Within each fragment, any slight initial rotation quickens as material draws inward, much as a skater spins faster on pulling in her arms, and the infalling gas flattens into a disk around a central protostar. That disk is no mere by-product; it is the material from which planets may later assemble.\n\nParadoxically, the young protostar is heated not by nuclear fusion but by its own contraction, which converts gravitational energy into heat. Fusion of hydrogen begins only when the core reaches roughly ten million kelvins. Outward pressure then balances gravity, and the object settles down as a true star.",
+      "questions": [
+        {
+          "q": "What does the author imply about most parts of a giant molecular cloud?",
+          "opts": [
+            "They are not dense enough to collapse on their own.",
+            "They have already been compressed by supernova shock waves.",
+            "They are too warm for molecular hydrogen to survive in them.",
+            "They contain magnetic fields that are steadily weakening."
+          ],
+          "skill": "inference",
+          "why": "Collapse begins 'only where a region grows dense enough for gravity to prevail', and an outside trigger is often needed to push a region past that point, so most of the cloud stays supported. The clouds are described as cold, and nothing is said about magnetic fields weakening."
+        },
+        {
+          "q": "The word \"prevail\" in the passage is closest in meaning to",
+          "opts": [
+            "dominate",
+            "fluctuate",
+            "disappear",
+            "accumulate"
+          ],
+          "skill": "vocabulary",
+          "why": "Collapse starts when gravity overcomes the forces supporting the cloud, that is, when it wins out over them, or dominates."
+        },
+        {
+          "q": "Why does the author mention a nearby supernova?",
+          "opts": [
+            "As one outside event that can set collapse in motion",
+            "As the main source of the dust found in molecular clouds",
+            "As an example of a star that failed to reach the Jeans threshold",
+            "As evidence that stars usually form one at a time"
+          ],
+          "skill": "function",
+          "why": "The supernova's shock wave is given as an example of what 'tips a region past that threshold', an external trigger. The passage says stars tend to form in clusters, not singly."
+        },
+        {
+          "q": "According to the passage, why are stars usually born in groups?",
+          "opts": [
+            "A contracting cloud breaks up into many pieces.",
+            "The disk around each protostar gives rise to further stars.",
+            "Colliding clouds combine their material into a single star.",
+            "Rotation flings material outward to form separate centers."
+          ],
+          "skill": "relationship",
+          "why": "'A large cloud fragments as it contracts, which is why stars tend to be born in clusters.' The disk is linked to planets, not to additional stars."
+        },
+        {
+          "q": "Why does the author describe the heating of a protostar as paradoxical?",
+          "opts": [
+            "A star's heat might be expected to come from fusion, not shrinking.",
+            "The protostar grows hotter even though its core is losing hydrogen.",
+            "Gravity is a force normally thought to cool the gas that it compresses.",
+            "The disk around the protostar is hotter than the protostar itself."
+          ],
+          "skill": "inference",
+          "why": "Stars are known to shine through fusion, so it is surprising that a protostar is warmed 'not by nuclear fusion but by its own contraction'. Fusion of hydrogen has not yet begun at this stage, so no hydrogen is being used up."
+        }
+      ]
+    }
+  ]
+}

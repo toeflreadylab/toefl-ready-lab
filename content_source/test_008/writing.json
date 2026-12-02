@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Where are you going after class?",
+      "pre": "I'm", "chunks": ["heading", "straight", "to the", "pool"], "post": ".",
+      "sentence": "I'm heading straight to the pool.",
+      "focus": "present continuous for plans + adverb of direction",
+      "why": "'Heading' completes the present continuous after 'I'm'; the adverb 'straight' comes directly before the prepositional phrase 'to the pool'."
+    },
+    {
+      "prompt": "Have you visited the new photography exhibit downstairs?",
+      "pre": "No, but", "chunks": ["I've", "heard", "it's", "really good"], "post": ".",
+      "sentence": "No, but I've heard it's really good.",
+      "focus": "present perfect + reported clause",
+      "why": "The present perfect 'I've heard' is followed by a clause in statement order: subject + verb + complement ('it's really good')."
+    },
+    {
+      "prompt": "What did your advisor tell you?",
+      "pre": "She", "chunks": ["told me", "to take", "statistics", "next term"], "post": ".",
+      "sentence": "She told me to take statistics next term.",
+      "focus": "tell + object + infinitive",
+      "why": "The pattern is 'tell someone to do something'; the object 'me' comes before the infinitive, and the time phrase goes at the end."
+    },
+    {
+      "prompt": "Is the bookstore open on Sundays?",
+      "pre": "It", "chunks": ["used to", "be,", "but", "it isn't", "anymore"], "post": ".",
+      "sentence": "It used to be, but it isn't anymore.",
+      "focus": "used to for past habits",
+      "why": "'Used to be' describes a past situation that has changed; 'anymore' goes at the end of the negative clause that contrasts with it."
+    },
+    {
+      "prompt": "Do you know where the lost property office is?",
+      "pre": "Sorry, I", "chunks": ["have", "no idea", "where", "it", "is"], "post": ".",
+      "extra": ["does"],
+      "sentence": "Sorry, I have no idea where it is.",
+      "focus": "embedded question",
+      "why": "After 'I have no idea', the question word is followed by statement order (subject + verb), so 'where it is' is correct and no auxiliary 'does' is needed."
+    },
+    {
+      "prompt": "Why did you choose this university?",
+      "pre": "It has", "chunks": ["one of", "the best", "music programs", "in the", "country"], "post": ".",
+      "sentence": "It has one of the best music programs in the country.",
+      "focus": "one of + superlative + plural noun",
+      "why": "'One of the best' must be followed by a plural noun ('music programs'), and 'in the country' sets the group being compared."
+    },
+    {
+      "prompt": "What should I do if I lose my key card?",
+      "pre": "You", "chunks": ["should", "report it", "to security", "as soon as", "possible"], "post": ".",
+      "alt": [["should", "report it", "as soon as", "possible", "to security"]],
+      "sentence": "You should report it to security as soon as possible.",
+      "focus": "modal advice + fixed time expression",
+      "why": "'Should' is followed by the base verb 'report'; the object 'it' comes directly after the verb, and 'as soon as possible' is a fixed expression that normally goes at the end."
+    },
+    {
+      "prompt": "Did the writing workshop help you?",
+      "pre": "Yes, I", "chunks": ["wish", "I had", "signed", "up", "sooner"], "post": ".",
+      "extra": ["have"],
+      "sentence": "Yes, I wish I had signed up sooner.",
+      "focus": "wish + past perfect",
+      "why": "To express regret about the past, 'wish' is followed by the past perfect ('I had signed up'); 'have' would not form a correct verb after 'I wish I'."
+    },
+    {
+      "prompt": "What would you do if you won the travel scholarship?",
+      "pre": "If I", "chunks": ["won it,", "I would", "spend", "a semester", "abroad"], "post": ".",
+      "extra": ["will"],
+      "sentence": "If I won it, I would spend a semester abroad.",
+      "focus": "second conditional",
+      "why": "An imagined situation uses 'if' + past simple and 'would' + base verb in the main clause; 'will' belongs to the first conditional and does not match 'won'."
+    },
+    {
+      "prompt": "Do you know the woman standing by the entrance?",
+      "pre": "She's", "chunks": ["the professor", "whose", "book", "we're", "reading", "in class"], "post": ".",
+      "sentence": "She's the professor whose book we're reading in class.",
+      "focus": "relative clause with 'whose'",
+      "why": "'Whose' shows possession and is followed directly by the noun it owns ('book'); the rest of the relative clause then has its own subject and verb ('we're reading')."
+    }
+  ],
+  "email": {
+    "scenario": "You are a second-year student who often studies in the Student Union study lounge. The lounge closes at 10 p.m., even during final exams, and the library is usually full in the evenings. Write an email to Ms. Lindqvist, the Student Union's services coordinator, to suggest a change.",
+    "to": "Ms. Lindqvist",
+    "subject_hint": "Study lounge hours during exams",
+    "bullets": [
+      "Describe the problem students face during the exam period",
+      "Suggest new opening hours for the study lounge",
+      "Offer an idea that would make the change easier to manage"
+    ],
+    "keywords": [
+      ["closes", "10 p.m.", "full", "crowded", "nowhere", "quiet", "late", "exams"],
+      ["open", "until", "midnight", "2 a.m.", "later", "extend", "hours", "propose"],
+      ["volunteer", "help", "check", "security", "id", "student card", "organize", "manage"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Longer study lounge hours during exams\n\nDear Ms. Lindqvist,\n\nI am a second-year engineering student, and I am writing to suggest a change to the study lounge hours during the exam period.\n\nAt the moment, the lounge closes at 10 p.m. However, during exams the library is usually full by early evening, so many students have nowhere quiet to work late. Last week, several of my classmates ended up studying in the cafeteria, which was noisy and uncomfortable.\n\nI would like to propose that the lounge stay open until 2 a.m. during the two weeks of final exams. To make this easier to manage, the Engineering Society would be happy to provide volunteers to check student cards at the door.\n\nThank you for considering this suggestion. I would be glad to discuss it further.\n\nBest regards,\nArjun Mehta",
+    "why_effective": [
+      "The first paragraph introduces the writer and states the purpose in one sentence.",
+      "The problem is supported by a concrete example (students studying in a noisy cafeteria) rather than a general complaint.",
+      "The proposal is specific: exact closing time and exact period, which makes it easy to approve.",
+      "Offering volunteers answers the coordinator's likely worry about staffing and security before she raises it.",
+      "The tone stays polite and formal from greeting to closing."
+    ],
+    "phrases": [
+      "I am writing to suggest a change to ...",
+      "At the moment, ...",
+      "... ended up studying in ...",
+      "I would like to propose that ...",
+      "To make this easier to manage, ...",
+      "Thank you for considering this suggestion."
+    ],
+    "pitfalls": [
+      "Complaining about the current hours without proposing specific new ones",
+      "Forgetting the third point and leaving all the practical problems to the coordinator",
+      "Using a demanding tone such as 'You must keep the lounge open'"
+    ]
+  },
+  "discussion": {
+    "course": "Sociology of Education",
+    "professor": "Doctor Mensah",
+    "prof_post": "Over the past few weeks, we have looked at who goes to university and why. Some countries offer university education with no tuition fees, while others expect students to pay a large share of the cost. Supporters of free tuition say it gives everyone an equal chance. Opponents argue that taxpayers should not pay for something that mainly benefits graduates themselves. What is your view? Should university be free for all students? Why or why not?",
+    "students": [
+      {
+        "name": "Leila",
+        "post": "I think university should be free. Talented students from low-income families often don't apply because they are afraid of debt. If tuition were free, the decision to study would depend on ability, not money. In the long run, society benefits too, because graduates usually earn more and pay more taxes."
+      },
+      {
+        "name": "Marco",
+        "post": "I'm not convinced. Free tuition sounds fair, but someone still has to pay for it, and that means higher taxes for everyone, including people who never went to university. I think it would be better to keep fees and offer generous scholarships to the students who really need them."
+      }
+    ],
+    "keywords": ["tuition", "free", "taxes", "debt", "scholarship", "low-income", "living costs", "equal opportunity", "grants"],
+    "sample": "I agree with Marco that university should not be completely free for everyone, but my main reason is different. In my experience, tuition is not the biggest obstacle for students from poorer families. The real problem is the cost of living while studying. My cousin was offered a place at a good university with very low fees, yet she turned it down because she could not afford rent in the city. Making tuition free for all would help many wealthy students who could easily pay, while doing little for people like her. I think governments should spend the same money on living grants for low-income students instead. Leila is right that ability, not money, should decide who studies, but targeted support would achieve that goal more effectively than free tuition.",
+    "why_effective": [
+      "The position is clear in the first sentence and is linked to a classmate's post.",
+      "It adds a new idea that neither student raised: living costs, not tuition, are the main barrier.",
+      "A short personal example (the cousin) makes the argument concrete.",
+      "It accepts part of Leila's argument and shows how the writer's solution reaches her goal in a different way.",
+      "The final sentence summarizes the position without simply repeating the opening."
+    ],
+    "vocab": [
+      { "term": "tuition fees", "meaning": "the money students pay for their courses" },
+      { "term": "an obstacle", "meaning": "something that makes it difficult to do something" },
+      { "term": "the cost of living", "meaning": "the money needed for basic things such as rent and food" },
+      { "term": "turn something down", "meaning": "refuse an offer" },
+      { "term": "low-income", "meaning": "earning little money" },
+      { "term": "targeted support", "meaning": "help given only to the people who need it most" },
+      { "term": "in the long run", "meaning": "over a long period of time in the future" }
+    ],
+    "structure_tip": "State your position and connect it to a classmate → introduce a new reason → support it with a specific example → acknowledge the other classmate's point → conclude with your solution.",
+    "pitfalls": [
+      "Repeating Marco's argument about taxes without adding a new reason",
+      "Writing only about your own country's system without answering the question",
+      "Giving a vague example such as 'many people cannot pay' instead of a specific case"
+    ]
+  }
+}

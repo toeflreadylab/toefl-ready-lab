@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "the history of maps",
+      "text": "Early maps recorded what their makers believed as well as what they had seen. Many medieval world maps [were] designed to teach rather [than] to guide travelers, so distances [on] them were often badly distorted. Sailors' charts, by [contrast], showed coastlines and harbors with [remarkable] accuracy because lives [depended] on them. Later, careful [surveys] and new printing methods allowed [accurate] maps to [spread] widely. Even so, every map still [reflects] choices about what to show and what to omit.",
+      "why": [
+        "Plural past form of 'be' in the passive 'were designed', agreeing with 'maps'.",
+        "Fixed pattern 'rather than', contrasting teaching with guiding.",
+        "Preposition: distances shown on a map.",
+        "Fixed expression 'by contrast', setting sailors' charts against medieval world maps.",
+        "Adjective before 'accuracy' meaning unusually great, in contrast with 'badly distorted'.",
+        "Past tense of 'depend on': sailors' safety relied on the charts.",
+        "Plural noun after 'careful': measurements of the land made by surveyors.",
+        "Adjective before 'maps'; better surveys made maps more correct.",
+        "Base verb after 'allowed ... to'; printing let maps reach many people.",
+        "Third-person singular verb for 'every map', followed by 'choices'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "perspective in Renaissance painting",
+      "text": "Painters in fifteenth-century Italy developed a system for making flat pictures look deep. In linear perspective, parallel lines that move [away] from the viewer appear to [meet] at a single vanishing [point] on the horizon. Objects are drawn [smaller] the farther away they [are] supposed to be. The architect Filippo Brunelleschi is [usually] credited with demonstrating the method, [and] the writer Leon Battista Alberti [described] it in a treatise. The [technique] gave painters a [reliable] way to organize space.",
+      "why": [
+        "Fixed phrase 'move away from' the viewer, into the distance.",
+        "Base verb after 'appear to'; parallel lines seem to come together.",
+        "Technical term 'vanishing point', a single place on the horizon.",
+        "Comparative adjective linked to 'the farther away': distant objects look less large.",
+        "Plural verb in 'they are supposed to be', referring to the objects.",
+        "Adverb before 'credited', meaning 'generally' or 'in most accounts'.",
+        "Conjunction joining two clauses about two different people.",
+        "Past tense verb with 'it in a treatise': Alberti explained the method in writing.",
+        "Noun after 'The' referring back to 'the method'.",
+        "Adjective before 'way': a dependable method that works every time."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "borrowing equipment",
+      "title": "Page from a university geography department website",
+      "body": "# Field Equipment Loans\nUndergraduates taking a Geography course may borrow handheld GPS units, soil augers and water-testing kits for coursework.\n- **Booking:** Reserve online at least two working days ahead. Same-day requests are accepted only if an item is still on the shelf at 9 a.m.\n- **Loan period:** Three days, or seven for students on the Year 3 field module. Loans cannot be renewed online; bring the item to the counter in Room G14 to extend it.\n- **Returns:** Remove all soil and water before returning an item. Kits handed in dirty will be cleaned by staff for a $15 charge.\n- **Late returns:** Borrowing rights are suspended for one day for each day an item is overdue.",
+      "questions": [
+        {
+          "q": "A second-year student wants to keep a GPS unit for longer than her loan allows. What must she do?",
+          "opts": [
+            "Take the unit to the equipment counter",
+            "Submit a renewal request on the website",
+            "Sign up for the Year 3 field module",
+            "Reserve the unit again two days ahead"
+          ],
+          "skill": "detail",
+          "why": "'Loans cannot be renewed online; bring the item to the counter in Room G14 to extend it.' The seven-day loan applies only to students already on the Year 3 module, and a new reservation is not how a loan is extended."
+        },
+        {
+          "q": "A student returns a water-testing kit two days late and covered in mud. What will most likely happen?",
+          "opts": [
+            "She will be charged for cleaning and unable to borrow for two days.",
+            "She will pay fifteen dollars for each day that the kit was overdue.",
+            "She will have to clean the kit herself before the counter accepts it.",
+            "She will lose the right to borrow equipment for the rest of the term."
+          ],
+          "skill": "inference",
+          "why": "Dirty kits are cleaned by staff 'for a $15 charge', and borrowing rights are suspended 'for one day for each day an item is overdue', so two days late means two days without borrowing. The fee is a single cleaning charge, not a daily fine."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "housing",
+      "title": "Advertisement on a student housing board",
+      "body": "# Room in a Quiet Shared House, 8 Minutes' Walk to Campus\nFurnished double room in a three-bedroom house on Alder Crescent, shared with two graduate students.\n- **Rent:** $640 a month, including heating and internet. Electricity is split three ways and usually comes to about $25 each.\n- **Available:** from January 4 for the spring term; a summer sublet is possible if you'd like to stay on.\n- **Kitchen and bathroom** are shared. The garden is ours to use, but the garage belongs to the landlord.\nWe're both up early and in bed by eleven, so we're hoping for someone who enjoys a calm house. No parties, please, though friends coming over for dinner are fine.\nTo arrange a viewing, text Priya at 555-0137 after 6 p.m. on weekdays.",
+      "questions": [
+        {
+          "q": "About how much should a new tenant expect to pay for housing costs each month?",
+          "opts": [
+            "$665",
+            "$640",
+            "$715",
+            "$690"
+          ],
+          "skill": "inference",
+          "why": "Rent of $640 already includes heating and internet; electricity is shared three ways and comes to about $25 per person, giving roughly $665. Multiplying the electricity by three confuses the total bill with one person's share."
+        },
+        {
+          "q": "What can be inferred about the people who already live in the house?",
+          "opts": [
+            "They want a housemate who will respect their early nights.",
+            "They do not allow guests of any kind to enter the house at all.",
+            "They intend to move out when the spring term is over.",
+            "They keep their bicycles and tools in the garage."
+          ],
+          "skill": "inference",
+          "why": "They mention being 'in bed by eleven' and hope for someone who 'enjoys a calm house', with no parties. Dinner guests are explicitly welcome, and the garage belongs to the landlord."
+        },
+        {
+          "q": "How should someone who is interested in the room get in touch?",
+          "opts": [
+            "By sending Priya a text on a weekday evening",
+            "By calling the landlord to book a viewing",
+            "By visiting the house on a weekend morning",
+            "By writing to both students before January 4"
+          ],
+          "skill": "detail",
+          "why": "The advertisement says to 'text Priya ... after 6 p.m. on weekdays'. The landlord is mentioned only as the owner of the garage, and January 4 is the date the room becomes available."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "climate and weather",
+      "title": "A Warm Pool on the Move",
+      "text": "Under ordinary conditions, the trade winds that blow westward across the tropical Pacific push warm surface water toward Indonesia and Australia. The sea there is warmer, and its surface even stands slightly higher, than off the coast of South America, where cold, nutrient-rich water wells up from below and sustains some of the world's most productive fisheries.\n\nEvery few years this arrangement weakens. During an El Niño event, the trade winds slacken, and the pool of warm water drifts back eastward, spreading over the cooler water off Peru and Ecuador. The change feeds on itself: a warmer eastern Pacific reduces the temperature contrast that drives the winds, and weaker winds allow still more warm water to move east.\n\nWhat makes El Niño significant far beyond the Pacific is that the atmosphere reorganizes as well. The band of heavy tropical rainfall follows the warm water eastward, and this shift disturbs wind patterns thousands of kilometers away. Indonesia and eastern Australia often experience drought, while coastal Peru may receive flooding rains. Such links are tendencies rather than certainties, however. No two events unfold in exactly the same way, and forecasters speak of shifted odds rather than guaranteed outcomes.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, why is the water off South America normally cold?",
+          "opts": [
+            "Water from deeper layers rises to the surface there.",
+            "The trade winds carry cold air there from Australia.",
+            "Its surface stands higher than the western Pacific.",
+            "Its rich fisheries depend on very low temperatures."
+          ],
+          "skill": "detail",
+          "why": "Off South America, 'cold, nutrient-rich water wells up from below'. The sea surface there is actually lower than in the west, and the fisheries are a result of the cold water, not its cause."
+        },
+        {
+          "q": "The word \"slacken\" in the passage is closest in meaning to",
+          "opts": [
+            "die down",
+            "turn around",
+            "warm up",
+            "break apart"
+          ],
+          "skill": "vocabulary",
+          "why": "The winds 'slacken' as the arrangement 'weakens', and the next sentence refers to 'weaker winds', so they lose strength. They do not reverse direction."
+        },
+        {
+          "q": "Why does the author say that the change \"feeds on itself\"?",
+          "opts": [
+            "To show that the first weakening sets off effects that reinforce it",
+            "To suggest that the warm water draws most of its energy from marine life",
+            "To explain why an El Niño event fades soon after it has begun",
+            "To indicate that the winds and the ocean change independently"
+          ],
+          "skill": "function",
+          "why": "The colon introduces a loop: warmer water weakens the winds, and weaker winds let more warm water move east, so the process strengthens itself. That is the opposite of fading or acting independently."
+        },
+        {
+          "q": "What can be inferred about the fisheries off South America during an El Niño event?",
+          "opts": [
+            "They are likely to suffer as cold, nutrient-rich water is less available.",
+            "They benefit from the heavy rains that fall along the coast of Peru and Ecuador.",
+            "They move westward along with the pool of warm surface water.",
+            "They are unaffected because the warm water stays near Australia."
+          ],
+          "skill": "inference",
+          "why": "Paragraph 1 links the productive fisheries to the cold water that wells up, and during El Niño warm water spreads 'over the cooler water off Peru and Ecuador', so the conditions that sustain the fisheries are weakened. The warm water moves east, away from Australia."
+        },
+        {
+          "q": "What does the author suggest about forecasting the effects of El Niño far from the Pacific?",
+          "opts": [
+            "A forecast can say which outcomes are more likely but cannot promise them.",
+            "Forecasts are of little use because each event follows its own unique pattern.",
+            "Drought in Indonesia can be predicted with confidence before each event.",
+            "Forecasters can describe only the changes that occur within the Pacific."
+          ],
+          "skill": "inference",
+          "why": "The links are 'tendencies rather than certainties', and forecasters speak of 'shifted odds rather than guaranteed outcomes': forecasts express probabilities. Calling them useless goes too far, and drought is only 'often' experienced."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "zoology",
+      "title": "The Long Way Home",
+      "text": "Pacific salmon hatch in freshwater streams, migrate to the ocean, and spend several years feeding at sea, sometimes thousands of kilometers from where they began. Then, to spawn, most of them return not merely to the right river but to the very tributary in which they hatched. How they manage this has puzzled biologists for generations.\n\nThe final stage of the journey is the best understood. While young salmon are still in their home stream, they appear to memorize its distinctive chemical signature, a blend of odors from local soil, plants and other organisms. In experiments in which returning fish had their sense of smell blocked, they chose the correct upstream branch far less reliably. Smell, however, cannot guide a fish across open ocean, where the scent of one stream is hopelessly diluted. For that leg, researchers increasingly suspect the Earth's magnetic field. Because its strength and angle vary from place to place, a young fish leaving the coast could, in principle, register the magnetic values at its point of departure and later swim until it finds them again.\n\nHoming is not flawless, and that may be no defect. The small fraction of fish that stray into other rivers allow the species to colonize streams opened up by retreating glaciers or restored after damage.",
+      "questions": [
+        {
+          "q": "The word \"distinctive\" in the passage is closest in meaning to",
+          "opts": [
+            "characteristic",
+            "pleasant",
+            "powerful",
+            "changing"
+          ],
+          "skill": "vocabulary",
+          "why": "Each stream has its own particular blend of odors that sets it apart from others, which is what lets a salmon recognize it. Nothing is said about the smell being pleasant or strong."
+        },
+        {
+          "q": "What did the experiments described in paragraph 2 show?",
+          "opts": [
+            "Smell helps salmon pick the right branch near the end of the trip.",
+            "Salmon memorize the odor of their stream only after reaching the sea.",
+            "Salmon without a sense of smell could not leave the ocean at all.",
+            "The scent of a stream remains strong far out into the open ocean."
+          ],
+          "skill": "detail",
+          "why": "Fish whose sense of smell was blocked 'chose the correct upstream branch far less reliably', so smell guides the last stage. They still returned, only less accurately, and the scent is said to be diluted at sea."
+        },
+        {
+          "q": "Why does the author mention that a stream's scent is \"hopelessly diluted\" at sea?",
+          "opts": [
+            "To explain why another mechanism is needed for the ocean stage",
+            "To argue that salmon do not really use their sense of smell",
+            "To show that the experiments were carried out in the wrong place",
+            "To suggest that salmon stray because they lose the scent"
+          ],
+          "skill": "function",
+          "why": "The remark sets a limit on the smell explanation and leads straight into the magnetic field as the guide 'for that leg'. It does not deny that smell matters in the stream itself."
+        },
+        {
+          "q": "What does the passage imply about the role of the magnetic field?",
+          "opts": [
+            "It is a plausible explanation that has not yet been firmly established.",
+            "It has been shown to guide salmon in rivers as well as in the ocean.",
+            "It accounts for the fish that sometimes stray into rivers other than their own.",
+            "It was proposed only after the smell experiments had been rejected."
+          ],
+          "skill": "inference",
+          "why": "Researchers 'increasingly suspect' the magnetic field, and a fish 'could, in principle' use it: careful wording that marks a hypothesis rather than a proven fact. The smell findings are presented as accepted, not rejected."
+        },
+        {
+          "q": "What is the author's view of salmon that stray into other rivers?",
+          "opts": [
+            "Their mistakes can serve the species well over the long term.",
+            "They are probably weaker fish that failed to memorize a scent.",
+            "They are the main cause of damage to newly restored streams.",
+            "They prove that salmon navigation is less precise than believed."
+          ],
+          "skill": "attitude",
+          "why": "The author says imperfect homing 'may be no defect', because strays allow the species to colonize new or restored streams. Nothing is said about the strays being weak or causing damage."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "how painkillers work",
+      "text": "Many common painkillers work by blocking chemical signals in the body. When tissue is [injured], cells release substances [called] prostaglandins. These [chemicals] make nerve endings more [sensitive], so we feel [pain] more strongly. Drugs [such] as ibuprofen stop the body [from] producing prostaglandins. This [reduces] both pain and swelling. However, [these] drugs do not repair the damage [itself]; they only change how it feels.",
+      "why": [
+        "Past participle after 'is': the tissue has been damaged.",
+        "Past participle in 'substances called ...', introducing a name.",
+        "Plural noun after 'These', referring back to the substances.",
+        "Adjective after 'more': nerve endings react more easily.",
+        "What we feel more strongly when nerve endings are sensitive.",
+        "Fixed expression 'such as', introducing an example.",
+        "Pattern 'stop someone from doing something'.",
+        "Third-person singular verb for 'This', meaning makes smaller.",
+        "Determiner before 'drugs', referring to the drugs just described.",
+        "Reflexive pronoun after 'the damage', meaning the damage in contrast to the feeling."
+      ],
+      "alt": { "9": ["those"] }
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "campus recreation",
+      "title": "Subject: Your picnic shelter booking",
+      "body": "From: Recreation Bookings\nTo: Tomás Herrera\n\nHi Tomás,\n\nYour booking of the Lakeside picnic shelter for the Spanish Conversation Club on Saturday, May 10, from 12 to 4 p.m. is confirmed. There is no charge for student clubs.\n\nThere is one condition. If you want to use the barbecue grills, a club officer must complete our short fire safety form at the Recreation Office by Thursday, May 8. Without the form, the grills will stay locked, but you can still use the shelter and the tables.\n\nEnjoy your event!\nRecreation Bookings",
+      "questions": [
+        {
+          "q": "What is the main purpose of the email?",
+          "opts": [
+            "To confirm a reservation and explain a requirement",
+            "To ask the club to pay for using the picnic shelter",
+            "To tell the club that its event has been moved",
+            "To invite club members to a fire safety course"
+          ],
+          "skill": "purpose",
+          "why": "The email confirms the shelter booking and then states 'one condition' for using the grills. It says there is no charge, and the date is unchanged."
+        },
+        {
+          "q": "What will happen if no officer completes the form by May 8?",
+          "opts": [
+            "The club can use the shelter but cannot cook on the grills.",
+            "The club's booking of the shelter will be cancelled.",
+            "The club will have to pay a fee to use the tables.",
+            "The club will have to move its event to a later date."
+          ],
+          "skill": "detail",
+          "why": "'Without the form, the grills will stay locked, but you can still use the shelter and the tables.' The booking itself stays in place."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "campus gym",
+      "title": "Subject: Locker rentals end April 30",
+      "body": "From: Fieldhouse Front Desk\nTo: Winter-term locker renters\n\nDear member,\n\nThis is a reminder that winter-term locker rentals end on April 30. If you would like to keep your locker over the summer, please renew it at the front desk or online by April 25. The summer fee is $20.\n\nIf you do not plan to renew, please empty your locker and return the lock to the desk by April 30. Locks that are not returned cost $10 to replace, and this amount will be added to your student account.\n\nItems left in lockers after April 30 will be kept for two weeks and then given to charity.\n\nThank you,\nFieldhouse Front Desk",
+      "questions": [
+        {
+          "q": "Why was this email sent?",
+          "opts": [
+            "To remind renters what to do before their rental period ends",
+            "To announce that the fieldhouse will close completely for the summer",
+            "To tell renters that the price of a locker has gone up",
+            "To ask members to give unwanted clothes to charity"
+          ],
+          "skill": "purpose",
+          "why": "It reminds renters that rentals end on April 30 and explains how to renew or how to empty a locker and return the lock. No closure or price rise is mentioned."
+        },
+        {
+          "q": "What happens to a renter who does not return the lock?",
+          "opts": [
+            "A charge is added to the renter's student account.",
+            "The renter must pay the summer fee of twenty dollars.",
+            "The renter's locker is automatically renewed for summer.",
+            "The renter cannot rent a locker again next winter."
+          ],
+          "skill": "detail",
+          "why": "'Locks that are not returned cost $10 to replace, and this amount will be added to your student account.' The twenty-dollar fee is for renewing."
+        },
+        {
+          "q": "A renter forgets to empty her locker and comes back for her things on May 9. What will probably happen?",
+          "opts": [
+            "She will still be able to collect her belongings.",
+            "She will find that her things have gone to charity.",
+            "She will be told to renew the locker for the summer.",
+            "She will have to pay ten dollars to get her items back."
+          ],
+          "skill": "inference",
+          "why": "Items left after April 30 are kept for two weeks, until about May 14, so on May 9 they should still be there. The ten-dollar charge concerns locks, not belongings."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "meteor showers",
+      "text": "A meteor shower occurs when Earth passes through a stream of debris left behind by a comet. As the comet [orbits] the Sun, it sheds dust [and] small rocky fragments that [gradually] spread along its path. Each year, our planet [crosses] these trails on roughly the [same] dates. The particles strike the [atmosphere] at high speed and burn up, [producing] brief streaks of light. Because they travel [along] parallel paths, the meteors [appear] to radiate from a single [point] in the sky.",
+      "why": [
+        "Third-person singular verb: the comet travels around the Sun.",
+        "Conjunction joining 'dust' and 'small rocky fragments'.",
+        "Adverb describing a slow process: debris spreads out over time.",
+        "Third-person singular verb for 'our planet' with 'these trails' as object.",
+        "Fixed expression 'the same dates': showers recur at the same time each year.",
+        "The layer of air the particles hit and burn up in.",
+        "Present participle expressing the result of burning up.",
+        "Preposition: the particles move along parallel paths.",
+        "Verb in 'appear to', signalling an effect of perspective rather than reality.",
+        "Noun after 'a single': the radiant is one spot in the sky."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "chemistry",
+      "title": "The Limits of Boiling Apart",
+      "text": "Distillation rests on a simple observation: when a mixture of liquids is heated, the vapor that forms is richer in the more volatile component, the one that evaporates more readily, than the liquid it came from. Condensing that vapor yields a liquid in which the volatile substance is concentrated. A single pass, though, seldom achieves much. Unless the boiling points of the components are far apart, the condensate is still very much a mixture.\n\nFractional distillation overcomes this by, in effect, repeating the process many times within one apparatus. A vertical column packed with glass beads or fitted with trays sits above the boiling flask. Rising vapor partly condenses on these surfaces, and the liquid that gathers there is reheated by hotter vapor arriving from below. With each cycle of condensation and re-evaporation, the vapor climbing the column grows purer.\n\nEven this refinement has limits. Certain mixtures, called azeotropes, boil without any change in composition, because at that particular ratio the vapor and the liquid contain the components in identical proportions. Ethanol and water form one at roughly 96 percent ethanol, which is why ordinary distillation cannot yield pure alcohol however tall the column. Further purification requires a different principle altogether.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, why does a single distillation often give only a limited separation?",
+          "opts": [
+            "The vapor stays a mixture unless the boiling points differ widely.",
+            "The vapor loses most of the volatile component as it is being condensed again.",
+            "The more volatile component evaporates too slowly to be collected in one pass.",
+            "The liquid left behind gradually becomes richer in the more volatile substance."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says that 'unless the boiling points of the components are far apart, the condensate is still very much a mixture'. Condensing concentrates the volatile substance rather than losing it, and the remaining liquid becomes poorer, not richer, in it."
+        },
+        {
+          "q": "It can be inferred that, compared with liquid near the bottom of the column, liquid near the top",
+          "opts": [
+            "contains a larger share of the more volatile component",
+            "has been heated to a higher temperature by the boiling flask",
+            "contains equal amounts of the two original liquids",
+            "is mostly made up of the less volatile component"
+          ],
+          "skill": "inference",
+          "why": "Each cycle of condensation and re-evaporation makes the rising vapor 'purer', that is, richer in the volatile component, so material higher in the column has gone through more cycles. Heat comes from below, so the top is not hotter."
+        },
+        {
+          "q": "The word \"refinement\" in the passage is closest in meaning to",
+          "opts": [
+            "improvement",
+            "simplification",
+            "explanation",
+            "restriction"
+          ],
+          "skill": "vocabulary",
+          "why": "Fractional distillation is presented as a better version of simple distillation, an improved method, which nevertheless 'has limits'. It is more complex, not simpler."
+        },
+        {
+          "q": "Why does the author add the words \"however tall the column\"?",
+          "opts": [
+            "To stress that more cycles of the same process cannot overcome the limit",
+            "To suggest that taller columns are needed to fully separate ethanol and water",
+            "To point out that most laboratory columns are too short to be useful",
+            "To explain why an azeotrope boils at a lower temperature than water"
+          ],
+          "skill": "function",
+          "why": "A taller column means more cycles of condensation and re-evaporation, but at the azeotrope the vapor and liquid have the same composition, so further cycles change nothing. The phrase emphasizes that the barrier is fundamental, not a matter of equipment size."
+        },
+        {
+          "q": "What does the passage suggest about obtaining pure ethanol from a mixture with water?",
+          "opts": [
+            "It calls for a method that does not rely on boiling alone.",
+            "It cannot be done by any method that chemists know of.",
+            "It needs a column fitted with many more glass trays.",
+            "It becomes possible once the mixture reaches 96 percent."
+          ],
+          "skill": "inference",
+          "why": "Ordinary distillation stops at about 96 percent ethanol, and 'further purification requires a different principle altogether', so another kind of method is needed. The passage does not say purification is impossible, and 96 percent is exactly where distillation stops working."
+        }
+      ]
+    }
+  ]
+}

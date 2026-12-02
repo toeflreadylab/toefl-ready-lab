@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Will we see you at the review session this evening?",
+      "pre": "I", "chunks": ["can't make it", "because I'm", "working", "until nine"], "post": ".",
+      "sentence": "I can't make it because I'm working until nine.",
+      "focus": "reason clause with 'because'; present continuous for a future arrangement",
+      "why": "'Because' introduces the reason after the main clause, and 'until nine' follows the verb it limits. The present continuous 'I'm working' describes a fixed plan."
+    },
+    {
+      "prompt": "Where did you find those old journals?",
+      "pre": "The librarian", "chunks": ["showed me", "where", "the bound", "volumes", "are kept"], "post": ".",
+      "extra": ["are keeping"],
+      "sentence": "The librarian showed me where the bound volumes are kept.",
+      "focus": "embedded question with a passive verb",
+      "why": "After 'showed me', the embedded question keeps statement order (where + subject + verb). The volumes do not keep anything themselves, so the passive 'are kept' is needed, not 'are keeping'."
+    },
+    {
+      "prompt": "Why is the residence so quiet this week?",
+      "pre": "Most of", "chunks": ["the students", "have gone", "home", "for the", "holiday"], "post": ".",
+      "sentence": "Most of the students have gone home for the holiday.",
+      "focus": "present perfect with 'gone' for a present result",
+      "why": "'Have gone' shows that the students left and are still away. 'Home' follows the verb directly with no preposition, and 'for the holiday' gives the reason."
+    },
+    {
+      "prompt": "Was the professor okay with you handing in your paper late?",
+      "pre": "She", "chunks": ["agreed", "to accept it", "as long as", "I", "sent it", "by noon"], "post": ".",
+      "extra": ["sending"],
+      "sentence": "She agreed to accept it as long as I sent it by noon.",
+      "focus": "agree + to-infinitive; condition with 'as long as'",
+      "why": "'Agree' is followed by a to-infinitive. 'As long as' introduces a condition and needs a full clause with a subject and a finite verb, so 'sending' cannot be used."
+    },
+    {
+      "prompt": "Which apartment did you two decide on in the end?",
+      "pre": "We chose", "chunks": ["the one", "whose", "kitchen", "gets", "the most", "light"], "post": ".",
+      "sentence": "We chose the one whose kitchen gets the most light.",
+      "focus": "relative clause with 'whose'",
+      "why": "'Whose' links 'the one' to the noun it possesses ('kitchen'), and the relative clause follows the normal subject + verb + object order."
+    },
+    {
+      "prompt": "Is the new cafe by the library any good?",
+      "pre": "It's", "chunks": ["far", "better", "than", "the place", "we used to", "go to"], "post": ".",
+      "sentence": "It's far better than the place we used to go to.",
+      "focus": "intensified comparative; reduced relative clause with 'used to'",
+      "why": "'Far' strengthens the comparative 'better than'. The relative pronoun is omitted in 'the place (that) we used to go to', and the preposition 'to' stays at the end."
+    },
+    {
+      "prompt": "Have they announced the scholarship results yet?",
+      "pre": "They", "chunks": ["are expected", "to be", "posted", "by the end", "of the week"], "post": ".",
+      "extra": ["posting"],
+      "sentence": "They are expected to be posted by the end of the week.",
+      "focus": "passive reporting verb + passive infinitive",
+      "why": "'Are expected' is followed by an infinitive, and because the results are posted by someone else, the passive infinitive 'to be posted' is required; 'posting' does not fit."
+    },
+    {
+      "prompt": "Why didn't you take the earlier train?",
+      "pre": "If I", "chunks": ["had known", "about", "the delay,", "I would have", "left", "sooner"], "post": ".",
+      "sentence": "If I had known about the delay, I would have left sooner.",
+      "focus": "third conditional",
+      "why": "An unreal past condition takes the past perfect ('had known') in the if-clause and 'would have' + past participle in the main clause, after a comma."
+    },
+    {
+      "prompt": "So how did the soil experiment turn out?",
+      "pre": "", "chunks": ["Rarely", "have I", "seen", "results", "so", "clear"], "post": ".",
+      "sentence": "Rarely have I seen results so clear.",
+      "focus": "negative inversion after 'Rarely'",
+      "why": "When a negative adverb such as 'rarely' opens the sentence, the auxiliary comes before the subject ('have I'). 'So clear' follows the noun it describes."
+    },
+    {
+      "prompt": "Why did you leave the conference session early?",
+      "pre": "", "chunks": ["Having", "given", "my part", "of the talk,", "I left", "to catch", "my bus"], "post": ".",
+      "sentence": "Having given my part of the talk, I left to catch my bus.",
+      "focus": "perfect participle clause; infinitive of purpose",
+      "why": "'Having given' replaces 'After I had given' and shares its subject with 'I left'. The infinitive 'to catch' explains the purpose of leaving."
+    }
+  ],
+  "email": {
+    "scenario": "You transferred to this university at the start of the term. You receive allergy injections every four weeks, and your next one is due soon, but your medical records are still held by a clinic in the city where you used to study. Write an email to the Campus Health Center.",
+    "to": "Campus Health Center",
+    "subject_hint": "Transferring my medical records",
+    "bullets": [
+      "Explain your situation and why you need your records transferred",
+      "Ask what you need to do to have the records sent",
+      "Ask how long the process takes and what to do if your next treatment is due first"
+    ],
+    "keywords": [
+      ["transferred", "new student", "allergy", "injection", "treatment", "records", "previous clinic"],
+      ["form", "release", "consent", "sign", "request", "online", "in person", "steps"],
+      ["how long", "weeks", "take", "appointment", "before", "due", "in the meantime", "copy"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Transferring my medical records from my previous clinic\n\nDear Campus Health Center,\n\nI am a second-year student who transferred here this term from Westbrook College. I receive allergy injections every four weeks, and my next one is due on October 20. My records, including my dosage history, are held by the Lakeside Family Clinic in Portland.\n\nCould you please tell me how to have these records sent to you? In particular, I would like to know whether I need to sign a release form, and whether this can be done online or must be done in person.\n\nFinally, how long does a transfer usually take? If my records might not arrive before October 20, could I still book an appointment and bring a copy of my latest treatment summary instead?\n\nThank you for your help.\n\nSincerely,\nNadia Rahimi",
+    "why_effective": [
+      "The first paragraph gives exactly the background the clinic needs: who the writer is, the treatment, the date, and where the records are.",
+      "The dosage history is mentioned, which shows why the records matter without going into unnecessary medical detail.",
+      "The second paragraph asks precise questions (release form, online or in person) instead of a vague 'What should I do?'.",
+      "The last request offers a practical back-up plan, which makes it easy for the clinic to say yes.",
+      "Each bullet point has its own short paragraph, so the email is easy to answer point by point."
+    ],
+    "phrases": [
+      "I am a second-year student who transferred here this term from ...",
+      "Could you please tell me how to ...?",
+      "In particular, I would like to know whether ...",
+      "Finally, how long does ... usually take?",
+      "If ... might not arrive before ..., could I still ...?",
+      "Thank you for your help."
+    ],
+    "pitfalls": [
+      "Forgetting to name the previous clinic, so the health center cannot act on the request",
+      "Asking only 'How do I transfer my records?' without mentioning the upcoming treatment date",
+      "Writing a long medical history that the reader does not need"
+    ]
+  },
+  "discussion": {
+    "course": "Psychology",
+    "professor": "Doctor Lindqvist",
+    "prof_post": "This week we have looked at research on attention, including studies of people who switch between tasks. Many job advertisements ask for candidates who are good at multitasking, and plenty of people describe themselves that way. Yet some psychologists argue that what we call multitasking is really rapid switching, and that it usually costs time and accuracy. Is multitasking a valuable skill that people can develop, or is it largely a myth? Explain your view.",
+    "students": [
+      {
+        "name": "Bongani",
+        "post": "I think multitasking is a real skill. Nurses, servers and air traffic controllers handle several things at once every day, and experienced workers clearly do it better than beginners. If practice makes people better at it, then it can be learned like any other ability, and employers are right to look for it."
+      },
+      {
+        "name": "Hye-jin",
+        "post": "In my view, it is mostly a myth. When I study with my phone beside me, I feel productive, but I keep rereading the same paragraph. Switching back and forth seems to waste the time I think I am saving. Most people who say they multitask are really just interrupting themselves."
+      }
+    ],
+    "keywords": ["multitasking", "attention", "switching", "focus", "automatic", "practice", "prioritize", "accuracy", "distraction"],
+    "sample": "I mostly agree with Hye-jin, but I think Bongani's examples point to something different from true multitasking. When two tasks both need real thought, like reading and texting, we cannot do them at the same time; we only switch, and every switch costs us something. However, people can combine tasks when one of them has become automatic through practice. For example, I can easily listen to a podcast while driving my usual route to work, because the driving almost runs by itself. When I drove in an unfamiliar city last summer, though, I turned the podcast off without even thinking about it. So I believe experienced nurses are not doing two hard things at once. They have practiced routine actions until those actions need little attention, and they are skilled at deciding what deserves their focus next. That ability to prioritize is valuable, but calling it multitasking is misleading.",
+    "why_effective": [
+      "It takes a clear position in the first sentence while engaging with both classmates by name.",
+      "It adds a new idea that neither student raised: tasks can be combined only when one has become automatic.",
+      "The driving example is personal, concrete and shows both sides of the idea in two contrasting situations.",
+      "It reinterprets Bongani's nurses instead of simply rejecting his point, which shows careful thinking.",
+      "The conclusion names the real skill (prioritizing) and returns directly to the professor's question."
+    ],
+    "vocab": [
+      { "term": "rapid switching", "meaning": "moving attention quickly from one task to another and back" },
+      { "term": "become automatic", "meaning": "be done so often that it needs almost no conscious thought" },
+      { "term": "prioritize", "meaning": "decide which task is most important and deal with it first" },
+      { "term": "come at a cost", "meaning": "have a disadvantage, such as lost time or more mistakes" },
+      { "term": "divided attention", "meaning": "focus that is spread across more than one thing" },
+      { "term": "deserve someone's focus", "meaning": "be important enough to receive someone's full attention" },
+      { "term": "misleading", "meaning": "giving a wrong idea about something" }
+    ],
+    "structure_tip": "Give your position and relate it to both classmates → add a distinction of your own → support it with one personal example → explain what the example shows → finish by answering the professor's question directly.",
+    "pitfalls": [
+      "Repeating Hye-jin's phone example instead of offering a new one",
+      "Discussing technology and phones in general rather than whether multitasking is a skill",
+      "Sitting on the fence with 'it depends' and never stating a clear view"
+    ]
+  }
+}

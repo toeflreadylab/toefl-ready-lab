@@ -1,0 +1,172 @@
+{
+ "number": 4,
+ "tier": "intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "geology",
+     "topic": "volcano types"
+    },
+    {
+     "discipline": "computer science",
+     "topic": "algorithms in everyday life"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "steps to register or apply for something"
+    },
+    {
+     "format": "memo",
+     "subject": "a change of meeting arrangements"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "archaeology",
+     "topic": "pottery as evidence"
+    },
+    {
+     "discipline": "technology",
+     "topic": "e-ink displays"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "history",
+     "topic": "lighthouses"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a policy about fees or fines"
+    },
+    {
+     "format": "memo",
+     "subject": "a change of meeting arrangements"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "art history",
+     "topic": "cave art pigments"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "climate and weather",
+     "topic": "ice ages"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two friends planning a trip",
+     "situation": "one speaker changes their mind after new information"
+    },
+    {
+     "speakers": "two students at a bus stop",
+     "situation": "a request that is first refused, then an alternative is offered"
+    },
+    {
+     "speakers": "customer and bicycle mechanic",
+     "situation": "a mistake that has to be corrected"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a career center workshop leader",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a sports coach before practice",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "zoology",
+     "topic": "how elephants communicate"
+    },
+    {
+     "discipline": "medicine and health",
+     "topic": "how antibiotics were discovered"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "customer and bank clerk",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "two friends planning a trip",
+     "situation": "a problem with a payment or fee"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an orientation leader to new students",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "a temporary closure and an alternative"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two students at a bus stop",
+     "situation": "a surprise opportunity"
+    },
+    {
+     "speakers": "student and coach",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "astronomy",
+     "topic": "why Venus is so hot"
+    },
+    {
+     "discipline": "chemistry",
+     "topic": "ozone formation"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a museum education officer about arranging a group visit for your class",
+  "discussion": {
+   "course": "Economics of Culture",
+   "question": "whether governments should fund museums and the arts"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a participant in a kayaking trip listening to the guide",
+  "interview_topic": "Travel experiences"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

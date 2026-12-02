@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Will you make it to tonight's review session?",
+      "pre": "I", "chunks": ["would", "if I", "didn't have", "a shift", "at the cafe"], "post": ".",
+      "sentence": "I would if I didn't have a shift at the cafe.",
+      "focus": "second conditional with an elliptical main clause",
+      "why": "'I would' stands for 'I would come'. An unreal present condition uses the past simple in the if-clause ('didn't have')."
+    },
+    {
+      "prompt": "Where did you leave the lab keys?",
+      "pre": "I", "chunks": ["gave them", "to the", "teaching assistant", "who", "runs", "the evening section"], "post": ".",
+      "sentence": "I gave them to the teaching assistant who runs the evening section.",
+      "focus": "defining relative clause",
+      "why": "The relative pronoun 'who' comes directly after the noun it describes, and its verb agrees with that singular noun ('runs')."
+    },
+    {
+      "prompt": "Do you know when the exam results will be posted?",
+      "pre": "I", "chunks": ["have", "no idea", "when", "they're", "supposed to", "come out"], "post": ".",
+      "extra": ["are they"],
+      "sentence": "I have no idea when they're supposed to come out.",
+      "focus": "embedded question",
+      "why": "An embedded question keeps statement word order (when + subject + verb), so the inverted 'are they' cannot be used."
+    },
+    {
+      "prompt": "Why wasn't the essay contest announced earlier?",
+      "pre": "The rules", "chunks": ["had to be", "approved by the dean", "before", "it was", "advertised"], "post": ".",
+      "sentence": "The rules had to be approved by the dean before it was advertised.",
+      "focus": "passive with 'have to'; passive in a time clause",
+      "why": "The modal passive is 'had to be' + past participle, and the agent follows with 'by'. The time clause 'before it was advertised' is also passive."
+    },
+    {
+      "prompt": "How was your first week at the new job?",
+      "pre": "I'm still", "chunks": ["getting used", "to", "starting", "work", "so early"], "post": "in the morning.",
+      "sentence": "I'm still getting used to starting work so early in the morning.",
+      "focus": "get used to + -ing",
+      "why": "In 'get used to', 'to' is a preposition, so it is followed by the -ing form 'starting', not by a base verb."
+    },
+    {
+      "prompt": "Is it worth buying the printed textbook?",
+      "pre": "It's", "chunks": ["not worth", "paying", "that much", "for a book", "you'll only", "use once"], "post": ".",
+      "extra": ["to pay"],
+      "sentence": "It's not worth paying that much for a book you'll only use once.",
+      "focus": "worth + -ing; relative clause without a pronoun",
+      "why": "'Worth' is followed by the -ing form, so 'to pay' is wrong. 'A book you'll only use once' is a relative clause with the object pronoun 'that' left out."
+    },
+    {
+      "prompt": "Did the professor accept your late paper?",
+      "pre": "She", "chunks": ["did,", "provided", "that I", "hand in", "the next one", "on time"], "post": ".",
+      "sentence": "She did, provided that I hand in the next one on time.",
+      "focus": "conditional conjunction 'provided that'",
+      "why": "'Provided that' means 'only if' and introduces a condition. Like 'if', it takes the present simple for a future event."
+    },
+    {
+      "prompt": "What made you pick this university in the end?",
+      "pre": "", "chunks": ["What", "attracted me", "most", "was", "the chance", "to do research"], "post": "as an undergraduate.",
+      "alt": [["What", "most", "attracted me", "was", "the chance", "to do research"]],
+      "sentence": "What attracted me most was the chance to do research as an undergraduate.",
+      "focus": "what-cleft (nominal relative clause as subject)",
+      "why": "The clause 'What attracted me most' acts as the subject of 'was'. 'Most' can follow the object or come before the verb."
+    },
+    {
+      "prompt": "What did you think of the documentary?",
+      "pre": "", "chunks": ["Filmed", "over", "ten years,", "it shows", "how much", "the town", "has changed"], "post": ".",
+      "sentence": "Filmed over ten years, it shows how much the town has changed.",
+      "focus": "past participle clause; embedded clause after 'how much'",
+      "why": "The reduced clause 'Filmed over ten years' has a passive meaning and refers to the subject 'it'. After 'how much', the clause keeps statement word order."
+    },
+    {
+      "prompt": "Did you get the reading done before the seminar?",
+      "pre": "Hardly", "chunks": ["had I", "opened", "the book", "when", "my roommate", "called"], "post": ".",
+      "extra": ["I had"],
+      "sentence": "Hardly had I opened the book when my roommate called.",
+      "focus": "negative inversion after 'Hardly ... when'",
+      "why": "When 'Hardly' begins a sentence, the auxiliary comes before the subject ('had I'), so 'I had' is wrong. The second event is introduced by 'when'."
+    }
+  ],
+  "email": {
+    "scenario": "You have been awarded a scholarship that pays part of your tuition for the fall term. Your award letter said the money would be deposited in your student account by September 15. It is now September 22, and the payment has not appeared. Tuition is due on October 1, and you cannot pay the full amount without the scholarship. Write an email to the Financial Aid Office.",
+    "to": "Financial Aid Office",
+    "subject_hint": "Delayed scholarship payment",
+    "bullets": [
+      "Explain the situation with your scholarship payment",
+      "Ask about the reason for the delay and when the money will arrive",
+      "Request help with the upcoming tuition deadline"
+    ],
+    "keywords": [
+      ["scholarship", "award letter", "deposited", "september 15", "not appeared", "account", "payment"],
+      ["reason", "delay", "problem", "when", "expect", "missing", "documents", "let me know"],
+      ["tuition", "october 1", "deadline", "late fee", "extension", "hold", "waive", "possible"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Delayed scholarship payment\n\nDear Financial Aid Office,\n\nI am writing about my Harmon Achievement Scholarship for the fall term. According to my award letter, the payment of $2,000 was to be deposited in my student account by September 15. However, it has still not appeared, and my account shows the full tuition balance as unpaid.\n\nCould you please let me know whether there is a problem with my file and when I can expect the payment? If any documents are missing, I will send them immediately.\n\nI am also concerned because tuition is due on October 1, and I cannot pay the balance without the scholarship. Would it be possible to postpone the deadline or waive the late fee until the funds arrive?\n\nThank you for your help. My student number is 30418275.\n\nSincerely,\nDaniel Mensah",
+    "why_effective": [
+      "The opening sentence names the exact scholarship and term, so the office can find the file quickly.",
+      "It states the facts precisely (the promised date and the unpaid balance) without complaining.",
+      "The question about the delay is paired with an offer to send missing documents, which shows cooperation.",
+      "The request about the tuition deadline is specific and realistic: an extension or a waived late fee.",
+      "Including the student number at the end saves the office an extra email."
+    ],
+    "phrases": [
+      "I am writing about ...",
+      "According to my award letter, ...",
+      "However, it has still not appeared.",
+      "Could you please let me know whether ...?",
+      "If any documents are missing, I will send them immediately.",
+      "Would it be possible to ...?",
+      "Thank you for your help."
+    ],
+    "pitfalls": [
+      "Asking only why the money is late and forgetting to mention the tuition deadline",
+      "Writing an angry or accusing email, which makes the staff less willing to help",
+      "Leaving out identifying details such as the scholarship name or student number"
+    ]
+  },
+  "discussion": {
+    "course": "Urban Studies",
+    "professor": "Doctor Haugen",
+    "prof_post": "This week we are looking at how cities pay for public transport. A few cities have made buses and trains completely free, arguing that this reduces traffic and helps people on low incomes. Critics reply that fares are an important source of funding and that free service does not necessarily persuade drivers to leave their cars at home. Should cities make public transport free for everyone? Why or why not?",
+    "students": [
+      {
+        "name": "Amira",
+        "post": "I think public transport should be free. Fares hit low-income residents hardest, and they are the people who depend on buses the most. If transport were free, they could reach jobs and services more easily. A city already pays for roads that anyone can use without a ticket, so why not buses?"
+      },
+      {
+        "name": "Kenji",
+        "post": "I disagree. Fares pay for a large part of running the system, and if that money disappears, the city may cut routes or run buses less often. In my experience, people choose the car because the bus is slow or unreliable, not because of the ticket price. Better service would attract more riders than free rides."
+      }
+    ],
+    "keywords": ["free transport", "fares", "low-income", "service", "frequency", "drivers", "traffic", "funding", "discount", "riders"],
+    "sample": "In my view, cities should not make transport free for everyone, but they should make it free or very cheap for the people who need it most. Kenji is right that service matters more than price for most commuters. When my hometown added more evening buses, my neighbors started using them, even though fares stayed the same. However, I also agree with Amira that fares can be a real barrier for some residents. A student or a low-wage worker who rides twice a day can spend a large share of their income on tickets. That is why I would support free passes for students, seniors and people on low incomes, while everyone else keeps paying. This approach protects the money needed to run frequent buses, and it still helps the people who are most affected by fares. Free transport for all sounds generous, but it could leave everyone with a worse system.",
+    "why_effective": [
+      "The first sentence takes a clear position that is more precise than a simple yes or no.",
+      "It engages with both classmates by name and explains which part of each argument it accepts.",
+      "It adds a new idea, targeted free passes, that neither student suggested.",
+      "A short personal example supports the claim that service matters more than price.",
+      "The final sentence returns to the question and sums up the risk of a universal policy."
+    ],
+    "vocab": [
+      { "term": "a barrier", "meaning": "something that stops people from doing or getting something" },
+      { "term": "low-income residents", "meaning": "people in a city who earn little money" },
+      { "term": "a source of funding", "meaning": "a place that money comes from to pay for something" },
+      { "term": "frequent service", "meaning": "buses or trains that come often" },
+      { "term": "targeted support", "meaning": "help given only to the groups that need it most" },
+      { "term": "commuters", "meaning": "people who travel regularly between home and work or school" },
+      { "term": "cut routes", "meaning": "stop running some bus or train lines" }
+    ],
+    "structure_tip": "Give a precise position → agree with part of one classmate's point by name → add your own new idea → support it with a short example → finish by linking back to the question.",
+    "pitfalls": [
+      "Repeating Amira's or Kenji's reason without adding an idea of your own",
+      "Discussing cars and pollution in general instead of the question about free fares",
+      "Listing pros and cons without ever stating which side you support"
+    ]
+  }
+}

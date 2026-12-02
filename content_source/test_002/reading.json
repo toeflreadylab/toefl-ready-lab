@@ -1,0 +1,413 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "climate and weather",
+      "text": "Valleys often have a climate of their own that differs from the land around them. On clear, calm nights, the ground [loses] heat quickly, and the [air] just above it becomes [cold] and heavy. This dense air [flows] down the slopes and [collects] on the valley floor. As a [result], the bottom of a valley can [be] several degrees colder [than] the hillsides above it. Farmers [often] plant fruit trees on the slopes [because] frost is less likely there.",
+      "why": [
+        "Verb for the singular subject 'the ground'; at night the ground loses heat.",
+        "Noun before 'just above it'; what lies above the ground and can become heavy is air.",
+        "Adjective joined to 'heavy'; air that has lost heat becomes cold.",
+        "Verb for 'this dense air' followed by 'down the slopes'; heavy air flows downhill like a liquid.",
+        "Second verb joined by 'and' to 'flows'; the air gathers, or collects, at the lowest point.",
+        "Fixed expression 'as a result', introducing a consequence.",
+        "Base verb after the modal 'can', before the adjective phrase 'several degrees colder'.",
+        "'Than' follows the comparative 'colder'.",
+        "Adverb of frequency between the subject 'farmers' and the verb 'plant'.",
+        "Conjunction introducing the reason that farmers choose the slopes."
+      ],
+      "alt": { "3": ["cool"] }
+    },
+    {
+      "type": "ctw",
+      "topic": "zoology",
+      "text": "Male humpback whales produce some of the longest and most complex sounds in the animal world. A single [song] may last twenty minutes and [is] often repeated for hours. All the males in one [region] sing nearly the [same] pattern, but the song slowly [changes] from year to year. Because [sound] travels much farther in [water] than in air, these calls can be [heard] many kilometers away. Scientists still do not [know] exactly [why] whales sing.",
+      "why": [
+        "Singular noun after 'a single'; the whales' long pattern of sounds is a song, as the next sentences confirm.",
+        "Auxiliary for the passive 'is often repeated', matching the singular subject.",
+        "Noun after 'in one'; whales that share a song live in the same region of the ocean.",
+        "'The same pattern' — all the males sing it alike.",
+        "Singular verb for 'the song', contrasting with 'the same' after 'but'; it changes over the years.",
+        "Uncountable noun as subject of the singular verb 'travels'; the sentence is about sound moving.",
+        "Contrasted with 'air'; whales live in water.",
+        "Past participle after 'can be'; calls are heard.",
+        "Base verb after 'do not'; 'know exactly why' is a common pattern.",
+        "Question word introducing the reason whales sing, which is still unknown."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "campus technology services",
+      "title": "Web page: Student Technology Services",
+      "body": "# Laptop Loans: Frequently Asked Questions\n**Who can borrow a laptop?**\nAny student registered in at least one course this term.\n**How long can I keep it?**\nShort-term loans last up to 3 days. If your own computer is being repaired, you may borrow a laptop for up to 14 days, but you must show a repair receipt.\n**Can I reserve one?**\nNo. Laptops are handed out in the order that students arrive at the Help Desk (Room 110, Harlow Building).\n**What if I return it late?**\nYou will be charged $10 per day, and you cannot borrow again until the fee is paid.",
+      "questions": [
+        {
+          "q": "Which student may keep a loan laptop for two weeks?",
+          "opts": [
+            "One who can prove that their own computer is being fixed",
+            "One who is registered in more than one course this term",
+            "One who asks for the laptop before the term begins",
+            "One who agrees to pay ten dollars per day in advance"
+          ],
+          "skill": "detail",
+          "why": "A 14-day loan is offered only 'if your own computer is being repaired', and the student 'must show a repair receipt'. The ten-dollar charge is a late fee, not a way to extend a loan."
+        },
+        {
+          "q": "What can be inferred about borrowing a laptop during a busy week?",
+          "opts": [
+            "Getting to the Help Desk early improves a student's chances.",
+            "Students with repair receipts are served before all others.",
+            "Students should reserve a laptop online a few days ahead.",
+            "The Help Desk moves to a larger room in the Harlow Building."
+          ],
+          "skill": "inference",
+          "why": "Laptops cannot be reserved and are 'handed out in the order that students arrive', so when demand is high, those who come first are the ones who get one. A repair receipt allows a longer loan, not faster service."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "volunteering",
+      "title": "Memo to volunteers at a campus food pantry",
+      "body": "To: All Pantry Volunteers\nFrom: Ifeoma Clarke, Volunteer Coordinator\nRe: New check-in procedure for donations\n\nBeginning Monday, March 3, every donation must be recorded before it goes on the shelves. Last month we had to throw away several boxes of food because nobody had noticed that the dates had passed.\n- Weigh each box and write the weight on the clipboard by the back door.\n- Check the date on every item. Anything past its date goes in the green bin, not on the shelves.\n- Put a blue sticker on each box once it has been checked.\nOnly boxes with a blue sticker may be shelved. A short training session will be held on Saturday at 10 a.m. If you cannot attend, please see me before your next shift.",
+      "questions": [
+        {
+          "q": "Why is the new procedure being introduced?",
+          "opts": [
+            "Some donated food was wasted because old dates went unnoticed.",
+            "The pantry has been receiving fewer donations than it did before.",
+            "Volunteers have been arriving late for their weekend shifts.",
+            "The shelves near the back door are too full to hold more boxes."
+          ],
+          "skill": "detail",
+          "why": "The memo says that last month several boxes had to be thrown away 'because nobody had noticed that the dates had passed'. The number of donations, lateness and full shelves are not mentioned."
+        },
+        {
+          "q": "A volunteer finds a box without a sticker beside the shelves. What should the volunteer assume?",
+          "opts": [
+            "It still needs to be weighed and checked.",
+            "It contains food that is past its date.",
+            "It should be emptied into the green bin.",
+            "It has been set aside for the training session."
+          ],
+          "skill": "inference",
+          "why": "A blue sticker is added 'once it has been checked', and only stickered boxes may be shelved. A box with no sticker has therefore not been through the procedure yet; nothing shows that its food is out of date."
+        },
+        {
+          "q": "What should a volunteer who is busy on Saturday morning do?",
+          "opts": [
+            "Speak to the coordinator before working again",
+            "Email the weight records to Ifeoma Clarke",
+            "Attend a second training session on Monday",
+            "Ask another volunteer to check the boxes instead"
+          ],
+          "skill": "detail",
+          "why": "Volunteers who cannot attend the Saturday training are told, 'please see me before your next shift'. No second session or email is offered."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "medicine and health",
+      "title": "The First Vaccine",
+      "text": "For centuries, smallpox was one of the most feared diseases in the world. It killed a large share of the people who caught it and left many survivors with deep scars. Yet people had long noticed one hopeful fact: a person who recovered from smallpox never caught it again.\n\nThis observation led to an early method called variolation, which was practiced in China, India, and parts of Africa and later spread to Europe. Material from a smallpox sore was deliberately given to a healthy person, usually through a scratch in the skin. The person normally developed a mild form of the disease and was then protected. The method was risky, however. Some patients became seriously ill, and all of them could pass smallpox on to others.\n\nIn 1796, the English doctor Edward Jenner tested a safer idea. Country people believed that milkmaids who had caught cowpox, a mild disease of cattle, did not get smallpox. Jenner took material from a cowpox sore on a milkmaid's hand and placed it in the arm of a young boy. When the boy was later exposed to smallpox, he stayed healthy. The method became known as vaccination, from the Latin word for cow, and it gradually replaced variolation.",
+      "questions": [
+        {
+          "q": "According to the passage, what had people observed about smallpox long before vaccines existed?",
+          "opts": [
+            "Those who survived it did not get it a second time.",
+            "Those who worked with cattle caught it more often.",
+            "It was much milder in Europe than in Asia or Africa.",
+            "It left scars only on people who caught it twice."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says people had long noticed that 'a person who recovered from smallpox never caught it again'. The passage suggests the opposite about people who worked with cattle."
+        },
+        {
+          "q": "The word \"deliberately\" in the passage is closest in meaning to",
+          "opts": [
+            "on purpose",
+            "by accident",
+            "in secret",
+            "with difficulty"
+          ],
+          "skill": "vocabulary",
+          "why": "In variolation, smallpox material was given to a healthy person intentionally, in order to protect that person. 'Deliberately' means on purpose."
+        },
+        {
+          "q": "Why was variolation a risky method?",
+          "opts": [
+            "Patients had real smallpox, which could turn severe or spread.",
+            "Patients were protected for only a few months at a time.",
+            "The material it needed was hard to find outside of Asia.",
+            "The method often failed to produce any form of the disease."
+          ],
+          "skill": "relationship",
+          "why": "Paragraph 2 explains that 'some patients became seriously ill, and all of them could pass smallpox on to others'. The passage does not say that the protection was short or that the material was scarce."
+        },
+        {
+          "q": "Why does the author mention milkmaids?",
+          "opts": [
+            "To explain where the idea behind Jenner's experiment came from",
+            "To show that country people refused to accept variolation",
+            "To give an example of patients who were harmed by cowpox",
+            "To suggest that smallpox was mainly a disease of farm workers"
+          ],
+          "skill": "function",
+          "why": "The belief that milkmaids who had caught cowpox did not get smallpox is the 'safer idea' that Jenner tested. The passage describes cowpox as mild and does not say country people rejected variolation."
+        },
+        {
+          "q": "What can be inferred about cowpox from the passage?",
+          "opts": [
+            "It was enough like smallpox to protect people against it.",
+            "It caused more serious illness in humans than in cattle.",
+            "It disappeared from England in the years following 1796.",
+            "It could be caught only by people who had had smallpox."
+          ],
+          "skill": "inference",
+          "why": "A boy given cowpox material stayed healthy when exposed to smallpox, so the two diseases must be similar enough for one to give protection against the other. Cowpox is called 'a mild disease', and nothing is said about it disappearing."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "astronomy",
+      "title": "The Life of the Sun",
+      "text": "The Sun seems permanent, but like every star it has a life cycle. It formed about 4.6 billion years ago, when a huge cloud of gas and dust collapsed under its own gravity. As the center of the cloud grew hotter and denser, hydrogen atoms began to join together to form helium. This process, called nuclear fusion, releases the energy that makes the Sun shine.\n\nFor most of its life, a star like the Sun remains stable. The outward pressure of hot gas balances the inward pull of gravity, so the star neither shrinks nor expands. The Sun is roughly halfway through this long, steady period.\n\nIn about five billion years, however, the hydrogen in the core will run out. The core will then contract and heat up, while the outer layers swell enormously. The Sun will become a red giant, large enough to swallow Mercury and Venus, and possibly Earth as well.\n\nThe Sun is not massive enough to end in an explosion, as the largest stars do. Instead, it will gently push its outer layers into space, leaving behind a small, dense object called a white dwarf. With no fuel left to burn, the white dwarf will slowly cool and fade.",
+      "questions": [
+        {
+          "q": "According to the passage, what makes the Sun shine?",
+          "opts": [
+            "Energy given off when hydrogen is turned into helium",
+            "Heat produced when gas and dust burn in the outer layers",
+            "Light reflected from a surrounding cloud of dust",
+            "Pressure created when helium atoms break apart"
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says hydrogen atoms join to form helium, and that this process, nuclear fusion, 'releases the energy that makes the Sun shine'."
+        },
+        {
+          "q": "Why does the Sun currently stay the same size?",
+          "opts": [
+            "Two opposing forces inside it are equal.",
+            "Its core has stopped producing helium.",
+            "Its outer layers are too cool to expand.",
+            "Gravity is too weak to affect hot gas."
+          ],
+          "skill": "relationship",
+          "why": "Paragraph 2 explains that the outward pressure of hot gas 'balances the inward pull of gravity, so the star neither shrinks nor expands'."
+        },
+        {
+          "q": "The word \"swell\" in the passage is closest in meaning to",
+          "opts": [
+            "grow larger",
+            "cool down",
+            "break apart",
+            "drift away"
+          ],
+          "skill": "vocabulary",
+          "why": "The outer layers swell so much that the Sun becomes a giant 'large enough to swallow' nearby planets, so 'swell' means to grow larger."
+        },
+        {
+          "q": "What can be inferred about stars that are much more massive than the Sun?",
+          "opts": [
+            "Their lives end more violently than the Sun's will.",
+            "They never pass through a red giant stage.",
+            "They remain stable for longer than the Sun does.",
+            "They turn into white dwarfs sooner than the Sun."
+          ],
+          "skill": "inference",
+          "why": "The passage says the Sun 'is not massive enough to end in an explosion, as the largest stars do', while the Sun itself will 'gently' lose its outer layers. Very massive stars therefore have a more violent end."
+        },
+        {
+          "q": "Which sentence best summarizes the passage as a whole?",
+          "opts": [
+            "The Sun moves through stages, from its birth to a quiet end.",
+            "The Sun will soon become a danger to the planets near it.",
+            "The Sun makes energy in a different way from other stars.",
+            "The Sun has changed little and will remain as it is now."
+          ],
+          "skill": "main_idea",
+          "why": "The passage follows the Sun from its formation through its stable period and red giant stage to a fading white dwarf. The danger to planets is one detail and lies about five billion years away, which is not 'soon'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "chemistry",
+      "text": "Water is a very unusual liquid. Most liquids shrink [when] they freeze, but water [does] the opposite: it expands. Because ice is less dense [than] liquid water, it floats [on] top of lakes and rivers. This [layer] of ice keeps the water below [from] freezing, and fish can [live] there all winter. Water also [takes] a long time to heat up and cool [down]. For this reason, places near the [sea] have mild weather.",
+      "why": [
+        "Conjunction of time: liquids shrink at the moment they freeze.",
+        "'Does the opposite' — auxiliary verb standing for the action, matching the singular subject 'water'.",
+        "'Than' follows the comparative 'less dense'.",
+        "Fixed expression 'on top of'.",
+        "Noun after 'this' and before 'of ice'; ice on a lake forms a layer.",
+        "Pattern 'keep something from doing something'.",
+        "Base verb after 'can'; fish live in the water under the ice.",
+        "Singular verb for 'water'; 'take a long time to do something' is the pattern.",
+        "Phrasal verb 'cool down', the opposite of 'heat up'.",
+        "A large body of water that affects the weather of places near it."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "campus services",
+      "title": "Notice on the door of a campus mail room",
+      "body": "# New Opening Hours\nFrom Monday, November 4, the Mail Room will be open:\n- Monday to Friday: 10 a.m. to 6 p.m.\n- Saturday: 10 a.m. to 1 p.m.\nWe will no longer open at 8 a.m., because very few students came in the early morning. To make up for this, we will stay open one hour later on weekdays.\nTo pick up a parcel, please bring your student card and the email we sent you.",
+      "questions": [
+        {
+          "q": "What is changing at the Mail Room?",
+          "opts": [
+            "It will open later and close later on weekdays.",
+            "It will no longer be open on Saturdays.",
+            "It will move to a different building.",
+            "It will send parcels to students' rooms."
+          ],
+          "skill": "detail",
+          "why": "The Mail Room will open at 10 a.m. instead of 8 a.m. and 'stay open one hour later on weekdays'. It is still open on Saturday mornings."
+        },
+        {
+          "q": "Why are the hours changing?",
+          "opts": [
+            "Not many students used the Mail Room early in the day.",
+            "Too many parcels were arriving in the afternoon.",
+            "The staff asked to work fewer hours each week.",
+            "Students often forgot to bring their student cards."
+          ],
+          "skill": "detail",
+          "why": "The notice says the Mail Room will no longer open at 8 a.m. 'because very few students came in the early morning'."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "food services",
+      "title": "Order form from a campus cafe",
+      "body": "# Bean Street Cafe: Food for Student Groups\nItem | Serves | Price\nSandwich tray | 10 people | $45\nFruit plate | 10 people | $25\nCookie box | 12 people | $15\nCoffee and tea | 10 people | $20\n- Please order at least 2 days before your event.\n- Orders over $100 are delivered free on campus. For smaller orders, delivery costs $8, or you can pick up your food at the cafe.\n- Tell us about any food allergies when you order.",
+      "questions": [
+        {
+          "q": "Which item is enough for the largest number of people?",
+          "opts": [
+            "The cookie box",
+            "The fruit plate",
+            "Coffee and tea",
+            "The sandwich tray"
+          ],
+          "skill": "detail",
+          "why": "The cookie box serves 12 people; each of the other items serves 10."
+        },
+        {
+          "q": "A club orders one sandwich tray and one fruit plate. What is true about this order?",
+          "opts": [
+            "The club must pay for delivery or collect the food.",
+            "The cafe will bring it to the campus at no cost.",
+            "The order is too small for the cafe to accept.",
+            "The club must order it a week before the event."
+          ],
+          "skill": "inference",
+          "why": "The order costs $45 plus $25, which is $70. Only orders over $100 are delivered free, so the club must pay $8 for delivery or pick the food up."
+        },
+        {
+          "q": "What should a group do if one member cannot eat nuts?",
+          "opts": [
+            "Inform the cafe when placing the order",
+            "Order the fruit plate, not the cookie box",
+            "Phone the cafe on the day of the event",
+            "Pay an extra fee of eight dollars"
+          ],
+          "skill": "detail",
+          "why": "The form says, 'Tell us about any food allergies when you order.' The eight-dollar charge is for delivery."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "biology",
+      "text": "A vaccine prepares the body for an infection that it has not yet met. It contains a harmless [version] or fragment of a pathogen, which the immune [system] treats as a genuine [threat]. Specialized cells respond by [producing] antibodies, proteins that [attach] to the invader and mark it for [destruction]. More importantly, some of these cells [survive] for years as memory cells. If the real pathogen [later] enters the body, they [recognize] it immediately and launch a [rapid] defense before illness develops.",
+      "why": [
+        "Noun after 'a harmless', parallel to 'fragment'; a vaccine holds a weakened version of the pathogen.",
+        "Collocation 'immune system'.",
+        "Noun after 'a genuine'; the body reacts as if it faced a real danger, or threat.",
+        "Gerund after 'respond by'; cells produce antibodies.",
+        "Plural verb followed by 'to'; antibodies attach to the invader ('attack' would not take 'to').",
+        "Noun after 'mark it for'; marked invaders are destroyed.",
+        "Plural verb for 'some of these cells' with 'for years'; the cells stay alive, or survive.",
+        "Adverb of time between subject and verb; the real pathogen arrives afterwards.",
+        "Verb for 'they' (memory cells), which identify a pathogen met before.",
+        "Adjective before 'defense'; the response is fast enough to come 'before illness develops'."
+      ],
+      "alt": { "9": ["recognise"] }
+    },
+    {
+      "type": "academic",
+      "topic": "sociology",
+      "title": "How Societies Keep Time",
+      "text": "People everywhere have the same twenty-four hours, yet societies organize those hours in strikingly different ways. The anthropologist Edward T. Hall drew a well-known distinction between two approaches. In what he called monochronic cultures, time is treated as a line divided into segments. People do one thing at a time, schedules are taken seriously, and lateness may be read as disrespect. In polychronic cultures, by contrast, several activities proceed at once, and finishing a conversation matters more than keeping to a plan made earlier.\n\nResearchers have also tried to measure the pace of life directly. In one widely cited study, the psychologist Robert Levine and his colleagues recorded how fast pedestrians walked in large cities, how quickly postal clerks completed a simple request, and how accurate public clocks were. The pace tended to be faster in places with stronger economies and cooler climates.\n\nSuch findings are easily misread. A slower pace does not indicate laziness, nor does punctuality prove efficiency; each pattern reflects what a society values. Moreover, the labels describe tendencies rather than fixed rules. A person may guard every minute at the office and still let a family dinner run for hours, because expectations shift with the setting.",
+      "questions": [
+        {
+          "q": "What is the passage mainly about?",
+          "opts": [
+            "Ways in which societies differ in handling time, and limits on what the differences mean",
+            "Reasons that people in wealthy countries have less free time than they did in the past",
+            "Methods that researchers have used to make public clocks in large cities more accurate",
+            "Evidence that societies with a faster pace of life are more efficient than other societies"
+          ],
+          "skill": "main_idea",
+          "why": "The passage presents Hall's two approaches to time and a study of the pace of life, then warns against misreading such findings. The author explicitly denies that punctuality proves efficiency."
+        },
+        {
+          "q": "According to the passage, how is an unfinished conversation likely to be treated in a polychronic culture?",
+          "opts": [
+            "It is allowed to continue even if a planned activity is delayed.",
+            "It is ended politely as soon as the scheduled time arrives.",
+            "It is taken as a sign of disrespect toward the other person.",
+            "It is postponed until several other tasks have been completed."
+          ],
+          "skill": "detail",
+          "why": "In polychronic cultures, 'finishing a conversation matters more than keeping to a plan made earlier'. Reading lateness as disrespect belongs to the monochronic approach."
+        },
+        {
+          "q": "The word \"misread\" in the passage is closest in meaning to",
+          "opts": [
+            "understood wrongly",
+            "forgotten quickly",
+            "repeated often",
+            "published widely"
+          ],
+          "skill": "vocabulary",
+          "why": "The next sentence gives examples of wrong interpretations (a slow pace as laziness, punctuality as efficiency), so findings that are 'misread' are understood wrongly."
+        },
+        {
+          "q": "Which statement would the author most likely agree with?",
+          "opts": [
+            "Calling a culture slow says little about how hard its people work.",
+            "Punctual societies achieve more than those with flexible schedules.",
+            "Hall's two categories are too vague to be of any use to researchers.",
+            "The pace of life in a city depends mainly on its public clocks."
+          ],
+          "skill": "inference",
+          "why": "The author states that 'a slower pace does not indicate laziness, nor does punctuality prove efficiency'. The author qualifies Hall's labels as tendencies but does not reject them."
+        },
+        {
+          "q": "Why does the author mention a family dinner?",
+          "opts": [
+            "To show that one person may treat time differently in different situations",
+            "To argue that family life matters more than work in most cultures",
+            "To give an example of an activity that monochronic cultures avoid",
+            "To explain why office workers are often late for social events"
+          ],
+          "skill": "function",
+          "why": "The dinner that is allowed to 'run for hours' contrasts with guarding 'every minute at the office', illustrating that 'expectations shift with the setting' and that the labels are not fixed rules."
+        }
+      ]
+    }
+  ]
+}

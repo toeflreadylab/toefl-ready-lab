@@ -1,0 +1,172 @@
+{
+ "number": 42,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "literature",
+     "topic": "epistolary novels"
+    },
+    {
+     "discipline": "linguistics",
+     "topic": "politeness in language"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "an invitation with a request to reply"
+    },
+    {
+     "format": "menu",
+     "subject": "a catering order form with conditions"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "geology",
+     "topic": "how sand dunes move"
+    },
+    {
+     "discipline": "computer science",
+     "topic": "crowdsourcing"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "archaeology",
+     "topic": "early musical instruments"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a sale or fundraising event"
+    },
+    {
+     "format": "instructions",
+     "subject": "how to use a shared machine"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "technology",
+     "topic": "3D printing"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "history",
+     "topic": "the invention of paper"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "two members of a student club",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "an airport gate announcement",
+     "content": "a deadline reminder with consequences"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "art history",
+     "topic": "Japanese woodblock prints"
+    },
+    {
+     "discipline": "climate and weather",
+     "topic": "the greenhouse effect"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a surprise opportunity"
+    },
+    {
+     "speakers": "student and coach",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a sports coach before practice",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "customer and bicycle mechanic",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and coach",
+     "situation": "a choice between two options with different advantages"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "zoology",
+     "topic": "camouflage in cuttlefish"
+    },
+    {
+     "discipline": "medicine and health",
+     "topic": "herd immunity"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "report a problem with heating in your residence room to the housing office",
+  "discussion": {
+   "course": "Education Technology",
+   "question": "whether online courses can replace classroom teaching"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student usher at a campus theater listening to the house manager",
+  "interview_topic": "Privacy online"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

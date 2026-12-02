@@ -1,0 +1,172 @@
+{
+ "number": 41,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "architecture",
+     "topic": "green roofs"
+    },
+    {
+     "discipline": "education",
+     "topic": "peer tutoring"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a policy about fees or fines"
+    },
+    {
+     "format": "receipt",
+     "subject": "a purchase with a return policy"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "business and marketing",
+     "topic": "product life cycles"
+    },
+    {
+     "discipline": "anthropology",
+     "topic": "traditional navigation"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "psychology",
+     "topic": "the growth mindset"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a temporary closure for repairs"
+    },
+    {
+     "format": "flyer",
+     "subject": "a sale or fundraising event"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "music",
+     "topic": "perfect pitch"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "economics",
+     "topic": "public goods"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "tenant and landlord",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "a plan must change because of unexpected news"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus shuttle driver",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a library public address system",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "philosophy",
+     "topic": "Zeno's paradoxes"
+    },
+    {
+     "discipline": "physics",
+     "topic": "how rainbows form"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and print shop employee",
+     "situation": "a request that is first refused, then an alternative is offered"
+    },
+    {
+     "speakers": "customer and pharmacist",
+     "situation": "a choice between two options with different advantages"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a club president at a meeting",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a cafeteria announcement",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "student and campus security officer",
+     "situation": "a choice between two options with different advantages"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "environmental science",
+     "topic": "dams and rivers"
+    },
+    {
+     "discipline": "geography",
+     "topic": "time zones and longitude"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a roommate to agree on rules about noise and guests",
+  "discussion": {
+   "course": "Cultural Anthropology",
+   "question": "whether globalization makes cultures more alike"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a participant in a bicycle repair workshop listening to the mechanic",
+  "interview_topic": "Scientific research"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

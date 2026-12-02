@@ -1,0 +1,172 @@
+{
+ "number": 22,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "archaeology",
+     "topic": "Stonehenge"
+    },
+    {
+     "discipline": "technology",
+     "topic": "noise-cancelling headphones"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a change to opening hours"
+    },
+    {
+     "format": "memo",
+     "subject": "a new procedure for staff or volunteers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "history",
+     "topic": "the history of the bicycle"
+    },
+    {
+     "discipline": "art history",
+     "topic": "street art"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "climate and weather",
+     "topic": "sea breezes"
+    }
+   ],
+   "daily": [
+    {
+     "format": "social_post",
+     "subject": "an event recommendation or review"
+    },
+    {
+     "format": "advertisement",
+     "subject": "a service offered by a student (tutoring, repairs)"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "zoology",
+     "topic": "the long sleep of sloths"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "medicine and health",
+     "topic": "why we need sleep"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and department secretary",
+     "situation": "a surprise opportunity"
+    },
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "one speaker is reluctant and is persuaded"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a club president at a meeting",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a campus radio bulletin",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "astronomy",
+     "topic": "how telescopes collect light"
+    },
+    {
+     "discipline": "chemistry",
+     "topic": "chromatography"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and bookstore clerk",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "two friends planning a trip",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a train station announcement",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "a new rule with an exception"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "a request that is first refused, then an alternative is offered"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "biology",
+     "topic": "bioluminescence in the deep sea"
+    },
+    {
+     "discipline": "sociology",
+     "topic": "bureaucracy"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a professor for a recommendation letter for a summer internship",
+  "discussion": {
+   "course": "Energy Policy",
+   "question": "whether nuclear power should be part of the response to climate change"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a volunteer at a beach clean-up listening to the team leader",
+  "interview_topic": "Money and saving"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

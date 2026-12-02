@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just joined a cycling club. Listen to the ride leader and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Helmets on before we set off.",
+      "We'll ride in single file today.",
+      "Give a shout if a car's coming up behind us.",
+      "Keep about a bike's length from the rider in front.",
+      "If you get a flat tyre, put your hand up and we'll all pull over.",
+      "The cafe where we usually stop for lunch is just past the second bridge.",
+      "Anyone who finds the pace a bit too quick should let me know, because we can always split into two groups."
+    ]
+  },
+  "interview": {
+    "topic": "Leadership",
+    "voice": "uk_m1",
+    "intro": "Thanks for taking part in our study on leadership and teamwork among students. I'll ask you four questions, and there are no right or wrong answers, so just tell me what you honestly think.",
+    "questions": [
+      {
+        "q": "To start with, have you ever been in charge of a group, for example in a club, a team or a class project? What did you have to do?",
+        "function": "personal experience",
+        "model": "Yes, last year I led a group project in my economics class. There were five of us, and we had to prepare a report and a presentation about local businesses. My job was mostly organizing. I made a shared document, divided the topics, and set small deadlines for each person. I also sent reminders when someone was falling behind, which wasn't always comfortable. In the end we finished on time and got a good grade. It taught me that leading a group is less about giving orders and more about keeping everyone informed.",
+        "stronger": "Yes, last year I ended up leading a five-person project in my economics course, mainly because nobody else volunteered. We had to research how small local businesses were coping with rising rents and present our findings. Most of my role was coordination: I set up a shared document, split the work according to people's strengths, and broke the big deadline into smaller weekly ones. The hardest part, honestly, was chasing one member who kept going quiet. I learned to message him privately rather than in the group chat, which worked much better. We finished on time, and I came away realizing that leadership is mostly about communication rather than authority.",
+        "tips": [
+          "Choose one specific situation and say what your responsibilities actually were.",
+          "Mention one difficulty and how you handled it; this adds detail naturally.",
+          "End with a short reflection on what you learned."
+        ]
+      },
+      {
+        "q": "Would you rather be the leader of a group or a team member who follows someone else's direction? Why?",
+        "function": "preference",
+        "model": "I think I prefer being a team member, at least in most situations. When I'm not the leader, I can focus completely on my own part and do it really well. Leading takes a lot of energy, because you have to think about everyone's work, not just yours. That said, if a group has no clear leader and things are going badly, I'm happy to step in. So my preference depends on the situation, but generally I enjoy contributing more than organizing.",
+        "stronger": "Generally, I'd rather be a team member, though not a passive one. I do my best work when I can concentrate on a clearly defined task, like analyzing data or writing a section, and leading tends to pull me away from that because I'm constantly checking on other people's progress. I also think a good team needs strong members as much as a strong leader. Having said that, I won't sit back if a group is drifting. In my first year, our lab group kept missing deadlines, so I stepped up and organized a schedule. It worked, but I was relieved to hand that role back afterwards.",
+        "tips": [
+          "State your preference in the first sentence.",
+          "Give a clear reason and, if possible, an exception to show balanced thinking.",
+          "Use contrast phrases such as 'having said that' or 'that said'."
+        ]
+      },
+      {
+        "q": "Some people believe leadership is something you're born with, while others think it can be learned. What's your view?",
+        "function": "opinion",
+        "model": "I believe leadership can mostly be learned. Some people are naturally confident or good at speaking in public, and that helps. But many important leadership skills, like planning, listening and giving feedback, improve with practice. For example, my older sister was very shy at school, but after she became a shift supervisor at a restaurant, she slowly learned how to manage people. Now she's a manager. So I think personality gives some people a head start, but experience matters more in the long run.",
+        "stronger": "My view is that personality gives some people a head start, but the skills that make someone an effective leader are largely learned. Confidence and charisma are partly natural, I suppose, yet they're not the same as leadership. Planning, listening carefully, giving honest feedback and staying calm under pressure all improve with practice. My older sister is a good example. She was painfully shy as a teenager, but after a few years as a shift supervisor in a busy restaurant, she became someone people genuinely wanted to work for. If anything, I think people who seem like natural leaders can rely too much on charm and never develop those quieter skills.",
+        "tips": [
+          "Take a clear position, even if you accept part of the other view.",
+          "Separate personality traits from skills; this makes your argument more precise.",
+          "Support your view with a real example from someone you know."
+        ]
+      },
+      {
+        "q": "Many organizations are replacing a single boss with teams that share leadership. Do you think this trend will continue, and what might be lost or gained?",
+        "function": "prediction",
+        "model": "I think the trend will probably continue, especially in creative and technology companies. When leadership is shared, more people feel responsible, and good ideas can come from anyone, not only from the boss. Decisions may also reflect more points of view. However, something could be lost. Without one clear leader, decisions can take longer, and it may be unclear who is responsible when something goes wrong. So I expect many organizations will mix the two approaches, sharing everyday decisions but keeping one person accountable for the most important ones.",
+        "stronger": "I suspect it will continue, but probably not to the point where traditional bosses disappear. Shared leadership has obvious advantages. People take more ownership of their work, and ideas aren't filtered through one person's preferences, which matters a lot in fast-changing fields like software. What's lost, though, is clarity. When everyone is partly in charge, decisions can drag on, and in a crisis it may be unclear who should act. I saw a small version of this in a student society that ran with a committee instead of a president. Meetings were friendly but endless. So my guess is that most organizations will end up with a hybrid: shared decisions day to day, but one person clearly accountable when it really counts.",
+        "tips": [
+          "Make a clear prediction, then discuss both gains and losses as the question asks.",
+          "A small personal example can make an abstract topic easier to discuss.",
+          "Finish with a balanced conclusion, such as a likely compromise."
+        ]
+      }
+    ]
+  }
+}

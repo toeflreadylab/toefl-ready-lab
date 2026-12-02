@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "climate and weather",
+      "text": "Hail is a form of precipitation made up of hard, layered balls of ice. It [forms] inside tall thunderclouds, [where] powerful updrafts carry raindrops [high] above the freezing level. There the drops [freeze] into small pellets. As [each] pellet falls and is lifted [again], it gathers a fresh coat of supercooled [water], which freezes on contact. This [cycle] may repeat many times, so a [large] hailstone, when it is cut open, often reveals rings [like] those of an onion.",
+      "why": [
+        "Third-person singular verb for 'it' (hail); hail comes into being inside the clouds.",
+        "Relative adverb after a comma, referring to a place: 'thunderclouds, where...'.",
+        "Adverb before 'above the freezing level': the updrafts lift the drops a long way up.",
+        "Plural verb after 'the drops', followed by 'into': water turns into ice above the freezing level.",
+        "Determiner before a singular noun, matching the singular 'it gathers' that follows.",
+        "Adverb meaning 'once more': the pellet falls and is then carried up a second time.",
+        "'Supercooled water' is liquid water below freezing point; it 'freezes on contact'.",
+        "Noun after 'This' summing up the repeated falling and rising described before it.",
+        "Adjective before 'hailstone': a stone that has been through many cycles is big and shows many rings.",
+        "Preposition of comparison: the rings resemble those of an onion."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "zoology",
+      "text": "A chameleon catches insects with a tongue that may be longer than its own body. The tongue is not [pushed] out by muscle contraction [alone]. Instead, elastic tissue [around] a bone at the base of the tongue is [stretched] in advance, storing energy [much] as a drawn bow does. When the [stored] energy is released, the tongue shoots [forward] in a fraction of a second. Its [sticky] tip then grips the prey, and [slower] muscles pull it back [into] the mouth.",
+      "why": [
+        "Past participle in the passive 'is not pushed out by...'.",
+        "'By muscle contraction alone' means 'only by muscle contraction'; 'Instead' then introduces the second factor.",
+        "Preposition of place: the tissue surrounds the bone.",
+        "Past participle in the passive 'is stretched in advance'; stretching is how elastic tissue stores energy.",
+        "Fixed comparison 'much as' meaning 'in a very similar way to'.",
+        "Participle adjective referring back to 'storing energy' in the previous sentence.",
+        "Adverb of direction after 'shoots': the tongue flies out toward the prey.",
+        "Adjective before 'tip': the tip 'grips' the prey, so it must be adhesive.",
+        "Comparative adjective contrasting with the speed of the launch 'in a fraction of a second'.",
+        "Preposition of movement: the tongue is pulled back inside the mouth."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "equipment loans",
+      "title": "Notice posted at the service desk of a campus media lab",
+      "body": "# Hollis Media Lab: New Late-Return Charges from February 1\nOverdue equipment has repeatedly left other students unable to finish their assignments, so late charges are being restructured.\n- Items returned after their due time are charged **$4** for each of the first two days late and **$10** for each day after that.\n- Days on which the lab is closed are not counted.\n- A loan may be renewed once online before it is due, unless another student has reserved the item.\n- Borrowers whose unpaid charges exceed **$25** cannot make new bookings until the balance is cleared.\nNo charge will ever exceed the replacement cost of the item.",
+      "questions": [
+        {
+          "q": "Why has the media lab changed its late-return charges?",
+          "opts": [
+            "Late returns have been affecting the work of other borrowers.",
+            "Many items have been damaged and had to be replaced.",
+            "The previous charges were higher than the items were worth.",
+            "Students were renewing their loans too many times."
+          ],
+          "skill": "purpose",
+          "why": "The notice says that overdue equipment 'has repeatedly left other students unable to finish their assignments'. Damage is not mentioned, and the cap on charges is a rule, not the reason for the change."
+        },
+        {
+          "q": "A student returns a camera four days late, and the lab was open on all four days. What will be the consequence?",
+          "opts": [
+            "She will be blocked from booking equipment until she pays.",
+            "She will owe sixteen dollars, the rate for four days late.",
+            "She will be asked to pay the full price of the camera.",
+            "She can still renew the loan online to cancel the charge."
+          ],
+          "skill": "inference",
+          "why": "Two days at four dollars and two more at ten dollars come to twenty-eight dollars, which is more than the twenty-five-dollar limit, so she cannot make new bookings until she pays. Sixteen dollars ignores the higher rate after day two, and renewal is possible only before the item is due."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "online shopping",
+      "title": "Order confirmation email from a campus store",
+      "body": "# Order Confirmation: Northgate Campus Store Online\nOrder 48213, placed September 3. Customer: Amara Nwosu\nItem | Qty | Price | Status\nOrganic Chemistry, 9th edition (used) | 1 | $64.00 | Shipped Sept 4\nSafety goggles | 1 | $12.50 | Shipped Sept 4\nLED desk lamp | 1 | $29.00 | Back-ordered: ships Sept 15\nCharged today | | $76.50 |\nDelivery address: Residence Mailroom, Carlin Hall. Parcels are held for ten days and then returned to the store; collect them with your student ID.\nBack-ordered items ship separately at no extra cost and are charged when they ship. To cancel a back-ordered item, reply to this email before its shipping date.",
+      "questions": [
+        {
+          "q": "Why is the amount charged today lower than the total value of the items ordered?",
+          "opts": [
+            "Payment for one item will be taken later.",
+            "The textbook was sold at a reduced, used price.",
+            "Delivery to the mailroom is provided free of charge.",
+            "A discount was applied to the safety goggles."
+          ],
+          "skill": "inference",
+          "why": "The lamp is back-ordered, and back-ordered items 'are charged when they ship', so its twenty-nine dollars is not included today. The used price and free delivery are real, but they do not explain the gap between the item prices and the amount charged."
+        },
+        {
+          "q": "What risk does Amara face if she is away from campus for most of September?",
+          "opts": [
+            "Her first parcel may go back to the store before she collects it.",
+            "Her lamp may be shipped to the wrong residence building.",
+            "She may be charged twice for the items that have already shipped.",
+            "She may lose the chance to cancel the textbook and the goggles."
+          ],
+          "skill": "inference",
+          "why": "Parcels are held for ten days 'and then returned to the store', and the first items shipped on September 4. Nothing suggests a wrong address or double charging, and cancellation applies only to back-ordered items."
+        },
+        {
+          "q": "What should Amara do if she decides she no longer wants the lamp?",
+          "opts": [
+            "Respond to the confirmation before the lamp is dispatched",
+            "Take the lamp back to the mailroom with her student ID",
+            "Leave the parcel at the mailroom until it is returned",
+            "Cancel the entire order through the store website"
+          ],
+          "skill": "detail",
+          "why": "To cancel a back-ordered item, she must 'reply to this email before its shipping date', which is September 15. Returning or abandoning the parcel is not the procedure described, and only the lamp needs cancelling."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "medicine and health",
+      "title": "The Body's Internal Clock",
+      "text": "Many bodily processes rise and fall on a cycle of roughly twenty-four hours. Body temperature, alertness and the release of certain hormones all follow such a pattern, known as a circadian rhythm, from Latin words meaning \"about a day\". Strikingly, the cycle persists even when people are cut off from daylight and clocks, although it then tends to drift, running slightly longer than twenty-four hours in most individuals.\n\nThat drift reveals something important: the rhythm is generated internally but must be adjusted, or entrained, by signals from outside. The most powerful of these is light. In mammals, a small cluster of nerve cells in the brain, the suprachiasmatic nucleus, receives information from the eyes and acts as a master clock, keeping the timekeepers found in organs throughout the body in step. As light fades in the evening, the pineal gland increases its output of melatonin, a hormone associated with the onset of sleep.\n\nBecause the clock resets only gradually, abrupt changes can leave it out of phase with the outside world. Travelers who cross several time zones experience this as jet lag, and night-shift workers may face a mismatch that never fully resolves. Bright screens late in the evening may also delay the clock, though how much this matters in everyday life is still debated.",
+      "questions": [
+        {
+          "q": "Why does the author point out that the cycle continues when people have no access to daylight or clocks?",
+          "opts": [
+            "To show that the rhythm does not depend wholly on outside cues",
+            "To argue that daylight has little real effect on human alertness",
+            "To suggest that clocks interfere with the body's natural timing",
+            "To explain why most people sleep for longer than they need to"
+          ],
+          "skill": "function",
+          "why": "A rhythm that persists without external time signals must come from within the body, and the second paragraph confirms that it is 'generated internally'. Light is then described as the most powerful signal, so the author is not playing down daylight."
+        },
+        {
+          "q": "According to the second paragraph, what is the role of the suprachiasmatic nucleus?",
+          "opts": [
+            "It keeps clocks located elsewhere in the body synchronized.",
+            "It releases melatonin into the blood as evening approaches.",
+            "It regulates body temperature over the course of each day.",
+            "It records the amount of light that the eyes receive during sleep."
+          ],
+          "skill": "detail",
+          "why": "It 'acts as a master clock, keeping the timekeepers found in organs throughout the body in step'. Melatonin comes from the pineal gland, not from the nucleus."
+        },
+        {
+          "q": "The word \"abrupt\" in the passage is closest in meaning to",
+          "opts": [
+            "sudden",
+            "frequent",
+            "minor",
+            "seasonal"
+          ],
+          "skill": "vocabulary",
+          "why": "The clock adjusts 'only gradually', so it is changes that happen suddenly, such as flying across several time zones, that leave it out of phase. 'Abrupt' contrasts with 'gradually'."
+        },
+        {
+          "q": "What can be inferred about a person who lives for several weeks without daylight or clocks?",
+          "opts": [
+            "The person would slowly fall out of step with the actual time of day.",
+            "The person's daily cycle would soon stop altogether.",
+            "The person's cycle would shorten to well under twenty-four hours.",
+            "The person would sleep at exactly the same hour each night."
+          ],
+          "skill": "inference",
+          "why": "Without outside signals, the rhythm drifts, 'running slightly longer than twenty-four hours', so each day the person's cycle would lag a little further behind real time. The cycle 'persists', so it does not stop, and it lengthens rather than shortens."
+        },
+        {
+          "q": "What does the author suggest about the effect of screens used late in the evening?",
+          "opts": [
+            "Its practical significance has not yet been established.",
+            "It is a more serious problem than crossing time zones.",
+            "It explains why night-shift workers never fully adjust.",
+            "It has been shown to be too small to be worth considering."
+          ],
+          "skill": "inference",
+          "why": "Screens 'may also delay the clock, though how much this matters in everyday life is still debated'. The author neither ranks the effect above jet lag nor dismisses it."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "astronomy",
+      "title": "Why the Moon Changes Shape",
+      "text": "The Moon produces no light of its own; it is visible only because it reflects sunlight. At any moment, the Sun illuminates half of the Moon's surface, just as it lights one half of Earth. What changes over the course of a month is not how much of the Moon is lit but how much of that lit half faces us.\n\nWhen the Moon lies roughly between Earth and the Sun, its sunlit side points away from us and we see little or nothing: the new moon. As the Moon moves along its orbit, a growing sliver of the bright half comes into view, widening through the crescent and quarter phases until, with Earth roughly between the Moon and the Sun, the whole illuminated face is turned toward us at full moon. The sequence then reverses, and a complete cycle takes about twenty-nine and a half days.\n\nA persistent misconception holds that phases are caused by Earth's shadow falling across the Moon. That does happen occasionally, but it produces a lunar eclipse, which can occur only at full moon. Because the Moon's orbit is tilted slightly relative to Earth's, the three bodies rarely line up exactly enough for this, which is why eclipses do not happen every month.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what changes during the Moon's monthly cycle?",
+          "opts": [
+            "The portion of the sunlit half that can be seen from Earth",
+            "The proportion of the Moon's surface that the Sun lights",
+            "The amount of light that the Moon itself gives off",
+            "The distance separating the Moon from the Sun"
+          ],
+          "skill": "detail",
+          "why": "What changes 'is not how much of the Moon is lit but how much of that lit half faces us'. The Sun always lights half the Moon, and the Moon gives off no light of its own."
+        },
+        {
+          "q": "The word \"sliver\" in the passage is closest in meaning to",
+          "opts": [
+            "narrow strip",
+            "bright spot",
+            "faint shadow",
+            "curved edge"
+          ],
+          "skill": "vocabulary",
+          "why": "A 'growing sliver' of the bright half 'widens' into the crescent and quarter phases, so it begins as a thin strip. A curved edge does not widen in this way."
+        },
+        {
+          "q": "It can be inferred from the passage that at new moon, the side of the Moon facing away from Earth is",
+          "opts": [
+            "fully lit by the Sun",
+            "in complete darkness",
+            "covered by Earth's shadow",
+            "partly turned toward Earth"
+          ],
+          "skill": "inference",
+          "why": "The Sun always lights half of the Moon, and at new moon 'its sunlit side points away from us', so the far side must be the lit half. Earth's shadow reaches the Moon only during an eclipse at full moon."
+        },
+        {
+          "q": "Why does the author mention that a lunar eclipse can occur only at full moon?",
+          "opts": [
+            "To show that Earth's shadow cannot account for crescent or quarter phases",
+            "To explain why the full moon appears brighter than the other phases",
+            "To suggest that eclipses and phases are produced by one cause",
+            "To point out that eclipses are easier to observe than new moons"
+          ],
+          "skill": "function",
+          "why": "If Earth's shadow reaches the Moon only at full moon, it cannot produce the phases seen at other points in the month. The detail is used to correct the misconception, not to link phases and eclipses."
+        },
+        {
+          "q": "What can be inferred about the Moon's position during most full moons?",
+          "opts": [
+            "It passes a little above or below Earth's shadow.",
+            "It is closer to the Sun than it is during a new moon.",
+            "It lies directly between Earth and the Sun.",
+            "It is too far from Earth to be reached by its shadow."
+          ],
+          "skill": "inference",
+          "why": "Because the Moon's orbit is slightly tilted, the three bodies 'rarely line up exactly enough' for an eclipse, so at most full moons the Moon must miss Earth's shadow slightly. At full moon it is Earth, not the Moon, that lies between the other two."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "chemistry",
+      "text": "A catalyst is a substance that speeds up a chemical reaction without being used up. It [works] by offering the reacting particles [another] route, one that [needs] less energy to get started. Since the catalyst is not [consumed], a [small] amount can be used again and [again]. Enzymes [are] catalysts produced by living things, and [many] industries rely on catalysts to [make] products such as fertilizers [more] cheaply.",
+      "why": [
+        "Third-person singular verb for 'it'; 'works by' + -ing explains how something functions.",
+        "Determiner meaning 'a different' before 'route'.",
+        "Third-person singular verb in the relative clause; the new route requires less energy.",
+        "Past participle in the passive; it repeats the idea of 'without being used up'.",
+        "Adjective before 'amount': because the catalyst survives, little of it is needed.",
+        "Fixed expression 'again and again'.",
+        "Plural verb linking 'Enzymes' to 'catalysts'.",
+        "Determiner before the plural noun 'industries'.",
+        "Base verb after 'to': industries manufacture products.",
+        "'More cheaply' is the comparative of the adverb 'cheaply'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "housing",
+      "title": "Advertisement on a campus housing website",
+      "body": "# Room Available in Shared House: 8 Minutes' Walk to Campus\nFurnished single room in a quiet four-bedroom house on Elmwood Street. You would share the kitchen and two bathrooms with three graduate students.\n- Rent: $640 a month, including internet and water. Electricity is split equally.\n- Available from January 5 for a minimum of six months.\n- Washing machine in the basement, small backyard, bike storage.\n- Sorry, no pets. Non-smokers only.\nViewings on weekday evenings. Message Tomasz at 555-0147 with a little about yourself.",
+      "questions": [
+        {
+          "q": "Which cost will the tenant pay in addition to the rent?",
+          "opts": [
+            "A share of the electricity bill",
+            "The monthly charge for the internet connection",
+            "The cost of the water used",
+            "A fee for storing a bike"
+          ],
+          "skill": "detail",
+          "why": "The rent includes internet and water, but 'electricity is split equally' among the housemates. Bike storage is listed as a feature, with no fee."
+        },
+        {
+          "q": "Which person meets the conditions in the advertisement?",
+          "opts": [
+            "A non-smoker who needs a room from January until July",
+            "A student who needs a room only for the fall term",
+            "A student who would like to bring a pet cat",
+            "A student hoping to move in before Christmas"
+          ],
+          "skill": "inference",
+          "why": "The room is free from January 5 for at least six months, and smokers and pets are not accepted. January to July satisfies both conditions; the other people want the wrong dates or have a pet."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "community",
+      "title": "Post in an online neighborhood group",
+      "body": "**Maya Lindqvist** in Riverside Neighbors\nDoes anyone know where I can get a bike fixed quickly? My back wheel is bent, and I need the bike to get to work on Monday. The shop on King Street can't look at it for two weeks.\n\n**Joel Abara:** Try the bike co-op in the basement of the Union Building. You do the repair yourself, but volunteers show you how, and they have spare wheels. Open Saturdays 10-4.\n\n**Priya Raman:** Yes, the co-op is great! Go early, though. There's usually a long line by noon.\n\n**Maya Lindqvist:** Perfect, thank you both. I'll be there when it opens.",
+      "questions": [
+        {
+          "q": "Why did Maya write her post?",
+          "opts": [
+            "To find a faster way to get her bike repaired",
+            "To complain about the shop on King Street",
+            "To ask where she can buy a new wheel",
+            "To look for volunteers to help at the co-op"
+          ],
+          "skill": "purpose",
+          "why": "She needs the bike on Monday, but the shop cannot look at it for two weeks, so she asks where she can get it fixed 'quickly'. She mentions the shop only to explain the problem."
+        },
+        {
+          "q": "What is true about the bike co-op?",
+          "opts": [
+            "Visitors carry out repairs with help from volunteers.",
+            "Volunteers repair the bikes for customers while they wait.",
+            "It is open every day except Saturday.",
+            "It only sells new wheels and spare parts."
+          ],
+          "skill": "detail",
+          "why": "Joel writes, 'You do the repair yourself, but volunteers show you how.' The co-op is open on Saturdays, and spare wheels are mentioned, not a shop."
+        },
+        {
+          "q": "Why does Maya plan to arrive when the co-op opens?",
+          "opts": [
+            "She wants to avoid waiting a long time.",
+            "She has to be at work by noon on Saturday.",
+            "She expects the spare wheels to sell out.",
+            "She wants to meet Joel and Priya there."
+          ],
+          "skill": "inference",
+          "why": "Priya warns that 'there's usually a long line by noon', and Maya replies that she will be there when it opens, so she is following that advice. Her work is on Monday, not Saturday."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "biology",
+      "text": "Most plants open tiny pores called stomata during the day to absorb carbon dioxide. In hot deserts, [however], open pores would lose [large] amounts of water. Many cacti [and] other succulents solve this [problem] by opening their pores only [at] night, when the air is [cooler] and more humid. They [store] the carbon dioxide as an acid and [release] it during the day, when sunlight [drives] photosynthesis behind closed pores. This [strategy] conserves water but tends to limit growth.",
+      "why": [
+        "Connector between commas marking a contrast with the normal daytime pattern in the first sentence.",
+        "Adjective before 'amounts': open pores in desert heat would lose a great deal of water.",
+        "Conjunction joining 'cacti' and 'other succulents'; 'other' shows that cacti are also succulents.",
+        "Noun after 'solve this', referring to the risk of losing water.",
+        "Fixed expression 'at night'.",
+        "Comparative adjective paired with 'more humid'; night air in the desert is less hot.",
+        "Plural verb for 'they': the carbon dioxide is kept until it is needed.",
+        "Verb paired with 'store': the gas is kept and later set free.",
+        "Third-person singular verb for 'sunlight'; light provides the energy for photosynthesis.",
+        "Noun after 'This' summarizing the whole night-opening method."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "sociology",
+      "title": "Imitation and Distinction",
+      "text": "Why do styles change at all, when last year's coat still keeps out the cold? An influential answer was offered in the early twentieth century by the German sociologist Georg Simmel. Fashion, he argued, satisfies two opposing desires at once: the wish to belong and the wish to stand apart. Elites adopt a new style to mark themselves off; those below them imitate it to share in its prestige; and once imitation has made the style common, the elite abandon it for something new. On this account, the very success of a style ensures its demise.\n\nThe so-called trickle-down model captures something real, yet later scholars have found it too tidy. Many twentieth-century styles traveled in the opposite direction: denim work clothes and the dress of youth subcultures were taken up by designers and sold back, at higher prices, to affluent buyers. Mass production and rapid media circulation, meanwhile, allow a style to reach every price level almost at once, leaving elites little time to enjoy exclusivity.\n\nWhat survives of Simmel's insight is perhaps its underlying logic rather than its social map. Distinction is still pursued, but the groups people wish to resemble, or to avoid resembling, are no longer arranged on a single ladder.",
+      "questions": [
+        {
+          "q": "Why does the author open the passage with a question about last year's coat?",
+          "opts": [
+            "To indicate that changes in fashion cannot be explained by practical need",
+            "To suggest that clothing made in the past was more durable than today's",
+            "To introduce the idea that people prefer clothes that keep them warm",
+            "To show that Simmel was mainly interested in the cost of clothing"
+          ],
+          "skill": "function",
+          "why": "If an old coat still does its job, the switch to new styles must have a social rather than a practical cause, which is what Simmel's theory then supplies. Durability, warmth and cost are not the author's point."
+        },
+        {
+          "q": "The word \"demise\" in the passage is closest in meaning to",
+          "opts": [
+            "end",
+            "spread",
+            "value",
+            "origin"
+          ],
+          "skill": "vocabulary",
+          "why": "Once a style becomes common, the elite 'abandon it', so its success brings about its end. 'Spread' describes the success itself, not its outcome."
+        },
+        {
+          "q": "According to Simmel's account, what would most likely happen to a style that never spread beyond the elite?",
+          "opts": [
+            "It would remain useful to them as a mark of status for longer.",
+            "It would quickly be abandoned because nobody else admired it.",
+            "It would be copied by designers and sold at lower prices.",
+            "It would cease to satisfy the elite's wish to belong to a group."
+          ],
+          "skill": "inference",
+          "why": "In Simmel's model, the elite drop a style because imitation makes it common. A style that is not imitated would keep marking them off from others, so they would have less reason to give it up."
+        },
+        {
+          "q": "How does the example of denim relate to the trickle-down model?",
+          "opts": [
+            "It traces a path that runs contrary to the one the model predicts.",
+            "It confirms that styles always begin among wealthy buyers.",
+            "It shows that mass production made the model irrelevant.",
+            "It explains why elites lost interest in exclusive clothing."
+          ],
+          "skill": "relationship",
+          "why": "Denim began as work clothing and was later sold 'at higher prices, to affluent buyers', moving up the social scale instead of down. Mass production is a separate point made later in the paragraph."
+        },
+        {
+          "q": "Which statement best describes the author's view of Simmel's theory?",
+          "opts": [
+            "Its central mechanism still applies, though its picture of society is dated.",
+            "It was mistaken from the start, since fashion has always moved upward.",
+            "It remains accurate as long as mass production is taken into account.",
+            "It describes the motives of elites well but not those of other groups."
+          ],
+          "skill": "attitude",
+          "why": "The author keeps Simmel's 'underlying logic', the pursuit of distinction, but rejects his 'social map', a single ladder of groups. The model is said to capture 'something real', so it was not simply wrong."
+        }
+      ]
+    }
+  ]
+}

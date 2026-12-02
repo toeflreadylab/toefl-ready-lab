@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a new assistant at a university archive. Listen to the archivist and repeat what he says.",
+    "voice": "uk_m1",
+    "sentences": [
+      "Please wash your hands before you start.",
+      "Only pencils are allowed in here.",
+      "Visitors should never take boxes off the trolley themselves.",
+      "Each folder has to go back exactly where it came from.",
+      "If a page looks fragile, lay it flat and call me before you turn it.",
+      "The letters we were given last month still need sorting by date and sender.",
+      "Anyone who'd like to photograph a document has to fill in a request form, which I'll check before they leave."
+    ]
+  },
+  "interview": {
+    "topic": "Neighbors and community",
+    "voice": "us_m2",
+    "intro": "Thanks for taking part in our study on neighborhoods and community life. I'm going to ask you four questions. Just answer naturally and tell me what you really think.",
+    "questions": [
+      {
+        "q": "To start with, how well do you know the people who live near you? Could you tell me a bit about your neighbors?",
+        "function": "personal experience",
+        "model": "I know a few of my neighbors quite well, but most of them only by sight. I live in a building with about twenty apartments. The family across the hall has two young children, and we often chat when we meet by the elevator. Last winter they gave me some soup when I was sick, which I really appreciated. The other people in the building are mostly students or young workers, and they come and go a lot, so I just say hello to them. I'd like to know more people, but everyone seems very busy.",
+        "stronger": "Honestly, I know my neighbors better than I expected to when I moved in. I live in a fairly anonymous building, around twenty apartments, and most people just nod in the hallway. The exception is the family across from me. They have two little kids who are always racing up and down the corridor, so it was hard not to get to know them. Last winter, when I had a bad flu, the mother left a pot of soup outside my door with a note, and that sort of broke the ice completely. Now we swap keys when one of us is away. With everyone else, it's friendly but pretty superficial, mostly because people move in and out so often.",
+        "tips": [
+          "Describe one or two neighbors in detail rather than listing everyone.",
+          "A short story, such as one helpful moment, makes the answer memorable.",
+          "End with a general comment that sums up your situation."
+        ]
+      },
+      {
+        "q": "Would you rather live in a place where neighbors are closely involved in each other's lives, or one where people mostly keep to themselves? Why?",
+        "function": "preference",
+        "model": "I'd prefer a place where neighbors are fairly close, but not too close. I like the idea of knowing the people around me, because it makes me feel safer and more at home. For example, if I'm away, it's good to have someone who can water my plants or collect a package. On the other hand, I value my privacy, so I wouldn't want neighbors who knock on my door every day. So my ideal is something in the middle: friendly people who help each other but also respect each other's space.",
+        "stronger": "If I had to choose, I'd go for the close-knit kind of place, although with some limits. What I like about knowing your neighbors is the security it gives you. When I spent a summer in my grandmother's village, everyone noticed if a stranger was hanging around, and people dropped off food whenever someone was ill. That feeling of being looked after is hard to find in a big city. At the same time, I saw the downside there, too. Everybody knew everybody else's business, and some people found that suffocating. So I'd want a community that's involved when it matters, but that doesn't treat every detail of your life as public information.",
+        "tips": [
+          "State your choice in the first sentence, even if it has a condition.",
+          "Give one clear reason and support it with a real example.",
+          "Mentioning a disadvantage of your own choice shows balanced thinking."
+        ]
+      },
+      {
+        "q": "Some people say that modern cities make it harder to build a sense of community than it used to be. How far would you go along with that?",
+        "function": "opinion",
+        "model": "I partly agree. In big cities, people move often, work long hours, and live in large buildings where they don't know anyone. Many people also spend their free time online instead of in their neighborhood. So it's true that community doesn't happen automatically anymore. However, I think cities also offer new ways to build community. In my city, there are community gardens, sports clubs and online groups for each neighborhood, where people share things and organize events. So I'd say community is still possible, but people have to make more effort to find it.",
+        "stronger": "I agree up to a point. The things that used to create community almost by accident have mostly disappeared in cities. People rarely stay in one apartment for long, they commute far from where they live, and they can get everything delivered without talking to a single neighbor. So the sense of belonging no longer just happens. But I don't think that means it's gone. It's become something you have to choose. In my neighborhood, for instance, an online group started as a place to report lost cats, and now it runs a monthly street cleanup and a book swap. So I'd say cities haven't destroyed community; they've just turned it from a default into a decision.",
+        "tips": [
+          "Show that you see both sides by saying 'I partly agree' or 'up to a point'.",
+          "Explain WHY cities make community harder, not just that they do.",
+          "Use a local example to show how community can still be built."
+        ]
+      },
+      {
+        "q": "Looking ahead, do you think technology will bring neighbors closer together or push them further apart over the next twenty years? Why?",
+        "function": "prediction",
+        "model": "I think technology will probably bring neighbors closer together, but only if people use it in the right way. Already, there are apps where neighbors can lend tools, share extra food or warn each other about problems in the area. In the future, I expect more services like this, because people want to save money and live more sustainably. However, there is a risk that people will communicate only through screens and never meet face to face. So, in my opinion, technology will help, but real friendships will still need real meetings.",
+        "stronger": "My guess is that it'll do both, but on balance I'm optimistic. Technology is very good at solving the first problem of community, which is simply knowing who lives around you. Neighborhood apps already let people lend a ladder, give away extra vegetables or find a babysitter two doors down, and as living costs rise, I think sharing like that will become much more common. The risk is that the relationship stays on the screen. You can trade things with someone for years without ever having a real conversation. So I'd predict that technology will create far more connections between neighbors, but whether those connections become genuine friendships will depend on people deciding to meet in person.",
+        "tips": [
+          "Make a clear prediction, even if you add a condition.",
+          "Support it with a trend you can already see today.",
+          "Finish by naming the risk or condition that could change the outcome."
+        ]
+      }
+    ]
+  }
+}

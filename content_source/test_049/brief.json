@@ -1,0 +1,172 @@
+{
+ "number": 49,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "psychology",
+     "topic": "flow states"
+    },
+    {
+     "discipline": "music",
+     "topic": "opera's beginnings"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "new rules for a shared space"
+    },
+    {
+     "format": "notice",
+     "subject": "a temporary closure for repairs"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "economics",
+     "topic": "the sunk cost fallacy"
+    },
+    {
+     "discipline": "philosophy",
+     "topic": "logic and fallacies"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "physics",
+     "topic": "resonance"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "how to use a shared machine"
+    },
+    {
+     "format": "instructions",
+     "subject": "steps to register or apply for something"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "environmental science",
+     "topic": "electric vehicles"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "geography",
+     "topic": "the Ring of Fire"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "customer and bank clerk",
+     "situation": "a problem with a payment or fee"
+    },
+    {
+     "speakers": "two members of a student club",
+     "situation": "a problem with a payment or fee"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus gym announcement",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a bookstore announcement",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a campus shuttle driver",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "literature",
+     "topic": "stream of consciousness"
+    },
+    {
+     "discipline": "linguistics",
+     "topic": "bilingual brains"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a request that is first refused, then an alternative is offered"
+    },
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an airport gate announcement",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "a deadline reminder with consequences"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and registrar's assistant",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "student and museum guide",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "geology",
+     "topic": "permafrost"
+    },
+    {
+     "discipline": "computer science",
+     "topic": "the first programmers"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the residence manager for permission to stay in residence during the winter break",
+  "discussion": {
+   "course": "Political Science",
+   "question": "whether voting should be compulsory"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new member of a hiking club listening to the trip leader before a hike",
+  "interview_topic": "Public speaking and persuasion"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

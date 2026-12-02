@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "music",
+      "text": "Humans are unusually good at keeping time to a beat. When we [hear] music with a steady pulse, areas of the brain [that] control movement become active, [even] if the listener sits completely [still]. This may explain [why] people often tap their feet [without] meaning to. Researchers [have] also found that the brain [predicts] when the next beat will arrive [rather] than simply reacting [to] it. Such anticipation may be one reason a well-timed rhythm feels so satisfying.",
+      "why": [
+        "Verb after 'we' with 'music' as its object; we perceive music through our ears.",
+        "Relative pronoun introducing a clause that describes the brain areas.",
+        "'Even if' introduces a surprising condition: the listener is not moving at all.",
+        "'Sit still' means sit without moving; it contrasts with the active movement areas.",
+        "'Explain why' introduces the reason for a behaviour.",
+        "'Without meaning to' means unintentionally; a preposition before the -ing form.",
+        "Auxiliary for the present perfect 'have found' after a plural subject.",
+        "Third-person verb for 'the brain'; the brain works out in advance when the beat will come.",
+        "Fixed expression 'rather than', contrasting predicting with reacting.",
+        "'React to' something: the preposition required by the verb."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "economics",
+      "text": "Comparative advantage is one of the central ideas of international trade. It holds [that] a country gains [from] trade by specializing in goods it can [make] at a lower opportunity cost [than] its partners, even [if] it is less efficient at producing [everything]. The idea was [developed] by David Ricardo, who [used] the example of England and Portugal [trading] cloth and [wine]. In his example, Portugal could produce both goods with less labor, yet both countries still benefited when each concentrated on what it did relatively best.",
+      "why": [
+        "'Hold that' means 'claim that'; a conjunction introducing the content of the idea.",
+        "'Gain from' something: the preposition that follows 'gain' in this sense.",
+        "Base verb after 'can' meaning 'produce'; goods are things a country makes.",
+        "Comparative 'lower ... than' requires 'than' before the thing compared.",
+        "'Even if' introduces a condition that might seem to cancel the advantage.",
+        "Pronoun covering all goods: the country is less efficient at producing all of them.",
+        "Passive 'was developed by', naming the economist who worked out the idea.",
+        "Past tense verb for 'who' (Ricardo); he employed an example to illustrate it.",
+        "The two countries exchange goods; '-ing' form after the noun phrase 'England and Portugal'.",
+        "The second good in Ricardo's famous example, a drink made from grapes."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "tutoring",
+      "title": "Webpage: Peer Tutoring Centre FAQ",
+      "body": "# Peer Tutoring Centre: Frequently Asked Questions\n**Who can use the service?**\nAny registered undergraduate. Sessions are free for up to two hours a week; after that, extra sessions cost $8 each.\n**How do I book?**\nUse the online calendar, which opens every Friday at 10 a.m. for the following week. Popular subjects such as calculus and chemistry fill up within hours.\n**Can a tutor check my assignment?**\nTutors will explain concepts and work through practice problems with you, but they cannot correct or edit any work that will be submitted for a grade.\n**What if I miss a session?**\nCancel at least 12 hours ahead. Two missed sessions without notice will stop you from booking for the rest of the month.",
+      "questions": [
+        {
+          "q": "A student wants calculus tutoring next week. What is the best advice for her?",
+          "opts": [
+            "Book on Friday morning as soon as the calendar opens.",
+            "Pay $8 at the start of her first session of the week.",
+            "Ask a tutor to correct her homework before she submits it.",
+            "Cancel her other sessions at least twelve hours in advance."
+          ],
+          "skill": "inference",
+          "why": "Bookings for the following week open on Friday at 10 a.m., and popular subjects like calculus 'fill up within hours', so she should book early. The first two hours each week are free, and tutors do not correct graded work."
+        },
+        {
+          "q": "What would a tutor most likely do if a student brought a lab report that is due the next day?",
+          "opts": [
+            "Discuss the ideas behind it without editing the report",
+            "Correct the mistakes in the report before it is handed in",
+            "Charge the student an extra fee for reviewing graded work",
+            "Refuse to meet the student until the report has been graded"
+          ],
+          "skill": "inference",
+          "why": "Tutors 'will explain concepts' but 'cannot correct or edit any work that will be submitted for a grade'. The page does not say they refuse to meet the student or charge for graded work."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "community garden",
+      "title": "Subject: Plot renewals close Friday 15 March",
+      "body": "From: Greenway Community Garden Committee\nTo: Current plot holders\n\nHi everyone,\n\nThis is a reminder that plot renewals for the coming season close on **Friday 15 March**. To keep your plot, log in to the garden portal and pay the $20 season fee. Holders who have not renewed by then will lose their plot, which will be offered to the 40 people on our waiting list.\n\nIf you would like a smaller or larger plot this year, mention it in the comments box when you renew. We will do our best, but we can't promise anything.\n\nPlease also note that the spring work day has moved from 23 March to 30 March. Every plot holder is expected to give at least two hours, either on that day or at another time arranged with Ana Folau, our volunteer coordinator.\n\nHappy growing!",
+      "questions": [
+        {
+          "q": "What is the main purpose of the email?",
+          "opts": [
+            "To remind plot holders to renew before a deadline",
+            "To announce that the season fee has gone up to $20",
+            "To invite people on the waiting list to apply for plots",
+            "To ask members to volunteer as the work day coordinator"
+          ],
+          "skill": "purpose",
+          "why": "The email opens by reminding holders that renewals 'close on Friday 15 March' and explains how to renew. The fee is stated, not described as new, and the waiting list is mentioned only as where unrenewed plots will go."
+        },
+        {
+          "q": "What will most likely happen to a plot holder who tries to renew on 18 March?",
+          "opts": [
+            "The plot may already have been given to someone else.",
+            "The holder will have to pay a late fee as well as $20.",
+            "The holder will be moved to a smaller plot this season.",
+            "The holder will be placed at the top of the waiting list."
+          ],
+          "skill": "inference",
+          "why": "Holders who miss the 15 March deadline 'will lose their plot', which 'will be offered to the 40 people on our waiting list'. No late fee or special place on the list is mentioned."
+        },
+        {
+          "q": "A plot holder will be away on 30 March. What should she do?",
+          "opts": [
+            "Agree on a different time to help with Ana Folau",
+            "Come to the work day on 23 March as first planned",
+            "Pay an additional fee instead of giving two hours",
+            "Explain her absence in the comments box online"
+          ],
+          "skill": "detail",
+          "why": "Holders must give two hours 'either on that day or at another time arranged with Ana Folau'. The work day is no longer on 23 March, and the comments box is for requesting a different plot size."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "philosophy",
+      "title": "The Social Contract",
+      "text": "Why should people obey laws they never agreed to? Social contract theory approaches this question by imagining life without any government at all, a condition philosophers call the state of nature, and then asking what rational people in that condition would agree to.\n\nThomas Hobbes, whose thinking was shaped by the English Civil War, painted a grim picture of the state of nature. Without a ruler to enforce rules, he argued, everyone would live in constant fear of everyone else, and life would be \"solitary, poor, nasty, brutish, and short.\" People would therefore willingly hand almost unlimited power to a ruler in exchange for security. John Locke, writing a few decades later, was more optimistic. He believed that people in the state of nature already possessed natural rights to life, liberty and property, and that they formed governments only to protect those rights more reliably. It followed, for Locke, that a government which violated those rights had broken the contract, and citizens could legitimately replace it.\n\nCritics point out that no such agreement ever actually took place. Defenders reply that the contract was never meant as history. It is a thought experiment, and its purpose is to test whether a particular government deserves our obedience.",
+      "questions": [
+        {
+          "q": "Why does the author begin the passage with a question?",
+          "opts": [
+            "To introduce the problem that social contract theory tries to solve",
+            "To suggest that most people obey laws without thinking about them",
+            "To show that philosophers have never agreed on what a law is",
+            "To argue that governments should ask citizens before passing laws"
+          ],
+          "skill": "function",
+          "why": "The next sentence says that social contract theory 'approaches this question', so the opening question sets out the problem the theory addresses. The author does not argue for consulting citizens or comment on how people usually obey."
+        },
+        {
+          "q": "The word \"grim\" in the passage is closest in meaning to",
+          "opts": [
+            "bleak",
+            "vague",
+            "precise",
+            "familiar"
+          ],
+          "skill": "vocabulary",
+          "why": "Hobbes's picture is one of 'constant fear' and a life that is 'nasty, brutish, and short', so it is dark and depressing: bleak."
+        },
+        {
+          "q": "According to Hobbes, why would people in the state of nature accept a powerful ruler?",
+          "opts": [
+            "They would give up freedom in return for protection from one another.",
+            "They would trust a ruler to protect the natural rights they already had.",
+            "They would need a ruler to divide property fairly among all citizens.",
+            "They would be forced by the strongest individuals to obey a ruler."
+          ],
+          "skill": "detail",
+          "why": "Hobbes argued that people would 'hand almost unlimited power to a ruler in exchange for security' because otherwise everyone would fear everyone else. Protecting existing natural rights is Locke's view, not Hobbes's."
+        },
+        {
+          "q": "What can be inferred about how Locke would judge a government that seized citizens' land without good reason?",
+          "opts": [
+            "Its citizens would be entitled to remove it.",
+            "It would still deserve obedience for the sake of order.",
+            "It would be acting within the limits of its power.",
+            "Its citizens would return to a life of constant fear."
+          ],
+          "skill": "inference",
+          "why": "For Locke, people have a natural right to property, and a government that violates such rights 'had broken the contract', so citizens 'could legitimately replace it'. Valuing order above rights is closer to Hobbes."
+        },
+        {
+          "q": "How do defenders of social contract theory respond to its critics?",
+          "opts": [
+            "They say the contract is a way of judging governments, not an event.",
+            "They admit the theory is weak but argue that no better one exists.",
+            "They point to historical cases where people did sign agreements.",
+            "They claim that Hobbes and Locke described real societies of their time."
+          ],
+          "skill": "relationship",
+          "why": "Critics say no agreement ever took place; defenders reply that 'the contract was never meant as history' but is a thought experiment to test whether a government 'deserves our obedience'. They do not offer historical examples."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "physics",
+      "title": "Static Electricity",
+      "text": "Anyone who has received a small shock from a door handle on a dry winter day has experienced static electricity. All matter contains positively charged protons and negatively charged electrons, normally present in equal numbers, so most objects are electrically neutral. When two different materials are rubbed together, however, electrons can be transferred from one surface to the other. The material that gains electrons becomes negatively charged, while the one that loses them is left with a positive charge. Because these charges stay in place on the surface instead of flowing away, the effect is called static.\n\nCharged objects exert forces on one another: opposite charges attract, and like charges repel. This is why a balloon rubbed on a wool sweater will cling to a wall, and why hair that has just been brushed may stand on end, each strand pushing away from the others.\n\nStatic builds up most easily in dry air. In humid air, a thin film of water forms on surfaces and allows charge to leak away gradually, so the same carpet that gives shocks in January may give none in July. The shock itself occurs when built-up charge suddenly jumps to a conductor, such as a metal handle, sometimes producing a tiny visible spark.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what happens when two different materials are rubbed together?",
+          "opts": [
+            "Electrons may pass from one material to the other.",
+            "Protons are pulled away from both of the surfaces.",
+            "Both materials gain the same kind of electric charge.",
+            "Each material loses all of the electrons it contained."
+          ],
+          "skill": "detail",
+          "why": "The passage says that 'electrons can be transferred from one surface to the other', leaving one material negative and the other positive. Protons do not move, and the two materials end up with opposite charges."
+        },
+        {
+          "q": "The word \"cling\" in the passage is closest in meaning to",
+          "opts": [
+            "stick",
+            "slide",
+            "bounce",
+            "point"
+          ],
+          "skill": "vocabulary",
+          "why": "Because of the attraction between charges, the rubbed balloon stays attached to the wall: it sticks to it."
+        },
+        {
+          "q": "Why does the author mention hair that has just been brushed?",
+          "opts": [
+            "To give an example of objects with the same charge pushing apart",
+            "To show that brushing removes all the electrons from a person's hair",
+            "To explain why static builds up more easily in dry weather",
+            "To give a second example of opposite charges pulling together"
+          ],
+          "skill": "function",
+          "why": "The hair illustrates the rule that 'like charges repel': each strand pushes 'away from the others'. It is the balloon, not the hair, that shows opposite charges attracting, and the hair is not used to explain the weather."
+        },
+        {
+          "q": "What can be inferred about why a carpet may give no shocks in July?",
+          "opts": [
+            "Moisture in the air lets charge escape before much of it builds up.",
+            "Warm temperatures stop electrons from moving between materials.",
+            "People touch fewer metal objects during the summer months.",
+            "The carpet loses its electrons gradually over the winter."
+          ],
+          "skill": "inference",
+          "why": "In humid air, a film of water 'allows charge to leak away gradually', so in a humid summer month too little charge accumulates to produce a shock. Temperature itself is not given as the cause."
+        },
+        {
+          "q": "According to the passage, when does a static shock occur?",
+          "opts": [
+            "When stored charge suddenly jumps to an object that conducts it",
+            "When two objects with opposite charges are rubbed together again",
+            "When a thin film of water forms on the surface of a charged object",
+            "When protons and electrons are present in exactly equal numbers"
+          ],
+          "skill": "detail",
+          "why": "The shock 'occurs when built-up charge suddenly jumps to a conductor, such as a metal handle'. A film of water lets charge leak away gradually, which prevents shocks rather than causing them."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "environmental science",
+      "text": "Air in large cities is often dirtier than air in the countryside. Much of the [pollution] comes from cars and trucks, [which] burn fuel and [release] harmful gases. Factories and power [stations] also add to the [problem]. On [calm] days, when there is [little] wind, the dirty air [stays] close to the ground. Trees and parks can help, [because] their leaves [trap] some of the tiny particles. Many cities now encourage cycling and public transport to keep the air cleaner.",
+      "why": [
+        "The topic of the paragraph: dirty air is caused by this; a noun after 'Much of the'.",
+        "Relative pronoun referring to 'cars and trucks', the subject of 'burn'.",
+        "Verb parallel to 'burn': vehicles let out gases into the air.",
+        "'Power stations' is the collocation for places that produce electricity.",
+        "'Add to the problem' is a common collocation; the noun refers back to pollution.",
+        "Adjective meaning 'without wind', explained by 'when there is little wind'.",
+        "'Little wind' means not much wind; it explains why the air does not move.",
+        "Verb for 'the dirty air': it remains near the ground.",
+        "Conjunction giving the reason trees help.",
+        "Verb meaning 'catch and hold'; leaves catch tiny particles."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "outdoor club",
+      "title": "Webpage: Outdoor Club Gear Library",
+      "body": "# Outdoor Club Gear Library\nClub members can borrow tents, sleeping bags, backpacks and kayaks for their trips.\n- Bring your membership card. We cannot lend gear without it.\n- Most items can be borrowed for up to one week. Kayaks are weekend loans only (Friday to Monday).\n- Clean and dry all gear before you bring it back. A $15 cleaning fee is charged for dirty or wet items.\n- The gear room (Student Union, Room 012) is open Tuesdays and Thursdays, 4–7 p.m.",
+      "questions": [
+        {
+          "q": "For how long can a member borrow a kayak?",
+          "opts": [
+            "From Friday until Monday",
+            "For up to one full week",
+            "From Tuesday until Thursday",
+            "For three hours in the afternoon"
+          ],
+          "skill": "detail",
+          "why": "Most items can be borrowed for a week, but 'Kayaks are weekend loans only (Friday to Monday)'. Tuesday and Thursday are the days the gear room is open."
+        },
+        {
+          "q": "What will happen if a member returns a tent that is still wet?",
+          "opts": [
+            "The member will have to pay $15.",
+            "The member will lose their membership card.",
+            "The member cannot borrow gear for a week.",
+            "The member must take the tent home again."
+          ],
+          "skill": "detail",
+          "why": "Gear must be clean and dry, and 'A $15 cleaning fee is charged for dirty or wet items'. No other penalty is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "study spaces",
+      "title": "Notice posted in the Arts Building lounge",
+      "body": "# Lounge Rules: New from Monday 3 February\nThe lounge on the ground floor of the Arts Building is now a quiet study area.\n- Phone calls and group discussions are no longer allowed here.\n- Groups can use one of the three meeting rooms on the second floor instead. Rooms are free. Book them at the front desk.\n- Please do not eat hot food in the lounge. Snacks and drinks with lids are fine.\nWhy the change? Many students told us the lounge was too noisy to study in.",
+      "questions": [
+        {
+          "q": "Why have the lounge rules changed?",
+          "opts": [
+            "Students said it was too loud for studying.",
+            "The meeting rooms upstairs were never used.",
+            "The lounge was often left dirty after lunch.",
+            "Too many groups were booking the lounge."
+          ],
+          "skill": "purpose",
+          "why": "The notice explains that 'many students told us the lounge was too noisy to study in'. Nothing is said about the meeting rooms being unused or the lounge being dirty."
+        },
+        {
+          "q": "What is still allowed in the lounge?",
+          "opts": [
+            "Having a snack with a drink that has a lid",
+            "Making a short phone call to a friend",
+            "Talking about an assignment in a group",
+            "Eating a hot lunch from the cafeteria"
+          ],
+          "skill": "detail",
+          "why": "The notice says 'Snacks and drinks with lids are fine'. Phone calls, group discussions and hot food are no longer allowed."
+        },
+        {
+          "q": "Four classmates want to prepare a presentation together. What should they do?",
+          "opts": [
+            "Book a meeting room at the front desk",
+            "Ask the front desk to reserve the lounge",
+            "Pay for a room on the second floor",
+            "Talk quietly in a corner of the lounge"
+          ],
+          "skill": "inference",
+          "why": "Group discussions are no longer allowed in the lounge, but groups can use the second-floor meeting rooms, which are free and booked 'at the front desk'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "geography",
+      "text": "For most of history, high mountains have been formidable barriers to movement. Where a [range] could be crossed at all, traffic [tended] to concentrate at a few [passes], low gaps between peaks [through] which caravans could travel [with] relative safety. Towns at the foot of [such] routes often grew [wealthy] by supplying pack animals, guides and lodging, and by [collecting] tolls from merchants. Because snow [closed] many passes for months, trade across them followed a strict [seasonal] rhythm.",
+      "why": [
+        "A line of connected mountains; the singular noun that 'could be crossed'.",
+        "Past tense of 'tend' followed by an infinitive: traffic usually concentrated.",
+        "The low gaps between peaks, explained by the phrase that follows; plural after 'a few'.",
+        "'Through which' introduces a relative clause: caravans travel through the gaps.",
+        "'With relative safety' is the collocation meaning 'fairly safely'.",
+        "Determiner meaning 'of this kind', referring back to routes over passes.",
+        "'Grow wealthy' means become rich; the result of supplying travellers.",
+        "Gerund after 'by', parallel to 'supplying'; towns gathered tolls.",
+        "Past tense verb for 'snow': heavy snow made the passes impossible to use.",
+        "Adjective before 'rhythm' linked to the snow that closed passes for months: the rhythm of the seasons."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "literature",
+      "title": "The Marvelous and the Mundane",
+      "text": "Magical realism is a mode of fiction in which impossible events occur within an otherwise realistic world and are reported in the same matter-of-fact tone as everyday ones. A young woman may rise into the sky while folding sheets, or a rain may last for years, yet neither the narrator nor the other characters treat these events as astonishing. This calm acceptance is what separates magical realism from fantasy, which typically builds an entirely separate world with its own rules, and from horror, in which the supernatural is meant to frighten.\n\nThe term is most closely associated with Latin American writers of the mid-twentieth century, above all Gabriel García Márquez, whose novel One Hundred Years of Solitude (1967) follows several generations of a family in an invented Colombian town. Critics have suggested that the style suited a region where official histories often seemed less believable than local memory, and where oral storytelling had long mixed the marvelous with the mundane.\n\nYet magical realism is not confined to one continent. Salman Rushdie in India and Ben Okri in Nigeria have used it to retell the turbulent histories of their own countries, suggesting that the mode offers a way to express experiences that strict realism struggles to capture.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what most clearly distinguishes magical realism from fantasy?",
+          "opts": [
+            "Impossible events take place in a world that otherwise resembles our own.",
+            "Its stories contain far fewer impossible events than fantasy stories do.",
+            "Its supernatural events are meant to frighten readers rather than amuse them.",
+            "Its writers invent entirely separate worlds, each with rules of its own."
+          ],
+          "skill": "relationship",
+          "why": "Magical realism places impossible events 'within an otherwise realistic world', whereas fantasy 'builds an entirely separate world with its own rules'. Frightening readers is the aim of horror."
+        },
+        {
+          "q": "What can be inferred about a novel in which a ghost appears and the characters run from it in terror?",
+          "opts": [
+            "It would be closer to horror than to magical realism.",
+            "It would count as magical realism if set in Latin America.",
+            "It would need an invented world to be called fantasy.",
+            "It would be an example of strict realism in fiction."
+          ],
+          "skill": "inference",
+          "why": "In magical realism, characters do not treat impossible events 'as astonishing'; horror is the mode in which 'the supernatural is meant to frighten'. Terrified characters therefore point to horror, whatever the setting."
+        },
+        {
+          "q": "According to critics mentioned in paragraph 2, why did magical realism suit Latin America?",
+          "opts": [
+            "Local traditions of storytelling already blended the ordinary and the extraordinary.",
+            "Official histories of the region were themselves written in a magical style.",
+            "Readers there preferred stories set in invented towns to stories about real places.",
+            "Writers there were unable to publish openly realistic accounts of their history."
+          ],
+          "skill": "detail",
+          "why": "Critics point to a region 'where oral storytelling had long mixed the marvelous with the mundane' and where official histories seemed less believable than local memory. Official histories were doubted, not written magically."
+        },
+        {
+          "q": "The word \"mundane\" in the passage is closest in meaning to",
+          "opts": [
+            "ordinary",
+            "ancient",
+            "mysterious",
+            "spiritual"
+          ],
+          "skill": "vocabulary",
+          "why": "'The mundane' is contrasted with 'the marvelous', echoing the passage's theme of impossible events within everyday life, so it means the ordinary or everyday."
+        },
+        {
+          "q": "What does the author imply about strict realism?",
+          "opts": [
+            "It cannot fully convey some kinds of experience.",
+            "It has largely been replaced by magical realism.",
+            "It is better suited to telling national histories.",
+            "It was rejected by writers in India and Nigeria."
+          ],
+          "skill": "inference",
+          "why": "The author says magical realism expresses 'experiences that strict realism struggles to capture', implying realism has limits for certain experiences. Nothing suggests realism has been replaced or rejected."
+        }
+      ]
+    }
+  ]
+}

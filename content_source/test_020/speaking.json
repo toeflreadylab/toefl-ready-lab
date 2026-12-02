@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just started work as an assistant at an archaeological dig. Listen to the site director and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Welcome to the dig, everyone.",
+      "Please keep your hat on all day.",
+      "Each trench is marked with a different colored flag.",
+      "Use the small trowels, not the shovels, near the old wall.",
+      "If you find anything unusual, leave it where it is and call me.",
+      "Every bucket of soil goes through the sieve before it's added to the pile.",
+      "At the end of each day, we photograph the trenches and record exactly where every object was found."
+    ]
+  },
+  "interview": {
+    "topic": "City life and country life",
+    "voice": "uk_m1",
+    "intro": "Hello, and thank you for taking part in our study on where people choose to live. I'll ask you four questions about life in cities and in the countryside. Just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To start with, could you describe the place where you live at the moment? Is it in a city, a town or the countryside?",
+        "function": "personal experience",
+        "model": "At the moment I live in a fairly big city, in an apartment about twenty minutes from the center. My neighborhood is quite busy. There are lots of small shops, a couple of cafes and a park where people go running in the morning. It can be noisy at night because of the traffic, but I like how convenient it is. I can walk to the supermarket and take the subway to my university. Before this, I lived in a small town, so the city still feels exciting to me, even after two years.",
+        "stronger": "Right now I'm living in a large city, in a fourth-floor apartment about twenty minutes from downtown. It's a lively neighborhood, the kind of place where the bakery opens at six and the street never really goes quiet. There's a small park at the end of my road, which is a bit of a lifesaver when I need some green space. The trade-off is noise. Buses go past my window until midnight, and I've learned to sleep with earplugs. Still, I appreciate how much is within walking distance. I grew up in a small town where you needed a car for almost everything, so being able to walk to the shops still feels like a luxury.",
+        "tips": [
+          "Answer the direct question first: say whether you live in a city, town or the countryside.",
+          "Add two or three specific details about the area, such as shops, transport or noise.",
+          "A short comparison with a place you lived before helps you fill the time naturally."
+        ]
+      },
+      {
+        "q": "Thanks. Now, if you could choose, would you rather spend a free weekend in a busy city or somewhere quiet in the countryside? Why?",
+        "function": "preference",
+        "model": "If I could choose, I'd spend the weekend in the countryside. During the week I'm surrounded by people, traffic and screens, so on a free weekend I want the opposite. I love walking in the hills or sitting by a lake with a book. The air feels cleaner, and I usually sleep much better. For example, last spring I stayed in a small cabin with two friends, and we didn't check our phones for two days. I came back feeling completely refreshed. A city weekend can be fun, but for me it's not really a break.",
+        "stronger": "For a free weekend, I'd head for the countryside without much hesitation. My weekdays are already full of crowds, deadlines and noise, so a city break would feel like more of the same, just with a nicer hotel. What I really want is a change of pace. Last spring, a couple of friends and I rented a cabin near a lake, and for two days we did nothing more ambitious than hiking and cooking. By Sunday evening I felt as if someone had pressed a reset button. That said, I can see the appeal of a city weekend if you live somewhere quiet. It probably depends on what your normal life is like. For me, though, quiet wins.",
+        "tips": [
+          "State your choice in the first sentence, using the conditional ('I'd rather', 'I'd spend').",
+          "Link your reason to your everyday life, which makes the preference sound personal and logical.",
+          "A short real example, such as a past trip, is more convincing than a general list."
+        ]
+      },
+      {
+        "q": "In many countries, young people are moving from rural areas to cities. Do you think this is mainly a positive or a negative trend? Please explain.",
+        "function": "opinion",
+        "model": "I think it's mostly positive for the young people themselves, but negative for the villages they leave. In cities, young people can find more jobs, better universities and more opportunities to meet different kinds of people. That's very important at the start of a career. However, when they leave, rural areas lose workers and energy. Schools and shops close, and only older people stay behind. In my home region, several villages have almost no young families now. So I believe governments should make it easier to work in the countryside, for example by improving internet access.",
+        "stronger": "My honest view is that it's a positive trend for individuals but a worrying one for the places they leave behind. For a young person, a city offers a far wider range of jobs, education and social contacts, and that can shape an entire career. The problem is what happens at the other end. When young people leave, rural communities slowly hollow out. The school loses pupils, the local shop can't survive, and the population gets older year by year. I've seen this happen in my grandparents' village, where the bus service was cut because so few people used it. So rather than trying to stop people from moving, I'd focus on giving them a genuine choice, for instance through reliable internet and support for remote work.",
+        "tips": [
+          "You can say a trend is good for one group and bad for another; this is a clear and thoughtful position.",
+          "Give consequences in a chain: young people leave, then schools close, then services disappear.",
+          "Finish with a practical suggestion to show you have thought beyond the problem."
+        ]
+      },
+      {
+        "q": "Some people predict that, because of remote work, many people will move back to the countryside in the future. How likely do you think that is, and what might change as a result?",
+        "function": "prediction",
+        "model": "I think some people will move back, but probably not a huge number. Remote work makes it possible to live far from the office, and many people would enjoy more space and lower housing costs. However, a lot of jobs still need people to be there in person, like jobs in hospitals or shops. Also, young people often want the social life of a city. If more people do move, I expect rural areas to change. There might be new cafes, better internet and more services. But house prices in the countryside could also rise, which might be hard for local people.",
+        "stronger": "I'd expect a modest shift rather than a mass movement. Remote work has certainly widened people's options, and for families who want more space and cheaper housing, a village within reach of a city is very attractive. But plenty of jobs, from nursing to retail, can't be done from a laptop, and many young people actively want the energy of city life. So I suspect the move will mostly involve people in their thirties and forties with flexible jobs. If that happens, the effects could cut both ways. Newcomers might bring money, new businesses and pressure for better broadband. At the same time, rising house prices could push out local people who have lived there all their lives.",
+        "tips": [
+          "Answer both parts: how likely the change is, and what its effects might be.",
+          "Use language of probability ('I'd expect', 'I suspect', 'might') instead of stating the future as fact.",
+          "Mention both a positive and a negative effect to make the prediction sound balanced."
+        ]
+      }
+    ]
+  }
+}

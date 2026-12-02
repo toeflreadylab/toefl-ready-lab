@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "environmental science",
+      "text": "Aluminum is one of the most valuable materials collected for recycling. Making new metal [from] bauxite ore [requires] enormous amounts of electricity, [whereas] melting down used cans [takes] only a small fraction of that [energy]. Unlike paper or plastic, aluminum [can] be recycled again and again [without] losing its quality. A used [drink] can may therefore return to store [shelves] as a new can within a [few] months.",
+      "why": [
+        "Preposition showing the source material: metal is made 'from' ore.",
+        "Singular verb for the subject 'making new metal'; a process 'requires' something.",
+        "Conjunction setting up a contrast between new metal and recycled cans.",
+        "Verb for 'melting down used cans'; a process 'takes' a fraction of the energy.",
+        "Noun after 'that' referring back to the electricity used to make new metal.",
+        "Modal before the passive 'be recycled'; it expresses possibility.",
+        "Preposition before the gerund 'losing'; recycling happens with no loss of quality.",
+        "Type of can bought in stores and later recycled; 'drink can' is the collocation.",
+        "Where products are displayed in a shop: 'store shelves'.",
+        "Quantifier before the plural noun 'months'; 'within a few months' means quite soon."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "geography",
+      "text": "The Great Rift Valley is a long chain of valleys that runs through eastern Africa. It [formed] where the African plate is slowly [splitting] into two parts. As the crust [stretches], large blocks of land [sink] between steep cliffs, leaving [flat] valley floors. Many of the region's [lakes], including Lake Tanganyika, fill these [deep] basins, and volcanoes such as Kilimanjaro [rose] nearby. Some geologists [expect] that, over millions of years, the sea will flood the valley [and] split East Africa from the rest of the continent.",
+      "why": [
+        "Past-tense verb for 'it' (the valley); the valley came into existence where the plate divides.",
+        "Present participle after 'is slowly'; the plate is dividing 'into two parts'.",
+        "Verb for 'the crust'; land pulled apart becomes thinner as it stretches.",
+        "Plural verb for 'large blocks of land'; the blocks drop down between cliffs.",
+        "Adjective describing valley floors; it contrasts with the 'steep cliffs'.",
+        "Plural noun that fits the example 'Lake Tanganyika'.",
+        "Adjective before 'basins'; sunken land creates deep hollows that lakes fill.",
+        "Past tense of 'rise'; volcanoes grew up next to the valley.",
+        "Verb followed by a 'that' clause making a prediction about the future.",
+        "Conjunction joining two verbs with the same subject: flood and split."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "group project",
+      "title": "Group chat between three classmates",
+      "body": "Ayodele: Quick update on our poster. The print shop says files must be in by Wednesday noon for Friday pickup.\nJi-woo: Wednesday?? I thought we had until Thursday night.\nAyodele: Same. Thursday is possible, but rush printing costs $18 extra.\nMateo: I can finish the map section tonight. The only thing missing is the survey chart.\nJi-woo: That's mine. I'm still waiting for two people to send their answers.\nAyodele: Could you make the chart with what you have and add the rest as a note?\nJi-woo: Fine, I'll do that by Tuesday evening.\nMateo: Then I'll put everything together and send the file to the shop Wednesday morning.\nAyodele: Perfect. I'll collect it on Friday.",
+      "questions": [
+        {
+          "q": "Why does Ayodele send the first message?",
+          "opts": [
+            "To share a deadline earlier than the group had assumed",
+            "To ask which group member can collect the finished poster",
+            "To complain that the print shop charges too much for posters",
+            "To suggest removing the survey chart from the group's poster"
+          ],
+          "skill": "purpose",
+          "why": "Ayodele reports that files are due Wednesday noon, and Ji-woo replies that she thought they had until Thursday night; Ayodele agrees ('Same'). The extra charge applies only to rush printing, and nobody suggests dropping the chart."
+        },
+        {
+          "q": "What can be inferred about the group's plan?",
+          "opts": [
+            "They expect to avoid paying the rush printing fee.",
+            "Mateo will pick up the printed poster from the shop.",
+            "The survey chart will include every person's answers.",
+            "Ji-woo will send the completed file to the print shop."
+          ],
+          "skill": "inference",
+          "why": "Mateo will send the file on Wednesday morning, before the noon deadline, so the $18 rush charge for Thursday will not be needed. Ayodele, not Mateo, will collect the poster, and the chart will use only the answers received so far."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "lost and found",
+      "title": "Post on a campus community page",
+      "body": "# Riverside Campus Community Board\n**Posted by Tomás Ruiz, 2 hours ago**\nFOUND: a black hardcover sketchbook on a bench outside the Fine Arts Building, Tuesday at around 5 p.m. It has a red fox sticker on the cover and someone's initials on the back. Most of the pages are filled with drawings of buildings, so I'm guessing it belongs to an architecture or art student.\nIf it's yours, send me a message and describe one of the drawings inside. I won't be posting photos of the pages, for obvious reasons.\nI'll hold onto it until Friday. After that, I'll hand it in at the lost-and-found desk in the Student Union.\n**Comment from Leila Haddad:** My roommate lost one last week! Not sure about the fox, though. I'll send her this post.",
+      "questions": [
+        {
+          "q": "Why did Tomás write the post?",
+          "opts": [
+            "To return something he came across to its owner",
+            "To ask whether anyone has seen a sketchbook he lost",
+            "To find an architecture student who can draw buildings",
+            "To offer a used sketchbook to anyone who wants it"
+          ],
+          "skill": "purpose",
+          "why": "Tomás labels the post 'FOUND', describes where he found the sketchbook, and explains how the owner can claim it. He did not lose it himself, and he is not offering it to just anyone."
+        },
+        {
+          "q": "Why does Tomás ask people to describe a drawing?",
+          "opts": [
+            "To check that the person who contacts him is the real owner",
+            "Because the initials on the back are too faded to read",
+            "To find out which course the drawings were made for",
+            "Because the photos he took of the pages are unclear"
+          ],
+          "skill": "inference",
+          "why": "He refuses to post photos 'for obvious reasons': if the pages were shown, anyone could describe them. Asking for a description only the owner would know prevents false claims. Nothing suggests the initials are unreadable."
+        },
+        {
+          "q": "What will most likely happen if nobody contacts Tomás by Friday?",
+          "opts": [
+            "The sketchbook will be taken to a campus office.",
+            "Tomás will post photos of some of the drawings.",
+            "Leila's roommate will be asked to collect it.",
+            "Tomás will leave it on the bench where he found it."
+          ],
+          "skill": "prediction",
+          "why": "Tomás says that after Friday he will hand it in at the lost-and-found desk in the Student Union. He states that he will not post photos, and Leila is not even sure the sketchbook is her roommate's."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "literature",
+      "title": "Composing in Performance",
+      "text": "Long before stories were written down, many societies preserved them in oral epics: long narrative poems about heroes, wars and journeys, performed by trained singers. A natural assumption is that these performers memorized their poems word for word. Research in the twentieth century suggested something quite different.\n\nIn the 1930s, the American scholar Milman Parry and his student Albert Lord recorded traditional singers in what was then Yugoslavia. Some of these singers could perform for hours, yet when the same singer was recorded telling the same tale on two occasions, the wording was never identical. The plot and the characters stayed the same, but lines were added, dropped or rearranged.\n\nParry and Lord concluded that the singers were not reciting a fixed text. Instead, they composed as they performed, drawing on a large stock of ready-made phrases, called formulas, that fit the rhythm of the verse. Parry had first noticed such formulas in Homer's Iliad and Odyssey, where heroes repeatedly receive the same descriptive labels, such as \"swift-footed Achilles.\" To a modern reader these repetitions may seem dull, but to a singer working without notes they were essential tools, supplying a suitable phrase whenever a line required one.",
+      "questions": [
+        {
+          "q": "According to paragraph 2, what did the recordings reveal?",
+          "opts": [
+            "A singer's wording of a tale changed between performances.",
+            "Singers often forgot important parts of the plot as they sang.",
+            "Different singers told the same tale in exactly the same words.",
+            "Most singers had first learned their tales from written versions."
+          ],
+          "skill": "detail",
+          "why": "When one singer performed the same tale twice, 'the wording was never identical', although the plot and characters stayed the same. The plot was kept, not forgotten, and written sources are not mentioned."
+        },
+        {
+          "q": "What can be inferred about the \"natural assumption\" mentioned in paragraph 1?",
+          "opts": [
+            "Parry and Lord's findings did not support it.",
+            "It was first put forward by Milman Parry himself.",
+            "It is true of Homer but not of the Yugoslav singers.",
+            "It was based on early recordings of oral performers."
+          ],
+          "skill": "inference",
+          "why": "The assumption is that performers memorized poems word for word, but research 'suggested something quite different': singers composed as they performed. Parry's work challenged the assumption rather than proposing it."
+        },
+        {
+          "q": "The word \"stock\" in the passage is closest in meaning to",
+          "opts": [
+            "supply",
+            "price",
+            "source",
+            "pattern"
+          ],
+          "skill": "vocabulary",
+          "why": "Singers drew on 'a large stock of ready-made phrases', that is, a store or supply of phrases they could use when needed."
+        },
+        {
+          "q": "Why does the author mention \"swift-footed Achilles\"?",
+          "opts": [
+            "To give an example of the kind of phrase singers relied on",
+            "To show that the heroes of Homer's poems were mainly athletes",
+            "To suggest that Homer had copied lines from Yugoslav singers",
+            "To explain why modern readers find the Iliad hard to follow"
+          ],
+          "skill": "function",
+          "why": "The phrase illustrates a formula: a ready-made descriptive label repeated for a hero. It is not about athletics, and the Yugoslav singers lived long after Homer."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Epic singers rebuilt their poems in each performance from familiar phrases.",
+            "Oral epics were lost because singers could not memorize such long poems.",
+            "Homer's poems were written down earlier than scholars once believed.",
+            "Modern readers dislike oral epics because of their repeated descriptions."
+          ],
+          "skill": "main_idea",
+          "why": "The passage explains that singers did not recite fixed texts but composed during performance using formulas. The epics are described as preserved, not lost, and dating Homer is not discussed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "linguistics",
+      "title": "Words on the Move",
+      "text": "No language is sealed off from its neighbors. Whenever speakers of different languages trade, travel or live side by side, words pass between them. Linguists call such words loanwords, although nothing is ever given back.\n\nThe most obvious motive for borrowing is need. When Europeans first encountered the plants and animals of the Americas and Australia, they had no names for them, so they adopted local ones: tomato comes from Nahuatl, a language of Mexico, and kangaroo from Guugu Yimithirr, an Aboriginal language of northern Queensland. Borrowing can also be driven by prestige. After the Norman Conquest of 1066, French became the language of England's ruling class, and English absorbed thousands of French words connected with law, government and fine dining, such as justice, parliament and beef.\n\nOnce borrowed, a word rarely keeps its original form. It is reshaped to fit the sound patterns of its new language. Japanese, in which syllables usually end in a vowel, inserts extra vowels into English words, so that \"Christmas\" becomes kurisumasu. Over time, speakers often stop noticing that such words were ever foreign at all.",
+      "questions": [
+        {
+          "q": "Why does the author point out that \"nothing is ever given back\"?",
+          "opts": [
+            "To note that the term for borrowed words is not literally accurate",
+            "To argue that a language loses words when another language borrows them",
+            "To suggest that borrowing words damages the language they come from",
+            "To explain why most linguists have stopped using the word loanword"
+          ],
+          "skill": "function",
+          "why": "A loan is normally returned, but borrowed words never are, so the author is observing that 'loanword' is not a literal description. Nothing suggests the original language loses or is harmed, or that linguists reject the term."
+        },
+        {
+          "q": "According to the passage, why did English speakers adopt the word \"kangaroo\"?",
+          "opts": [
+            "They had no existing word for an animal that was new to them.",
+            "The Aboriginal word was regarded as more prestigious than English.",
+            "The word already fitted the sound patterns of English perfectly.",
+            "The ruling class preferred names taken from local languages."
+          ],
+          "skill": "detail",
+          "why": "Kangaroo is given as an example of borrowing driven by need: Europeans 'had no names' for the new animals. Prestige is the motive linked to French, not to Guugu Yimithirr."
+        },
+        {
+          "q": "What can be inferred about English before 1066?",
+          "opts": [
+            "It contained fewer words of French origin than it did later.",
+            "It had no words at all for law or for government.",
+            "It was spoken mostly by members of the ruling class.",
+            "It had already borrowed food words from Nahuatl."
+          ],
+          "skill": "inference",
+          "why": "After 1066, English 'absorbed thousands of French words', so before that date it must have had far fewer. Saying it had no legal words at all goes too far, and French, not English, was the rulers' language."
+        },
+        {
+          "q": "The word \"absorbed\" in the passage is closest in meaning to",
+          "opts": [
+            "took in",
+            "translated",
+            "rejected",
+            "invented"
+          ],
+          "skill": "vocabulary",
+          "why": "English absorbed French words: it took them in and made them part of its vocabulary. The words were borrowed, not translated or invented."
+        },
+        {
+          "q": "According to paragraph 3, what would most likely happen to an English word ending in a consonant when it is borrowed into Japanese?",
+          "opts": [
+            "A vowel would be added after the final consonant.",
+            "The final consonant would be pronounced twice.",
+            "The word would keep its original English spelling.",
+            "The word would be replaced by a native Japanese one."
+          ],
+          "skill": "inference",
+          "why": "Japanese syllables usually end in a vowel, so Japanese 'inserts extra vowels into English words', as in kurisumasu, which ends in an added vowel. A borrowed word is reshaped, not replaced."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "geology",
+      "text": "Geysers and hot springs are found in places where hot rock lies close to the surface. Rainwater [soaks] into the ground and [is] heated by the rock deep [below]. In a hot spring, the [warm] water rises gently and [forms] a pool. A geyser is [different] because its water is trapped [in] narrow underground channels. Pressure [builds] until the water suddenly shoots [into] the air. Old Faithful in Yellowstone [erupts] many times every day.",
+      "why": [
+        "Verb for 'rainwater'; water 'soaks into' the ground.",
+        "Auxiliary for the passive 'is heated', joined to 'soaks' by 'and'.",
+        "Adverb after 'deep'; the hot rock is under the ground.",
+        "Adjective before 'water'; water heated by rock becomes warm.",
+        "Second verb for 'the water'; water that collects 'forms a pool'.",
+        "Adjective after 'is'; 'because' explains how a geyser is not like a hot spring.",
+        "Preposition of place: water is trapped 'in' channels.",
+        "Verb for 'pressure'; pressure 'builds' over time.",
+        "Preposition of movement after 'shoots': the water goes up into the air.",
+        "Verb for a geyser; a geyser 'erupts' when water shoots out."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "student services",
+      "title": "Advertisement on a residence notice board",
+      "body": "# Need Clothes Fixed? Ask Nadia!\nFashion design student offering quick, cheap repairs.\n- Hems shortened: $8\n- Zippers replaced: $12\n- Buttons sewn on: free with any other repair\nDrop off your items at Hartley Residence, Room 312, any weekday between 6 and 8 p.m. Most jobs are ready in 3 days.\nSorry, I can't work on leather.\nQuestions? Text me at 555-0148.",
+      "questions": [
+        {
+          "q": "What can a customer get without paying extra?",
+          "opts": [
+            "A button sewn on when another repair is done",
+            "A new zipper on a leather jacket or bag",
+            "A repair finished on the same day it is dropped off",
+            "A hem shortened on a customer's first visit"
+          ],
+          "skill": "detail",
+          "why": "Buttons are 'free with any other repair'. Leather is not accepted, most jobs take three days, and hems cost $8."
+        },
+        {
+          "q": "What should a customer do to use Nadia's service?",
+          "opts": [
+            "Bring the clothes to her room on a weekday evening",
+            "Leave the clothes outside her room at the weekend",
+            "Send her a text before every single repair",
+            "Pay for the repair three days in advance"
+          ],
+          "skill": "inference",
+          "why": "Items are dropped off at Room 312 'any weekday between 6 and 8 p.m.' Texting is only for questions, and nothing is said about paying in advance."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "bookings",
+      "title": "Subject: Your climbing session is confirmed",
+      "body": "From: Summit Climbing Centre\nTo: Kwame Mensah\n\nHi Kwame,\n\nThank you for booking our beginners' session for 4 people on Saturday, 12 April, at 10:00 a.m. Your payment of $100 has been received.\n\nPlease note one condition: every climber must fill in our online safety form before the day. Anyone who has not completed it will not be allowed on the wall, and we cannot refund their place.\n\nClimbing shoes and harnesses are included in the price. Please arrive 15 minutes early.\n\nSee you soon,\nPriya\nSummit Climbing Centre",
+      "questions": [
+        {
+          "q": "What is the main purpose of the email?",
+          "opts": [
+            "To confirm a booking and explain a requirement",
+            "To ask Kwame to pay for the climbing session",
+            "To tell Kwame that the session time has changed",
+            "To offer Kwame a refund for a cancelled session"
+          ],
+          "skill": "purpose",
+          "why": "The email confirms the session and the payment, then states 'one condition': the safety form. Payment has already been made, and the time has not changed."
+        },
+        {
+          "q": "What will happen to a climber in Kwame's group who has not filled in the form?",
+          "opts": [
+            "The climber will not be able to climb or get money back.",
+            "Kwame will have to pay an extra fee for that climber.",
+            "The whole group's booking will be cancelled by the centre.",
+            "The climber will be asked to complete it at the centre."
+          ],
+          "skill": "detail",
+          "why": "Anyone without the form 'will not be allowed on the wall, and we cannot refund their place'. Only that person is affected, and the form must be done before the day."
+        },
+        {
+          "q": "What can be inferred about the climbing equipment?",
+          "opts": [
+            "The climbers do not need to bring their own.",
+            "The climbers can rent shoes for a small extra charge.",
+            "Harnesses are given only to the first climbers to arrive.",
+            "Only experienced climbers are allowed to use harnesses."
+          ],
+          "skill": "inference",
+          "why": "Shoes and harnesses 'are included in the price', so the group does not need its own equipment and pays nothing extra for it."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "computer science",
+      "text": "In the nineteenth century, the English mathematician Charles Babbage designed machines that could calculate without human error. His Difference Engine was [intended] to produce mathematical [tables] automatically, using thousands of [gears] and rotating wheels. He later [conceived] a more ambitious machine, the Analytical Engine, which [would] have read instructions from punched [cards]. Neither design was [completed] in his lifetime, [largely] because of funding disputes and the [difficulty] of manufacturing precise parts. However, a [working] Difference Engine built from his drawings in 1991 showed that his ideas were sound.",
+      "why": [
+        "Passive 'was intended to' + verb: the purpose for which the machine was designed.",
+        "Plural noun after 'mathematical'; the machine was meant to print lists of calculated values.",
+        "Mechanical parts listed with 'rotating wheels'; plural after 'thousands of'.",
+        "Past-tense verb meaning 'imagined or planned' an idea for a machine.",
+        "Modal in the past conditional 'would have read'; the machine was never built.",
+        "Plural noun after 'punched'; instructions were stored on punched cards.",
+        "Passive participle after 'was'; neither design was finished.",
+        "Adverb before 'because of', meaning 'mainly'.",
+        "Noun after 'the' and before 'of'; making precise parts was hard.",
+        "Adjective before the noun; the 1991 machine actually functioned, proving the design."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "archaeology",
+      "title": "Reading the Rubbish",
+      "text": "To most people, rubbish is simply something to get rid of. To archaeologists, however, the refuse of past communities is among the most informative evidence available. Ancient trash heaps, known as middens, built up wherever people repeatedly discarded food remains, broken tools and ashes from their fires.\n\nMiddens are valuable partly because of the way they grow. Each new load of waste is deposited on top of the last, so a cut through a midden reveals a sequence of layers, with the oldest at the bottom. By examining these layers in order, researchers can trace how a community's diet and technology changed over centuries. Shell middens, which are common along coastlines, offer an additional advantage. The calcium in the shells reduces the acidity of the surrounding soil, so animal bones that would otherwise have dissolved are often preserved among them.\n\nPerhaps the greatest strength of middens, though, is their honesty. Written records describe what their authors chose to report, and they tend to focus on the activities of the wealthy and powerful. A trash heap, by contrast, was never meant to be read. It preserves the everyday habits of ordinary people, including details that no one at the time would have thought worth recording.",
+      "questions": [
+        {
+          "q": "The word \"discarded\" in the passage is closest in meaning to",
+          "opts": [
+            "threw away",
+            "collected",
+            "cooked",
+            "repaired"
+          ],
+          "skill": "vocabulary",
+          "why": "Middens formed where people discarded food remains and broken tools, that is, threw them away as rubbish."
+        },
+        {
+          "q": "According to paragraph 2, why is the arrangement of layers in a midden useful?",
+          "opts": [
+            "It lets researchers follow changes in a community through time.",
+            "It shows which kinds of material decayed most quickly in the soil.",
+            "It reveals roughly how many people lived in a community at once.",
+            "It indicates which of the discarded objects people valued most."
+          ],
+          "skill": "relationship",
+          "why": "Because each load lies on top of the last, the layers are in time order, so researchers 'can trace how a community's diet and technology changed over centuries'. Population size and value are not discussed."
+        },
+        {
+          "q": "What can be inferred about animal bones in acidic soil without shells?",
+          "opts": [
+            "They are less likely to survive than bones in shell middens.",
+            "They were usually burned in fires before being thrown away.",
+            "They tend to be older than the bones found in shell middens.",
+            "They were deliberately buried at a distance from middens."
+          ],
+          "skill": "inference",
+          "why": "Shells reduce acidity, so bones 'that would otherwise have dissolved' survive. This implies that in acidic soil without shells, bones often dissolve. Burning, age and burial are not mentioned."
+        },
+        {
+          "q": "Why does the author mention written records in paragraph 3?",
+          "opts": [
+            "To contrast a selective source with a less deliberate one",
+            "To show that middens were often described in ancient texts",
+            "To argue that written records are of no use to archaeologists",
+            "To explain how archaeologists work out the age of each layer"
+          ],
+          "skill": "function",
+          "why": "Written records reflect what authors 'chose to report' and favor the powerful, whereas a trash heap was not created to be read. The comparison highlights the midden's honesty; it does not claim that texts are useless."
+        },
+        {
+          "q": "What does the author mean by saying that a trash heap \"was never meant to be read\"?",
+          "opts": [
+            "Its contents were not arranged to give a particular impression.",
+            "It contains no examples of writing or inscriptions of any kind.",
+            "Its layers are usually too mixed up for experts to interpret.",
+            "It was hidden so that other communities would not find it."
+          ],
+          "skill": "inference",
+          "why": "Unlike authors who chose what to report, the people who made a midden were not trying to communicate anything, so its contents give an unfiltered picture. The phrase is not about whether objects carry writing."
+        }
+      ]
+    }
+  ]
+}

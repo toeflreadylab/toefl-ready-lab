@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "biology",
+      "text": "Reef-building corals depend on a partnership with tiny algae that live inside their tissues. The algae [use] sunlight to produce sugars, and they [pass] much of this food to [their] coral hosts. In [return], the coral supplies shelter and the [nutrients] contained in its waste. When the [water] becomes too warm, however, the [partnership] breaks down and the coral [expels] the algae. Without them, [its] tissues turn pale, a process [known] as bleaching.",
+      "why": [
+        "Plural verb after 'the algae' followed by an object: the algae use sunlight to make food.",
+        "Verb in the pattern 'pass something to someone': the algae hand the food on to the coral.",
+        "Possessive before 'coral hosts', referring back to the algae.",
+        "Fixed expression 'in return', introducing what the coral gives back.",
+        "Plural noun after 'the': useful substances contained in waste that feed the algae.",
+        "Noun after 'the': warm sea water is the cause of bleaching.",
+        "Noun repeated from the first sentence: the relationship between coral and algae fails.",
+        "Third-person singular verb with 'the algae' as object: the coral pushes them out.",
+        "Possessive referring to the coral, the subject of the previous sentence.",
+        "Fixed expression 'known as', introducing the name of the process."
+      ],
+      "alt": { "3": ["these"] }
+    },
+    {
+      "type": "ctw",
+      "topic": "sociology",
+      "text": "Sociologists use the term third place for informal gathering spots that are neither home nor work. Coffee shops, barbershops and public [libraries] can all [serve] this role. What [matters] is not the [building] itself but the [way] people use it: [regulars] return often, conversation is the [main] activity, and [nobody] is required to buy much. Such places are [thought] to strengthen local ties [because] they bring together people who might otherwise never meet.",
+      "why": [
+        "Plural noun after 'public', a third example of an everyday gathering place.",
+        "Base verb after 'can all' in the collocation 'serve a role'.",
+        "Singular verb in the cleft pattern 'What matters is...'.",
+        "Noun after 'the', contrasted with how people use it: the physical structure.",
+        "Noun in the expression 'the way people use it'.",
+        "Plural noun for people who 'return often': frequent customers.",
+        "Adjective before 'activity': talking is the principal thing people do there.",
+        "Pronoun subject: no one is obliged to spend much money.",
+        "Past participle in the passive reporting pattern 'are thought to'.",
+        "Conjunction introducing the reason why such places strengthen ties."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "transport",
+      "title": "Membership page of a city bike-share service",
+      "body": "# RideLoop Memberships: Which Plan Fits You?\n- **Pay as You Go:** $1 to unlock a bike, then 15 cents per minute. No monthly fee.\n- **Commuter ($18 a month):** unlimited rides of up to 45 minutes each. Longer rides cost 10 cents per extra minute.\n- **Student ($12 a month):** as Commuter, but each ride includes only 30 minutes; extra minutes cost 10 cents. A valid student card is checked once a year.\nAll plans include electric bikes for an extra 20 cents per minute, except between 10 p.m. and 6 a.m., when electric bikes are unavailable.\nA change of plan takes effect on the first day of the following month. Unused days are not refunded.",
+      "questions": [
+        {
+          "q": "A student usually rides about forty minutes each way and wants to avoid paying anything beyond a monthly fee. Which plan suits her best?",
+          "opts": [
+            "Commuter, since her rides fit inside its time limit",
+            "Student, since it has the lowest monthly fee of the three",
+            "Pay as You Go, since she would pay no monthly fee at all",
+            "Student, provided that she shows her card at the start of each year"
+          ],
+          "skill": "inference",
+          "why": "Forty-minute rides fall within the Commuter limit of 45 minutes, so they cost nothing extra. On the Student plan each ride includes only 30 minutes, so she would pay for ten extra minutes every time."
+        },
+        {
+          "q": "What will happen to a Pay as You Go user who switches to the Student plan on June 10?",
+          "opts": [
+            "She will go on paying by the minute until the start of July.",
+            "She will be refunded for the days of June that she does not use.",
+            "She will be charged the twelve-dollar fee for June immediately.",
+            "She will be unable to use electric bikes for the rest of June."
+          ],
+          "skill": "inference",
+          "why": "A change of plan 'takes effect on the first day of the following month', so the old per-minute charges apply for the rest of June. Refunds concern unused days, and electric bikes are available on every plan."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "transport",
+      "title": "Timetable posted at the Harbour Point ferry terminal",
+      "body": "# Kessel Island Ferry: Winter Timetable (November 4 to March 28)\nLeaves Harbour Point | Arrives Kessel Island | Days\n7:10 | 7:45 | Monday to Friday\n9:30 | 10:05 | Daily\n12:15 | 12:50 | Daily\n16:40 | 17:15 | Monday to Friday\n18:20 | 18:55 | Friday to Sunday\nReturn sailings leave Kessel Island 20 minutes after each arrival and take the same time to cross.\n- Vehicles must check in 30 minutes before departure; foot passengers, 10 minutes.\n- When winds exceed 50 km/h, the 7:10 and 18:20 sailings may use a smaller boat that carries no vehicles.\n- Tickets bought on board cost $2 more than tickets bought at the terminal.",
+      "questions": [
+        {
+          "q": "An island resident must reach Harbour Point before 9:00 on a Tuesday. What is the latest sailing she can take?",
+          "opts": [
+            "The one leaving Kessel Island at 8:05",
+            "The one leaving Kessel Island at 7:45",
+            "The one leaving Harbour Point at 7:10",
+            "The one leaving Kessel Island at 10:25"
+          ],
+          "skill": "inference",
+          "why": "The 7:10 boat arrives at the island at 7:45 and returns 20 minutes later, at 8:05; the crossing takes 35 minutes, so it reaches Harbour Point at 8:40. The next return sailing, at 10:25, would be too late."
+        },
+        {
+          "q": "A driver plans to take her car to the island on the 18:20 sailing on a very windy Saturday. What should she be aware of?",
+          "opts": [
+            "She may not be able to bring her car on that crossing.",
+            "That sailing does not operate on Saturdays in winter.",
+            "She will have to buy her ticket on board the ferry.",
+            "She must check in forty minutes before departure."
+          ],
+          "skill": "detail",
+          "why": "In high winds the 18:20 sailing 'may use a smaller boat that carries no vehicles'. The sailing runs from Friday to Sunday, and vehicles check in 30 minutes ahead, not forty."
+        },
+        {
+          "q": "Why does the timetable mention the price of tickets bought on board?",
+          "opts": [
+            "To encourage passengers to buy their tickets before boarding",
+            "To explain why fares are higher in winter than in summer",
+            "To warn that tickets cannot be bought on the smaller boat",
+            "To show that vehicle fares differ from foot passenger fares"
+          ],
+          "skill": "purpose",
+          "why": "Pointing out that on-board tickets cost two dollars more gives passengers a reason to buy at the terminal. Seasonal fares, the smaller boat and vehicle fares are not discussed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "agriculture and food science",
+      "title": "Soil as a Living System",
+      "text": "For much of the twentieth century, soil was treated chiefly as a chemical medium: a substance that anchored plant roots and could be topped up with nitrogen, phosphorus and potassium whenever yields fell. Fertilizers made this view enormously productive, and its successes were real.\n\nThe concept of soil health starts from a different premise. A handful of fertile soil contains billions of microorganisms, along with fungi, insects and earthworms, and their activity determines much of what the soil can do. Fungal threads and sticky substances released by microbes bind mineral particles into small crumbs called aggregates. The pores between these aggregates allow rain to soak in rather than run off, and they hold water that plants can draw on during dry spells. Organic matter, built up from decaying roots and crop residues, feeds this community, which in turn releases nutrients gradually.\n\nPractices that disturb this system can therefore carry hidden costs. Repeated plowing breaks up aggregates and speeds the decay of organic matter, while leaving fields bare between crops exposes the surface to erosion. Farmers who adopt reduced tillage or plant cover crops may see no immediate change in yield. Their gains tend to appear later, in soils that withstand drought and erosion more effectively, which is one reason such methods have spread more slowly than their advocates hoped.",
+      "questions": [
+        {
+          "q": "Why does the author state that the successes of the chemical view \"were real\"?",
+          "opts": [
+            "To grant the older approach its due before turning to another",
+            "To argue that fertilizers remain the best way to raise yields",
+            "To suggest that the idea of soil health has been exaggerated",
+            "To explain why farmers abandoned chemical fertilizers so quickly"
+          ],
+          "skill": "function",
+          "why": "The author concedes that the chemical view worked and then introduces soil health as starting 'from a different premise'. Nothing says fertilizers are still the best option or that farmers abandoned them."
+        },
+        {
+          "q": "The word \"premise\" in the passage is closest in meaning to",
+          "opts": [
+            "assumption",
+            "location",
+            "promise",
+            "conclusion"
+          ],
+          "skill": "vocabulary",
+          "why": "A different premise is a different starting idea on which a way of thinking is built, that is, an assumption. A conclusion comes at the end of reasoning, not at its start."
+        },
+        {
+          "q": "According to the second paragraph, how do aggregates benefit plants?",
+          "opts": [
+            "They leave spaces that let water enter the soil and stay there.",
+            "They supply roots with nitrogen as soon as the rain falls.",
+            "They shelter earthworms from the effects of fertilizers.",
+            "They prevent fungi from competing with crops for food."
+          ],
+          "skill": "detail",
+          "why": "The pores between aggregates 'allow rain to soak in rather than run off' and 'hold water that plants can draw on during dry spells'. Nutrients come gradually from organic matter, not from aggregates."
+        },
+        {
+          "q": "What can be inferred about repeated plowing?",
+          "opts": [
+            "It can reduce the soil's capacity to absorb and store water.",
+            "It adds organic matter to the soil by burying crop residues.",
+            "It is the main reason yields fall in the first year of farming.",
+            "It protects fields from erosion during the gaps between crops."
+          ],
+          "skill": "inference",
+          "why": "Plowing breaks up aggregates, and aggregates create the pores that let water soak in and be stored, so plowing weakens this function. The passage says plowing speeds the loss of organic matter, the opposite of adding it."
+        },
+        {
+          "q": "What does the passage suggest about why reduced tillage and cover crops have spread slowly?",
+          "opts": [
+            "Their advantages are delayed and may not show in the next harvest.",
+            "They usually lower yields for several years after they are adopted.",
+            "They require larger amounts of fertilizer than plowing does.",
+            "Few farmers are aware that soil contains living organisms."
+          ],
+          "skill": "inference",
+          "why": "Farmers 'may see no immediate change in yield' and the gains 'tend to appear later', which the author gives as a reason for slow adoption. The passage does not say yields drop or that more fertilizer is needed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "ecology",
+      "title": "The Kidneys of the Landscape",
+      "text": "Wetlands are sometimes described as the kidneys of the landscape, and the comparison is more than decorative. Water that moves slowly through a marsh or swamp on its way to a river or lake often leaves the wetland noticeably cleaner than it entered.\n\nSeveral processes work together. Because dense vegetation slows the current, suspended particles of soil settle to the bottom, carrying with them pollutants that cling to their surfaces, such as phosphorus and some metals. Plants and algae absorb dissolved nutrients as they grow. Most striking is the fate of nitrate, a common pollutant from farm fertilizers. In the waterlogged mud, oxygen is scarce, and certain bacteria obtain energy by stripping oxygen from nitrate, releasing the nitrogen into the air as a harmless gas. The pollutant is thus not merely stored but removed from the water altogether.\n\nThis capacity has limits, however. A wetland that receives more sediment and nutrients than it can process may become saturated, and stored phosphorus can later be released if conditions change. Moreover, a wetland filters only as well as the time water spends in it allows, so ditches dug to drain neighboring fields can let water rush through untreated. For these reasons, engineers who build artificial wetlands to treat runoff pay as much attention to flow as to planting.",
+      "questions": [
+        {
+          "q": "Why does the author say that the kidney comparison \"is more than decorative\"?",
+          "opts": [
+            "To signal that the image describes what wetlands really do",
+            "To admit that the comparison is mostly a figure of speech",
+            "To suggest that wetlands resemble organs in their structure",
+            "To criticize scientists for describing nature informally"
+          ],
+          "skill": "function",
+          "why": "The author immediately explains that water leaves a wetland cleaner than it entered, so the comparison to an organ that cleans blood is accurate, not just a pretty phrase. Nothing is said about structure or about criticizing scientists."
+        },
+        {
+          "q": "According to the second paragraph, why do pollutants such as phosphorus end up at the bottom of a wetland?",
+          "opts": [
+            "They are attached to particles that sink once the water slows.",
+            "Bacteria turn them into compounds that are heavier than water.",
+            "Plants draw them down into the mud through their roots.",
+            "They dissolve more readily in water that is not moving."
+          ],
+          "skill": "relationship",
+          "why": "Slow water lets soil particles settle, 'carrying with them pollutants that cling to their surfaces, such as phosphorus'. Bacteria act on nitrate, not phosphorus, and plants absorb dissolved nutrients rather than pushing them into the mud."
+        },
+        {
+          "q": "The word \"scarce\" in the passage is closest in meaning to",
+          "opts": [
+            "in short supply",
+            "harmful to life",
+            "fully dissolved",
+            "highly plentiful"
+          ],
+          "skill": "vocabulary",
+          "why": "In waterlogged mud there is little oxygen, which is why bacteria take it from nitrate. 'Plentiful' is the opposite meaning."
+        },
+        {
+          "q": "What does the passage suggest about the difference between the treatment of nitrate and of phosphorus?",
+          "opts": [
+            "Nitrate can leave the wetland entirely, while phosphorus may only be held there.",
+            "Nitrate is taken up by plants, while phosphorus is broken down by bacteria.",
+            "Nitrate comes from fertilizers, while phosphorus comes from metals in the soil.",
+            "Nitrate settles to the bottom quickly, while phosphorus stays in suspension."
+          ],
+          "skill": "inference",
+          "why": "Nitrate is 'not merely stored but removed', escaping as a gas, whereas stored phosphorus 'can later be released if conditions change'. The other options reverse or confuse the processes described."
+        },
+        {
+          "q": "Why do engineers who build artificial wetlands pay close attention to flow?",
+          "opts": [
+            "Water must remain in the wetland long enough to be cleaned.",
+            "Rapid water brings the bacteria more of the oxygen they need.",
+            "Planting has turned out to matter less than was once believed.",
+            "Ditches are required to drain the fields around the wetland."
+          ],
+          "skill": "inference",
+          "why": "A wetland filters only as well as 'the time water spends in it allows', and fast-moving water passes through untreated. The bacteria work where oxygen is scarce, and planting is said to matter as much as flow."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "architecture",
+      "text": "Vernacular architecture is the building tradition of ordinary people rather than trained architects. Such houses are [usually] made from materials found [nearby], like stone, mud or [timber]. Their design is [shaped] by local climate. In [hot], dry regions, thick walls [keep] rooms cool during the [day], while steep roofs in snowy areas [help] snow slide off. Because these [solutions] were tested over generations, many modern architects now [study] them.",
+      "why": [
+        "Adverb of frequency between 'are' and the participle 'made'.",
+        "Adverb after 'found': the materials come from the local area.",
+        "Noun in a list of building materials: wood used for building.",
+        "Past participle in the passive 'is shaped by'.",
+        "Adjective paired with 'dry' and contrasted with 'cool' and 'snowy'.",
+        "Plural verb in the pattern 'keep something cool'.",
+        "Noun after 'during the', the time when heat is strongest.",
+        "Plural verb followed by object + base verb: 'help snow slide off'.",
+        "Plural noun after 'these', referring to the design ideas just described.",
+        "Plural verb after 'architects now'; they examine and learn from these ideas."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "buying and selling",
+      "title": "Messages between a buyer and a seller about a used desk",
+      "body": "Amara: Hi, is the desk you posted still available? I could pick it up on Saturday.\nLucas: Yes, it is! But I'm away all Saturday. Could you come Friday after 6?\nAmara: I don't have a car on Friday. My brother can drive me on Sunday morning, though.\nLucas: Sunday works. Just come before 11, because I leave for work then.\nAmara: Great. Is it still $40?\nLucas: Yes, cash please. And bring a screwdriver. The legs have to come off or it won't fit in a car.\nAmara: Will do. See you around 10.",
+      "questions": [
+        {
+          "q": "When will Amara most likely collect the desk?",
+          "opts": [
+            "On Sunday morning",
+            "On Saturday afternoon",
+            "On Friday evening",
+            "On Sunday evening"
+          ],
+          "skill": "detail",
+          "why": "Lucas is away on Saturday and Amara has no car on Friday, so they agree on Sunday, and she says she will come around 10, before Lucas leaves for work at 11."
+        },
+        {
+          "q": "Why does Lucas ask Amara to bring a screwdriver?",
+          "opts": [
+            "The desk must be partly taken apart to be moved.",
+            "The legs of the desk are loose and need tightening.",
+            "Amara will have to put the desk together at his home.",
+            "Lucas has lent his own tools to someone else."
+          ],
+          "skill": "inference",
+          "why": "He says 'the legs have to come off or it won't fit in a car', so the tool is needed to remove the legs for transport. Nothing suggests the legs are loose."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "library services",
+      "title": "Sign next to the book scanner in a university library",
+      "body": "# Using the Book Scanner\n- Place the book face up in the cradle. Do not press the spine flat.\n- Choose Email or USB on the screen. Scans cannot be printed from this machine.\n- Turn the pages slowly. The camera needs about one second per page.\n- When other people are waiting, each session is limited to 20 minutes. Please add your name to the sign-up sheet on the wall.\n- If the screen freezes, do not unplug the scanner. Ask for help at the Help Desk on this floor.",
+      "questions": [
+        {
+          "q": "What should a user who wants paper copies of the scanned pages do?",
+          "opts": [
+            "Save the scans and print them on a different machine",
+            "Select the print option on the scanner's screen",
+            "Ask the Help Desk to print the pages for free",
+            "Press the book flat so that the pages copy clearly"
+          ],
+          "skill": "inference",
+          "why": "Scans can only be sent by email or saved to USB, and they 'cannot be printed from this machine', so printing must happen elsewhere. Pressing the spine flat is forbidden."
+        },
+        {
+          "q": "What should a user do if the scanner stops responding?",
+          "opts": [
+            "Get help from library staff on the same floor",
+            "Unplug the scanner and then switch it on again",
+            "Write their name on the sign-up sheet again",
+            "Send the remaining pages by email instead"
+          ],
+          "skill": "detail",
+          "why": "The sign says, 'If the screen freezes, do not unplug the scanner. Ask for help at the Help Desk on this floor.'"
+        },
+        {
+          "q": "When does the 20-minute limit apply?",
+          "opts": [
+            "Only when someone else is waiting to use the scanner",
+            "Every time anyone uses the scanner, without exception",
+            "Only when a user is scanning more than twenty pages",
+            "Only during the hours when the Help Desk is closed"
+          ],
+          "skill": "detail",
+          "why": "Sessions are limited to 20 minutes 'when other people are waiting'. The number of pages and the Help Desk hours are not mentioned in connection with the limit."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "education",
+      "text": "Researchers have long debated whether homework actually improves learning. Studies [generally] find a modest link [between] homework and achievement in [secondary] school, but a much [weaker] one for younger children. One [explanation] is that older students [have] better study habits [and] can work independently for longer periods. The [amount] also matters: beyond a [certain] point, extra assignments appear to [bring] little benefit and may even erode motivation.",
+      "why": [
+        "Adverb before the verb 'find', meaning 'in most cases'.",
+        "Preposition in the pattern 'a link between A and B'.",
+        "Adjective before 'school', contrasted with 'younger children'.",
+        "Comparative adjective after 'a much', contrasted with 'modest'.",
+        "Noun after 'One', introduced as a reason for the difference.",
+        "Plural verb after 'older students', followed by an object.",
+        "Conjunction joining two predicates: 'have better habits and can work'.",
+        "Noun after 'The': how much homework is given.",
+        "Adjective in the fixed expression 'beyond a certain point'.",
+        "Base verb after 'appear to' in the collocation 'bring little benefit'."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "business and marketing",
+      "title": "Selling the Future in Advance",
+      "text": "Crowdfunding platforms allow entrepreneurs to raise money from large numbers of small contributors, typically through online campaigns. In the reward-based model, backers pledge money in exchange for a product that does not yet exist, often at a discount, so that the campaign functions partly as a preorder system.\n\nThat arrangement offers more than capital. A campaign that attracts thousands of backers furnishes evidence of demand that a founder could otherwise obtain only through costly market research. A visible failure can be equally informative, steering the founder away from a product before large sums are committed to manufacturing it. Some established firms have consequently used crowdfunding less to finance projects than to test them.\n\nThe model nonetheless shifts risk in ways that backers may underestimate. Unlike customers in an ordinary sale, they generally have no guarantee of delivery, and creators who have never produced anything at scale frequently misjudge costs and timelines. Delays are common, and some projects never ship at all. Platforms typically disclaim responsibility, leaving the creator's reputation as the main safeguard. Backers, in effect, are taking on part of the uncertainty that investors traditionally bear, but without the share of future profits that investors would expect in return.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, why can a reward-based campaign be compared to a preorder system?",
+          "opts": [
+            "Backers pay for an item before it has actually been made.",
+            "Backers receive a share of the company in place of a product.",
+            "Products reach shops before the online campaign has ended.",
+            "Creators must deliver the product within a fixed period."
+          ],
+          "skill": "detail",
+          "why": "Backers pledge money 'in exchange for a product that does not yet exist', which is what a preorder is. The last paragraph makes clear that backers get no share of profits and no delivery guarantee."
+        },
+        {
+          "q": "The word \"furnishes\" in the passage is closest in meaning to",
+          "opts": [
+            "provides",
+            "requires",
+            "conceals",
+            "replaces"
+          ],
+          "skill": "vocabulary",
+          "why": "A successful campaign gives the founder evidence of demand; to furnish evidence is to provide it."
+        },
+        {
+          "q": "Why does the author point out that a visible failure \"can be equally informative\"?",
+          "opts": [
+            "To show that even an unsuccessful campaign may spare a founder a costly mistake",
+            "To warn that failed campaigns damage a founder's reputation for years",
+            "To argue that market research is more reliable than crowdfunding",
+            "To explain why platforms refuse to accept responsibility for failures"
+          ],
+          "skill": "function",
+          "why": "A failure steers the founder 'away from a product before large sums are committed', so it saves money just as success provides useful evidence. Reputation and platforms are discussed later and in another connection."
+        },
+        {
+          "q": "What can be inferred about established firms that use crowdfunding?",
+          "opts": [
+            "They may care more about customers' reactions than about the funds raised.",
+            "They turn to crowdfunding because banks are unwilling to lend to them.",
+            "They usually pledge money to smaller campaigns run by other founders.",
+            "They have stopped paying for market research because it is unreliable."
+          ],
+          "skill": "inference",
+          "why": "Such firms use crowdfunding 'less to finance projects than to test them', that is, mainly to see whether there is demand. Nothing is said about banks, pledging to others, or abandoning research."
+        },
+        {
+          "q": "What does the final sentence imply about backers?",
+          "opts": [
+            "They carry some of an investor's risk without an investor's potential reward.",
+            "They earn smaller profits than investors but are exposed to far less risk.",
+            "They are better protected by the platforms than ordinary investors are.",
+            "They frequently go on to become shareholders in the firms they support."
+          ],
+          "skill": "inference",
+          "why": "Backers take on 'part of the uncertainty that investors traditionally bear' but receive no 'share of future profits'. They earn no profits at all, and platforms offer them little protection."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+ "number": 40,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "history",
+     "topic": "the history of maps"
+    },
+    {
+     "discipline": "art history",
+     "topic": "perspective in Renaissance painting"
+    }
+   ],
+   "daily": [
+    {
+     "format": "webpage",
+     "subject": "rules for borrowing equipment"
+    },
+    {
+     "format": "advertisement",
+     "subject": "a room for rent near campus"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "climate and weather",
+     "topic": "El Nino"
+    },
+    {
+     "discipline": "zoology",
+     "topic": "salmon returning home"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "medicine and health",
+     "topic": "how painkillers work"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "confirmation of a booking with one condition"
+    },
+    {
+     "format": "email",
+     "subject": "a reminder about a deadline or renewal"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "astronomy",
+     "topic": "meteor showers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "chemistry",
+     "topic": "distillation"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "a choice between two options with different advantages"
+    },
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "a complaint handled politely"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a cafeteria announcement",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a department secretary over an intercom",
+     "content": "a temporary closure and an alternative"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "biology",
+     "topic": "how the heart pumps blood"
+    },
+    {
+     "discipline": "sociology",
+     "topic": "the digital divide"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a problem with a payment or fee"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "an airport gate announcement",
+     "content": "a service disruption and what to do"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a scheduling conflict that needs a compromise"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "terraced farming"
+    },
+    {
+     "discipline": "ecology",
+     "topic": "grassland fire ecology"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "decline an invitation to join a committee and suggest another person",
+  "discussion": {
+   "course": "Consumer Behavior",
+   "question": "whether buying second-hand goods should be encouraged over buying new"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a helper at a campus recycling drive listening to the sustainability officer",
+  "interview_topic": "Working from home"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

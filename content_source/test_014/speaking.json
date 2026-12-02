@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just joined your university's debate team. Listen to the team captain and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Welcome to the debate team.",
+      "We practice every Tuesday evening.",
+      "Each debate has two teams of three speakers.",
+      "You'll get your topic fifteen minutes before it starts.",
+      "Try to speak slowly and clearly, even when you're feeling nervous or rushed.",
+      "The judges care more about how well you support your points than about fancy words.",
+      "If the other team makes a point you didn't expect, take a moment to write it down before you respond."
+    ]
+  },
+  "interview": {
+    "topic": "Learning languages",
+    "voice": "us_f2",
+    "intro": "Hello, and thanks for taking part in our study on how people learn languages. I'm going to ask you four questions. Just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To start with, could you tell me which languages you speak, and how you first began learning the one you're using right now?",
+        "function": "personal experience",
+        "model": "I speak Arabic, which is my first language, and English. I also know a little French from high school. I started learning English when I was about eight, at primary school. At first it was mostly songs and simple words, like colors and animals. Then, when I was a teenager, I got really interested in movies and online videos, and that's when my English improved the most, because I was listening to real people every day. Later I took extra classes to prepare for university. So it was a long process, but I enjoyed most of it.",
+        "stronger": "My first language is Arabic, and I'd say I'm fluent in English, plus I've got some fairly rusty French left over from high school. I started English at primary school, when I was about eight, but honestly, those early lessons were mostly singing songs and memorizing lists of animals. The real turning point came in my early teens, when I got hooked on a few American TV series. I'd watch them with English subtitles, pause to look up phrases, and then catch myself using them with friends. That's when the language stopped feeling like a school subject and started feeling like something I actually lived in. After that, the formal classes I took for university felt much easier.",
+        "tips": [
+          "Answer both parts: which languages you speak and how you started the current one.",
+          "Mention a turning point or a change over time; it gives your answer a natural shape.",
+          "Use past tenses accurately ('I started', 'I was listening', 'I'd watch') when telling the story."
+        ]
+      },
+      {
+        "q": "Some people prefer learning a language in a classroom, while others would rather use apps or teach themselves. What works better for you, and for what reasons?",
+        "function": "preference",
+        "model": "I prefer learning in a classroom, mainly because of the speaking practice. With an app, you can learn a lot of vocabulary, but you don't really have conversations. In a class, the teacher corrects your mistakes right away, and you have to talk to other students, even when you feel shy. Also, I need a fixed schedule. When I tried an app last year, I used it every day for two weeks and then I just stopped. Having a class at a certain time keeps me motivated. That said, I think apps are useful for reviewing words between lessons.",
+        "stronger": "If I had to choose, I'd go with a classroom, although I don't think the two are really in competition. The biggest advantage of a class is that you're forced to speak. An app can drill vocabulary very efficiently, but it can't push you into an awkward conversation where you have to find the words in real time, and that's exactly where you improve. The other thing is accountability. I downloaded a popular app last year, kept a streak going for about two weeks, and then quietly gave up. When there's a teacher expecting me on Thursday at six, I turn up. So ideally I'd use a class as the backbone and an app for quick review on the bus.",
+        "tips": [
+          "State your preference clearly at the start, then give two different reasons.",
+          "A short personal example, such as giving up on an app, makes the reason believable.",
+          "Finish by acknowledging what the other option does well; it sounds balanced, not undecided."
+        ]
+      },
+      {
+        "q": "Many schools now begin teaching a second language to children as young as five or six. Do you think it's a good idea to start that early?",
+        "function": "opinion",
+        "model": "Yes, I think it's a good idea, as long as the lessons are fun. Young children are usually not afraid of making mistakes, and they copy sounds very easily, so their pronunciation can become very natural. For example, my younger cousin started English at five, and her accent is much better than mine. However, I don't think it works if the classes are only one hour a week with a lot of grammar. Small children need games, songs and stories. So starting early is helpful, but only if schools teach in the right way and keep it regular.",
+        "stronger": "On the whole, yes, but with a big condition attached. The clear advantage of starting young is pronunciation and confidence. Five-year-olds will happily imitate strange sounds without worrying about looking silly, which is something adults really struggle with. My cousin started English at five, and she now has an accent I'm honestly a bit jealous of. The catch is that an early start only pays off if there's enough exposure. One short lesson a week, full of grammar worksheets, probably achieves very little and might even put kids off. So I'd say the age matters less than the quality and regularity of the teaching. Get those right, and starting early is a real advantage.",
+        "tips": [
+          "Give a clear yes or no, then add the condition that makes your opinion more thoughtful.",
+          "Support your point with one concrete example, such as a younger relative.",
+          "Phrases like 'the catch is' or 'as long as' help you add a limitation smoothly."
+        ]
+      },
+      {
+        "q": "Translation software keeps getting better. Some people say that one day, learning foreign languages won't really be necessary anymore. How far do you agree with that?",
+        "function": "prediction",
+        "model": "I only partly agree. Translation apps are already very good for simple situations, like ordering food or reading a sign when you travel. In the future, they will probably be even faster and more accurate. But I don't think they will replace learning languages completely. When you speak with someone through an app, the conversation is slower and less personal. You also miss jokes and cultural meanings. For example, when I talk with my friend's grandmother in her own language, even badly, she's very happy. An app can't give you that kind of connection. So I think people will still learn languages.",
+        "stronger": "I agree with part of it. For practical, transactional situations, like buying a train ticket or reading a menu abroad, I think translation tools will soon be so good that learning a language just for that will feel unnecessary. But I don't believe that's why most people learn languages. Speaking someone's language changes the relationship. A friend of mine has a grandmother who speaks only Portuguese, and the first time I managed a clumsy sentence with her, she lit up in a way no app could have produced. Software also tends to miss humor, tone and cultural references. So my prediction is that fewer people will learn languages out of necessity, but plenty will keep learning them out of curiosity and for connection.",
+        "tips": [
+          "Avoid a simple yes or no; separate the situations where software will win from those where it will not.",
+          "Use language for predictions, such as 'will probably', 'I don't believe' and 'my prediction is'.",
+          "A small personal story about connection makes an abstract argument memorable."
+        ]
+      }
+    ]
+  }
+}

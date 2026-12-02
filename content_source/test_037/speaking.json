@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking part in a public-speaking workshop. Listen to the coach and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Stand with your feet apart.",
+      "Look up from your notes often.",
+      "Pause for a moment before your first sentence.",
+      "Try not to rush when you reach the main point.",
+      "If you lose your place, take a breath and glance at your outline.",
+      "Pick two or three friendly faces in the room and speak to them directly.",
+      "The audience will remember a single clear example far longer than a slide full of numbers they've only seen once."
+    ]
+  },
+  "interview": {
+    "topic": "Lifelong learning",
+    "voice": "uk_m1",
+    "intro": "Hello, and thanks for taking part in our study on learning after formal education. I'll ask you four questions. Just answer naturally, in your own words.",
+    "questions": [
+      {
+        "q": "To start with, is there something you've taught yourself outside of school or university? How did you go about learning it?",
+        "function": "personal experience",
+        "model": "Yes, I taught myself to cook properly when I moved into my own apartment last year. Before that, I could only make pasta and eggs. I started by watching short videos online, and every weekend I tried one new recipe. At first I made a lot of mistakes. For example, I burned rice twice in one week. But I kept notes on what went wrong, and slowly I improved. Now I can cook about fifteen dishes, and my friends sometimes come over for dinner. It was a slow process, but it was really satisfying.",
+        "stronger": "Something I've taught myself is cooking, and I mean real cooking, not just heating things up. When I moved into my own place last year, my repertoire was pasta and scrambled eggs, which got old very quickly. So I set myself a simple rule: one new recipe every weekend. I mostly learned from short videos, but the thing that made the biggest difference was keeping a little notebook of what went wrong. Burning the rice twice in a week taught me more than any video did. A year on, I can cook maybe fifteen dishes with confidence, and I actually host dinners now, which my younger self would never have believed.",
+        "tips": [
+          "Choose one skill and describe the actual steps you took, not just the result.",
+          "A small, honest failure (like burning the rice) makes the story more vivid.",
+          "Finish by saying where you are now with the skill."
+        ]
+      },
+      {
+        "q": "When you want to learn something new, do you prefer taking a structured course or figuring it out on your own? Why?",
+        "function": "preference",
+        "model": "I usually prefer a structured course. The main reason is that I need deadlines. When I try to learn alone, I start with a lot of energy, but after two or three weeks I stop because nobody is checking my progress. In a course, there is a teacher, a schedule and other students, so I keep going. For example, I tried to learn guitar by myself twice and gave up both times, but when I joined a weekly class, I kept practicing for a whole year. So for me, structure is more important than freedom.",
+        "stronger": "For me, a structured course wins almost every time, and the reason is pretty unglamorous: I need someone to be accountable to. When I learn on my own, I start out full of enthusiasm and then quietly drift away after a few weeks, because nothing happens if I skip a day. A course changes that. There's a schedule, a teacher who notices if I haven't practiced, and classmates I don't want to fall behind. Guitar is the perfect example. I abandoned it twice as a self-learner, but once I signed up for a weekly class, I stuck with it for a year. Independent learning sounds wonderful in theory, but I know my own habits too well.",
+        "tips": [
+          "State your preference in the first sentence, then give the main reason.",
+          "Show self-knowledge: explain what usually happens when you use the other approach.",
+          "Use a contrast between two experiences to support your choice."
+        ]
+      },
+      {
+        "q": "Many employers now expect staff to keep learning new skills throughout their careers. Do you think this is a reasonable expectation? Why or why not?",
+        "function": "opinion",
+        "model": "I think it is reasonable, but only if employers help. Technology changes very quickly, so a skill you learned at university might be out of date after five years. Companies need workers who can adapt. However, it is not fair to expect people to learn everything in their free time. My aunt works in accounting, and her company introduced new software last year. They gave staff paid training hours, so everyone learned it without stress. I think that is the right model. If employers expect learning, they should give people time and support for it.",
+        "stronger": "Broadly, yes, but I'd attach a condition to it. In most fields, what you learned at university has a fairly short shelf life now, so expecting people to keep updating their skills is just realistic. What isn't reasonable is treating learning as something employees should squeeze into their evenings and weekends. My aunt is an accountant, and when her firm switched to new software last year, they set aside paid hours for training. People picked it up quickly and without much resentment. Compare that with companies that simply announce a new system and expect everyone to cope. So I'd say the expectation is fair only if employers share the cost, mainly in time.",
+        "tips": [
+          "Answer the question directly, then add a condition to show balanced thinking.",
+          "A specific example from someone you know makes an opinion more convincing.",
+          "Contrast a good and a bad approach to make your point clearer."
+        ]
+      },
+      {
+        "q": "Some people believe that, in the future, people will change careers several times and education will never really end. How do you think this might change the role of universities?",
+        "function": "prediction",
+        "model": "I think universities will have to change a lot. Right now, most students study for four years when they are young and then leave. In the future, people may come back many times, for example at thirty or fifty, to learn new skills for a new job. So universities will probably offer more short courses, evening classes and online programs. They may also need to teach students how to learn by themselves, not just facts. I think this could be positive, because universities would serve people at every stage of life, not only teenagers.",
+        "stronger": "I think universities would gradually stop being a place you go once and become more like a place you return to. At the moment the model is fairly rigid: four years in your late teens or early twenties, and then you're done. If people really do switch careers several times, a forty-five-year-old might need a six-month qualification rather than a whole degree. So I'd expect far more short, modular programs, evening and online options, and probably some way of collecting credits over decades. The bigger shift, though, might be in what a first degree is for. It might focus less on filling students with content and more on teaching them how to learn efficiently on their own, since that's the skill they'd keep using.",
+        "tips": [
+          "Use language of prediction: 'would', 'might', 'I'd expect', 'probably'.",
+          "Compare the present model with what you expect in the future.",
+          "Add one deeper point beyond the obvious, such as a change in the purpose of a first degree."
+        ]
+      }
+    ]
+  }
+}

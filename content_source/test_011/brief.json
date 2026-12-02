@@ -1,0 +1,172 @@
+{
+ "number": 11,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "economics",
+     "topic": "the gig economy"
+    },
+    {
+     "discipline": "philosophy",
+     "topic": "empiricism and rationalism"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a temporary closure for repairs"
+    },
+    {
+     "format": "webpage",
+     "subject": "rules for borrowing equipment"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "physics",
+     "topic": "friction"
+    },
+    {
+     "discipline": "environmental science",
+     "topic": "light pollution and wildlife"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "geography",
+     "topic": "river basins"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "a shuttle bus or ferry timetable"
+    },
+    {
+     "format": "receipt",
+     "subject": "a purchase with a return policy"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "literature",
+     "topic": "the Gothic novel"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "linguistics",
+     "topic": "language and color terms"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "a problem with a payment or fee"
+    },
+    {
+     "speakers": "student and career counselor",
+     "situation": "a choice between two options with different advantages"
+    },
+    {
+     "speakers": "tenant and landlord",
+     "situation": "a request that is first refused, then an alternative is offered"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a library public address system",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a campus safety officer",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a campus gym announcement",
+     "content": "a deadline reminder with consequences"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "geology",
+     "topic": "meteorite craters"
+    },
+    {
+     "discipline": "computer science",
+     "topic": "cloud computing"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "customer and pharmacist",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "student and career counselor",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an airport gate announcement",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a campus safety officer",
+     "content": "a deadline reminder with consequences"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two members of a student club",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "two roommates",
+     "situation": "a mistake that has to be corrected"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "archaeology",
+     "topic": "ancient dental evidence"
+    },
+    {
+     "discipline": "technology",
+     "topic": "solar panels"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a department secretary how to book a room for a student event",
+  "discussion": {
+   "course": "Health Sciences",
+   "question": "whether employers should be responsible for employees' health and fitness"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new note-taker for the accessibility office listening to the coordinator",
+  "interview_topic": "Using public transport"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

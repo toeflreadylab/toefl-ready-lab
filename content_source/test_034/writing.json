@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "What did the librarian say about your overdue book?",
+      "pre": "She", "chunks": ["told me", "not to", "worry", "about", "the fine"], "post": ".",
+      "sentence": "She told me not to worry about the fine.",
+      "focus": "reported command with negative infinitive",
+      "why": "'Tell' is followed by an object and an infinitive; in the negative, 'not' comes directly before 'to'. 'Worry about' takes the noun phrase 'the fine'."
+    },
+    {
+      "prompt": "Will you be at tonight's exam review in the main hall?",
+      "pre": "I", "chunks": ["would be", "if I", "weren't", "working", "at the bookstore"], "post": "then.",
+      "extra": ["am not"],
+      "sentence": "I would be if I weren't working at the bookstore then.",
+      "focus": "second conditional with ellipsis",
+      "why": "An unreal present condition uses a past form in the if-clause ('weren't working') and 'would be' in the main clause, shortened because 'at the review' is understood from the question. The present 'am not' cannot express an unreal condition."
+    },
+    {
+      "prompt": "What made you pick this university over the others?",
+      "pre": "It was", "chunks": ["the research", "opportunities", "that", "convinced me", "to apply"], "post": ".",
+      "sentence": "It was the research opportunities that convinced me to apply.",
+      "focus": "cleft sentence with 'it was ... that'",
+      "why": "A cleft sentence puts the emphasized phrase between 'It was' and 'that'. 'Convince' takes an object followed by a to-infinitive."
+    },
+    {
+      "prompt": "Do you know where the seminar is being held this week?",
+      "pre": "I have", "chunks": ["no idea", "which room", "it has", "been moved"], "post": "to.",
+      "extra": ["has it"],
+      "sentence": "I have no idea which room it has been moved to.",
+      "focus": "embedded question with final preposition",
+      "why": "After 'no idea', the embedded question keeps statement word order ('it has been moved'), so the question order 'has it' is wrong. The preposition 'to' goes at the end of the clause."
+    },
+    {
+      "prompt": "Is the new lab manual any easier to follow?",
+      "pre": "It's", "chunks": ["far", "clearer", "than", "the one", "we were", "given"], "post": "last year.",
+      "sentence": "It's far clearer than the one we were given last year.",
+      "focus": "intensified comparative; reduced relative clause in the passive",
+      "why": "'Far' strengthens the comparative 'clearer'. 'The one' is followed by a relative clause without 'that', in the passive 'we were given'."
+    },
+    {
+      "prompt": "What did the committee decide about your proposal?",
+      "pre": "They", "chunks": ["asked", "that", "it", "be revised", "before", "the next meeting"], "post": ".",
+      "extra": ["was revised"],
+      "alt": [["asked", "that", "before", "the next meeting", "it", "be revised"]],
+      "sentence": "They asked that it be revised before the next meeting.",
+      "focus": "subjunctive after verbs of request",
+      "why": "After 'ask that', formal English uses the base form of the verb, here the passive 'be revised', for every subject. A past-tense form like 'was revised' does not express the request."
+    },
+    {
+      "prompt": "Did the field trip go ahead in spite of the storm?",
+      "pre": "", "chunks": ["Had", "the forecast", "been", "any worse,", "it would have", "been cancelled"], "post": ".",
+      "sentence": "Had the forecast been any worse, it would have been cancelled.",
+      "focus": "inverted third conditional",
+      "why": "In formal English, 'If the forecast had been' can be replaced by putting 'had' before the subject. The main clause uses 'would have' with the passive past participle 'been cancelled'."
+    },
+    {
+      "prompt": "How did your group keep the experiment going for so long?",
+      "pre": "", "chunks": ["Working", "in shifts,", "we were able", "to keep", "the equipment", "running"], "post": "all night.",
+      "sentence": "Working in shifts, we were able to keep the equipment running all night.",
+      "focus": "participle clause of manner; keep + object + -ing",
+      "why": "The participle clause 'Working in shifts' shares its subject with the main clause 'we'. 'Keep' takes an object followed by an -ing form to show continuing action."
+    },
+    {
+      "prompt": "Was the professor strict about the word limit?",
+      "pre": "Under no circumstances", "chunks": ["would she", "accept", "an essay", "that", "went over"], "post": "the limit.",
+      "extra": ["she would"],
+      "sentence": "Under no circumstances would she accept an essay that went over the limit.",
+      "focus": "negative inversion after 'under no circumstances'",
+      "why": "A negative adverbial at the start of a sentence requires the auxiliary before the subject ('would she'), so 'she would' is wrong. 'That went over the limit' is a relative clause describing the essay."
+    },
+    {
+      "prompt": "What surprised you most about your exchange semester?",
+      "pre": "What", "chunks": ["struck me", "most", "was", "how quickly", "I got used", "to the food"], "post": ".",
+      "sentence": "What struck me most was how quickly I got used to the food.",
+      "focus": "what-clause as subject; embedded exclamative",
+      "why": "The clause 'What struck me most' acts as the subject of 'was'. The complement 'how quickly I got used to the food' keeps statement word order, and 'get used to' is followed by a noun."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking a sociology course. Your final research paper is due in three weeks, on December 6. You have finished a full first draft, but you are unsure whether your argument is clear and whether you are using your sources correctly. Write an email to your professor.",
+    "to": "Professor Nakamura",
+    "subject_hint": "Feedback on research paper draft",
+    "bullets": [
+      "Explain what you have completed so far",
+      "Say which parts you would like feedback on",
+      "Ask whether and how the professor could give feedback before the deadline"
+    ],
+    "keywords": [
+      ["draft", "finished", "completed", "first draft", "written", "pages", "so far"],
+      ["feedback", "argument", "sources", "unsure", "clear", "comments", "section", "citations"],
+      ["before", "deadline", "office hours", "meeting", "would it be possible", "time", "convenient"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request for feedback on my research paper draft\n\nDear Professor Nakamura,\n\nI am writing to ask whether you might be able to give me some feedback on my final research paper before the December 6 deadline. I have now completed a full first draft of about eight pages on how remote work is changing neighborhood life.\n\nI am fairly confident about my data, but I am less sure about two things. First, I am not certain that my main argument comes through clearly in the introduction. Second, I would like to check that I am using my interview sources correctly.\n\nWould it be possible to discuss these points during your office hours next week? Alternatively, if it is more convenient, I could email you just the introduction and one section. I would be very grateful for any comments.\n\nKind regards,\nDaniela Ortiz",
+    "why_effective": [
+      "The first sentence states the request and mentions the deadline, so the professor immediately knows why the timing matters.",
+      "It shows the student has done serious work already by describing the draft's length and topic.",
+      "The feedback request is focused on two specific concerns, which makes it easy for the professor to help.",
+      "It offers a lighter alternative (sending only part of the draft), showing respect for the professor's time.",
+      "The tone is polite and modest without being apologetic or overly long."
+    ],
+    "phrases": [
+      "I am writing to ask whether you might be able to ...",
+      "I have now completed ...",
+      "I am fairly confident about ..., but I am less sure about ...",
+      "I would like to check that ...",
+      "Would it be possible to ...?",
+      "Alternatively, if it is more convenient, ...",
+      "I would be very grateful for any comments."
+    ],
+    "pitfalls": [
+      "Asking the professor to 'read the whole thing and correct it' without saying what you need help with",
+      "Forgetting to mention the deadline, so the professor does not see why the request is urgent",
+      "Sounding demanding ('Please send me feedback by Monday') instead of asking politely"
+    ]
+  },
+  "discussion": {
+    "course": "Technology and Society",
+    "professor": "Doctor Mensah",
+    "prof_post": "This week we are looking at how digital devices affect learning. A growing number of schools now require students to hand in or lock away their smartphones for the whole school day, including breaks. Supporters say this improves concentration and face-to-face friendships. Critics argue that students need to learn to manage their phones responsibly, and that phones can be useful learning tools. Should schools ban smartphones during the entire school day? Why or why not?",
+    "students": [
+      {
+        "name": "Hana",
+        "post": "I support a full ban. Even when a phone is silent in a bag, students keep thinking about messages and notifications. At my secondary school, phones were collected every morning, and after a few weeks people actually talked to each other at lunch instead of scrolling. Breaks became social again."
+      },
+      {
+        "name": "Lucas",
+        "post": "I disagree with a total ban. Teenagers will have phones for the rest of their lives, so school is the right place to learn self-control with them. If phones are simply taken away, students never practice using them responsibly, and they may overuse them even more at home."
+      }
+    ],
+    "keywords": ["smartphone", "ban", "distraction", "concentration", "self-control", "breaks", "notifications", "responsibility", "lessons", "teachers"],
+    "sample": "I think schools should ban smartphones during lessons but allow them at lunchtime. Hana makes a strong point about notifications, because even a silent phone pulls attention away from the teacher. In class, I believe a strict rule is the only rule that really works. However, I agree with Lucas that students need practice in controlling their own phone use, and a total ban removes every chance to learn that. A middle approach gives students that practice in a safer setting. For example, my younger brother's school locks phones in boxes during lessons but returns them at lunch. Teachers say concentration has improved, and students still learn to decide for themselves when to put the phone away and talk to friends. In my view, this kind of limited freedom prepares young people for university and work, where nobody will collect their phones for them.",
+    "why_effective": [
+      "It takes a clear position in the first sentence, and the position is more precise than a simple yes or no.",
+      "It engages with both classmates by name, accepting part of each argument.",
+      "It adds a new idea: a compromise that separates lesson time from free time.",
+      "A concrete example from a real school shows the compromise working.",
+      "The final sentence connects the argument to life after school, giving the answer a strong ending."
+    ],
+    "vocab": [
+      { "term": "pull attention away from", "meaning": "make someone stop focusing on something" },
+      { "term": "a middle approach", "meaning": "a solution between two extreme positions" },
+      { "term": "self-control", "meaning": "the ability to control your own behavior and impulses" },
+      { "term": "a strict rule", "meaning": "a rule that is enforced firmly, with few exceptions" },
+      { "term": "limited freedom", "meaning": "freedom that is given only within certain boundaries" },
+      { "term": "scroll", "meaning": "move through content on a screen, often without a clear purpose" },
+      { "term": "lock away", "meaning": "put something in a closed place so it cannot be used" }
+    ],
+    "structure_tip": "State a precise position → accept one point from each classmate by name → explain your new idea → support it with one concrete example → link the idea to a wider consequence.",
+    "pitfalls": [
+      "Repeating Hana's point about notifications without adding anything new",
+      "Discussing phones in general (social media, screen time at home) instead of school rules",
+      "Giving several weak reasons instead of developing one idea with an example"
+    ]
+  }
+}

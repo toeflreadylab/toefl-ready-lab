@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are volunteering at a campus career fair. Listen to the event coordinator and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Thanks for helping out today.",
+      "Please wear your badge at all times.",
+      "The employer booths are arranged by industry, not alphabetically.",
+      "Recruiters can get water from the supply room behind the stage.",
+      "Students who haven't registered online should go to the desk by the entrance.",
+      "Keep an eye on the engineering queue, which tends to get out of hand around lunchtime.",
+      "If someone asks about a company that isn't on the floor plan, take their email and we'll follow up."
+    ]
+  },
+  "interview": {
+    "topic": "Artificial intelligence in daily life",
+    "voice": "au_m1",
+    "intro": "Thanks for taking part in our study on how people use new technology. I'd like to ask you a few questions about artificial intelligence in everyday life. There are no right or wrong answers, so just tell me what you really think.",
+    "questions": [
+      {
+        "q": "To start with, could you tell me about the ways you use artificial intelligence tools in your everyday life, for example on your phone or for your studies?",
+        "function": "personal experience",
+        "model": "I use artificial intelligence quite a lot, although sometimes I don't notice it. On my phone, the map app suggests the fastest route to campus, and my music app recommends new songs based on what I listen to. For my studies, I sometimes use a chatbot to explain a difficult idea in simpler words, or to check the grammar in my essays. I don't ask it to write my assignments, because I want to learn the material myself. Overall, I'd say it's become a normal part of my day, like a helpful assistant in the background.",
+        "stronger": "More than I'd probably admit, to be honest. A lot of it is invisible: the map app rerouting me around traffic, my email quietly filtering out spam, the streaming service guessing what I'll want to watch next. The part I use deliberately is for studying. When I'm stuck on a concept in my economics course, I'll ask a chatbot to explain it in three different ways until one of them clicks. I also use it to quiz me before exams, which works surprisingly well. What I avoid is letting it write anything I hand in. Partly that's the rules, but mostly it's because I'd learn nothing if I did.",
+        "tips": [
+          "Mention both automatic uses, like maps or recommendations, and things you choose to do with AI.",
+          "Give one specific example from your studies instead of saying only 'I use it for homework'.",
+          "Add a sentence about how you use it responsibly; it makes the answer more thoughtful."
+        ]
+      },
+      {
+        "q": "If you had to choose between asking an AI assistant and asking a friend or teacher for help with a difficult problem, which would you usually prefer, and why?",
+        "function": "preference",
+        "model": "It depends on the problem, but usually I would prefer to ask a person. The main reason is that a teacher or a friend can understand exactly where I am confused. They can ask me questions and explain things in a way that suits me. Also, I can trust their answer more, because AI tools sometimes give information that sounds correct but is wrong. However, if it's late at night and nobody is available, I would use an AI assistant first. So for me, AI is a good backup, but people are still my first choice.",
+        "stronger": "For anything genuinely difficult, I'd go to a person, ideally a teacher. An AI assistant is brilliant at producing a clear explanation, but it doesn't really know where my misunderstanding is. Last term I was struggling with a statistics problem, and the chatbot kept giving me tidy, correct answers that didn't help at all. Ten minutes in my tutor's office, and she spotted that I'd misread the question from the start. That's something only a person who's watching you think can do. Having said that, the AI wins on convenience. At midnight before a deadline, it's the only one awake, so I'd use it to get unstuck and then check with someone the next day.",
+        "tips": [
+          "State your preference in the first sentence, then give at least one clear reason.",
+          "A short story about a real problem you had makes the reason convincing.",
+          "Show balance by mentioning when you would choose the other option."
+        ]
+      },
+      {
+        "q": "Many schools and universities are still deciding how students should be allowed to use AI. What kind of rules do you think would be fair?",
+        "function": "opinion",
+        "model": "I think the fairest rules would allow students to use AI, but with clear limits. Banning it completely doesn't make sense, because students will use it anyway, and they will need these tools in their future jobs. On the other hand, students shouldn't be allowed to submit work written by AI as their own. In my opinion, teachers should explain for each assignment what is allowed, for example using AI to find ideas but not to write the final text. Students should also say when they have used it. That way, everyone understands the rules and nobody gets an unfair advantage.",
+        "stronger": "I'd argue that a blanket ban is neither realistic nor fair. Students will use these tools regardless, and the ones who follow the ban end up at a disadvantage. What makes more sense, I think, is rules that depend on the purpose of the task. If an assignment is meant to test whether you can write an argument yourself, then AI-generated text obviously shouldn't be allowed. But if the point is to analyze data or explore a topic, using AI as a research assistant seems perfectly reasonable. The key is transparency: students should state how they used it, the way we cite sources. And honestly, some assessment probably needs to move back into the classroom, like oral exams, where it simply isn't an issue.",
+        "tips": [
+          "Avoid extreme answers; explain where you would draw the line.",
+          "Link the rules to a reason, such as fairness or preparing for future jobs.",
+          "Suggest one practical idea, like declaring AI use or holding oral exams."
+        ]
+      },
+      {
+        "q": "Some people say relying on AI for everyday tasks will gradually weaken skills like writing, navigation or memory. How likely do you think that is, and is it necessarily a bad thing?",
+        "function": "evaluation",
+        "model": "I think it's quite likely that some skills will become weaker. For example, many people already can't find their way around a city without a map app, and I'm one of them. If AI writes our emails, we may also become worse at writing. But I don't think this is always bad. In the past, calculators made people worse at mental arithmetic, but they gave us time for more important things. The problem is only when we lose skills we really need, like thinking critically. So I believe we should decide carefully which skills are worth keeping and practice those.",
+        "stronger": "It's very likely, and in some ways it's already happening. I honestly couldn't navigate my own city without my phone, whereas my grandparents knew every street. So the question is really which losses matter. Every technology has traded one skill for another: writing weakened people's memory for long stories, and calculators weakened mental arithmetic, yet we don't regret either. Where I'd be more cautious is with writing, because writing isn't just a way of presenting ideas; it's how many of us work out what we actually think. If we hand that over completely, we might lose more than a skill. So I'd say losing some abilities is fine, as long as we're deliberate about protecting the ones that shape how we think.",
+        "tips": [
+          "Answer both parts: how likely it is, and whether it is a bad thing.",
+          "Use a comparison with an older technology, such as calculators, to support your view.",
+          "Finish by saying which skills you think are most worth protecting and why."
+        ]
+      }
+    ]
+  }
+}

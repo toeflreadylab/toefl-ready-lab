@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Can you join our study group at the café this evening?",
+      "pre": "I'd like to,", "chunks": ["but", "I promised", "to help", "my cousin", "move"], "post": ".",
+      "sentence": "I'd like to, but I promised to help my cousin move.",
+      "focus": "contrast with 'but'; promise + to-infinitive; help + object + base verb",
+      "why": "'But' introduces the contrast after the polite opening. 'Promise' is followed by a to-infinitive, and 'help' takes an object plus a base verb ('my cousin move')."
+    },
+    {
+      "prompt": "Where did you find that used textbook?",
+      "pre": "A student who graduated last spring", "chunks": ["was", "selling", "it", "online"], "post": ".",
+      "sentence": "A student who graduated last spring was selling it online.",
+      "focus": "defining relative clause after the subject",
+      "why": "The relative clause 'who graduated last spring' comes directly after the noun it describes, and only then does the main verb 'was selling' follow."
+    },
+    {
+      "prompt": "Any news on when our lab grades will be released?",
+      "pre": "I", "chunks": ["have no idea", "when", "they", "will be", "posted"], "post": ".",
+      "extra": ["will they"],
+      "sentence": "I have no idea when they will be posted.",
+      "focus": "embedded question; future passive",
+      "why": "An embedded question keeps statement word order (subject before verb), so 'will they' is wrong. The future passive is 'will be' + past participle."
+    },
+    {
+      "prompt": "How was the documentary you watched last night?",
+      "pre": "It was", "chunks": ["much", "longer", "than", "I", "had expected"], "post": ".",
+      "sentence": "It was much longer than I had expected.",
+      "focus": "comparative with 'much'; past perfect after 'than'",
+      "why": "'Much' intensifies the comparative 'longer', and 'than' introduces a clause. The past perfect 'had expected' refers to an expectation before the film."
+    },
+    {
+      "prompt": "Why did you decide to switch to a different lab?",
+      "pre": "The new one", "chunks": ["is", "equipped", "with", "the machines", "I need", "for my project"], "post": ".",
+      "sentence": "The new one is equipped with the machines I need for my project.",
+      "focus": "passive 'be equipped with'; contact relative clause",
+      "why": "'Be equipped with' is a fixed passive pattern. 'I need' is a relative clause with the pronoun 'that' left out, so it follows 'the machines' directly."
+    },
+    {
+      "prompt": "Should I bring my laptop to the workshop?",
+      "pre": "You won't", "chunks": ["need it", "unless", "you", "want to", "take notes"], "post": ".",
+      "sentence": "You won't need it unless you want to take notes.",
+      "focus": "conditional with 'unless'",
+      "why": "'Unless' means 'if not' and introduces a present-tense condition after the future main clause. 'Want to' is followed by the base verb 'take'."
+    },
+    {
+      "prompt": "What did your advisor say about the deadline?",
+      "pre": "She", "chunks": ["told me", "that", "it", "had already been", "extended", "by a week"], "post": ".",
+      "sentence": "She told me that it had already been extended by a week.",
+      "focus": "reported speech; past perfect passive",
+      "why": "'Tell' takes an indirect object before the that-clause. The past perfect passive 'had already been extended' shows the change happened before she spoke, and 'by a week' gives the amount."
+    },
+    {
+      "prompt": "Was the hike as tough as everyone said?",
+      "pre": "Had I", "chunks": ["known", "how steep", "it was,", "I would have", "brought", "better shoes"], "post": ".",
+      "extra": ["knew"],
+      "sentence": "Had I known how steep it was, I would have brought better shoes.",
+      "focus": "inverted third conditional",
+      "why": "'Had I known' replaces 'If I had known', so a past participle is needed and 'knew' is wrong. The main clause uses 'would have' + past participle."
+    },
+    {
+      "prompt": "How did your group finish the analysis so quickly?",
+      "pre": "", "chunks": ["Given", "how much data", "we", "already had,", "the writing", "went quickly"], "post": ".",
+      "sentence": "Given how much data we already had, the writing went quickly.",
+      "focus": "'given' + embedded clause as a reduced adverbial",
+      "why": "'Given' works like 'considering' and is followed by a wh-clause in statement order ('how much data we already had'). The main clause follows the comma."
+    },
+    {
+      "prompt": "Did the new booking system make any difference at the advising office?",
+      "pre": "Not until", "chunks": ["the second month", "did", "waiting times", "start", "to fall"], "post": ".",
+      "extra": ["started"],
+      "sentence": "Not until the second month did waiting times start to fall.",
+      "focus": "negative inversion after 'Not until'",
+      "why": "A sentence beginning with 'Not until' + time phrase inverts the auxiliary and subject ('did waiting times'), so the main verb stays in the base form 'start', not 'started'."
+    }
+  ],
+  "email": {
+    "scenario": "You are a second-year student who worked as a volunteer leader during this year's orientation week for new students. The Dean of Students, Dr. Abara, has invited student leaders to send feedback so that next year's program can be improved. Write an email to Dr. Abara.",
+    "to": "Dean Abara",
+    "subject_hint": "Feedback on this year's orientation program",
+    "bullets": [
+      "Describe one part of the program that worked well",
+      "Explain a problem that new students experienced",
+      "Suggest two specific improvements for next year"
+    ],
+    "keywords": [
+      ["worked well", "successful", "enjoyed", "helpful", "tour", "welcome", "make friends"],
+      ["problem", "crowded", "schedule", "tired", "exhausted", "confused", "too much"],
+      ["suggest", "recommend", "could", "shorter", "recorded", "free afternoon", "first", "second"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Feedback on this year's orientation program\n\nDear Dean Abara,\n\nThank you for inviting student leaders to share feedback. I led a group of twelve new students this September, and I hope these comments will be useful.\n\nThe campus tours and residence welcome evenings worked very well. Many students in my group told me these events helped them make friends quickly.\n\nHowever, the schedule was extremely full. Most days ran from 8 a.m. to 9 p.m., and several students said they were too tired to remember important information about course registration.\n\nI would like to suggest two changes. First, the information sessions could be shortened and recorded, so students can watch them again later. Second, one free afternoon could be added in the middle of the week to give everyone time to rest.\n\nThank you for considering these ideas.\n\nSincerely,\nMateo Fernández",
+    "why_effective": [
+      "It opens by thanking the dean and explaining the writer's role, which shows why the feedback is worth reading.",
+      "Praise comes first and is supported by what students actually said, which makes the criticism that follows sound fair.",
+      "The problem is described with concrete details (8 a.m. to 9 p.m.) and a clear consequence (students forgot registration information).",
+      "The two suggestions are clearly signposted with 'First' and 'Second' and are realistic for the university to carry out.",
+      "The tone stays polite and constructive throughout, which suits an email to a senior administrator."
+    ],
+    "phrases": [
+      "Thank you for inviting ... to share feedback.",
+      "I hope these comments will be useful.",
+      "... worked very well.",
+      "However, the schedule was ...",
+      "I would like to suggest two changes.",
+      "First, ... could be ... Second, ...",
+      "Thank you for considering these ideas."
+    ],
+    "pitfalls": [
+      "Only complaining about orientation without saying what worked well",
+      "Giving vague suggestions such as 'make it better' instead of two specific changes",
+      "Using an informal tone ('Hi Dean!') with a senior university administrator"
+    ]
+  },
+  "discussion": {
+    "course": "Education",
+    "professor": "Doctor Lindqvist",
+    "prof_post": "This week we are looking at research on homework. Studies generally find that homework helps older students, but the evidence for young children is much weaker, and some schools have stopped assigning it in the early grades. Supporters argue that it builds discipline and keeps parents involved in their children's learning. Should primary schools abolish homework altogether, or does it still have a place for young children? Explain your view.",
+    "students": [
+      {
+        "name": "Nkechi",
+        "post": "I think primary schools should abolish homework. Young children already spend six or seven hours a day in class, and after school they need time to play, rest and be with their families. Play is not wasted time. It is how children develop creativity and social skills. Homework at that age often just causes stress for the whole family."
+      },
+      {
+        "name": "Haruto",
+        "post": "I disagree with abolishing it completely. A small amount of homework, maybe fifteen minutes, teaches children to organize their time and take responsibility for their own work. These habits are much harder to build later in secondary school. When I was eight, my daily reading task was the reason I started enjoying books."
+      }
+    ],
+    "keywords": ["homework", "primary school", "young children", "practice", "reading", "parents", "inequality", "school time", "play", "abolish"],
+    "sample": "In my view, primary schools should stop assigning traditional homework, but for a different reason from Nkechi's. My main concern is fairness. When worksheets are done at home, some children have parents who can sit with them and explain every question, while others have parents who work evenings or do not speak the school's language. The homework then measures family support more than learning. I saw this when I volunteered at an after-school club: two children in the same class brought in identical math sheets, and one had obviously had help with every answer. Haruto makes a good point that a daily reading habit is valuable, and I would keep that. However, schools could move the rest of the practice into the school day, where teachers can help everyone equally. That way, children still build good habits without home circumstances deciding who succeeds.",
+    "why_effective": [
+      "The first sentence takes a clear position and signals that a new reason is coming.",
+      "It adds an idea neither classmate mentioned: homework can be unfair because home support differs.",
+      "A short, concrete example from the writer's own experience makes the fairness argument believable.",
+      "It engages with both classmates by name and keeps the part of Haruto's argument that is convincing.",
+      "It ends with a practical proposal and a sentence that links back to the main point."
+    ],
+    "vocab": [
+      { "term": "abolish", "meaning": "officially end a practice or rule completely" },
+      { "term": "the early grades", "meaning": "the first years of primary school" },
+      { "term": "build discipline", "meaning": "develop the ability to work regularly without being forced" },
+      { "term": "family support", "meaning": "help and encouragement that children get at home" },
+      { "term": "home circumstances", "meaning": "the conditions a child lives in, such as parents' time, money or language" },
+      { "term": "a level playing field", "meaning": "a situation in which everyone has the same chance" },
+      { "term": "take responsibility for", "meaning": "accept that something is your duty to do" }
+    ],
+    "structure_tip": "State your position and hint at a new reason → explain that reason → give one concrete example → acknowledge a classmate's valid point → propose a practical solution and conclude.",
+    "pitfalls": [
+      "Repeating Nkechi's point about play without adding a reason of your own",
+      "Discussing homework for university or secondary students instead of primary school",
+      "Listing arguments on both sides without ever stating which position you take"
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "business and marketing",
+      "text": "In a negotiation, each party usually arrives with a point beyond which it will not go. Skilled negotiators [try] to learn where the [other] side's limit lies [without] revealing their own. The first offer [matters] more than many people expect, [because] it tends to anchor the discussion that [follows]. For this reason, experienced sellers often [open] with an ambitious figure, while buyers [respond] with a low one. A [deal] becomes possible only when the two limits [overlap].",
+      "why": [
+        "Base verb after the plural subject 'skilled negotiators', followed by 'to learn': they make an attempt.",
+        "Fixed expression 'the other side' in a negotiation, contrasted with 'their own'.",
+        "Preposition before the gerund 'revealing': they learn the opponent's limit but do not show theirs.",
+        "Third-person singular verb for 'the first offer', followed by 'more than'.",
+        "Conjunction introducing the reason why the first offer is important.",
+        "Verb in the relative clause: the discussion that comes after the offer.",
+        "'Open with' a figure means begin the bargaining with it.",
+        "Plural verb for 'buyers'; they answer the seller's offer 'with a low one'.",
+        "Noun after 'a': an agreement between the two parties.",
+        "Verb meaning 'partly cover each other': agreement needs a range acceptable to both sides."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "anthropology",
+      "text": "In many traditional markets, prices are not fixed but settled through conversation. Anthropologists [have] argued that bargaining is [more] than a contest over money. A [buyer] who returns to the [same] stall week after week builds a [relationship] with the seller, and both [sides] may accept a less favorable [price] in order to keep it. Haggling [therefore] creates trust as well as [profit], turning a single [sale] into a lasting bond.",
+      "why": [
+        "Auxiliary of the present perfect before the past participle 'argued'.",
+        "Comparative in the expression 'more than': bargaining is not only about money.",
+        "Noun after 'a', the person who comes back to the seller; contrasted with 'the seller'.",
+        "Adjective after 'the' in 'the same stall week after week': a regular customer.",
+        "Noun after 'builds a', meaning a lasting personal connection, referred to later as 'it'.",
+        "Plural noun after 'both': the buyer and the seller.",
+        "Noun after 'a less favorable': in bargaining, the amount paid is what is negotiated.",
+        "Linking adverb drawing a conclusion from the previous sentence.",
+        "Noun paired with 'trust': the money a seller makes from trade.",
+        "Noun after 'a single': one act of selling, contrasted with 'a lasting bond'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "music department",
+      "title": "Subject: Your clarinet loan ends on April 30",
+      "body": "From: Instrument Library, School of Music\nTo: Priya Raman\n\nDear Priya,\n\nYour loan of clarinet C-17 ends on April 30. If you would like to keep it over the summer, please renew online before that date. Instruments that have not been renewed by then are offered to students on our waiting list on May 1, so we cannot promise the same clarinet to anyone who renews late.\n\nPlease note that the summer fee is lower ($35 rather than $50) because the instrument library will be closed from June 10 to June 24, and no repairs can be arranged during that period. If you do not plan to renew, kindly return the clarinet, cleaned and in its case, by April 30.\n\nKind regards,\nInstrument Library",
+      "questions": [
+        {
+          "q": "What is the most likely result if Priya renews her loan on May 3?",
+          "opts": [
+            "She might be given a clarinet other than the one she has now.",
+            "She will have to pay fifty dollars rather than thirty-five.",
+            "She will not be able to borrow any instrument until late June.",
+            "She will be asked to return the clarinet for repairs first."
+          ],
+          "skill": "inference",
+          "why": "Late renewals cannot be promised 'the same clarinet', because instruments that have not been renewed go to the waiting list on May 1, so clarinet C-17 may already have been lent to someone else. Nothing suggests a higher price, a ban until June, or compulsory repairs."
+        },
+        {
+          "q": "Why does the summer loan cost less than the usual fee?",
+          "opts": [
+            "The library's services will be unavailable for part of the term.",
+            "Fewer students tend to practice their instruments during the summer.",
+            "Students who renew before the deadline receive a reduction.",
+            "Summer loans do not include a case for the instrument."
+          ],
+          "skill": "detail",
+          "why": "The fee is lower 'because the instrument library will be closed from June 10 to June 24' and no repairs can be arranged then. Early renewal and demand are not given as reasons."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "student clubs",
+      "title": "Subject: Booking confirmed (provisional): Kessler Lecture Theatre",
+      "body": "From: Ama Owusu, Room Bookings, Student Union\nTo: Tomás Herrera, Film Society\n\nDear Tomás,\n\nYour request for the Kessler Lecture Theatre on Friday, March 7, from 6:30 to 10:00 p.m. has been approved for your society's screening. The booking will become final once we receive the event-safety form, which must name two stewards who have completed the union's first-aid awareness course. Please submit it by noon on Wednesday, March 5. If it has not arrived by then, the room will be released to the next group on our list.\n\nThe theatre seats 180, so the 220 tickets mentioned in your request will need to be reduced. Hot food may not be brought in, although sealed drinks and packaged snacks are fine.\n\nBest regards,\nAma Owusu",
+      "questions": [
+        {
+          "q": "Why is the booking described as provisional?",
+          "opts": [
+            "It depends on a document that the union has not yet received.",
+            "The theatre has already been promised to another student group.",
+            "The society asked to use the room for longer than is permitted.",
+            "The society's stewards have not passed the required course."
+          ],
+          "skill": "inference",
+          "why": "The booking 'will become final once we receive the event-safety form', so it is conditional on that form. Another group is mentioned only as the next in line if the form does not arrive, and nothing is said about the stewards' results or the length of the booking."
+        },
+        {
+          "q": "What does the email suggest about the society's original plans?",
+          "opts": [
+            "It expected a larger audience than the room can hold.",
+            "It intended to sell hot food to the audience during the screening.",
+            "It wanted to begin the screening before 6:30 p.m.",
+            "It had not chosen anyone to act as a steward yet."
+          ],
+          "skill": "inference",
+          "why": "The request mentioned 220 tickets, but the theatre 'seats 180', so the society planned for more people than can fit. The rule about hot food is a general condition, not a response to anything in the request."
+        },
+        {
+          "q": "Which of the following would be permitted at the screening?",
+          "opts": [
+            "Unopened bottles of juice",
+            "Pizza delivered at the interval",
+            "An audience of two hundred",
+            "A program lasting until 10:30 p.m."
+          ],
+          "skill": "detail",
+          "why": "'Sealed drinks and packaged snacks are fine', so unopened bottles are allowed. Hot food is banned, the room holds only 180 people, and the booking ends at 10:00 p.m."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "psychology",
+      "title": "The Myth of Doing Two Things at Once",
+      "text": "People who claim to be good at multitasking usually picture themselves attending to several activities simultaneously. Laboratory research suggests a less flattering description. For tasks that demand deliberate thought, the mind does not so much divide its attention as shift it, moving rapidly back and forth between activities. Each shift carries a cost. When participants alternate between two simple tasks, such as classifying numbers and classifying letters, they respond more slowly and make more errors than when they complete a block of one task and then a block of the other, even though the tasks themselves are unchanged.\n\nThe cost arises partly because the mind must reconfigure itself: the rules relevant to one task have to be set aside and those for the other retrieved. Traces of the abandoned task may also linger and interfere with the new one. Each delay may last only a fraction of a second, but across a day of constant switching such delays add up.\n\nNot every combination of activities suffers equally. A well-practiced, largely automatic skill, such as walking, can usually accompany conversation with little interference. Trouble begins when both activities draw on the same limited resources. This is why a hands-free telephone call can still impair driving: the hands are free, but the attention is not.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what happens when people try to perform two demanding tasks at once?",
+          "opts": [
+            "Their focus moves between the tasks in quick succession.",
+            "They split their attention evenly between the two tasks.",
+            "They finish whichever task is simpler before starting the other.",
+            "Their attention improves as they become used to the situation."
+          ],
+          "skill": "detail",
+          "why": "The mind 'does not so much divide its attention as shift it, moving rapidly back and forth'. An even division is exactly the picture the passage rejects, and nothing is said about attention improving with practice in this paragraph."
+        },
+        {
+          "q": "Why does the author describe an experiment in which the tasks themselves are unchanged?",
+          "opts": [
+            "To show that the extra cost comes from alternating rather than from the tasks",
+            "To suggest that sorting numbers is harder than sorting letters",
+            "To argue that laboratory tasks are far too simple to reveal any real differences",
+            "To explain why some people believe they are skilled at multitasking"
+          ],
+          "skill": "function",
+          "why": "Because the tasks are identical in both conditions, the slower and less accurate performance can only be blamed on switching between them. The experiment does not compare the difficulty of the two tasks."
+        },
+        {
+          "q": "The word \"reconfigure\" in the passage is closest in meaning to",
+          "opts": [
+            "reorganize",
+            "reconsider",
+            "relax",
+            "repeat"
+          ],
+          "skill": "vocabulary",
+          "why": "The mind has to rearrange its settings: one set of rules is put aside and another is brought in. 'Reconsider' and 'relax' do not describe this change of arrangement."
+        },
+        {
+          "q": "Based on the passage, which pair of activities would probably interfere with each other the least?",
+          "opts": [
+            "An expert knitter knitting while listening to a radio play",
+            "A student writing an essay while chatting on the phone",
+            "A commuter reading a report while following a podcast",
+            "An accountant adding up figures while counting visitors"
+          ],
+          "skill": "inference",
+          "why": "Like walking during a conversation, knitting is automatic for an expert, so it hardly competes with listening. The other pairs combine two activities that use the same resources, such as language or counting."
+        },
+        {
+          "q": "What does the final sentence imply about using a telephone while driving?",
+          "opts": [
+            "The main risk is mental rather than physical.",
+            "Hands-free equipment removes most of the danger.",
+            "Drivers who talk on the phone usually drive more slowly.",
+            "Short calls are much safer than long conversations."
+          ],
+          "skill": "inference",
+          "why": "Saying that 'the hands are free, but the attention is not' locates the problem in the mind: the call competes for attention. Hands-free equipment therefore does not remove the danger, and call length is not discussed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "music",
+      "title": "Music in Three-Minute Portions",
+      "text": "When Thomas Edison demonstrated his phonograph in 1877, he imagined it mainly as an office tool for dictating letters. Music turned out to be its most lasting use, and the machine changed music in return.\n\nEarly recording was purely mechanical. Performers crowded around a large horn, which channeled the vibrations of their sound onto a needle that cut a groove. Loud, piercing sounds registered well; soft or very low ones barely registered at all. Arrangers adapted, sometimes replacing the double bass with the tuba and placing singers nearer the horn than the instruments behind them. The format imposed a further discipline. A standard disc held only about three minutes of music per side, so longer works were shortened or divided, and popular songs settled into a length that, some historians argue, outlived the limitation itself.\n\nPerhaps the deepest change concerned listening itself. Before recording, a piece of music existed only in the moment of performance, and most people heard any particular work rarely. A record could be played again and again. Listeners came to know individual performances in detail, down to a singer's breathing, and young musicians could study a soloist's phrasing by repeating a passage until they could imitate it.",
+      "questions": [
+        {
+          "q": "Why does the author mention that Edison saw the phonograph as a tool for dictating letters?",
+          "opts": [
+            "To show that its most important role was not the one first foreseen",
+            "To explain why early recordings were made in offices",
+            "To suggest that Edison had little interest in music himself",
+            "To argue that dictation machines were later improved by working musicians"
+          ],
+          "skill": "function",
+          "why": "The next sentence says that music 'turned out to be its most lasting use', which contrasts with Edison's expectation. Nothing is said about where recordings were made or about Edison's personal tastes."
+        },
+        {
+          "q": "According to the second paragraph, why did some arrangers use a tuba in place of a double bass?",
+          "opts": [
+            "Its sound was more easily captured by the equipment.",
+            "It took up less space in front of the recording horn.",
+            "Listeners preferred its tone to that of string instruments.",
+            "It allowed singers to stand farther from the horn."
+          ],
+          "skill": "detail",
+          "why": "Very low, soft sounds 'barely registered', so a louder low instrument was substituted. Space, listener taste and the singers' position are not given as reasons."
+        },
+        {
+          "q": "The word \"piercing\" in the passage is closest in meaning to",
+          "opts": [
+            "shrill",
+            "rhythmic",
+            "distant",
+            "pleasant"
+          ],
+          "skill": "vocabulary",
+          "why": "Piercing sounds are sharp and penetrating, which is why they 'registered well' on mechanical equipment, in contrast with soft sounds."
+        },
+        {
+          "q": "What does the passage suggest about the length of popular songs?",
+          "opts": [
+            "It may reflect a technical limit that shaped habits beyond its own time.",
+            "It was chosen because audiences generally lost interest after three minutes.",
+            "It became longer as soon as discs could hold more music.",
+            "It was fixed by composers before recording was invented."
+          ],
+          "skill": "inference",
+          "why": "Songs 'settled into a length' set by the three-minute disc, a length that, according to some historians, 'outlived the limitation itself'. The point is that the habit lasted, not that songs grew longer immediately or that audiences demanded it."
+        },
+        {
+          "q": "What can be inferred about young musicians before recordings existed?",
+          "opts": [
+            "They had fewer chances to examine one specific performance closely.",
+            "They learned mainly by reading written descriptions of famous soloists.",
+            "They were discouraged from imitating more experienced players.",
+            "They heard music far more often than later generations did."
+          ],
+          "skill": "inference",
+          "why": "Before recording, music 'existed only in the moment of performance', so a passage could not be repeated for study. Records made that close, repeated listening possible. The passage says nothing about written descriptions or discouragement."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "economics",
+      "text": "Large firms can often produce goods more cheaply than small ones. This advantage [is] known as economies of scale. A factory [must] pay for [its] building and machines [whether] it makes a [hundred] items or ten thousand. When output [rises], these fixed costs are [shared] among more units, so [each] item costs less to make. Firms that buy in [bulk] can also demand [lower] prices from their suppliers.",
+      "why": [
+        "Verb in the passive 'is known as', agreeing with 'this advantage'.",
+        "Modal of obligation before the base verb 'pay'.",
+        "Possessive referring to 'a factory'.",
+        "Conjunction used with 'or': the cost is the same in both cases.",
+        "Number word before 'items', contrasted with 'ten thousand'.",
+        "Third-person singular verb for 'output': production increases.",
+        "Past participle in the passive 'are shared among': the costs are divided.",
+        "Determiner before the singular noun 'item'.",
+        "Fixed expression 'buy in bulk', meaning buy large quantities.",
+        "Comparative adjective before 'prices': big buyers pay less."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "housing",
+      "title": "Advertisement on a university housing website",
+      "body": "# Room Available Near Campus from September 1\nBright single room in a three-bedroom house on Linden Street, a ten-minute walk from the main gate.\n- $640 per month, including water and internet. Electricity is split equally among the three tenants.\n- Furnished with a bed, desk and wardrobe.\n- Shared kitchen and bathroom; small garden.\n- Quiet, non-smoking household (two graduate students).\n- Minimum stay: 12 months.\nContact Leila at 555-0148 to arrange a viewing. Viewings on weekday evenings only.",
+      "questions": [
+        {
+          "q": "Which cost is covered by the monthly rent?",
+          "opts": [
+            "Internet access",
+            "Electricity",
+            "Furniture repairs",
+            "Garden maintenance"
+          ],
+          "skill": "detail",
+          "why": "The rent includes 'water and internet'. Electricity is paid separately and shared among the tenants, and repairs and the garden are not mentioned as costs."
+        },
+        {
+          "q": "Who would the room probably suit best?",
+          "opts": [
+            "A non-smoker who needs a place for a whole year",
+            "A student who wants a room for one semester only",
+            "Someone who would like a private bathroom",
+            "Someone who can only visit on a Saturday"
+          ],
+          "skill": "inference",
+          "why": "The household is non-smoking and the minimum stay is twelve months. The bathroom is shared, and viewings are on weekday evenings only."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "recreation centre",
+      "title": "Notice at the equipment desk of a campus recreation centre",
+      "body": "# Equipment Desk: New Late-Return Policy\nFrom October 1, equipment borrowed from this desk (rackets, balls, yoga mats) must be returned by closing time on the same day.\n- Late returns: $2 per item for each day late.\n- Lost or damaged items: you will be charged the full replacement cost.\n- Unpaid fines over $10 will block your gym card until they are paid.\nFines can be paid at this desk by card only. If an item is already damaged when you borrow it, tell staff when you take it out, not when you bring it back.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the notice?",
+          "opts": [
+            "To explain new charges for equipment that is returned late or harmed",
+            "To announce that the equipment desk will close earlier from October",
+            "To tell members that they can now pay for all equipment loans by card",
+            "To ask members to report any damaged equipment they see in the gym"
+          ],
+          "skill": "purpose",
+          "why": "The notice sets out the 'new late-return policy': fines for late items and charges for lost or damaged ones. Card payment is mentioned only as the way to pay fines."
+        },
+        {
+          "q": "A student returns two rackets one day late. How much will she have to pay?",
+          "opts": [
+            "$4",
+            "$2",
+            "$10",
+            "The cost of two new rackets"
+          ],
+          "skill": "detail",
+          "why": "The fine is $2 per item for each day late, so two items for one day cost $4. Replacement cost applies only to lost or damaged items."
+        },
+        {
+          "q": "Why should borrowers report existing damage when they take an item out?",
+          "opts": [
+            "So that they are not charged for harm they did not cause",
+            "So that the desk can lend them a different, undamaged item instead",
+            "So that their gym card is not blocked by the staff",
+            "So that the item can be repaired before closing time"
+          ],
+          "skill": "inference",
+          "why": "Borrowers pay for damaged items, so reporting damage at the start shows it was already there. The gym card is blocked only for unpaid fines over $10."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "philosophy",
+      "text": "The Socratic method takes its name from the Athenian philosopher Socrates, who taught by asking questions rather than by lecturing. In a typical [exchange], he would ask someone for a [definition] of a familiar idea, such as [courage] or justice. He then [posed] further questions that [exposed] contradictions in the answer, [forcing] the speaker to revise it. The [process] seldom ended in a firm [conclusion]; its aim was to [replace] false confidence with [honest] inquiry.",
+      "why": [
+        "Noun after 'a typical' meaning a conversation in which two people speak in turn.",
+        "Noun after 'a ... of': Socrates asks what an idea means.",
+        "An abstract virtue paired with 'justice' as an example of a familiar idea.",
+        "Past tense verb collocating with 'questions': to pose a question.",
+        "Past tense verb meaning 'revealed', collocating with 'contradictions'.",
+        "Participle clause showing the result: the speaker was made to change the answer.",
+        "Noun after 'The': the whole sequence of questioning described above.",
+        "'A firm conclusion' is a final, settled answer; 'ended in' requires a noun.",
+        "Verb in the pattern 'replace X with Y'.",
+        "Adjective before 'inquiry', contrasting with 'false confidence'."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "physics",
+      "title": "More Than a Perfect Conductor",
+      "text": "In 1911 the Dutch physicist Heike Kamerlingh Onnes cooled mercury to a few degrees above absolute zero and found that its electrical resistance did not merely dwindle but vanished altogether. A current set flowing in such a material can, in principle, circulate indefinitely without any source of power. It would be natural to conclude that a superconductor is simply an idealized version of an ordinary metal, one in which whatever normally obstructs the flow of electrons has somehow been removed.\n\nThat conclusion proved incomplete. In 1933 researchers observed that a superconductor actively expels a magnetic field from its interior as it is cooled below its transition temperature. A merely perfect conductor would do no such thing; it would preserve whatever field happened to be inside it at the moment its resistance disappeared. The expulsion revealed that superconductivity is a distinct state of matter, with its own ordered behavior among the electrons, rather than the limiting case of ordinary conduction.\n\nThe practical obstacle has always been temperature. The magnets in hospital scanners rely on superconducting wire bathed in costly liquid helium. Materials discovered since the mid-1980s superconduct above the boiling point of far cheaper liquid nitrogen, yet their brittleness has kept them from displacing the older wire.",
+      "questions": [
+        {
+          "q": "The word \"dwindle\" in the passage is closest in meaning to",
+          "opts": [
+            "diminish",
+            "fluctuate",
+            "reverse",
+            "spread"
+          ],
+          "skill": "vocabulary",
+          "why": "The resistance did not just become smaller, it disappeared; 'dwindle' means gradually decrease. 'Fluctuate' would mean rise and fall."
+        },
+        {
+          "q": "What is the function of the last sentence of the first paragraph?",
+          "opts": [
+            "It presents a reasonable assumption that the passage goes on to qualify.",
+            "It summarizes the explanation that physicists accept today.",
+            "It explains why mercury had to be cooled to such extremely low temperatures.",
+            "It describes the practical uses that Kamerlingh Onnes predicted."
+          ],
+          "skill": "function",
+          "why": "The sentence offers a 'natural' conclusion, and the next paragraph opens with 'That conclusion proved incomplete'. It is set up in order to be corrected, not endorsed."
+        },
+        {
+          "q": "According to the second paragraph, how would a merely perfect conductor differ from a superconductor?",
+          "opts": [
+            "It would keep any magnetic field already inside it instead of pushing it out.",
+            "It would lose its resistance at a much higher temperature than a superconductor.",
+            "It would expel magnetic fields only when a current was flowing through it.",
+            "It would allow a current to circulate, but only for a limited time."
+          ],
+          "skill": "relationship",
+          "why": "A perfect conductor 'would preserve whatever field happened to be inside it', whereas a superconductor 'actively expels' the field. Temperature and the duration of currents are not the contrast drawn."
+        },
+        {
+          "q": "What can be inferred about physicists' understanding of superconductivity before 1933?",
+          "opts": [
+            "They could reasonably have treated it as conduction with every obstacle removed.",
+            "They already knew that superconductors push magnetic fields out of their interiors.",
+            "They doubted that the resistance of mercury had truly fallen to zero.",
+            "They believed it could occur only in liquids such as cooled mercury."
+          ],
+          "skill": "inference",
+          "why": "Until the expulsion of magnetic fields was observed, nothing contradicted the 'natural' view of a superconductor as an ideal ordinary metal. The passage presents the 1933 observation as new, and it does not question the 1911 result."
+        },
+        {
+          "q": "What does the passage imply about the materials discovered since the mid-1980s?",
+          "opts": [
+            "Their advantage in cooling cost is offset by a physical drawback.",
+            "They still need to be cooled with expensive liquid helium to work at all.",
+            "They have largely replaced the wire used in hospital scanners.",
+            "They do not expel magnetic fields as older superconductors do."
+          ],
+          "skill": "inference",
+          "why": "They work with 'far cheaper liquid nitrogen', yet 'their brittleness has kept them from displacing the older wire'. So the saving is outweighed by a mechanical weakness, and they have not replaced the older wire."
+        }
+      ]
+    }
+  ]
+}

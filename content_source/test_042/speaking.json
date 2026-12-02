@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are working as a student usher at the campus theater. Listen to the house manager and repeat what she says.",
+    "voice": "us_f2",
+    "sentences": [
+      "Please check every ticket at the door.",
+      "Latecomers have to wait in the lobby.",
+      "Use the small flashlights to show people to their seats.",
+      "If someone's sitting in the wrong seat, come and find me.",
+      "Keep the aisles completely clear, since people may need to leave in a hurry.",
+      "Anyone who steps out during the first act can't come back in until intermission begins.",
+      "If an audience member starts filming the performance, ask them politely to stop, and let me know if they refuse."
+    ]
+  },
+  "interview": {
+    "topic": "Privacy online",
+    "voice": "uk_m1",
+    "intro": "Thanks for taking part in our study on how young people think about privacy online. I'm going to ask you four questions. There are no right or wrong answers, so just tell me what you honestly think.",
+    "questions": [
+      {
+        "q": "To start with, what kind of personal information do you usually share online, for example on social media or when you sign up for apps and websites?",
+        "function": "personal experience",
+        "model": "I share quite a lot, to be honest. On social media I post photos from trips and sometimes from parties with friends, but I don't usually say exactly where I live. When I sign up for apps, I normally give my name, my email address and my birthday, because most apps ask for them. I try not to give my phone number unless it's really necessary, because I don't want lots of spam calls. My accounts are mostly private, so only people I know can see my posts.",
+        "stronger": "Probably more than I'd like to admit. On social media I'm fairly careful: my accounts are private, I don't tag locations, and I tend to post things a few days after they've happened rather than in real time. Apps are a different story, though. Whenever I sign up for something, I just hand over my name, email and date of birth without thinking, and I almost never read what I'm agreeing to. Last month I noticed that a simple flashlight app wanted access to my contacts, which seemed ridiculous, so I deleted it. That made me realize how much I give away on autopilot.",
+        "tips": [
+          "Mention both parts of the question: social media and signing up for apps or websites.",
+          "Name specific kinds of information, such as photos, location or your date of birth.",
+          "A short honest admission, like 'more than I'd like to admit', sounds natural and gives you something to explain."
+        ]
+      },
+      {
+        "q": "Would you rather use a free app that collects data about you, or pay a small monthly fee for a similar app that doesn't? Why?",
+        "function": "preference",
+        "model": "For most apps, I would choose the free version. As a student I don't have much money, and small monthly fees add up quickly if you have several apps. Also, I think most of the data these apps collect is not very sensitive, like which videos I watch. However, for something more personal, like a health app or a banking app, I would be willing to pay. In those cases my information is more private, so I think it's worth spending a little money to protect it.",
+        "stronger": "It honestly depends on what the app knows about me. For something like a music or news app, I'd stick with the free version. The data is fairly harmless, and as a student I can't justify a dozen small subscriptions that quietly add up. But for anything that tracks my health, my location or my messages, I'd happily pay. I used a free sleep-tracking app for a while, and when I read that it shared data with advertisers, I switched to a paid one the same week. The way I see it, if you're not paying for the product, your information probably is the product.",
+        "tips": [
+          "You can choose a middle position, but make the rule clear: free for some apps, paid for others.",
+          "Give a reason connected to your own life, such as a student budget.",
+          "Use 'would' or 'I'd' because you are talking about a choice, not a fact."
+        ]
+      },
+      {
+        "q": "Some schools and universities monitor what students do on devices they provide, even when students use them at home. Do you think this is reasonable?",
+        "function": "opinion",
+        "model": "I think it's reasonable only up to a point. If a school gives students a laptop, it has some right to make sure the laptop is used safely, for example by blocking dangerous websites. But I don't think schools should watch everything students do at home. Students also use these laptops for personal things, like messaging their families, and that should stay private. In my opinion, schools should explain clearly what they monitor, and they should only collect information that is really needed for safety or for schoolwork.",
+        "stronger": "I'd say it's reasonable within clear limits, but those limits are often missing. A school that lends out laptops has a legitimate interest in blocking harmful sites or checking that the device isn't being misused. The problem is that monitoring software doesn't switch off at the end of the school day, and for many students the school laptop is the only computer they have at home. So it ends up capturing private messages and searches that have nothing to do with school. If schools want to monitor devices, they should say exactly what is collected, keep it for a short time, and stop tracking outside school hours.",
+        "tips": [
+          "Avoid a simple yes or no; say under what conditions monitoring is acceptable.",
+          "Point out who is affected, for example students who have no other computer at home.",
+          "End with a clear suggestion about what schools should do."
+        ]
+      },
+      {
+        "q": "Some people say online privacy is already a lost cause, so there's no point worrying about it. How far do you agree, and how might attitudes toward privacy change?",
+        "function": "evaluation",
+        "model": "I don't really agree that it's a lost cause. It's true that companies already have a lot of information about us, and we can't get all of it back. But that doesn't mean we should stop caring. We can still make choices, like using privacy settings or avoiding apps that collect too much. In the future, I think people will become more careful, especially after big data leaks. I also hope governments will make stronger laws, so that companies have to protect our information better.",
+        "stronger": "I understand why people feel that way, but I think 'lost cause' is the wrong conclusion. Yes, a huge amount of our data is already out there, and we can't undo that. But privacy isn't all or nothing. Every setting you change or app you refuse still limits what can be collected from now on. As for the future, I suspect attitudes will split. Many people will keep trading data for convenience, but I think the generation that grew up online is becoming more selective, partly because they've seen what happens when old posts resurface. And if regulation keeps tightening, privacy might shift from a personal effort to something we simply expect by default.",
+        "tips": [
+          "Answer both parts: first evaluate the 'lost cause' claim, then make a prediction.",
+          "Use language for partial agreement, such as 'I understand why...' and 'but'.",
+          "Make your prediction cautious and give a reason for it, for example new laws or experience of data leaks."
+        ]
+      }
+    ]
+  }
+}

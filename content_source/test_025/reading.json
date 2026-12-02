@@ -1,0 +1,414 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "zoology",
+      "text": "The giraffe has the longest neck of any living animal. Surprisingly, it [contains] only seven bones, the [same] number found in a mouse [or] a human, but each one can be [longer] than twenty-five centimeters. For many years, scientists [assumed] that the neck evolved so that giraffes [could] reach leaves that other [animals] could not. Some researchers now [argue] that males also use their necks as [weapons], swinging them [against] rivals in contests over mates.",
+      "why": [
+        "Verb for the subject 'it' (the neck) followed by an object: the neck 'contains' bones.",
+        "'The same number' — the comparison with a mouse and a human shows the number is identical.",
+        "Conjunction joining two examples, 'a mouse or a human'.",
+        "Comparative adjective needed before 'than'.",
+        "Past-tense verb for 'scientists'; 'for many years' and 'now' show an older belief.",
+        "Modal before the base verb 'reach' in a purpose clause after 'so that'.",
+        "'Other animals' — the creatures that cannot reach the high leaves.",
+        "Plural reporting verb for 'researchers', followed by a 'that' clause stating a claim.",
+        "Males use their necks as tools for fighting; a plural noun after 'as'.",
+        "Preposition after 'swinging them': the neck strikes 'against' rivals."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "medicine and health",
+      "text": "An allergy is a reaction of the immune system to a substance that is normally harmless. When a sensitive [person] meets pollen, dust or certain [foods], the body mistakes the substance [for] a threat and [releases] chemicals such as histamine. [These] chemicals cause the familiar [symptoms] of sneezing, itching and [swelling]. Most allergies are [mild], but a severe reaction can affect [breathing] and requires [immediate] medical treatment.",
+      "why": [
+        "Noun after 'a sensitive'; the subject of 'meets'.",
+        "Plural noun in a list of common allergens after 'certain'.",
+        "Fixed pattern 'mistake something for something else'.",
+        "Second verb joined by 'and' to 'mistakes'; the body lets out chemicals.",
+        "Determiner pointing back to the chemicals just mentioned.",
+        "Noun for the signs of an illness; sneezing and itching are examples.",
+        "Third item in a list of '-ing' nouns; puffiness of the skin is a typical reaction.",
+        "Adjective contrasting with 'severe' after 'but'.",
+        "A vital function that a severe reaction can affect; '-ing' noun after 'affect'.",
+        "Adjective before 'medical treatment'; a severe reaction needs help at once."
+      ],
+      "alt": { "5": ["those"] }
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "transport",
+      "title": "Posts in an online neighborhood group",
+      "body": "# Fernhill Community Forum\n**Nadia R.** · 3 h\nI'm moving to Fernhill next month and will be working downtown. Is it realistic to commute by bike in winter, or should I just get a bus pass?\n**Callum B.** · 2 h\nVery doable! The river path is lit at night, and the city clears the snow from it by 7 a.m. on weekdays. It takes me about 25 minutes to get to the center.\n**Ines V.** · 1 h\nAgree with Callum, with one warning: the path isn't cleared on weekends, so it can be a mess after a Friday snowfall. Also, the bike racks at Central Station are full by 8. If you're going that way, rent a bike locker. They're $10 a month.",
+      "questions": [
+        {
+          "q": "Why did Nadia write her post?",
+          "opts": [
+            "To get advice about how to travel to work in winter",
+            "To ask neighbors where she can buy a monthly bus pass",
+            "To complain that the river path is not cleared of snow",
+            "To find someone who will cycle downtown with her each day"
+          ],
+          "skill": "purpose",
+          "why": "Nadia asks whether commuting by bike in winter is realistic or whether she should take the bus instead. She does not ask where to buy a pass, and it is Ines, not Nadia, who mentions the path not being cleared."
+        },
+        {
+          "q": "What can be inferred about the river path on a Saturday morning after heavy snow on Friday?",
+          "opts": [
+            "It may still be covered with snow.",
+            "It will be cleared later than usual, by 10 a.m.",
+            "It will be closed to cyclists for the whole day.",
+            "It will be too dark for cyclists to use safely."
+          ],
+          "skill": "inference",
+          "why": "Ines says the path 'isn't cleared on weekends, so it can be a mess after a Friday snowfall'. Nothing is said about a later clearing time or a closure, and Callum says the path is lit."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "community services",
+      "title": "Webpage: Northgate Tool Library",
+      "body": "# Northgate Tool Library: Borrowing Rules\nAnyone with a Northgate Public Library card can borrow from our collection of over 400 tools, from ladders to tile cutters.\n- You may have up to three tools out at a time. Loans last seven days.\n- Before borrowing any power tool for the first time, you must complete a free 20-minute safety session. Sessions run every Saturday at 11 a.m. No booking is needed.\n- Loans can be renewed once online, unless another member has placed a hold on the tool.\n- Please return tools clean. Items returned with paint, mud or cement on them will be cleaned by staff for a $5 charge.\n- Report lost or broken tools at once. Normal wear and tear is never charged.",
+      "questions": [
+        {
+          "q": "Akira has borrowed garden tools before. Now he wants to borrow an electric sander. What must he do first?",
+          "opts": [
+            "Attend a short safety session",
+            "Reserve a place in a Saturday session online",
+            "Return the garden tools he borrowed earlier",
+            "Apply for a Northgate Public Library card"
+          ],
+          "skill": "detail",
+          "why": "A sander is a power tool, and anyone borrowing a power tool for the first time 'must complete a free 20-minute safety session'. No booking is needed, so reserving a place online is wrong."
+        },
+        {
+          "q": "A member wants to keep a ladder for a second week, but someone else has placed a hold on it. What will most likely happen?",
+          "opts": [
+            "The member will need to bring the ladder back on time.",
+            "The renewal will be accepted for a five-dollar charge.",
+            "The other member will be offered a different ladder.",
+            "The member will be allowed to renew it at the desk."
+          ],
+          "skill": "inference",
+          "why": "Loans can be renewed once 'unless another member has placed a hold on the tool', so this loan cannot be extended and the ladder must be returned when it is due. The five-dollar charge is for cleaning dirty tools."
+        },
+        {
+          "q": "According to the webpage, what should a borrower do if a drill stops working during ordinary use?",
+          "opts": [
+            "Tell the tool library about it right away",
+            "Keep using other tools until the loan period ends",
+            "Pay five dollars when the drill is returned",
+            "Take the safety session again before borrowing more"
+          ],
+          "skill": "detail",
+          "why": "Borrowers must 'report lost or broken tools at once', and 'normal wear and tear is never charged', so no payment is expected. The five-dollar charge applies only to tools returned dirty."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "astronomy",
+      "title": "Losing the Stars to Streetlights",
+      "text": "Astronomers have always needed darkness, but darkness is becoming scarce. Light from streets, buildings and vehicles does not simply travel upward and disappear. Much of it is scattered by molecules and dust in the atmosphere, producing a faint glow over towns and cities known as skyglow. Against this brightened background, dim objects such as distant galaxies become impossible to pick out, much as a candle is hard to see in a sunlit room.\n\nFor this reason, major observatories have been built on remote mountaintops, far from population centers and above much of the dust and moisture of the lower atmosphere. Yet even these sites are not entirely safe, since the glow of a large city can be detected more than a hundred kilometers away.\n\nThe switch to LED street lighting has created a new difficulty. Older sodium lamps gave off light in a very narrow band of yellow, which astronomers could block with filters while leaving other colors untouched. White LEDs, by contrast, emit across the whole visible spectrum, including blue light, which the atmosphere scatters especially strongly. Some communities near observatories have therefore adopted rules requiring shielded, warm-colored lamps, showing that skyglow can be reduced without leaving streets in darkness.",
+      "questions": [
+        {
+          "q": "The word \"scarce\" in the passage is closest in meaning to",
+          "opts": [
+            "hard to find",
+            "more valuable",
+            "less certain",
+            "very dangerous"
+          ],
+          "skill": "vocabulary",
+          "why": "The rest of the passage explains how artificial light is reducing the amount of true darkness, so darkness is becoming scarce, that is, hard to find."
+        },
+        {
+          "q": "Why does the author mention a candle in a sunlit room?",
+          "opts": [
+            "To illustrate how a bright background hides faint light",
+            "To suggest that skyglow is strongest during the daytime",
+            "To compare the brightness of galaxies with ordinary flames",
+            "To show that indoor lighting adds to the problem of skyglow"
+          ],
+          "skill": "function",
+          "why": "The comparison follows the statement that dim objects are impossible to pick out against a brightened background. A candle is equally hard to see when the whole room is already bright."
+        },
+        {
+          "q": "According to paragraph 2, why are major observatories placed on remote mountaintops?",
+          "opts": [
+            "They are far from city lights and above much of the hazy air.",
+            "Their height brings telescopes much closer to distant galaxies.",
+            "Laws there forbid any kind of outdoor lighting at night.",
+            "The mountains around them block all light from nearby cities."
+          ],
+          "skill": "detail",
+          "why": "Observatories are built 'far from population centers and above much of the dust and moisture of the lower atmosphere'. The passage adds that city glow can still reach them, so the mountains do not block all light."
+        },
+        {
+          "q": "What can be inferred about the older sodium street lamps?",
+          "opts": [
+            "They caused fewer problems for astronomers than white LEDs do.",
+            "They produced a stronger skyglow than modern LED lamps.",
+            "They were banned near observatories before LEDs were invented.",
+            "They gave off a mixture of yellow and blue light at night."
+          ],
+          "skill": "inference",
+          "why": "Sodium light fell in a narrow yellow band that astronomers 'could block with filters', whereas LED light covers the whole spectrum and 'has created a new difficulty'. Sodium lamps were therefore easier for astronomers to deal with."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Artificial light hides faint objects, and new lighting has made this harder to manage.",
+            "Observatories on mountaintops are no longer useful because of growing cities.",
+            "LED lamps should be replaced by sodium lamps in every town near an observatory.",
+            "Blue light from distant galaxies is scattered more strongly than yellow light."
+          ],
+          "skill": "main_idea",
+          "why": "The passage explains how skyglow hides dim objects, how observatories try to escape it, and why LED lighting is harder to filter, ending with a possible remedy. It does not say observatories are useless or call for a return to sodium lamps."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "chemistry",
+      "title": "Acids, Bases and the pH Scale",
+      "text": "Lemon juice, vinegar and the liquid in a car battery are all acids, while soap, baking soda and household ammonia are bases. Chemists define the two groups by how they behave in water: an acid releases hydrogen ions, which are hydrogen atoms that have lost their electron, whereas a base removes them, often by combining with them to form water.\n\nThe strength of an acid or base is expressed on the pH scale, which usually runs from 0 to 14. Pure water, with a pH of 7, is neutral. Values below 7 are acidic, and values above 7 are basic. The scale is easy to misread, however, because each step represents a tenfold change. A solution with a pH of 3 is therefore not slightly more acidic than one with a pH of 4 but ten times more so, and a hundred times more acidic than one with a pH of 5.\n\nWhen an acid and a base are mixed in suitable amounts, they cancel each other out in a process called neutralization, producing water and a salt. This reaction has many everyday uses. Gardeners spread lime on soil that has become too acidic for their crops, and people with heartburn swallow antacid tablets, which contain a mild base, to counter excess stomach acid.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what distinguishes an acid from a base?",
+          "opts": [
+            "Whether it adds hydrogen ions to water or takes them away",
+            "Whether it is found in foods or in household cleaning products",
+            "Whether it produces electricity when it is placed in a battery",
+            "Whether its hydrogen atoms still have their electrons or not"
+          ],
+          "skill": "detail",
+          "why": "Chemists define the groups 'by how they behave in water': an acid releases hydrogen ions and a base removes them. Foods and cleaners appear only as examples, and the electron detail describes what an ion is, not the difference between the groups."
+        },
+        {
+          "q": "Based on the information in paragraph 2, how does a solution with a pH of 2 compare with one with a pH of 4?",
+          "opts": [
+            "It is a hundred times more acidic.",
+            "It is twice as acidic.",
+            "It is slightly more acidic.",
+            "It is less acidic."
+          ],
+          "skill": "inference",
+          "why": "Each step on the scale is a tenfold change, and lower values are more acidic. Two steps therefore mean ten times ten, a hundredfold difference, just as the passage shows for pH 3 and pH 5."
+        },
+        {
+          "q": "Why does the author mention gardeners and antacid tablets?",
+          "opts": [
+            "To give everyday examples of neutralization",
+            "To warn that strong bases can damage plants",
+            "To show that salts are useful in medicine",
+            "To explain how the pH of soil is measured"
+          ],
+          "skill": "function",
+          "why": "Right after saying neutralization 'has many everyday uses', the author gives two cases in which a base is used to cancel out an acid: lime on acidic soil and antacids against stomach acid."
+        },
+        {
+          "q": "The word \"counter\" in the passage is closest in meaning to",
+          "opts": [
+            "offset",
+            "measure",
+            "produce",
+            "detect"
+          ],
+          "skill": "vocabulary",
+          "why": "Antacids contain a base that cancels out the extra acid, so they counter, or offset, its effect. They do not measure or detect it."
+        },
+        {
+          "q": "What can be inferred about acidic soil after lime has been added to it?",
+          "opts": [
+            "Its pH value has moved closer to 7.",
+            "It has become more acidic than before.",
+            "Its pH value has risen far above 14.",
+            "It no longer contains any water at all."
+          ],
+          "skill": "inference",
+          "why": "Lime is used on soil that is 'too acidic', and neutralization cancels acid out. The soil therefore becomes less acidic, so its pH rises toward the neutral value of 7."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "biology",
+      "text": "Plants can tell which way is down. Roots grow [toward] the pull of gravity, [while] stems grow away from [it]. This response [is] called gravitropism. Special [cells] in the root tip contain [heavy] grains of starch. When a [plant] is turned on its side, [these] grains slowly sink to the [new] bottom of each cell. The plant [then] changes its growth so that the root bends downward again.",
+      "why": [
+        "Preposition of direction: roots grow in the direction of gravity.",
+        "Conjunction contrasting roots with stems.",
+        "Pronoun referring back to 'the pull of gravity'.",
+        "Verb 'be' in the passive 'is called'.",
+        "Plural noun; the root tip is made of cells.",
+        "Adjective explaining why the grains sink.",
+        "Noun after 'a'; the whole plant is turned over.",
+        "Determiner pointing back to the starch grains just mentioned.",
+        "Adjective: after the plant is turned, a different side of the cell is the bottom.",
+        "Adverb of sequence: after the grains sink, the plant changes its growth."
+      ],
+      "alt": { "8": ["those"], "10": ["thus"] }
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "student housing",
+      "title": "Posts in a residence hall group",
+      "body": "# Lakeside Hall Residents\n**Omar F.:** Is there anywhere I can practice guitar? My roommate has exams this week, and I don't want to bother him.\n**Hana L.:** The music building has small practice rooms. Any student can use one for an hour. Just show your student card at the front desk.\n**Jae-won P.:** The games room in our basement is usually empty after 9 p.m. Ask the hall manager first, though.",
+      "questions": [
+        {
+          "q": "Why did Omar write his post?",
+          "opts": [
+            "He wants a place to play music without disturbing anyone.",
+            "He wants to find a guitar teacher who lives in the hall.",
+            "He wants someone to help him study for his exams.",
+            "He wants to join a music group in the music building."
+          ],
+          "skill": "purpose",
+          "why": "Omar asks where he can practice because his roommate has exams and he does not want to bother him. It is the roommate, not Omar, who has exams."
+        },
+        {
+          "q": "What does a student need in order to use a practice room?",
+          "opts": [
+            "A student card",
+            "The hall manager's permission",
+            "A booking made the day before",
+            "A note from a music teacher"
+          ],
+          "skill": "detail",
+          "why": "Hana says, 'Just show your student card at the front desk.' Permission from the hall manager is needed for the games room, not the practice rooms."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "shared facilities",
+      "title": "Instructions above a kitchen sink in an office",
+      "body": "# How to Use the Shared Dishwasher (Staff Kitchen, Floor 2)\n1. Scrape leftover food into the green bin. Do not rinse plates in the sink.\n2. Put cups on the top rack and plates on the bottom rack. Knives go in handle first.\n3. Add one tablet from the box under the sink. Never use washing-up liquid.\n4. Press START. A full cycle takes 90 minutes.\n5. If the light says CLEAN, please empty the machine before you add your dirty dishes.\nProblems with the machine? Email Lucy Tran in Room 214.",
+      "questions": [
+        {
+          "q": "What should people do with leftover food on their plates?",
+          "opts": [
+            "Put it in the green bin",
+            "Rinse it off in the sink",
+            "Leave it for the machine",
+            "Take it to Room 214"
+          ],
+          "skill": "detail",
+          "why": "Step 1 says to scrape leftover food into the green bin and not to rinse plates in the sink."
+        },
+        {
+          "q": "What should a person do if the light on the machine says CLEAN?",
+          "opts": [
+            "Take out the clean dishes first",
+            "Press START again right away",
+            "Wait another 90 minutes",
+            "Add one more tablet"
+          ],
+          "skill": "detail",
+          "why": "Step 5 says that if the light says CLEAN, you should empty the machine before adding your dirty dishes. Ninety minutes is the length of a cycle."
+        },
+        {
+          "q": "Who is Lucy Tran most likely to be?",
+          "opts": [
+            "The person who deals with problems with the machine",
+            "The person who washes the dishes in the kitchen",
+            "A worker who sells dishwasher tablets",
+            "A cleaner who works on Floor 2 every day"
+          ],
+          "skill": "inference",
+          "why": "The instructions tell people to email Lucy Tran if there are problems with the machine, so she is probably responsible for it. Nothing says that she washes dishes or sells tablets."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "sociology",
+      "text": "Sociologists use the term social capital to describe the value of people's networks of relationships. Volunteering is [often] cited as one of the [most] effective ways of building [it]. When residents [work] side by side on a [shared] project, they form ties [that] extend beyond their usual [circles] of family and colleagues. [Such] connections can later be [drawn] on to find work, exchange information or [organize] collective action. Critics caution, however, that such benefits flow mainly to people who already have the time to volunteer.",
+      "why": [
+        "Adverb of frequency between 'is' and the participle 'cited'.",
+        "Superlative in the pattern 'one of the most + adjective'.",
+        "Pronoun referring back to 'social capital'.",
+        "Plural verb for 'residents'; 'work side by side' is a fixed phrase.",
+        "Adjective before 'project': one project that all the residents take part in.",
+        "Relative pronoun introducing a clause that describes 'ties'.",
+        "Plural noun after 'usual'; 'circles of family' means the groups people normally mix with.",
+        "Determiner meaning 'connections of this kind'.",
+        "Past participle in the phrasal verb 'be drawn on', meaning 'be used as a resource'.",
+        "Base verb in a list after 'to find ... exchange ...'; you organize collective action."
+      ],
+      "alt": { "2": ["more"], "10": ["organise"] }
+    },
+    {
+      "type": "academic",
+      "topic": "agriculture and food science",
+      "title": "From the Andes to the World",
+      "text": "The potato was first domesticated in the Andes of South America, probably in the region of present-day southern Peru and northwestern Bolivia, several thousand years ago. Andean farmers developed a remarkable range of varieties, each suited to a particular altitude, soil or climate. They also invented ways of preserving the harvest. By leaving potatoes outside to freeze during the cold mountain nights and then pressing out the moisture as they thawed in the daytime sun, they produced a dried food that could be stored for years.\n\nSpanish ships carried the potato to Europe in the second half of the sixteenth century, but its acceptance was slow. Many Europeans were suspicious of a plant that grew from underground tubers rather than from seed, like the familiar grains, and that belonged to a family with poisonous members. In the eighteenth century, some rulers, among them Frederick the Great of Prussia, actively encouraged farmers to plant it.\n\nOnce adopted, the potato transformed diets. It yields far more food per unit of land than wheat or rye and grows well in cool, damp climates and poor soils. Yet European farmers tended to plant only a handful of varieties, a uniformity that left whole regions exposed when disease struck.",
+      "questions": [
+        {
+          "q": "Why does the author describe how Andean farmers froze and dried potatoes?",
+          "opts": [
+            "To show that they had found a way to keep food for long periods",
+            "To explain why potatoes could only be grown at high altitudes",
+            "To suggest that freezing improved the taste of certain varieties",
+            "To show how the potato was prepared for the voyage to Europe"
+          ],
+          "skill": "function",
+          "why": "The description illustrates the statement that Andean farmers 'invented ways of preserving the harvest'; the result was a food that 'could be stored for years'. Taste and the voyage to Europe are not discussed."
+        },
+        {
+          "q": "The word \"suspicious\" in the passage is closest in meaning to",
+          "opts": [
+            "distrustful",
+            "unaware",
+            "jealous",
+            "curious"
+          ],
+          "skill": "vocabulary",
+          "why": "Europeans did not trust the plant because it grew in an unfamiliar way and was related to poisonous plants, which is why its acceptance was slow. 'Suspicious' therefore means distrustful."
+        },
+        {
+          "q": "What can be inferred from paragraph 2 about European farmers in the sixteenth and seventeenth centuries?",
+          "opts": [
+            "Many of them saw no reason to replace crops they already knew.",
+            "Most of them were forbidden by their rulers to grow potatoes.",
+            "They first tried to grow potatoes from seed and then gave up.",
+            "They had found that potatoes grew badly in European soil."
+          ],
+          "skill": "inference",
+          "why": "Acceptance was slow because the plant seemed strange compared with 'the familiar grains', and only in the eighteenth century did rulers push farmers to grow it. Rulers encouraged rather than forbade it, and the passage says potatoes grow well even in poor soils."
+        },
+        {
+          "q": "According to paragraph 3, why did the potato change European diets once it was adopted?",
+          "opts": [
+            "It gave a larger harvest than grain from the same area of land.",
+            "It could be dried and kept for years in the Andean way.",
+            "It was the only crop that farmers could grow on poor soil.",
+            "It was protected from disease by being grown underground."
+          ],
+          "skill": "relationship",
+          "why": "The potato 'yields far more food per unit of land than wheat or rye' and suits cool, damp climates. The passage says it grows well in poor soils, not that it was the only crop that could, and it stresses its exposure to disease."
+        },
+        {
+          "q": "What does the author imply by contrasting European practice with that of Andean farmers?",
+          "opts": [
+            "The Andean variety of types gave a protection that Europe lacked.",
+            "Andean farmers had learned to cure the diseases of the potato.",
+            "European farmers chose their varieties for their resistance to disease.",
+            "European potatoes produced less food than the Andean types did."
+          ],
+          "skill": "inference",
+          "why": "Andean farmers grew 'a remarkable range of varieties', whereas Europeans planted 'only a handful', and this uniformity 'left whole regions exposed when disease struck'. The implication is that diversity offered a safeguard. Curing disease and yield differences are not mentioned."
+        }
+      ]
+    }
+  ]
+}

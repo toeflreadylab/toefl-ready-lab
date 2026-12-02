@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Do you know where the chess club meets these days?",
+      "pre": "Nobody seems to know", "chunks": ["where", "they've", "moved", "it to"], "post": ".",
+      "extra": ["have they"],
+      "sentence": "Nobody seems to know where they've moved it to.",
+      "focus": "embedded question with a final preposition",
+      "why": "An embedded question keeps statement word order (subject before verb), so 'have they' is wrong here. The preposition 'to' belongs to 'moved it to' and stays at the end."
+    },
+    {
+      "prompt": "Why is the café so empty today?",
+      "pre": "Most students", "chunks": ["seem to", "have gone", "home", "for the", "long weekend"], "post": ".",
+      "sentence": "Most students seem to have gone home for the long weekend.",
+      "focus": "perfect infinitive after 'seem'",
+      "why": "'Seem to have' + past participle describes an earlier action that we infer from the present situation. 'Home' follows the verb directly, and the time phrase comes last."
+    },
+    {
+      "prompt": "Did you finish the problem set?",
+      "pre": "Not yet. I", "chunks": ["wish", "I had", "started it", "a few days", "earlier"], "post": ".",
+      "extra": ["would have"],
+      "sentence": "Not yet. I wish I had started it a few days earlier.",
+      "focus": "'wish' + past perfect for past regret",
+      "why": "Regret about the past is expressed with 'wish' + past perfect ('I had started'), not 'would have'. The measure phrase 'a few days' comes before 'earlier'."
+    },
+    {
+      "prompt": "Why did the woman at the library desk stop you?",
+      "pre": "She", "chunks": ["asked", "whether", "I had", "returned", "the books", "I borrowed"], "post": "in May.",
+      "sentence": "She asked whether I had returned the books I borrowed in May.",
+      "focus": "reported yes/no question; contact relative clause",
+      "why": "A reported yes/no question uses 'whether' with statement order and a backshifted tense ('I had returned'). 'I borrowed in May' is a relative clause without 'that' describing 'the books'."
+    },
+    {
+      "prompt": "Is the new statistics handbook any good?",
+      "pre": "It's by far", "chunks": ["the clearest", "guide", "I've", "ever", "come", "across"], "post": ".",
+      "sentence": "It's by far the clearest guide I've ever come across.",
+      "focus": "intensified superlative with a relative clause",
+      "why": "'By far' strengthens the superlative 'the clearest'. The relative clause 'I've ever come across' follows the noun, with 'ever' between the auxiliary and the phrasal verb."
+    },
+    {
+      "prompt": "Why did the experiment take so long?",
+      "pre": "Each sample", "chunks": ["had to", "be left", "to dry", "overnight", "before", "being weighed"], "post": ".",
+      "alt": [["had to", "be left", "overnight", "to dry", "before", "being weighed"]],
+      "sentence": "Each sample had to be left to dry overnight before being weighed.",
+      "focus": "passive modal; passive gerund after a preposition",
+      "why": "'Had to be left' is a passive with a modal of obligation. After the preposition 'before', a gerund is needed, and because the samples are weighed by someone, it is passive: 'being weighed'. 'Left overnight to dry' is also acceptable."
+    },
+    {
+      "prompt": "What's holding up the library renovation?",
+      "pre": "The discovery of", "chunks": ["water damage", "beneath the", "old floor", "has pushed", "the opening", "back"], "post": "a whole term.",
+      "alt": [["water damage", "beneath the", "old floor", "has pushed", "back", "the opening"]],
+      "sentence": "The discovery of water damage beneath the old floor has pushed the opening back a whole term.",
+      "focus": "complex noun phrase as subject; separable phrasal verb",
+      "why": "The long subject 'the discovery of water damage beneath the old floor' takes a singular verb, 'has pushed'. With the phrasal verb 'push back', a noun object can go between the verb and the particle."
+    },
+    {
+      "prompt": "Was the field trip worth it?",
+      "pre": "Never", "chunks": ["have I", "seen", "so many", "bird species", "in a", "single afternoon"], "post": ".",
+      "extra": ["I have"],
+      "alt": [["in a", "single afternoon", "have I", "seen", "so many", "bird species"]],
+      "sentence": "Never have I seen so many bird species in a single afternoon.",
+      "focus": "negative inversion with 'never'",
+      "why": "When 'never' begins a sentence for emphasis, the auxiliary comes before the subject: 'have I seen'. The normal order 'I have' is therefore wrong."
+    },
+    {
+      "prompt": "How did the team deal with the coding error?",
+      "pre": "Having", "chunks": ["spotted", "the mistake,", "they", "reran", "the entire", "analysis"], "post": "from scratch.",
+      "sentence": "Having spotted the mistake, they reran the entire analysis from scratch.",
+      "focus": "perfect participle clause",
+      "why": "'Having spotted the mistake' is a reduced clause meaning 'after they had spotted the mistake'; its subject is the same as that of the main clause, 'they'."
+    },
+    {
+      "prompt": "How difficult was the final exam?",
+      "pre": "So", "chunks": ["demanding", "was", "the final", "that", "hardly anyone", "finished"], "post": "on time.",
+      "sentence": "So demanding was the final that hardly anyone finished on time.",
+      "focus": "inversion after 'so' + adjective",
+      "why": "When 'so' + adjective is placed first for emphasis, the verb comes before the subject ('was the final'), and the result clause follows with 'that'."
+    }
+  ],
+  "email": {
+    "scenario": "You live in Room 318 of Larkin Hall, a university residence. The radiator in your room stopped working last Thursday, and the room has been cold ever since, especially at night. You have final exams next month. Write an email to the university housing office.",
+    "to": "Housing Office",
+    "subject_hint": "No heating in my room",
+    "bullets": [
+      "Describe the problem and when it started",
+      "Explain how it is affecting you",
+      "Ask for a repair and say when you are available"
+    ],
+    "keywords": [
+      ["radiator", "heating", "cold", "not working", "since", "last thursday", "temperature", "broken"],
+      ["study", "sleep", "difficult", "exams", "library", "uncomfortable", "ill", "concentrate"],
+      ["repair", "fix", "maintenance", "technician", "as soon as possible", "available", "after", "enter"]
+    ],
+    "register": "formal",
+    "sample": "Subject: No heating in Room 318, Larkin Hall\n\nDear Housing Office,\n\nI am writing to report that the radiator in my room, 318 in Larkin Hall, has not worked since last Thursday. It stays cold even with the dial turned all the way up, and the room feels very cold at night.\n\nThis is making it hard to study in the evenings, and I have started staying in the library until it closes just to keep warm. With final exams next month, I am also worried about falling ill.\n\nCould you please arrange for maintenance to look at the radiator as soon as possible? I am in class most mornings, but I am usually in my room after three o'clock on weekdays. If it is easier, I am happy for a technician to enter while I am out.\n\nThank you for your help.\n\nKind regards,\nTariq Mansour",
+    "why_effective": [
+      "The first sentence states the purpose and gives the exact location and start date of the problem.",
+      "It describes the problem precisely (the radiator stays cold even on the highest setting), which helps maintenance prepare.",
+      "The effect on the writer is concrete and reasonable: studying in the library and worry before exams, without exaggeration.",
+      "The request is polite and specific, with clear times when the writer is available and permission to enter if that is easier.",
+      "The tone is formal and courteous throughout, which suits an email to an office the writer has not dealt with personally."
+    ],
+    "phrases": [
+      "I am writing to report that ...",
+      "... has not worked since last Thursday.",
+      "This is making it hard to ...",
+      "Could you please arrange for ... as soon as possible?",
+      "I am usually in my room after ...",
+      "If it is easier, I am happy for ... while I am out."
+    ],
+    "pitfalls": [
+      "Complaining angrily about the residence in general instead of describing this specific fault",
+      "Forgetting to give the room number and building, so the office cannot act on the request",
+      "Asking for a repair without saying when someone can get into the room"
+    ]
+  },
+  "discussion": {
+    "course": "Education Technology",
+    "professor": "Doctor Ferreira",
+    "prof_post": "Over the past decade, universities have moved more and more teaching online, and some commentators now predict that online courses will eventually replace most classroom teaching. Others argue that something essential is lost when students and teachers never share a room. What is your view? Can online courses replace classroom teaching, or will face-to-face learning remain necessary? Explain your reasoning.",
+    "students": [
+      {
+        "name": "Aisha",
+        "post": "I think online courses can replace most classroom teaching. When I took an online economics course, I could pause and replay any explanation I didn't understand, which is impossible in a lecture hall. I could also study at the times when I concentrate best. For many students, especially those who work, that flexibility matters more than sitting in a room."
+      },
+      {
+        "name": "Jonas",
+        "post": "I disagree. Online courses are fine for reading and watching, but many subjects depend on hands-on practice. You can't learn to run a lab experiment or perform on stage from a video. Also, in a classroom there is someone noticing when you fall behind. Online, it is much easier to quietly give up."
+      }
+    ],
+    "keywords": ["online", "classroom", "flexibility", "feedback", "interaction", "replay", "motivation", "hands-on", "instructor", "introductory"],
+    "sample": "I don't think online courses can fully replace classroom teaching, but I would draw the line in a different place from Jonas. What matters most is not the subject but the stage of learning. For introductory material, where students mainly need clear explanations and practice, online courses can work as well as lectures, and Aisha is right that being able to replay a difficult explanation is a real advantage. The problem comes later, when students have to apply what they know to messy, unfamiliar situations. In my statistics course last year, the recorded lectures were excellent, but I only understood how to choose the right test when our instructor looked at my project data and asked me questions I hadn't thought of. That kind of responsive feedback is hard to automate. So I would use online courses for the basics and save classroom time for the parts of learning that depend on interaction.",
+    "why_effective": [
+      "It takes a clear position in the first sentence and immediately signals a new angle: the stage of learning rather than the subject.",
+      "It engages with both classmates by name, accepting Aisha's point about replaying explanations while redrawing Jonas's line.",
+      "The personal example from a statistics course makes the abstract idea of 'responsive feedback' concrete and believable.",
+      "It ends with a practical proposal that follows logically from the argument instead of simply repeating the opening."
+    ],
+    "vocab": [
+      { "term": "draw the line", "meaning": "decide where one category or rule ends and another begins" },
+      { "term": "introductory material", "meaning": "the basic content taught at the start of a subject" },
+      { "term": "apply what you know", "meaning": "use knowledge in a real or new situation" },
+      { "term": "responsive feedback", "meaning": "comments that react to a particular student's own work or questions" },
+      { "term": "hard to automate", "meaning": "difficult for a computer program to do without a person" },
+      { "term": "hands-on practice", "meaning": "learning by actually doing something rather than reading or watching" },
+      { "term": "fall behind", "meaning": "fail to keep up with the work or with other students" }
+    ],
+    "structure_tip": "State your position with a new angle → concede a point to one classmate → give a concrete personal example → explain what it shows → end with a practical conclusion.",
+    "pitfalls": [
+      "Simply repeating Aisha's point about flexibility or Jonas's point about labs without adding a new idea",
+      "Giving a general list of advantages and disadvantages of online learning instead of answering whether it can replace classrooms",
+      "Using an example that is too vague, such as 'many students prefer online courses', without any specific detail"
+    ]
+  }
+}

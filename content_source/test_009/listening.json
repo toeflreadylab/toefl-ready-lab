@@ -1,0 +1,799 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "exams",
+      "text": "Have you seen the schedule for next week's midterms yet?",
+      "opts": ["It's posted on the course page.", "I saw a movie there last night.", "Yes, the one in the middle.", "Next week is too soon for me."],
+      "skill": "inference",
+      "why": "The speaker wants to know about the exam schedule. Saying where it is posted answers the real need. The other replies pick up 'seen', 'mid' and 'next week' without giving the information."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "careers",
+      "text": "I'm thinking of dropping by the career fair after lunch.",
+      "opts": ["Mind if I come along?", "I dropped it on the way here.", "Lunch is at twelve thirty.", "Careers take years to build."],
+      "skill": "inference",
+      "why": "The speaker shares a plan to visit the fair. Asking to join is a natural response. 'Dropping by' means visiting briefly; it has nothing to do with dropping an object."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday requests",
+      "text": "Could you keep an eye on my laptop while I grab a coffee?",
+      "opts": ["Sure, take your time.", "My eyes are fine, thanks.", "I'd rather have tea, actually.", "It's a brand-new laptop."],
+      "skill": "purpose",
+      "why": "'Keep an eye on' means watch something for someone. Agreeing and saying 'take your time' accepts the request. The other replies misunderstand 'eye' or answer as if offered a drink."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "coursework",
+      "text": "The lab report's due tomorrow, isn't it?",
+      "opts": ["No, they pushed it to Friday.", "It's in the chemistry building.", "Yes, I reported the problem to them.", "Tomorrow's fine for lunch."],
+      "skill": "inference",
+      "why": "The speaker is checking a deadline. The correct reply corrects the date: the deadline was moved later. The others confuse 'report' with reporting a problem or answer a 'where' question."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "food",
+      "text": "Why don't you try the new noodle place on Fifth Street?",
+      "opts": ["Good idea. Is it expensive?", "It opened at five, I think.", "I tried on a new coat there.", "Fifth Street is very long."],
+      "skill": "purpose",
+      "why": "'Why don't you...' is a suggestion. Accepting it and asking about the price is a natural reply. The distractors echo 'five', 'try' and 'street'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "studying",
+      "text": "I can't make it to the study group tonight.",
+      "opts": ["Should we move it to tomorrow?", "I made it myself.", "The group has five members.", "Tonight is very cold."],
+      "skill": "inference",
+      "why": "'Can't make it' means cannot attend. Offering to reschedule responds to that problem. 'I made it myself' misunderstands 'make it'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "transport",
+      "text": "Excuse me, is this the line for the shuttle to the airport?",
+      "opts": ["No, that one's over by the fountain.", "The airport is quite large.", "I'll draw a line right here.", "Yes, I flew last week."],
+      "skill": "purpose",
+      "why": "The speaker wants to know where to wait. The correct reply says this is the wrong line and shows where the right one is. The others repeat 'airport' and 'line' without helping."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "clubs",
+      "text": "Did you end up joining the photography club?",
+      "opts": ["Not yet. The meetings clash with my job.", "Yes, it ended a little after noon yesterday.", "I took that photo of the lake.", "The club room is next to the gym."],
+      "skill": "inference",
+      "why": "'Did you end up...' asks what finally happened. Explaining why he has not joined answers it. 'It ended' misunderstands 'end up'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus facilities",
+      "text": "The internet in this room keeps cutting out.",
+      "opts": ["Try sitting near the door. It's stronger there.", "Yes, I cut it out of the newspaper.", "The room is booked until five.", "I keep my phone in my bag."],
+      "skill": "inference",
+      "why": "The speaker is complaining about a weak connection. Suggesting a better place to sit offers a practical solution. The other replies pick up 'cutting out', 'room' and 'keeps'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "coursework",
+      "text": "Professor, would you mind if I recorded today's lecture?",
+      "opts": ["Not at all, as long as it's only for your own use.", "Today's lecture is about rivers.", "I recorded my score in the notebook.", "Yes, I don't mind the cold at all."],
+      "skill": "purpose",
+      "why": "'Would you mind if...?' asks for permission, and 'Not at all' gives it, here with a condition. The other replies echo 'lecture', 'record' and 'mind'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "everyday offers",
+      "text": "You've got a lot to carry. Need a hand?",
+      "opts": ["That'd be great. Could you take the top bag?", "No, I've already got two hands.", "I carried it all yesterday.", "My bag looks like my brother's."],
+      "skill": "purpose",
+      "why": "'Need a hand?' is an offer of help. Accepting and asking the person to carry one of the bags responds to the offer. 'I've got two hands' takes the idiom literally."
+    },
+    {
+      "type": "conversation", "topic": "campus security",
+      "context": "Listen to a conversation between a student and a campus security officer.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. I'd like to report a stolen bike. I locked it outside Fulton Library this morning, and now it's gone." },
+        { "voice": "au_m1", "text": "I'm sorry to hear that. Was it locked to the metal railing by the front steps?" },
+        { "voice": "us_f1", "text": "Yes, right next to the entrance." },
+        { "voice": "au_m1", "text": "Then it might not be stolen. Facilities removed all the bikes from that railing at noon. They're painting it this week." },
+        { "voice": "us_f1", "text": "They removed them? Nobody told me." },
+        { "voice": "au_m1", "text": "There have been signs up since Monday, but they're easy to miss. The bikes are being kept in the parking garage on Hill Road." },
+        { "voice": "us_f1", "text": "Oh, what a relief. So I don't need to fill out a report?" },
+        { "voice": "au_m1", "text": "Not yet. Just take your student card and your lock key to the garage office. If your bike isn't there, come back and we'll do the report." },
+        { "voice": "us_f1", "text": "Great. I'll head over there now." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student decide not to make a report?",
+          "opts": [
+            "She learns that university workers may have moved her bike.",
+            "She finds her bike in front of the library entrance.",
+            "She realizes that she forgot to lock her bike.",
+            "The officer tells her that reports take too long."
+          ],
+          "skill": "detail",
+          "why": "The officer explains that Facilities removed all the bikes from the railing because it is being painted, so her bike is probably in the garage, not stolen."
+        },
+        {
+          "q": "What does the student need to take to the garage office?",
+          "opts": [
+            "Her student card and her key",
+            "A completed report form",
+            "A photograph of her bike",
+            "One of the signs from the railing"
+          ],
+          "skill": "detail",
+          "why": "The officer tells her to 'take your student card and your lock key to the garage office'. A report is needed only if the bike is not there."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "pharmacy",
+      "context": "Listen to a conversation between a customer and a pharmacist.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. I got a message this morning saying my allergy prescription was ready, but the assistant says it isn't." },
+        { "voice": "uk_f1", "text": "I'm very sorry about that. Let me check. Ah, I see. The message went out automatically, but we're still waiting for your doctor's office to confirm the dose." },
+        { "voice": "us_m2", "text": "That's frustrating. I came all the way here by bus on my lunch break." },
+        { "voice": "uk_f1", "text": "I completely understand. I'll call the office myself right now. It usually takes about twenty minutes." },
+        { "voice": "us_m2", "text": "I have to be back at work by one." },
+        { "voice": "uk_f1", "text": "In that case, we could deliver it to your home this evening, at no charge." },
+        { "voice": "us_m2", "text": "Free delivery? That would actually be easier." },
+        { "voice": "uk_f1", "text": "Great. I'll just confirm your address. And I'll report the message problem so it doesn't happen again." },
+        { "voice": "us_m2", "text": "Thanks. I appreciate it." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the man unhappy at first?",
+          "opts": [
+            "He made a trip for medicine that was not ready.",
+            "His doctor had prescribed him the wrong dose.",
+            "The pharmacy charged him for a delivery.",
+            "The assistant was rude when he arrived."
+          ],
+          "skill": "main_idea",
+          "why": "He received a message that his prescription was ready and came by bus on his lunch break, but it was not ready. The dose has not been confirmed, which is different from being wrong."
+        },
+        {
+          "q": "What does the man decide to do?",
+          "opts": [
+            "Have the medicine brought to his home",
+            "Wait while the pharmacist calls his doctor",
+            "Return to the pharmacy after work",
+            "Ask his doctor for a new prescription"
+          ],
+          "skill": "detail",
+          "why": "He cannot wait twenty minutes because he must be back at work by one, so he accepts the offer of free delivery to his home this evening."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank employee.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hi. I opened a student account here last month, and I got a letter asking for proof that I'm enrolled." },
+        { "voice": "us_m1", "text": "That's right. To keep the account free of monthly fees, we need an enrollment letter from your university." },
+        { "voice": "au_f1", "text": "A friend told me I'd have until the end of the month, so I was going to bring it next week." },
+        { "voice": "us_m1", "text": "Let me look at your account. Hmm, actually, for accounts opened in August, the deadline is the fifteenth." },
+        { "voice": "au_f1", "text": "The fifteenth? That's this Friday." },
+        { "voice": "us_m1", "text": "I'm afraid so. After that, there's an eight-dollar monthly fee." },
+        { "voice": "au_f1", "text": "But the registrar's office takes three days to print those letters." },
+        { "voice": "us_m1", "text": "You can also download an enrollment letter from your student portal. We accept those." },
+        { "voice": "au_f1", "text": "Oh, perfect. I'll download it tonight and bring it in tomorrow." }
+      ],
+      "questions": [
+        {
+          "q": "What does the woman learn about the deadline?",
+          "opts": [
+            "It is sooner than she had thought.",
+            "It has already passed for her account.",
+            "It was recently moved to next week.",
+            "It depends on which university she attends."
+          ],
+          "skill": "detail",
+          "why": "She believed she had until the end of the month, but the employee says the deadline is the fifteenth, which is this Friday."
+        },
+        {
+          "q": "How will the woman most likely get the document she needs?",
+          "opts": [
+            "By downloading it from a university website",
+            "By asking the registrar's office to print it",
+            "By requesting a copy from the bank employee",
+            "By waiting for it to arrive in the mail"
+          ],
+          "skill": "prediction",
+          "why": "The registrar's office takes three days, which is too slow, so she says she will download the letter from her student portal tonight."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trip",
+      "context": "Listen to an announcement on a bus during a geology field trip.",
+      "voice": "us_m2",
+      "text": "OK, everyone, can I have your attention for a minute? We'll arrive at the Crestwood quarry in about ten minutes. Before you get off the bus, please take a hard hat from the box at the front. You must wear it the whole time you're inside the quarry, even during lunch. The quarry manager has also told us that anyone wearing open shoes, like sandals, won't be allowed past the gate. If that's you, you'll stay at the visitor center with Professor Ndiaye and look at the rock samples there. And please stay behind the yellow rope near the cliff walls. Loose rocks can fall without any warning.",
+      "questions": [
+        {
+          "q": "What must all students do before they leave the bus?",
+          "opts": [
+            "Pick up a hard hat",
+            "Change into boots",
+            "Sign a safety form",
+            "Eat their lunch"
+          ],
+          "skill": "detail",
+          "why": "The leader says, 'Before you get off the bus, please take a hard hat from the box at the front.' The hat must then be worn even during lunch."
+        },
+        {
+          "q": "What will happen to students who are wearing sandals?",
+          "opts": [
+            "They will spend the visit at the visitor center.",
+            "They will be lent boots at the quarry gate.",
+            "They will have to stay on the bus.",
+            "They will have to stay behind the rope."
+          ],
+          "skill": "detail",
+          "why": "Students in open shoes 'won't be allowed past the gate' and will stay at the visitor center with Professor Ndiaye. The rope is a rule for everyone inside the quarry."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "laboratory safety",
+      "context": "Listen to an instructor speaking at the start of a chemistry lab.",
+      "voice": "au_f1",
+      "text": "Before we begin today's experiment, a few safety points. You'll be heating a copper sulfate solution, so goggles are required from the moment you enter the lab until your glassware is washed and put away. Last week a few people took their goggles off during cleanup, and that's exactly when splashes happen. If your hair is longer than your shoulders, tie it back. There are hair bands on the front bench. Also, once your equipment is set up, raise your hand and wait. Nobody turns on a burner until I've checked the setup. If you finish early, write up your observations while they're still fresh.",
+      "questions": [
+        {
+          "q": "According to the instructor, when may students take off their goggles?",
+          "opts": [
+            "After their glassware has been cleaned and put away",
+            "As soon as they turn off their burners",
+            "When they start writing up their observations",
+            "Once the instructor has checked their equipment"
+          ],
+          "skill": "detail",
+          "why": "Goggles are required 'until your glassware is washed and put away'. The instructor checks the setup before heating starts, not at the end."
+        },
+        {
+          "q": "Why does the instructor mention last week's class?",
+          "opts": [
+            "To explain why a rule also applies during cleanup",
+            "To praise the students for working carefully",
+            "To remind students how the equipment is set up",
+            "To explain why hair bands are now provided"
+          ],
+          "skill": "function",
+          "why": "Some students removed their goggles during cleanup last week, 'and that's exactly when splashes happen', which is why goggles must stay on until everything is put away."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "department news",
+      "context": "Listen to an announcement made over an intercom in a university department.",
+      "voice": "us_f2",
+      "text": "Attention, students and faculty on the third floor. This is a correction to this morning's announcement about the guest lecture by Doctor Amara Osei. I said the lecture would be held in Room three twelve. That was a mistake. It will be in the Weller Auditorium on the ground floor, because more than a hundred people have registered. The time hasn't changed. It still begins at four p.m. Also, the reception afterward is now open to undergraduates as well as graduate students, so everyone is welcome. Sorry for any confusion.",
+      "questions": [
+        {
+          "q": "Why is the secretary making this announcement?",
+          "opts": [
+            "To correct where an event will take place",
+            "To say that a lecture has been cancelled",
+            "To change the starting time of a lecture",
+            "To ask students to register for a lecture"
+          ],
+          "skill": "purpose",
+          "why": "She says the earlier room number 'was a mistake' and gives the new location, the Weller Auditorium. She stresses that the time has not changed."
+        },
+        {
+          "q": "What has changed about the reception?",
+          "opts": [
+            "More students are now allowed to attend it.",
+            "It will now be held before the lecture begins.",
+            "It will take place in Room three twelve.",
+            "Only registered guests may attend it."
+          ],
+          "skill": "detail",
+          "why": "The reception 'is now open to undergraduates as well as graduate students', so a larger group can attend."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "climate and weather", "title": "How Lightning Forms",
+      "context": "Listen to part of a talk in a meteorology class.",
+      "voice": "us_m1",
+      "text": "OK, so today let's talk about lightning. Most of you have seen it, but how does a cloud actually produce electricity? Well, inside a tall storm cloud there are strong currents of air moving up and down. These currents carry water droplets, tiny ice crystals, and soft pellets of ice called graupel, and they keep crashing into one another. Each time they collide, a little electric charge is transferred. The light ice crystals tend to become positively charged, and they're carried up to the top of the cloud. The heavier graupel tends to become negative, and it collects lower down. So you end up with a cloud that's a bit like a giant battery: positive at one end, negative at the other. Now, air is actually a poor conductor of electricity, which is why the charge can build up for a while. But once the difference gets large enough, the air breaks down, a channel opens, and that's the flash you see. And here's something many people don't realize. Most lightning, sorry, I should say most lightning flashes, never reach the ground at all. They jump inside the cloud or between clouds. What about thunder? The flash heats the air in the channel to around thirty thousand degrees Celsius, several times hotter than the surface of the sun. That air expands so fast that it creates a shock wave, and that's the sound we hear.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How storm clouds become charged and produce lightning and thunder",
+            "Why lightning is more dangerous in some places than in others",
+            "How scientists measure the temperature of a lightning flash",
+            "Why ice crystals form only at the tops of storm clouds"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains how collisions separate charge in a cloud, how a flash forms, where most flashes go, and what causes thunder."
+        },
+        {
+          "q": "According to the professor, where does negative charge usually collect in a storm cloud?",
+          "opts": [
+            "In the lower part of the cloud",
+            "At the very top of the cloud",
+            "In the ground below the cloud",
+            "In the clear air between clouds"
+          ],
+          "skill": "detail",
+          "why": "The heavier graupel 'tends to become negative, and it collects lower down', while positive ice crystals rise to the top."
+        },
+        {
+          "q": "Why does the professor compare a storm cloud to a battery?",
+          "opts": [
+            "To show that opposite charges are kept apart in it",
+            "To explain how lightning stores energy for later storms",
+            "To suggest that lightning could be used to make power",
+            "To describe how water droplets carry electric current"
+          ],
+          "skill": "function",
+          "why": "He says the cloud is 'like a giant battery: positive at one end, negative at the other', a familiar image for separated charges."
+        },
+        {
+          "q": "What does the professor say about most lightning flashes?",
+          "opts": [
+            "They stay within or between clouds.",
+            "They strike the tallest nearby object.",
+            "They happen early in a storm.",
+            "They can be seen from far away."
+          ],
+          "skill": "detail",
+          "why": "He corrects himself and says most flashes 'never reach the ground at all. They jump inside the cloud or between clouds.'"
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "zoology", "title": "The Monarch Butterfly Migration",
+      "context": "Listen to part of a talk in a zoology class.",
+      "voice": "uk_f1",
+      "text": "Let's continue with animal migration, and today I want to focus on an insect, the monarch butterfly. Every autumn, monarchs from eastern Canada and the United States fly south to a small area of mountain forest in central Mexico. Some of them travel more than four thousand kilometers, which is remarkable for an animal that weighs less than a paper clip. But here's the really puzzling part. The butterflies that fly south have never been to Mexico before. In fact, no single monarch makes the full round trip. The ones that leave Mexico in spring lay eggs in the southern United States and then die. Their offspring continue north, and it takes three or four generations to get back to Canada. The last generation of the summer is different, though. These butterflies don't breed right away, and they can live for up to eight months instead of a few weeks. They're the ones that make the long journey south. So how do they find a place they've never seen? Researchers have shown that monarchs use the position of the sun, together with an internal clock, located partly in their antennae, that adjusts for the time of day. It's a bit like using a watch and the sun to work out which way is south. There's also evidence that they can sense the Earth's magnetic field, which may help them on cloudy days.",
+      "questions": [
+        {
+          "q": "What is the main topic of the talk?",
+          "opts": [
+            "How monarch migration works across generations and how monarchs navigate",
+            "Why the number of monarch butterflies in Mexico is falling",
+            "How monarchs choose the plants on which they lay their eggs",
+            "Why monarchs travel farther than any other kind of insect"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that the round trip takes several generations, that one long-lived generation flies south, and how the butterflies find their way."
+        },
+        {
+          "q": "What is unusual about the monarchs that fly south in autumn?",
+          "opts": [
+            "They live much longer than the other generations.",
+            "They have already made the journey once before.",
+            "They lay their eggs before they leave Canada.",
+            "They are larger than the spring butterflies."
+          ],
+          "skill": "detail",
+          "why": "The last summer generation does not breed right away and lives 'up to eight months instead of a few weeks'. These butterflies have never been to Mexico."
+        },
+        {
+          "q": "Why does the professor mention a watch?",
+          "opts": [
+            "To explain how monarchs use the sun to find direction",
+            "To show how many weeks the journey south takes",
+            "To describe when the monarchs leave Mexico",
+            "To compare the monarch's weight to a small object"
+          ],
+          "skill": "function",
+          "why": "Using a watch and the sun to find south is an everyday comparison for the monarch's sun position plus internal clock."
+        },
+        {
+          "q": "What does the professor imply about monarchs on cloudy days?",
+          "opts": [
+            "They may rely on a different sense to navigate.",
+            "They stop flying until the sun appears again.",
+            "They follow other butterflies that can see the sun.",
+            "Their internal clock stops working properly."
+          ],
+          "skill": "inference",
+          "why": "When the sun is hidden, its position cannot be used, so the ability to sense the magnetic field 'may help them on cloudy days'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus services",
+      "text": "Where can I buy stamps on campus?",
+      "opts": ["The bookstore sells them.", "Two stamps, please.", "I bought them yesterday.", "It's a nice campus."],
+      "skill": "purpose",
+      "why": "'Where...?' asks for a place. Only the reply naming the bookstore gives one."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "How often does the campus bus run?",
+      "opts": ["Every fifteen minutes.", "It runs to the station.", "The bus is blue.", "I ran there yesterday."],
+      "skill": "purpose",
+      "why": "'How often...?' asks about frequency. Only 'Every fifteen minutes' gives one; the others give a place or a color, or misuse 'run'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "offers",
+      "text": "Would you like the seat near the door?",
+      "opts": ["Sure, then I can leave early.", "The door is closed.", "I sat near it yesterday.", "No, it's a heavy door."],
+      "skill": "purpose",
+      "why": "This is an offer of a seat. Accepting it and giving a reason is the natural reply."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "small talk",
+      "text": "Thanks for lending me your umbrella.",
+      "opts": ["You're welcome. Keep it until tomorrow.", "It rained a lot last week.", "Yes, I lent it to her.", "My umbrella is blue."],
+      "skill": "purpose",
+      "why": "The speaker is thanking the listener. 'You're welcome' is the natural reply, and offering to let them keep it is friendly."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "shopping",
+      "text": "How much does it cost to print a page in the library?",
+      "opts": ["Ten cents a page.", "It's on the second floor.", "I printed it yesterday.", "Yes, a lot of pages."],
+      "skill": "purpose",
+      "why": "'How much...?' asks for a price. Only 'Ten cents a page' gives one."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "everyday requests",
+      "text": "Could you lend me a pen for a minute?",
+      "opts": ["Sure. Here you go.", "I'll be ready in a minute.", "My pen pal lives in Japan.", "I lend books to my friends."],
+      "skill": "purpose",
+      "why": "This is a request to borrow something. 'Sure. Here you go' hands over the pen. The others echo 'minute', 'pen' and 'lend'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "small talk",
+      "text": "Did you enjoy the concert last night?",
+      "opts": ["It was great, thanks.", "It starts at eight.", "I enjoy cooking.", "Last night was cold."],
+      "skill": "inference",
+      "why": "The question asks for an opinion about a past event. 'It was great' gives one; the others give a time or talk about something else."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "classes",
+      "text": "Who's in charge of the chess club this year?",
+      "opts": ["A third-year student named Omar.", "It meets on Fridays.", "I'm not very good at chess.", "This year is going fast."],
+      "skill": "purpose",
+      "why": "'Who...?' asks about a person. Only the reply naming a student answers it."
+    },
+    {
+      "type": "conversation", "topic": "music lessons",
+      "context": "Listen to a conversation between a student and his piano teacher.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, Helen. Do you have a minute?" },
+        { "voice": "au_f1", "text": "Sure, Daniel. What's up?" },
+        { "voice": "us_m1", "text": "My lesson is on Thursday at four. But my history class is going on a field trip that day, and we won't be back until six." },
+        { "voice": "au_f1", "text": "Oh, I see. Then let's find another time. Are you free on Friday?" },
+        { "voice": "us_m1", "text": "I have classes until two on Friday." },
+        { "voice": "au_f1", "text": "How about Friday at three, here in the music room?" },
+        { "voice": "us_m1", "text": "That works. Should I bring anything?" },
+        { "voice": "au_f1", "text": "Yes, bring the music for the spring concert. Then we can choose your piece." },
+        { "voice": "us_m1", "text": "OK. Thanks, Helen." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student need a new lesson time?",
+          "opts": [
+            "He will be away on a class trip.",
+            "His teacher is busy on Thursday.",
+            "He has a concert on Thursday afternoon.",
+            "His Friday classes end late."
+          ],
+          "skill": "detail",
+          "why": "His history class has a field trip on Thursday, and he won't be back until six, after his four o'clock lesson. His Friday classes only affect the new time."
+        },
+        {
+          "q": "What will the student bring to the lesson?",
+          "opts": [
+            "The music for the spring concert",
+            "A form for the field trip",
+            "His class schedule",
+            "A new music stand"
+          ],
+          "skill": "detail",
+          "why": "The teacher says, 'bring the music for the spring concert. Then we can choose your piece.'"
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "housing",
+      "context": "Listen to a conversation between a student and a housing officer.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi. I'd like to change from a double room to a single room next semester." },
+        { "voice": "uk_m1", "text": "Let me check. I'm sorry, all the single rooms are full right now." },
+        { "voice": "us_f2", "text": "Oh no. So what are my choices now?" },
+        { "voice": "uk_m1", "text": "You can put your name on the waiting list. Students often move out at the end of the semester." },
+        { "voice": "us_f2", "text": "How many people are on the list?" },
+        { "voice": "uk_m1", "text": "Five at the moment, so you'd be number six." },
+        { "voice": "us_f2", "text": "That's a lot. But OK, please add me." },
+        { "voice": "uk_m1", "text": "Sure. You can stay in your double room for now. If a single room opens, we'll email you, and you'll have two days to say yes." },
+        { "voice": "us_f2", "text": "Two days. OK, I'll check my email every day." }
+      ],
+      "questions": [
+        {
+          "q": "What does the student want?",
+          "opts": [
+            "A room without a roommate",
+            "A roommate for next semester",
+            "A place off campus",
+            "A job in the housing office"
+          ],
+          "skill": "main_idea",
+          "why": "She wants to change 'from a double room to a single room', that is, a room she does not share."
+        },
+        {
+          "q": "What will happen if a single room becomes free?",
+          "opts": [
+            "She will get an email about it.",
+            "She will have to pay extra for it.",
+            "She will move in the very next day.",
+            "She will need to visit the office."
+          ],
+          "skill": "detail",
+          "why": "The officer says, 'If a single room opens, we'll email you,' and she will then have two days to accept."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "careers",
+      "context": "Listen to a workshop leader at the career center.",
+      "voice": "us_m2",
+      "text": "Thanks for coming to today's resume workshop. Before you go, one important reminder. If you want a career advisor to check your resume before the job fair, you must upload it to the career center website by this Friday at noon. Advisors will not look at resumes that arrive after that time, because they need a week to read them all. If you miss the deadline, you can still come to the fair, but you'll have to bring your resume without any feedback. The job fair is next Friday in the main gym. See you there.",
+      "questions": [
+        {
+          "q": "What must students do by Friday at noon?",
+          "opts": [
+            "Upload their resumes online",
+            "Sign up for the job fair",
+            "Meet with a career advisor",
+            "Print copies of their resumes"
+          ],
+          "skill": "detail",
+          "why": "Students 'must upload it to the career center website by this Friday at noon' if they want feedback."
+        },
+        {
+          "q": "What will happen if a student misses the deadline?",
+          "opts": [
+            "No advisor will check the resume.",
+            "The student cannot go to the fair.",
+            "The student must pay a late fee.",
+            "The fair will be moved to the gym."
+          ],
+          "skill": "detail",
+          "why": "Advisors 'will not look at resumes that arrive after that time'. The student can still attend the fair."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "library",
+      "context": "Listen to an announcement in a university library.",
+      "voice": "au_m1",
+      "text": "Good afternoon, library visitors. This Saturday at two p.m., the library will hold a free workshop on how to repair old books. The workshop is in the Rare Books Room on the fourth floor. Places are limited to fifteen people, so you need to sign up at the information desk before Thursday. The workshop is only for current students and staff, so please bring your university card on the day. All tools and materials will be provided, so you don't need to bring anything else. Thank you.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "A workshop that people can join",
+            "A change to the library's hours",
+            "New books in the Rare Books Room",
+            "A job at the information desk"
+          ],
+          "skill": "main_idea",
+          "why": "The announcement describes a free book-repair workshop on Saturday and explains how to join it."
+        },
+        {
+          "q": "What do people need to do to join?",
+          "opts": [
+            "Register at the information desk",
+            "Bring their own repair tools",
+            "Arrive early on Saturday",
+            "Pay a small fee"
+          ],
+          "skill": "detail",
+          "why": "Visitors 'need to sign up at the information desk before Thursday'. Tools are provided, and the workshop is free."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "jobs",
+      "text": "I'd love to be a teaching assistant next term, but my schedule's already packed.",
+      "opts": ["Could you drop one of your electives?", "It's packed in a box upstairs.", "Next term starts in September.", "She assisted me last term."],
+      "skill": "inference",
+      "why": "A 'packed' schedule means there is no free time. Suggesting dropping a course offers a way around the problem. The other replies take 'packed' literally or answer a 'when' question."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "exams",
+      "text": "You're not seriously thinking of pulling an all-nighter before the final, are you?",
+      "opts": ["I don't see much choice, honestly.", "No, I pulled it out of my bag.", "The final was last night.", "I'm not serious about that class."],
+      "skill": "inference",
+      "why": "'Pulling an all-nighter' means studying through the night, and the speaker disapproves. The correct reply admits the plan and defends it. The others misread 'pulling', 'night' and 'seriously'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "coursework",
+      "text": "If I were you, I'd hold off on buying the textbook until after the first class.",
+      "opts": ["Good point. We might not even need it.", "I held it for about an hour.", "The first class is in Room ten.", "I already bought you a copy."],
+      "skill": "inference",
+      "why": "'Hold off on' means delay. The correct reply accepts the advice and gives a reason it is sensible. 'I held it' takes the phrasal verb literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "making plans",
+      "text": "So much for our picnic. Have you looked outside?",
+      "opts": ["I know. Want to eat in the lounge?", "Yes, our picnic was really so much fun.", "I'll look for the side door.", "There isn't much food left."],
+      "skill": "inference",
+      "why": "'So much for...' means the plan has been ruined, here probably by bad weather. Suggesting eating indoors responds to that. The picnic has not happened, so it cannot have been fun."
+    },
+    {
+      "type": "conversation", "topic": "housing",
+      "context": "Listen to a conversation between a student and a housing officer.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. I'm thinking of moving off campus in January, and I wanted to know the penalty for ending my lease early." },
+        { "voice": "uk_f1", "text": "Sure. Can I ask why? Is something wrong with the room?" },
+        { "voice": "us_m1", "text": "No, the room's fine. It's the cost. Rent here eats up most of what I earn at my part-time job." },
+        { "voice": "uk_f1", "text": "I see. Well, your timing might be good. One of our resident assistants graduates in December, and we're hiring a replacement for spring." },
+        { "voice": "us_m1", "text": "What does that involve, exactly?" },
+        { "voice": "uk_f1", "text": "You'd look after one floor, run a couple of events a month, and be on call a few nights a week. In exchange, your room is free." },
+        { "voice": "us_m1", "text": "Free? That would change everything. But am I even eligible? I've only lived here one semester." },
+        { "voice": "uk_f1", "text": "You'd need a minimum grade average and two references. There's no rule about how long you've lived here." },
+        { "voice": "us_m1", "text": "Then I'll hold off on the lease question and get my application in." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the student originally come to the housing office?",
+          "opts": [
+            "To ask what it would cost to leave his lease early",
+            "To complain about a problem with his room",
+            "To apply for a job as a resident assistant",
+            "To find out about cheaper rooms on campus"
+          ],
+          "skill": "purpose",
+          "why": "He opens by asking about 'the penalty for ending my lease early' because rent is too expensive. He says the room is fine, and he only hears about the job during the conversation."
+        },
+        {
+          "q": "What will the student most likely do next?",
+          "opts": [
+            "Apply to become a resident assistant",
+            "Move off campus in January",
+            "Look for a second part-time job",
+            "Wait a semester before deciding"
+          ],
+          "skill": "prediction",
+          "why": "Once he learns that the position comes with a free room and that he is eligible, he says he will 'get my application in' and put the lease question aside."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "travel",
+      "context": "Listen to a conversation between two friends.",
+      "turns": [
+        { "voice": "us_f2", "text": "So, are you in for the trip to the coast this weekend? Priya's got room in her car." },
+        { "voice": "au_m1", "text": "I don't know. I've got that statistics assignment hanging over my head, and honestly, money's a bit tight this month." },
+        { "voice": "us_f2", "text": "Fair enough. But hear me out. We're splitting the gas four ways, and Priya's aunt is letting us stay in her cottage for free." },
+        { "voice": "au_m1", "text": "Free? OK, that takes care of one problem. But the assignment's due Monday morning." },
+        { "voice": "us_f2", "text": "We're coming back Saturday evening, not Sunday. You'd have all of Sunday to work on it." },
+        { "voice": "au_m1", "text": "Hmm. I was planning to start it on Saturday, though." },
+        { "voice": "us_f2", "text": "So bring your laptop. It's a three-hour drive, and you're not driving. You could get a head start in the car." },
+        { "voice": "au_m1", "text": "You've really thought this through, haven't you? All right, count me in." }
+      ],
+      "questions": [
+        {
+          "q": "What are the man's concerns about the trip?",
+          "opts": [
+            "He is short of money and has work to finish.",
+            "He does not get along well with Priya.",
+            "He feels sick on long car journeys.",
+            "He has already been to the coast."
+          ],
+          "skill": "detail",
+          "why": "He mentions the statistics assignment 'hanging over my head' and says 'money's a bit tight this month'."
+        },
+        {
+          "q": "What does the man imply when he says, \"You've really thought this through, haven't you?\"",
+          "opts": [
+            "She has an answer for each of his worries.",
+            "She planned the whole trip without asking him.",
+            "He doubts that her plan will work.",
+            "He thinks the trip is too complicated."
+          ],
+          "skill": "inference",
+          "why": "The woman has answered every objection: free accommodation, shared gas, an early return and time to work in the car. He admits this and agrees to go."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "medicine and health", "title": "Blood Types",
+      "context": "Listen to part of a talk in a human biology class.",
+      "voice": "uk_m1",
+      "text": "Today we're turning to blood types, and I want to start with a historical puzzle. For centuries, doctors occasionally tried transferring blood from one person to another. Sometimes the patient recovered, and sometimes the patient had a severe reaction. Nobody could predict which would happen. The explanation came in nineteen oh one, when the Austrian scientist Karl Landsteiner showed that human blood falls into different groups. So what makes the groups different? It comes down to markers on the surface of red blood cells, called antigens. Type A blood carries the A antigen, type B carries the B antigen, type AB carries both, and type O carries neither. Now, here's the crucial part. Your immune system makes antibodies against whichever of these antigens you don't have. So if you're type A, your plasma contains antibodies against B. You can probably see where this is going. If a type A patient receives type B blood, those antibodies attack the donated cells and make them clump together. That's the reaction early doctors were seeing. This also explains why type O donors are often called universal donors. Their red cells carry no A or B antigens, so there's nothing for the patient's antibodies to attack. Mind you, that's a simplification. There's another marker, the Rh factor, which is why blood types are written as O positive, O negative, and so on. Strictly speaking, it's O negative red cells that can be given to almost anyone.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why early transfusions sometimes failed and how blood groups explain it",
+            "How Karl Landsteiner developed a test for diseases of the blood",
+            "Why type O blood is more common than the other blood types",
+            "How the immune system produces new red blood cells"
+          ],
+          "skill": "main_idea",
+          "why": "The professor starts with unpredictable reactions to early transfusions and uses antigens and antibodies to explain them, ending with universal donors."
+        },
+        {
+          "q": "According to the professor, what does the plasma of a person with type A blood contain?",
+          "opts": [
+            "Antibodies against the B antigen",
+            "Antibodies against the A antigen",
+            "Both the A and the B antigens",
+            "No antibodies of any kind"
+          ],
+          "skill": "detail",
+          "why": "The immune system makes antibodies against the antigens a person lacks: 'if you're type A, your plasma contains antibodies against B'."
+        },
+        {
+          "q": "What would most likely happen if a type O patient were given type AB red cells?",
+          "opts": [
+            "The patient's antibodies would attack the new cells.",
+            "Nothing, since type O is the universal type.",
+            "The new cells would destroy the patient's antibodies.",
+            "The patient's blood would gradually become type AB."
+          ],
+          "skill": "inference",
+          "why": "Type O blood has neither antigen, so it makes antibodies against both A and B. AB cells carry both antigens and would be attacked. Type O is a universal donor, not a universal receiver."
+        },
+        {
+          "q": "Why does the professor say, \"Mind you, that's a simplification\"?",
+          "opts": [
+            "To show that an earlier statement needs an important addition",
+            "To admit that scientists still do not understand blood types",
+            "To tell students that they can ignore the Rh factor",
+            "To suggest that universal donors are extremely rare"
+          ],
+          "skill": "function",
+          "why": "After calling type O donors universal, he adds that the Rh factor matters too, so strictly only O negative red cells can go to almost anyone."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "astronomy", "title": "The Kuiper Belt",
+      "context": "Listen to part of a talk in an astronomy class.",
+      "voice": "au_f1",
+      "text": "Let's head out past Neptune today, to a region called the Kuiper belt. Picture a huge, flattened ring around the solar system, starting near Neptune's orbit and stretching a long way beyond it. It's full of icy bodies, chunks of frozen water, methane, and ammonia mixed with rock. Most are small, but astronomers think there may be more than a hundred thousand objects wider than a hundred kilometers. Now, you might wonder why all that material never came together to form a planet. One explanation is that out there, it was spread so thinly and moved so slowly that collisions were too rare for anything big to grow. So the Kuiper belt is often described as leftovers, building material from the early solar system that was never used. And that's what makes it so valuable to scientists, because these objects have barely changed in four and a half billion years. It's a bit like finding the original ingredients still in the kitchen after the cake's been baked. The Kuiper belt also changed how we think about Pluto. For decades Pluto seemed like an odd planet, tiny and icy, nothing like its giant neighbors. Then, from the nineteen nineties on, astronomers kept finding similar objects in the same region, some of them not much smaller than Pluto. In two thousand six, Pluto was reclassified as a dwarf planet. It wasn't an oddball after all. It was one of the biggest members of the belt.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the talk?",
+          "opts": [
+            "To describe the Kuiper belt and explain why it matters",
+            "To explain how Neptune captured its many moons",
+            "To argue that Pluto should be called a planet again",
+            "To describe the first spacecraft sent beyond Neptune"
+          ],
+          "skill": "main_idea",
+          "why": "The professor describes what the belt contains, why it is scientifically valuable, and how it changed Pluto's status."
+        },
+        {
+          "q": "According to the professor, why did the material in the Kuiper belt not form a planet?",
+          "opts": [
+            "Its pieces met too rarely to build up.",
+            "Neptune pulled most of it away.",
+            "It was made of ice rather than rock.",
+            "The Sun's heat broke it into pieces."
+          ],
+          "skill": "detail",
+          "why": "The material 'was spread so thinly and moved so slowly that collisions were too rare for anything big to grow'."
+        },
+        {
+          "q": "Why does the professor talk about ingredients in a kitchen?",
+          "opts": [
+            "To show why the objects reveal what the early solar system was like",
+            "To explain which kinds of ice the objects are made of",
+            "To describe how planets grew from many small pieces",
+            "To suggest that new planets may still form in the belt"
+          ],
+          "skill": "function",
+          "why": "Leftover ingredients show what the cake was made from, just as unchanged Kuiper belt objects show what the solar system was built from."
+        },
+        {
+          "q": "What does the professor imply about Pluto?",
+          "opts": [
+            "It seemed strange only because its neighbors were unknown.",
+            "It was discovered after most other objects in the belt.",
+            "Its orbit was changed by objects found in the nineties.",
+            "It should not be considered part of the solar system."
+          ],
+          "skill": "inference",
+          "why": "Pluto looked odd beside the giant planets, but once many similar objects were found nearby, it was seen as 'one of the biggest members of the belt'. Pluto was known for decades before the other objects were found from the nineties on."
+        }
+      ]
+    }
+  ]
+}

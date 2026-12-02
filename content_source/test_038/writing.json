@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Can you join us at the quiz night on Friday?",
+      "pre": "I", "chunks": ["might", "if I", "finish", "my essay", "in time"], "post": ".",
+      "sentence": "I might if I finish my essay in time.",
+      "focus": "elliptical modal with a first conditional clause",
+      "why": "'Might' stands alone, with 'come' understood from the question. The if-clause uses the present simple to refer to the future."
+    },
+    {
+      "prompt": "Who has the keys to the lab now?",
+      "pre": "I", "chunks": ["gave them", "to the technician", "who works", "on the", "second floor"], "post": ".",
+      "sentence": "I gave them to the technician who works on the second floor.",
+      "focus": "defining relative clause",
+      "why": "The relative clause 'who works on the second floor' comes directly after the noun it identifies, 'the technician'."
+    },
+    {
+      "prompt": "Why weren't you at the meeting yesterday?",
+      "pre": "Nobody", "chunks": ["told me", "that it", "had been", "moved", "to Tuesday"], "post": ".",
+      "extra": ["has been"],
+      "sentence": "Nobody told me that it had been moved to Tuesday.",
+      "focus": "past perfect passive in reported speech",
+      "why": "The change happened before the telling, so the reported clause uses the past perfect passive 'had been moved'; 'has been' does not fit after the past verb 'told'."
+    },
+    {
+      "prompt": "Do you know where the final exam will be held?",
+      "pre": "I'm not sure", "chunks": ["which", "building", "it will", "be in"], "post": ".",
+      "extra": ["will it"],
+      "sentence": "I'm not sure which building it will be in.",
+      "focus": "embedded question with a final preposition",
+      "why": "An embedded question keeps statement order (subject before auxiliary), so 'will it' is wrong. The preposition 'in' moves to the end of the clause."
+    },
+    {
+      "prompt": "Did you end up joining the rowing club?",
+      "pre": "I", "chunks": ["decided against it", "because I", "couldn't commit", "to early", "practices"], "post": ".",
+      "sentence": "I decided against it because I couldn't commit to early practices.",
+      "focus": "decide against; commit to + noun",
+      "why": "'Decide against' takes an object ('it'), and 'commit to' is followed by a noun phrase, here 'early practices'."
+    },
+    {
+      "prompt": "How was your second draft compared with the first one?",
+      "pre": "It was", "chunks": ["far", "clearer", "than anything", "I had", "written before"], "post": ".",
+      "sentence": "It was far clearer than anything I had written before.",
+      "focus": "intensified comparative with a reduced relative clause",
+      "why": "'Far' intensifies the comparative 'clearer'. After 'than anything', the clause 'I had written before' describes 'anything' without a relative pronoun."
+    },
+    {
+      "prompt": "Can I just submit the funding form online?",
+      "pre": "It", "chunks": ["has to be", "signed by", "your advisor", "before it", "is submitted"], "post": ".",
+      "sentence": "It has to be signed by your advisor before it is submitted.",
+      "focus": "passive with 'have to'; passive in a time clause",
+      "why": "'Has to be' + past participle forms an obligation in the passive, and the agent follows 'by'. After 'before', the present passive refers to the future."
+    },
+    {
+      "prompt": "How did you hear about the travel scholarship?",
+      "pre": "An email", "chunks": ["sent to", "all first-year", "students", "mentioned it"], "post": ".",
+      "sentence": "An email sent to all first-year students mentioned it.",
+      "focus": "reduced relative clause with a past participle",
+      "why": "'Sent to all first-year students' shortens 'that was sent to...' and follows the noun 'email'; the main verb 'mentioned' comes only after the whole subject."
+    },
+    {
+      "prompt": "Do you regret turning down the internship last summer?",
+      "pre": "Had", "chunks": ["I accepted", "it,", "I would", "be graduating", "a year later"], "post": ".",
+      "sentence": "Had I accepted it, I would be graduating a year later.",
+      "focus": "inverted mixed conditional",
+      "why": "'Had I accepted' replaces 'If I had accepted' for the past condition, and 'would be graduating' describes the present or future result."
+    },
+    {
+      "prompt": "Is the new reading room really as quiet as people say?",
+      "pre": "Rarely", "chunks": ["have I", "found", "a place", "so easy", "to concentrate in"], "post": ".",
+      "extra": ["I have"],
+      "sentence": "Rarely have I found a place so easy to concentrate in.",
+      "focus": "negative inversion after 'Rarely'",
+      "why": "When 'Rarely' begins a sentence, the auxiliary comes before the subject ('have I'), so 'I have' is wrong. 'So easy to concentrate in' follows the noun and ends with its preposition."
+    }
+  ],
+  "email": {
+    "scenario": "You are one of four students working on a group project for your marketing course. The group agreed to meet in the library this Thursday at 4:00 p.m. to plan the final presentation, and you suggested the time yourself. This morning your manager at your part-time job told you that you must cover a colleague's shift on Thursday afternoon. Write an email to your group members.",
+    "to": "Project group members",
+    "subject_hint": "Thursday meeting time",
+    "bullets": [
+      "Explain why you cannot attend the meeting at the agreed time",
+      "Suggest two alternative times for the meeting",
+      "Offer something to make up for the inconvenience"
+    ],
+    "keywords": [
+      ["shift", "work", "manager", "cover", "can't make", "unable", "unexpected"],
+      ["instead", "alternative", "wednesday", "friday", "morning", "evening", "would", "work for"],
+      ["send", "share", "draft", "slides", "book", "room", "make up", "sorry"]
+    ],
+    "register": "semi-formal",
+    "sample": "Subject: Change to Thursday's meeting\n\nHi everyone,\n\nI'm sorry to do this, especially since Thursday at four was my suggestion, but I won't be able to make it after all. My manager has just asked me to cover a colleague's shift that afternoon, and I couldn't find a way to say no.\n\nCould we move the meeting? I'm free on Wednesday after 5:00 p.m. or on Friday morning before 11:00. If neither works, I'm happy to fit in with whatever suits the rest of you.\n\nTo make up for the trouble, I'll book a study room for whichever time we choose. I'll also finish my draft slides on market research by Tuesday night and share them, so we can spend the meeting discussing them rather than starting from scratch.\n\nThanks for understanding, and sorry again.\n\nBest,\nNadia",
+    "why_effective": [
+      "It apologizes at once and admits that the original time was the writer's own idea, which sounds honest and considerate.",
+      "The reason is brief and specific, without unnecessary detail about the job.",
+      "Two concrete alternatives are given with clear times, plus flexibility if neither suits the group.",
+      "The offer to book a room and share slides early is practical and shows commitment to the project.",
+      "The friendly, semi-formal tone suits classmates while staying polite."
+    ],
+    "phrases": [
+      "I'm sorry to do this, but ...",
+      "I won't be able to make it after all.",
+      "Could we move the meeting?",
+      "I'm free on ... or on ...",
+      "I'm happy to fit in with whatever suits the rest of you.",
+      "To make up for the trouble, I'll ...",
+      "Thanks for understanding."
+    ],
+    "pitfalls": [
+      "Suggesting vague alternatives such as 'sometime next week' instead of specific times",
+      "Writing too formally ('Dear Sir or Madam') to classmates, or too casually with slang",
+      "Forgetting to offer anything that helps the group despite the change"
+    ]
+  },
+  "discussion": {
+    "course": "Data Science",
+    "professor": "Doctor Mensah",
+    "prof_post": "This week we have looked at how algorithms are trained on past data to make predictions. One growing use is in hiring: many companies now let software screen applications and rank candidates before any person reads them. Supporters say algorithms are faster and more consistent than human recruiters. Critics worry that systems trained on past hiring decisions may repeat old biases. Should companies use algorithms to help make hiring decisions? Why or why not?",
+    "students": [
+      {
+        "name": "Ingrid",
+        "post": "I think companies should use them. Human recruiters get tired, and studies of interviews show that people are influenced by things like a candidate's name or accent. An algorithm applies the same criteria to every application, so in principle it can be fairer than a person reading two hundred CVs in an afternoon."
+      },
+      {
+        "name": "Kwame",
+        "post": "I disagree. An algorithm learns from the people a company hired in the past. If those people were mostly from one background, the system learns to prefer that background, and nobody can easily see why. At least a human recruiter can be asked to explain a decision."
+      }
+    ],
+    "keywords": ["algorithm", "hiring", "bias", "training data", "recruiter", "screening", "fair", "transparent", "candidate"],
+    "sample": "I think algorithms can play a useful role in hiring, but only for narrow tasks and never as the final decision maker. Kwame makes a strong point about training data: a system that learns from past hires can quietly copy their biases. However, Ingrid is also right that human recruiters are far from neutral. To me, the real question is what we ask the software to do. Checking whether an applicant has the required certificate or language level is a simple, objective task, and a program can do it consistently. Predicting who will be a \"good fit\" is completely different, because the definition of success comes from the company's own history. For example, a hospital could use software to filter out applicants without a nursing license, while managers still read every remaining application. That approach keeps the speed Ingrid values and the accountability Kwame wants.",
+    "why_effective": [
+      "The opening sentence gives a clear, qualified position instead of a simple yes or no.",
+      "It refers to both classmates by name and concedes what is valid in each post.",
+      "It adds a new idea: the distinction between objective checks and vague predictions of 'fit'.",
+      "The hospital example makes the proposal concrete and realistic.",
+      "The final sentence ties the proposal back to both classmates' concerns."
+    ],
+    "vocab": [
+      { "term": "screen applications", "meaning": "check applications to remove unsuitable ones" },
+      { "term": "training data", "meaning": "the past examples a system learns from" },
+      { "term": "repeat old biases", "meaning": "continue unfair preferences from the past" },
+      { "term": "the final decision maker", "meaning": "the person or thing that makes the last choice" },
+      { "term": "accountability", "meaning": "being responsible for decisions and able to explain them" },
+      { "term": "objective criteria", "meaning": "standards based on facts, not personal opinion" },
+      { "term": "a good fit", "meaning": "someone who suits a team or organization well" }
+    ],
+    "structure_tip": "Give a qualified position → acknowledge both classmates by name → introduce your own distinction → support it with one concrete example → link back to the question.",
+    "pitfalls": [
+      "Simply repeating Ingrid's or Kwame's argument without adding a new point",
+      "Writing generally about artificial intelligence instead of hiring decisions",
+      "Making claims about statistics or studies that cannot be supported"
+    ]
+  }
+}

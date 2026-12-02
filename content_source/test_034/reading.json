@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "philosophy",
+      "text": "Stoicism was a school of philosophy that began in Athens in the third century BCE. Its followers [taught] that we cannot [control] most events in our [lives], but we can control [how] we judge them. Distress, they [believed], comes less from misfortune [itself] than from our opinions [about] it. A Stoic therefore [tries] to accept calmly what cannot be [changed] and to act [wisely] in whatever situation arises.",
+      "why": [
+        "Past-tense verb followed by a that-clause, reporting what the Stoics held.",
+        "Base verb after 'cannot'; the contrast with 'we can control' later in the sentence confirms it.",
+        "Plural noun after 'our': the events that happen to us in the course of living.",
+        "Question word introducing a clause: what we control is the manner in which we judge events.",
+        "Past-tense verb inside commas, reporting the Stoics' view.",
+        "Reflexive pronoun for emphasis: misfortune as such, contrasted with our opinions about it.",
+        "Preposition after 'opinions': opinions about something.",
+        "Third-person singular verb for 'a Stoic', followed by an infinitive.",
+        "Past participle in the passive 'cannot be changed', matching the theme of what lies beyond our control.",
+        "Adverb describing how a Stoic acts; good judgment is the Stoic ideal."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "physics",
+      "text": "The Doppler effect is the change in the observed frequency of a wave when its source and the observer move relative to each other. When an ambulance [approaches], its sound waves are [squeezed] together, so they reach the [listener] at a higher frequency and the siren [sounds] higher in pitch. As the vehicle [moves] away, the waves are [stretched] and the pitch [drops]. Astronomers [apply] the same principle to [light], measuring how quickly [distant] stars are traveling toward or away from Earth.",
+      "why": [
+        "Third-person singular verb after 'an ambulance': the vehicle comes nearer.",
+        "Past participle in the passive; waves pushed closer together have a higher frequency.",
+        "Noun after 'reach the': the person who hears the siren.",
+        "Linking verb before 'higher in pitch', describing how the siren is heard.",
+        "Third-person singular verb in the phrase 'moves away', the opposite of approaching.",
+        "Past participle contrasting with 'squeezed': the waves are pulled farther apart.",
+        "Verb meaning 'falls'; lower frequency means lower pitch.",
+        "Plural verb meaning 'use'; collocation 'apply a principle to'.",
+        "The other kind of wave studied by astronomers, who cannot hear stars.",
+        "Adjective before 'stars': stars far away from Earth."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "campus dining",
+      "title": "Subject: RE: Harrow Hall dining room closing time",
+      "body": "From: Campus Dining Services\nTo: Folasade Adeyemi\n\nDear Ms. Adeyemi,\n\nThank you for your message of October 8 about the Harrow Hall dining room closing at 8 p.m., before your Tuesday and Thursday labs end.\n\nWe are unable to extend opening hours this term because of staffing levels. However, from October 21, students whose labs finish after 7:30 p.m. may order a \"late plate\" in the dining app before 4 p.m. on the same day. It will be kept warm at the Harrow counter until 10 p.m.\n\nA meal swipe is deducted only when the plate is collected, not when it is ordered.\n\nOpening hours will be reviewed in January, and your comments will be passed on to that review.\n\nKind regards,\nMarcus Lindqvist\nCampus Dining Services",
+      "questions": [
+        {
+          "q": "What is the main purpose of the email?",
+          "opts": [
+            "To turn down a request while offering a different arrangement",
+            "To announce that the dining room will remain open later from October 21",
+            "To apologize for a mistake in how meal swipes were deducted",
+            "To invite the student to help review opening hours in January"
+          ],
+          "skill": "purpose",
+          "why": "The writer says the hours cannot be extended this term but introduces the 'late plate' service instead. The hours themselves do not change, and the student's comments are passed on to the review rather than her being invited to join it."
+        },
+        {
+          "q": "A student orders a late plate, but her lab runs until 10:30 p.m. and she never picks it up. What will most likely happen?",
+          "opts": [
+            "She will lose nothing from her meal plan.",
+            "She will be charged one meal swipe for the plate.",
+            "Her plate will be kept for her until the next day.",
+            "She will no longer be allowed to use the service."
+          ],
+          "skill": "inference",
+          "why": "A swipe is 'deducted only when the plate is collected, not when it is ordered', so an uncollected plate costs her nothing. Nothing suggests that plates are kept overnight or that the student would be barred."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "teaching assistants",
+      "title": "Memo to teaching assistants in a chemistry department",
+      "body": "MEMO\nTo: Teaching assistants, Department of Chemistry\nFrom: Rosa Villanueva, Undergraduate Coordinator\nDate: February 3\nRe: TA meetings for the rest of February\n\nBecause the Monday 9 a.m. slot now clashes with the new first-year lab section, our weekly meetings will move to Wednesdays at 12:30 for the rest of the month. Room 118 is not free at that time, so we will meet in the third-floor Reading Room. Coffee and pastries will no longer be provided, but since the meeting now falls at lunchtime, you are welcome to bring your own lunch.\n\nThe February 12 meeting will run longer than usual (12:30–2:00), as we will be agreeing on marking standards for the midterm lab reports. Please bring two reports from your section that you have not graded yet. If you teach a section that starts before 2:00 on Wednesdays, tell me by Friday so that I can arrange cover.",
+      "questions": [
+        {
+          "q": "Why are the meetings being moved?",
+          "opts": [
+            "Their usual time now overlaps with a recently added class.",
+            "The usual meeting room is closed for the rest of February.",
+            "The coordinator is teaching first-year students on Mondays.",
+            "Several assistants asked for a slot that included lunch."
+          ],
+          "skill": "detail",
+          "why": "The Monday slot 'now clashes with the new first-year lab section'. Room 118 is unavailable only at the new time, and refreshments are being withdrawn, not requested."
+        },
+        {
+          "q": "What should assistants bring to the February 12 meeting?",
+          "opts": [
+            "Samples of student work that they have yet to mark",
+            "A list of the lab reports already graded in their section",
+            "Their own lunch, since the meeting will run through lunchtime",
+            "Their teaching timetable for Wednesday afternoons"
+          ],
+          "skill": "detail",
+          "why": "They are asked to 'bring two reports from your section that you have not graded yet'. Bringing lunch is optional ('you are welcome to'), and timetable problems are to be reported by Friday, not brought along."
+        },
+        {
+          "q": "What can be inferred about the meetings held before this change?",
+          "opts": [
+            "They took place in Room 118 and included refreshments.",
+            "They were held on Wednesdays in the Reading Room.",
+            "They usually lasted from 12:30 until 2:00 in the afternoon.",
+            "They were attended by the first-year lab instructors."
+          ],
+          "skill": "inference",
+          "why": "Saying that Room 118 'is not free at that time' and that coffee and pastries 'will no longer be provided' implies that earlier meetings used that room and offered refreshments. The Wednesday slot and the Reading Room are new, and the long meeting is a one-time exception."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "environmental science",
+      "title": "Inside the Compost Heap",
+      "text": "Composting is often described as simply letting food scraps rot, but a well-managed pile is closer to a carefully tended ecosystem. Its work is done by successive communities of microorganisms, and the conditions a gardener provides determine which of them flourish.\n\nIn the first days, bacteria suited to moderate temperatures break down sugars and other easily digested compounds. Their activity releases heat, and in a large enough pile the interior can climb above fifty degrees Celsius. Heat-tolerant species then take over, and the high temperatures also kill many weed seeds and disease-causing organisms. Once the readily available food is exhausted, the pile cools, and fungi and small invertebrates move in to tackle tougher material such as woody stems.\n\nTwo factors largely decide whether this sequence runs smoothly. One is the balance between carbon-rich \"browns,\" like dry leaves, and nitrogen-rich \"greens,\" like grass clippings. Too little nitrogen slows decay, while too much tends to escape as ammonia, the source of the sharp smell of a badly balanced heap. The other is air. The microbes that make composting efficient need oxygen, so a pile packed too tightly or kept too wet is taken over by slower organisms that give off foul-smelling gases. Turning the pile is, in effect, a way of letting it breathe.",
+      "questions": [
+        {
+          "q": "Why does the author compare a well-managed compost pile to \"a carefully tended ecosystem\"?",
+          "opts": [
+            "To stress that decay is carried out by living things whose conditions can be managed",
+            "To argue that composting works best when gardeners leave the pile entirely alone",
+            "To suggest that compost piles provide a home for an unusually wide range of animals",
+            "To point out that most gardeners unknowingly harm the organisms living in compost"
+          ],
+          "skill": "function",
+          "why": "The comparison is explained in the next sentence: the work is done by communities of microorganisms, and the gardener's choices decide which of them flourish. The passage recommends active management, not leaving the pile alone."
+        },
+        {
+          "q": "According to the second paragraph, what causes the pile to cool?",
+          "opts": [
+            "The supply of easily digested material runs out.",
+            "Fungi produce far less heat than bacteria do.",
+            "Weed seeds and disease organisms have been killed.",
+            "Woody stems begin to absorb heat from the interior."
+          ],
+          "skill": "detail",
+          "why": "The pile cools 'once the readily available food is exhausted'. Fungi arrive after the cooling rather than causing it, and the killing of seeds is an effect of the heat, not a reason it ends."
+        },
+        {
+          "q": "The word \"exhausted\" in the passage is closest in meaning to",
+          "opts": [
+            "used up",
+            "worn out",
+            "warmed up",
+            "broken off"
+          ],
+          "skill": "vocabulary",
+          "why": "When the easily digested food has all been consumed, the bacteria have nothing left to feed on and the pile cools. 'Worn out' describes tiredness, a different sense of the word."
+        },
+        {
+          "q": "What can be inferred about a compost heap that smells strongly of ammonia?",
+          "opts": [
+            "It probably contains a high proportion of material such as fresh grass.",
+            "It has probably been turned more often than is good for the microbes.",
+            "It probably contains too many dry leaves in relation to other material.",
+            "It has probably just reached the temperature at which weed seeds die."
+          ],
+          "skill": "inference",
+          "why": "Excess nitrogen 'tends to escape as ammonia', and nitrogen-rich greens include grass clippings, so the heap likely has too many greens. Too many dry leaves would mean too little nitrogen, which slows decay instead."
+        },
+        {
+          "q": "What does the author imply about turning a compost pile?",
+          "opts": [
+            "It helps keep the faster-working microbes supplied with what they need.",
+            "It moves the woody stems toward the hottest part of the pile.",
+            "It allows extra nitrogen to escape before it can turn into ammonia.",
+            "It lowers the temperature so that fungi can begin their work sooner."
+          ],
+          "skill": "inference",
+          "why": "The efficient microbes 'need oxygen', and turning is described as 'letting it breathe', so turning supplies the oxygen they depend on. The passage links turning to air, not to nitrogen or temperature."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geography",
+      "title": "Megacities and the Pace of Growth",
+      "text": "A megacity is conventionally defined as an urban area with more than ten million inhabitants. In 1950 only two places, New York and Tokyo, met that standard; today there are more than thirty, most of them in Asia, Africa and Latin America.\n\nThe contrast is not only one of number but of trajectory. The great cities of nineteenth-century Europe and North America grew as factories drew workers from the countryside, and their expansion broadly tracked rising incomes. Many of today's fastest-growing megacities, by comparison, have expanded faster than the formal economy has created jobs or governments have built roads, sewers and housing. Consequently, a large share of their residents live in informal settlements and earn a living through informal work such as street trading or casual construction.\n\nIt would be a mistake, however, to treat such cities only as problems. Informal neighborhoods are often tightly knit communities in which residents build incrementally, adding rooms or floors as savings allow. Moreover, the sheer concentration of people can make services such as public transport and piped water cheaper to provide per person than in scattered villages. Whether a megacity becomes an engine of opportunity or a trap of congestion may depend less on its size than on whether its institutions can keep pace with it.",
+      "questions": [
+        {
+          "q": "The word \"conventionally\" in the passage is closest in meaning to",
+          "opts": [
+            "customarily",
+            "precisely",
+            "originally",
+            "scientifically"
+          ],
+          "skill": "vocabulary",
+          "why": "The ten-million threshold is the definition that is commonly used by agreement, that is, customarily. Nothing suggests that it is especially exact, early or scientific."
+        },
+        {
+          "q": "What does the author mean by saying that the contrast is \"not only one of number but of trajectory\"?",
+          "opts": [
+            "Today's megacities have followed a different path of growth from earlier large cities.",
+            "Today's megacities are growing more slowly than the cities of the nineteenth century did.",
+            "The number of megacities has increased less than the size of each individual city has.",
+            "Megacities are now spread across a wider range of continents than they were before."
+          ],
+          "skill": "function",
+          "why": "The paragraph that follows compares how cities grew: nineteenth-century cities grew with industry and incomes, while many current megacities have outpaced jobs and infrastructure. 'Trajectory' refers to the course of growth, not to its location or speed alone."
+        },
+        {
+          "q": "According to the passage, how was growth related to the economy in nineteenth-century cities?",
+          "opts": [
+            "The cities expanded more or less in step with industry and earnings.",
+            "The cities grew faster than factories could create jobs for newcomers.",
+            "The cities attracted workers mainly through public building projects.",
+            "The cities grew only after rural incomes had begun to decline sharply."
+          ],
+          "skill": "relationship",
+          "why": "Those cities grew 'as factories drew workers from the countryside', and their expansion 'broadly tracked rising incomes'. Growth that outran jobs is what the passage says about many megacities today."
+        },
+        {
+          "q": "What can be inferred about many residents of informal neighborhoods?",
+          "opts": [
+            "They improve their homes in stages rather than all at once.",
+            "They would rather return to the villages they came from.",
+            "They depend on the government to build homes for them.",
+            "They tend to move out as soon as they find formal work."
+          ],
+          "skill": "inference",
+          "why": "Residents 'build incrementally, adding rooms or floors as savings allow', so their homes grow gradually over time. The passage does not mention wishes to return, reliance on government housing, or moving away."
+        },
+        {
+          "q": "Which statement would the author most likely agree with?",
+          "opts": [
+            "How a megacity fares depends more on how it is run than on how big it is.",
+            "Megacities should limit their population in order to avoid congestion.",
+            "Informal settlements will gradually disappear as megacities grow older.",
+            "Rural villages provide basic services more cheaply than large cities do."
+          ],
+          "skill": "inference",
+          "why": "The final sentence says a megacity's fate 'may depend less on its size than on whether its institutions can keep pace with it'. The author argues that density can make services cheaper, which contradicts the claim about villages."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "literature",
+      "text": "Satire is a kind of writing that uses humor to criticize people, institutions or customs. A satirist [often] exaggerates a fault [until] it looks ridiculous, [hoping] that readers will laugh and [then] think about the problem. Many satires [pretend] to praise what they [actually] attack, so readers must [notice] the gap between the [words] on the page and the writer's real [meaning]. Good satire is [funny], but its purpose is serious.",
+      "why": [
+        "Adverb of frequency before the verb 'exaggerates'.",
+        "Conjunction of time: the exaggeration continues up to the point where the fault looks ridiculous.",
+        "Participle explaining the satirist's wish; collocation 'hoping that'.",
+        "Adverb of sequence: first readers laugh, next they think.",
+        "Plural verb followed by 'to': the satire seems to praise but does not really.",
+        "Adverb contrasting appearance with reality: what they really attack.",
+        "Base verb after 'must': readers have to see the gap.",
+        "Plural noun 'the words on the page', contrasted with the writer's real meaning.",
+        "Noun after 'real': what the writer truly intends.",
+        "Adjective linked to 'humor' in the first sentence and contrasted with 'serious'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "sports facilities",
+      "title": "Notice at the entrance to a university sports center",
+      "body": "# Kellerman Pool: Closed for Repairs\nThe pool will be closed from Monday, March 10, to Sunday, March 23, while damaged tiles are replaced.\n- The gym, sauna and changing rooms will stay open as usual.\n- Swimming lessons during the closure are cancelled. Lesson fees for these weeks will be refunded automatically within ten days.\n- Members with a pool-only pass may swim at the Eastside Community Pool free of charge. Just show your student card at the entrance.\nQuestions? Please ask at the front desk.",
+      "questions": [
+        {
+          "q": "What will happen to swimming lessons during the closure?",
+          "opts": [
+            "They will not take place, and fees will be returned without a request.",
+            "They will be moved to the Eastside Community Pool for two weeks.",
+            "They will continue as usual in the gym and changing rooms.",
+            "They will be cancelled, and students must ask at the desk for a refund."
+          ],
+          "skill": "detail",
+          "why": "Lessons 'are cancelled' and fees 'will be refunded automatically', so students do not need to ask. Eastside is offered to pool-only pass holders, not to lessons."
+        },
+        {
+          "q": "A student with a pool-only pass wants to swim on March 15. What should she do?",
+          "opts": [
+            "Go to Eastside Community Pool and show her student card",
+            "Pay a small fee to swim at Eastside Community Pool",
+            "Ask at the front desk for a refund of her pass",
+            "Wait until the Kellerman Pool reopens on March 23"
+          ],
+          "skill": "inference",
+          "why": "March 15 falls within the closure, and pool-only pass holders can swim at Eastside 'free of charge' by showing a student card. The pool reopens after March 23, not on that day."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "library services",
+      "title": "Notice at the Media Desk of a university library",
+      "body": "# Laptop Loans: New Late Fees\nFrom September 1, the rules for borrowing laptops from the Media Desk will change.\n- Laptops are lent for four hours. Return them to the Media Desk, not to the book drop.\n- Late returns cost $5 for each hour or part of an hour.\n- A laptop more than 24 hours late will be treated as lost, and the replacement cost of $900 will be added to your student account.\n- Students who owe more than $20 in fees cannot borrow laptops until they have paid.\nFees can be paid online or at the Media Desk.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the notice?",
+          "opts": [
+            "To explain new charges for returning laptops late",
+            "To announce that laptops can now be borrowed for longer",
+            "To tell students where they can buy a new laptop",
+            "To remind students to use the book drop for laptops"
+          ],
+          "skill": "purpose",
+          "why": "The notice sets out the changed rules and fees for late laptop returns. The loan period is four hours, and the book drop is not to be used for laptops."
+        },
+        {
+          "q": "A student returns a laptop one hour and fifteen minutes late. How much will she pay?",
+          "opts": [
+            "$10",
+            "$5",
+            "$20",
+            "$900"
+          ],
+          "skill": "inference",
+          "why": "The fee is $5 'for each hour or part of an hour', so one full hour plus fifteen minutes counts as two charges, or $10."
+        },
+        {
+          "q": "What will happen to a student who owes $25 in fees?",
+          "opts": [
+            "He will not be able to borrow a laptop until he pays.",
+            "He will have to pay for a replacement laptop.",
+            "He will be allowed to borrow a laptop for two hours only.",
+            "He will have the amount added to his student account."
+          ],
+          "skill": "detail",
+          "why": "Students 'who owe more than $20 in fees cannot borrow laptops until they have paid'. The replacement cost applies only to laptops more than 24 hours late."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "linguistics",
+      "text": "Writing systems differ in the direction in which their lines are read. Latin and Cyrillic scripts run from left to right, [whereas] Arabic and Hebrew [proceed] from right to left. Chinese and Japanese were [originally] written in vertical columns, although both are now [frequently] printed horizontally as [well]. Some Greek inscriptions [even] changed direction from one line to the [next], a style called boustrophedon, [meaning] 'as the ox turns' when [plowing] a field. Such variety [suggests] that the direction familiar to a reader is a convention, not a necessity.",
+      "why": [
+        "Conjunction of contrast linking two opposite directions.",
+        "Plural verb followed by 'from right to left', a synonym of 'run' in the previous clause.",
+        "Adverb contrasting the earlier practice with what happens 'now'.",
+        "Adverb of frequency before 'printed', showing horizontal printing is common.",
+        "Fixed expression 'as well', meaning 'too'.",
+        "Adverb marking a surprising, extreme case.",
+        "Adjective used as a noun in 'from one line to the next'.",
+        "Participle introducing the literal translation of a term.",
+        "An ox turns at the end of each row while working a field; collocation 'plow a field'.",
+        "Third-person singular verb followed by a that-clause, drawing a conclusion from the evidence."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geology",
+      "title": "How Limestone Caves Are Hollowed Out",
+      "text": "Limestone consists largely of calcite, a form of calcium carbonate, and pure water dissolves it only very slowly. The agent that hollows out most caves is not water alone but water made weakly acidic. Rain absorbs some carbon dioxide from the air, and much more as it percolates through soil rich in decaying organic matter, forming carbonic acid. This dilute acid converts calcite into soluble calcium bicarbonate, which is carried away in solution.\n\nBecause the rock is dissolved rather than worn away, the shape of a cave records the paths that water was able to find. Limestone is rarely uniform: it is divided into beds and cut by joints, and groundwater exploits these weaknesses, enlarging them over many thousands of years. Many passages begin below the water table, where the rock is permanently saturated and widening fractures gradually link up into networks. If the water table later falls, as when a nearby river cuts its valley deeper, the passages drain and fill with air.\n\nParadoxically, the chemistry that excavates a cave also begins to furnish it. When water seeping into an air-filled chamber loses some of its dissolved carbon dioxide to the cave atmosphere, the reaction reverses and calcite is deposited, building stalactites and stalagmites drop by drop.",
+      "questions": [
+        {
+          "q": "Why does the author mention that pure water dissolves limestone \"only very slowly\"?",
+          "opts": [
+            "To show that something more than plain water is needed to account for caves",
+            "To explain why most limestone caves are found in regions with very little rain",
+            "To suggest that caves are much younger than the rock in which they are found",
+            "To indicate that calcite is harder than other forms of calcium carbonate"
+          ],
+          "skill": "function",
+          "why": "The remark sets up the next sentence: the real agent is 'not water alone but water made weakly acidic'. Rainfall levels, the age of caves and the hardness of calcite are not discussed."
+        },
+        {
+          "q": "According to the first paragraph, where does water obtain most of the carbon dioxide that makes it acidic?",
+          "opts": [
+            "From soil that contains decaying plant and animal material",
+            "From the air through which rain falls before reaching the ground",
+            "From the calcite that the water dissolves on its way underground",
+            "From the atmosphere inside the chambers of air-filled caves"
+          ],
+          "skill": "detail",
+          "why": "Rain takes 'some carbon dioxide from the air, and much more' as it passes through soil rich in decaying organic matter. Cave air is where carbon dioxide is lost, not gained."
+        },
+        {
+          "q": "The word \"exploits\" in the passage is closest in meaning to",
+          "opts": [
+            "takes advantage of",
+            "is prevented by",
+            "gradually fills in",
+            "draws attention to"
+          ],
+          "skill": "vocabulary",
+          "why": "Groundwater follows the beds and joints because they are easier routes, and it enlarges them, so it makes use of these weaknesses. It does not fill them or avoid them."
+        },
+        {
+          "q": "What can be inferred about a cave whose passages are now dry and full of air?",
+          "opts": [
+            "The groundwater level around it has dropped since the passages formed.",
+            "Its passages were formed entirely above the level of the water table.",
+            "Acidic water has stopped reaching the rock above the cave altogether.",
+            "The river nearby has risen and carried away the water in its passages."
+          ],
+          "skill": "inference",
+          "why": "Many passages form below the water table and drain only 'if the water table later falls', for example when a river deepens its valley. A rising river would have the opposite effect, and water still seeps in to build stalactites."
+        },
+        {
+          "q": "What does the author present as paradoxical in the final paragraph?",
+          "opts": [
+            "A process that removes rock can, under altered conditions, also add it back.",
+            "Stalactites form more quickly than the caves in which they hang were dug out.",
+            "Calcite is deposited only in chambers that remain below the water table.",
+            "Stalactites grow from water that has gained carbon dioxide in the cave."
+          ],
+          "skill": "inference",
+          "why": "The same chemistry that dissolves the rock runs in reverse when water loses carbon dioxide, depositing calcite. Deposits form in air-filled chambers, and the water loses carbon dioxide there rather than gaining it."
+        }
+      ]
+    }
+  ]
+}

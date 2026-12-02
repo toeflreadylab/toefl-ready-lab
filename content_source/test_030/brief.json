@@ -1,0 +1,172 @@
+{
+ "number": 30,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "climate and weather",
+     "topic": "how hail forms"
+    },
+    {
+     "discipline": "zoology",
+     "topic": "chameleon tongues"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a policy about fees or fines"
+    },
+    {
+     "format": "receipt",
+     "subject": "an order confirmation with delivery details"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "medicine and health",
+     "topic": "the circadian rhythm"
+    },
+    {
+     "discipline": "astronomy",
+     "topic": "why the Moon has phases"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "chemistry",
+     "topic": "catalysts"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a room for rent near campus"
+    },
+    {
+     "format": "social_post",
+     "subject": "a question to a community group with replies"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "biology",
+     "topic": "photosynthesis in desert plants"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "sociology",
+     "topic": "the sociology of fashion"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and department secretary",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "student and campus security officer",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a bookstore announcement",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a club president at a meeting",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "the olive tree"
+    },
+    {
+     "discipline": "ecology",
+     "topic": "urban wildlife adaptation"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "tenant and landlord",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus shuttle driver",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "a new rule with an exception"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and coach",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "a scheduling conflict that needs a compromise"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "architecture",
+     "topic": "the Crystal Palace"
+    },
+    {
+     "discipline": "education",
+     "topic": "school start times"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the financial aid office about a delay in your scholarship payment",
+  "discussion": {
+   "course": "Urban Studies",
+   "question": "whether cities should make public transport free"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new member at the campus gym listening to a fitness trainer",
+  "interview_topic": "Handling stress"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

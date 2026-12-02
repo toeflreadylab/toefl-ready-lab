@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Will you join our study group this evening?",
+      "pre": "I", "chunks": ["can't,", "because I", "have to", "work", "until nine"], "post": ".",
+      "sentence": "I can't, because I have to work until nine.",
+      "focus": "reason clause with 'because'; have to + base verb",
+      "why": "The short answer 'I can't' is followed by a because-clause giving the reason. 'Have to' takes the base verb 'work', and the time phrase comes last."
+    },
+    {
+      "prompt": "Where did you find that article?",
+      "pre": "A classmate", "chunks": ["sent", "me", "a link", "to it"], "post": "after the lecture.",
+      "extra": ["sended"],
+      "sentence": "A classmate sent me a link to it after the lecture.",
+      "focus": "irregular past tense; indirect object",
+      "why": "'Send' is irregular, so its past form is 'sent', not 'sended'. The indirect object 'me' comes before the direct object 'a link', and the time phrase goes at the end."
+    },
+    {
+      "prompt": "Why is the gym so empty today?",
+      "pre": "Most people", "chunks": ["are probably", "busy", "studying", "for their", "midterms"], "post": ".",
+      "sentence": "Most people are probably busy studying for their midterms.",
+      "focus": "adverb after 'be'; busy + -ing",
+      "why": "Adverbs of probability such as 'probably' normally follow the verb 'be'. 'Busy' is followed by the -ing form of the verb."
+    },
+    {
+      "prompt": "Did the professor say what the exam will cover?",
+      "pre": "She", "chunks": ["didn't", "tell us", "which chapters", "we should", "focus on"], "post": ".",
+      "extra": ["should we"],
+      "sentence": "She didn't tell us which chapters we should focus on.",
+      "focus": "embedded question with statement word order",
+      "why": "An embedded question keeps statement word order (subject before modal), so 'we should' is correct and 'should we' is not. The preposition 'on' stays at the end with its verb."
+    },
+    {
+      "prompt": "Is that the cafe you were telling me about?",
+      "pre": "Yes, it's", "chunks": ["the one", "whose", "owner", "used to", "teach", "chemistry"], "post": ".",
+      "sentence": "Yes, it's the one whose owner used to teach chemistry.",
+      "focus": "relative clause with 'whose'; used to",
+      "why": "'Whose' links 'the one' to the noun it possesses ('owner'), which then acts as the subject of the clause. 'Used to' is followed by the base verb 'teach'."
+    },
+    {
+      "prompt": "How was the conference in Montreal?",
+      "pre": "It", "chunks": ["was", "far more", "useful", "than", "I had", "expected"], "post": ".",
+      "sentence": "It was far more useful than I had expected.",
+      "focus": "intensified comparative; past perfect after 'than'",
+      "why": "'Far' strengthens the comparative 'more useful'. The past perfect 'had expected' shows that the expectation came before the conference."
+    },
+    {
+      "prompt": "Has the new lab equipment arrived?",
+      "pre": "It", "chunks": ["was supposed", "to have been", "delivered", "last week"], "post": ", but it still isn't here.",
+      "sentence": "It was supposed to have been delivered last week, but it still isn't here.",
+      "focus": "perfect passive infinitive after 'be supposed to'",
+      "why": "'Be supposed to' expresses an arrangement. The perfect passive infinitive 'to have been delivered' refers to something that should already have happened to the equipment."
+    },
+    {
+      "prompt": "Why did you change your research topic?",
+      "pre": "", "chunks": ["Having", "read", "the latest", "studies,", "I realized", "the question", "had been answered"], "post": ".",
+      "sentence": "Having read the latest studies, I realized the question had been answered.",
+      "focus": "perfect participle clause; past perfect passive",
+      "why": "'Having read' replaces 'After I had read' and shares its subject with the main clause. 'Had been answered' is a past perfect passive: the answering happened before the realization."
+    },
+    {
+      "prompt": "Was the museum tour worth going on?",
+      "pre": "Rarely", "chunks": ["have I", "seen", "a guide", "so", "passionate about", "her subject"], "post": ".",
+      "extra": ["I have"],
+      "sentence": "Rarely have I seen a guide so passionate about her subject.",
+      "focus": "negative inversion after 'Rarely'",
+      "why": "When a negative adverb such as 'Rarely' begins the sentence, the auxiliary comes before the subject ('have I'), so 'I have' is wrong here. 'So passionate about her subject' follows the noun it describes."
+    },
+    {
+      "prompt": "Are you going to apply for the summer internship?",
+      "pre": "Had", "chunks": ["I", "known about it", "earlier,", "I would", "already have applied"], "post": ".",
+      "sentence": "Had I known about it earlier, I would already have applied.",
+      "focus": "inverted third conditional",
+      "why": "'Had I known' replaces 'If I had known' by putting the auxiliary before the subject. The main clause uses 'would have' + past participle, with 'already' after the first auxiliary."
+    }
+  ],
+  "email": {
+    "scenario": "You are enrolled in Section 02 of Introduction to Microeconomics (ECON 101), which meets on Tuesday and Thursday afternoons. You have just been offered a paid research assistant position that requires you to work at exactly those times. Section 04 of the same course meets on weekday mornings, and the online system shows two open seats, but it will not let you switch because the add/drop period ended last Friday. You have already taken one quiz in your current section. Write an email to the Registrar's Office.",
+    "to": "Registrar's Office",
+    "subject_hint": "Request to change course sections",
+    "bullets": [
+      "Explain your situation and why you need to change sections",
+      "Ask whether the change is still possible and what you need to do",
+      "Ask what will happen to the work you have already completed"
+    ],
+    "keywords": [
+      ["section", "research assistant", "position", "job", "conflict", "tuesday", "thursday", "afternoon"],
+      ["possible", "late change", "form", "approval", "procedure", "could you", "add/drop", "submit"],
+      ["quiz", "grade", "attendance", "transfer", "count", "completed", "work"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request to switch sections of ECON 101\n\nDear Registrar's Office,\n\nI am writing to ask whether I can still move from Section 02 to Section 04 of Introduction to Microeconomics (ECON 101).\n\nLast week I was offered a research assistant position in the Psychology Department. The job requires me to work on Tuesday and Thursday afternoons, which is exactly when Section 02 meets. Section 04 meets in the mornings and currently has two open seats, but the online system will not let me switch because the add/drop period has ended.\n\nCould you tell me whether a late section change is possible in this case? If so, which form should I submit, and whose approval do I need?\n\nI would also like to know whether my first quiz grade will transfer to the new section.\n\nThank you for your help.\n\nSincerely,\nDaniel Achebe",
+    "why_effective": [
+      "The first sentence states the request and names the course and both sections precisely.",
+      "The reason for the change is concrete and shows that the conflict is real, not a matter of preference.",
+      "It mentions that Section 04 has open seats and that the system blocks the switch, so the office understands the problem at once.",
+      "The questions are specific (which form, whose approval, the quiz grade), which makes a useful reply easy to write.",
+      "The tone is polite and businesslike throughout, without unnecessary apologies."
+    ],
+    "phrases": [
+      "I am writing to ask whether I can still ...",
+      "The job requires me to ...",
+      "which is exactly when ...",
+      "Could you tell me whether ... is possible in this case?",
+      "If so, which form should I submit?",
+      "I would also like to know whether ...",
+      "Thank you for your help."
+    ],
+    "pitfalls": [
+      "Forgetting to say which course and which sections are involved",
+      "Explaining the job at length but never asking what to do next",
+      "Leaving out the question about the quiz that has already been taken"
+    ]
+  },
+  "discussion": {
+    "course": "Human Geography",
+    "professor": "Doctor Ferreira",
+    "prof_post": "This week we have been looking at urbanization. More than half of the world's population now lives in cities, and that share keeps growing. Cities offer jobs, services and cultural opportunities, but they can also be expensive, crowded and stressful. Small towns offer space and close-knit communities, though usually fewer opportunities. Overall, do you think people are better off living in a large city or in a small town? Explain your reasoning.",
+    "students": [
+      {
+        "name": "Mariana",
+        "post": "I'd choose a large city. Cities give people access to specialized hospitals, universities and a much wider range of jobs. My cousin moved from our small hometown to the capital and found work in software design, a career that simply doesn't exist back home. Opportunities like that can change the direction of a whole life."
+      },
+      {
+        "name": "Jonas",
+        "post": "I think small towns offer a better quality of life. Housing costs far less, so people aren't working long hours just to pay the rent. In my town, people know their neighbors and help each other, and that sense of belonging matters more to happiness than having fifty restaurants nearby."
+      }
+    ],
+    "keywords": ["city", "small town", "opportunities", "cost of living", "housing", "community", "remote work", "commute", "quality of life"],
+    "sample": "In my view, a small town now offers most people the better life, mainly because the gap in opportunities is shrinking. Mariana is right that cities have traditionally offered jobs that small towns could not, and her cousin's story shows this well. However, many of those jobs, including software design, can now be done remotely. My aunt, for example, works as an accountant for a firm in a large city, but she lives in a town of about eight thousand people and goes to the office only twice a month. She pays far less for her house, never sits in traffic, and still earns a city salary. Of course, remote work is not possible in every profession, and some people need to be near specialized hospitals. But for a growing number of people, a small town offers city opportunities without city costs.",
+    "why_effective": [
+      "The opening sentence takes a clear side and previews the main reason.",
+      "It refers to Mariana by name, accepts her point, and then explains why it matters less today.",
+      "It adds a new idea that neither classmate raised: remote work is narrowing the gap between cities and towns.",
+      "The example of the aunt is specific (job, town size, office visits) and directly supports the argument.",
+      "A brief concession shows balance, and the last sentence sums up the position memorably."
+    ],
+    "vocab": [
+      { "term": "urbanization", "meaning": "the process of more and more people moving to live in cities" },
+      { "term": "close-knit community", "meaning": "a group of people who know and support each other well" },
+      { "term": "cost of living", "meaning": "the amount of money needed to pay for housing, food and other basic needs" },
+      { "term": "work remotely", "meaning": "do your job from home or another place away from the office" },
+      { "term": "a sense of belonging", "meaning": "the feeling of being accepted as part of a group or place" },
+      { "term": "the gap is shrinking", "meaning": "the difference between two things is becoming smaller" },
+      { "term": "quality of life", "meaning": "how good and comfortable a person's life is overall" }
+    ],
+    "structure_tip": "State a clear position with your main reason → acknowledge a classmate's point by name → explain your new idea → support it with one specific example → make a brief concession → restate your position in one sentence.",
+    "pitfalls": [
+      "Repeating Jonas's point about cheaper housing without adding a new reason",
+      "Describing both cities and towns without ever saying which is better",
+      "Writing about one personal preference only, instead of whether people in general are better off"
+    ]
+  }
+}

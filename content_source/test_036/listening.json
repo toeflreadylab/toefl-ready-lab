@@ -1,0 +1,1182 @@
+{
+  "router": [
+    {
+      "type": "lcr",
+      "voice": "au_m1",
+      "topic": "lab work",
+      "text": "I'm running on fumes after that all-nighter in the lab.",
+      "opts": [
+        "Go home and sleep. I'll take notes for you.",
+        "Did someone leave the gas on in there?",
+        "The lab's open all night on Fridays.",
+        "Sounds like you got plenty of rest, then."
+      ],
+      "skill": "inference",
+      "why": "'Running on fumes' means having almost no energy left, here after staying up all night. Offering to help so the speaker can rest is the caring reply. The distractors take 'fumes' literally or assume the speaker is rested."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_f2",
+      "topic": "quizzes",
+      "text": "That last question on the quiz came completely out of left field.",
+      "opts": [
+        "Right? None of it was in the review session.",
+        "I sat on the left, near the window.",
+        "The field trip was cancelled, wasn't it?",
+        "Yes, it was the easiest one by far."
+      ],
+      "skill": "inference",
+      "why": "Something that comes 'out of left field' is completely unexpected. Agreeing that the material had not been reviewed fits. The others react to 'left' and 'field' or treat the question as easy."
+    },
+    {
+      "type": "lcr",
+      "voice": "uk_f1",
+      "topic": "presentations",
+      "text": "No offense, but your slides could use some trimming.",
+      "opts": [
+        "None taken. Which ones would you cut?",
+        "I had my hair trimmed last week, actually.",
+        "Thanks, I'm glad you liked all of them.",
+        "I'll use the same ones again next term."
+      ],
+      "skill": "inference",
+      "why": "'No offense, but...' introduces a criticism: there are too many slides or too much on them. Accepting the comment and asking for specifics is the natural reply. Thanking the speaker misreads it as praise."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_m1",
+      "topic": "feedback",
+      "text": "Our TA really went the extra mile with that feedback.",
+      "opts": [
+        "I know. Mine was nearly a full page.",
+        "Did she run the whole way here?",
+        "The feedback form is due on Friday.",
+        "Yes, the office is a mile from campus."
+      ],
+      "skill": "inference",
+      "why": "To 'go the extra mile' is to make more effort than required. Agreeing and giving evidence of the detailed feedback fits. The distractors take 'mile' literally."
+    },
+    {
+      "type": "lcr",
+      "voice": "au_f1",
+      "topic": "tutoring",
+      "text": "You must have the patience of a saint to tutor first-years.",
+      "opts": [
+        "Oh, they're not so bad once you get to know them.",
+        "I'm not a patient here. I just work here.",
+        "Yes, I'm in my first year as well.",
+        "I'll ask the tutor to call you back."
+      ],
+      "skill": "inference",
+      "why": "The speaker admires the listener's patience, implying that first-year students are difficult to teach. A modest reply that defends the students fits. 'Patient' and 'first-years' are misheard in the distractors."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_m2",
+      "topic": "job search",
+      "text": "Easy for you to say. You've already got a job lined up.",
+      "opts": [
+        "True, but I applied to twenty places before that.",
+        "It is easy. Just say it more slowly.",
+        "Yes, the line outside was very long.",
+        "I'll line them up on the shelf for you."
+      ],
+      "skill": "inference",
+      "why": "'Easy for you to say' complains that the listener's advice ignores how hard things are for the speaker. Pointing out that the job took a lot of effort answers the complaint. The others misuse 'say' and 'line'."
+    },
+    {
+      "type": "lcr",
+      "voice": "uk_m1",
+      "topic": "clubs",
+      "text": "I keep going back and forth about joining the rowing club.",
+      "opts": [
+        "What's putting you off? The early starts?",
+        "The boats go back and forth all day.",
+        "The rowing club meets down by the river.",
+        "Good, so you've made up your mind, then."
+      ],
+      "skill": "inference",
+      "why": "Going 'back and forth' about something means being unable to decide. Asking what makes the speaker hesitate helps with the decision. Saying the speaker has decided contradicts the remark."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_f1",
+      "topic": "group projects",
+      "text": "We're back to the drawing board with the survey, I'm afraid.",
+      "opts": [
+        "Oh no. What was wrong with the last draft?",
+        "I can draw the board for you, if you like.",
+        "Don't be afraid. It's only a survey.",
+        "Great, so it's finished, then."
+      ],
+      "skill": "inference",
+      "why": "'Back to the drawing board' means that a plan has failed and must be started again. Asking what went wrong is the natural reaction. 'I'm afraid' here only softens bad news."
+    },
+    {
+      "type": "lcr",
+      "voice": "au_m1",
+      "topic": "exams",
+      "text": "Would it kill them to put a clock in this exam hall?",
+      "opts": [
+        "I know. I had to keep asking the invigilator.",
+        "No, the hall is perfectly safe.",
+        "The exam lasts three hours, I think.",
+        "They put a new one in last summer."
+      ],
+      "skill": "inference",
+      "why": "'Would it kill them to...' is an irritated complaint that something simple has not been done. Agreeing and describing the inconvenience fits. The distractors take 'kill' literally or contradict the complaint."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_f2",
+      "topic": "transport",
+      "text": "I hate to impose, but is there space in your car on Saturday?",
+      "opts": [
+        "Plenty. I'll pick you up at nine.",
+        "Sorry, I didn't mean to impose either.",
+        "The parking lot has lots of space.",
+        "Saturday seems a long way off."
+      ],
+      "skill": "purpose",
+      "why": "'I hate to impose, but...' introduces a polite request, here for a ride. Agreeing and arranging a time answers it. The others misread 'impose' and 'space'."
+    },
+    {
+      "type": "lcr",
+      "voice": "uk_f1",
+      "topic": "sports",
+      "text": "I'll have to sit this one out. My ankle's still sore.",
+      "opts": [
+        "No problem. You can keep score for us.",
+        "Take any seat you like.",
+        "Yes, the store shuts at six.",
+        "This one's my favorite song."
+      ],
+      "skill": "inference",
+      "why": "To 'sit something out' is to not take part. Accepting this and offering another role is a friendly reply. 'Sit' and 'sore' are misheard in the distractors."
+    },
+    {
+      "type": "conversation",
+      "topic": "shared notes",
+      "context": "Listen to a conversation between two classmates after a lecture.",
+      "turns": [
+        {
+          "voice": "us_f1",
+          "text": "Hey, Marco, got a second? It's about the notes I lent you."
+        },
+        {
+          "voice": "au_m1",
+          "text": "Sure. Did I forget to give them back?"
+        },
+        {
+          "voice": "us_f1",
+          "text": "No, I got them back. But I've just seen them posted in the class group chat. All forty pages, with my name on top."
+        },
+        {
+          "voice": "au_m1",
+          "text": "Ah. I thought I was doing everyone a favor. Quite a few people missed the review session."
+        },
+        {
+          "voice": "us_f1",
+          "text": "I get that. It's just that some of my comments in the margins weren't exactly written for an audience."
+        },
+        {
+          "voice": "au_m1",
+          "text": "Oh no. The ones about the readings?"
+        },
+        {
+          "voice": "us_f1",
+          "text": "Those, yes. And I'd planned to tidy everything up before sharing it with anyone."
+        },
+        {
+          "voice": "au_m1",
+          "text": "Fair enough. I'll take the post down right now. Should I tell people why?"
+        },
+        {
+          "voice": "us_f1",
+          "text": "Just say a better version's on the way. I'll send a clean copy tonight."
+        },
+        {
+          "voice": "au_m1",
+          "text": "Deal. And sorry. I really should have asked first."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's main concern?",
+          "opts": [
+            "Material she had not prepared for others was shared without her permission.",
+            "The man has not yet returned the notes that she lent him before the lecture.",
+            "Her classmates missed the review session because of a mistake in the group chat.",
+            "The man claimed that the notes he posted were his own work."
+          ],
+          "skill": "main_idea",
+          "why": "She objects that her notes appeared in the group chat, explaining that her margin comments 'weren't exactly written for an audience' and that she had meant to tidy them first. The notes were returned, and her name was on them."
+        },
+        {
+          "q": "What will the woman probably do later that day?",
+          "opts": [
+            "Send an improved version of the notes to the class",
+            "Post an explanation in the group chat herself",
+            "Ask the man to delete her comments from the notes",
+            "Attend another review session with the man"
+          ],
+          "skill": "prediction",
+          "why": "She tells him to say that a better version is on the way and adds, 'I'll send a clean copy tonight.' The man, not the woman, will remove the post and speak to the group."
+        }
+      ]
+    },
+    {
+      "type": "conversation",
+      "topic": "awards ceremony",
+      "context": "Listen to a conversation between a student and a member of the events staff.",
+      "turns": [
+        {
+          "voice": "us_m2",
+          "text": "Hi, I'm Tunde Adeyemi, one of this year's prize winners. I just picked up the ceremony program, and my surname's spelled wrong."
+        },
+        {
+          "voice": "uk_f1",
+          "text": "Oh dear, let me see. Adeyemi, with a Y. And we've printed an I instead. I'm so sorry."
+        },
+        {
+          "voice": "us_m2",
+          "text": "It's not the end of the world, but my parents are flying in for this, and the program's what they'll hang on to."
+        },
+        {
+          "voice": "uk_f1",
+          "text": "Of course. The trouble is, the programs have already gone out to the guests, so reprinting the whole lot isn't really an option."
+        },
+        {
+          "voice": "us_m2",
+          "text": "No, I understand."
+        },
+        {
+          "voice": "uk_f1",
+          "text": "What I can do is make sure your name's read out properly. The certificates haven't been printed yet, so yours will be right. And I can run off a few corrected programs just for your family."
+        },
+        {
+          "voice": "us_m2",
+          "text": "That would be great. Three, if possible."
+        },
+        {
+          "voice": "uk_f1",
+          "text": "Three it is. Could you write the spelling down for me, so nothing goes wrong this time?"
+        },
+        {
+          "voice": "us_m2",
+          "text": "Sure. Thanks for sorting it out."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does the error matter particularly to the student?",
+          "opts": [
+            "His parents will keep the program as a memento.",
+            "His certificate has already been printed with the same mistake.",
+            "The speaker at the ceremony will read his name from it.",
+            "Guests will use the program to find their seats."
+          ],
+          "skill": "inference",
+          "why": "He says his parents are flying in and 'the program's what they'll hang on to', meaning they will keep it. The certificates have not yet been printed."
+        },
+        {
+          "q": "What does the staff member decline to do?",
+          "opts": [
+            "Replace all of the programs that have been distributed",
+            "Print additional programs for the student's family",
+            "Correct the spelling on the student's certificate",
+            "Make sure the student's name is pronounced correctly"
+          ],
+          "skill": "detail",
+          "why": "Because the programs 'have already gone out', she says that 'reprinting the whole lot isn't really an option'. She offers all of the other things."
+        }
+      ]
+    },
+    {
+      "type": "conversation",
+      "topic": "grant application",
+      "context": "Listen to a conversation between a student and an officer in the financial aid office.",
+      "turns": [
+        {
+          "voice": "us_f2",
+          "text": "Hi. I got an email saying my grant application is incomplete, but I'm sure I sent everything."
+        },
+        {
+          "voice": "us_m1",
+          "text": "Let me pull it up. Okay, your form's here, and your bank details. What we don't have is the income statement."
+        },
+        {
+          "voice": "us_f2",
+          "text": "But I uploaded that. I remember, because it was the last thing I did."
+        },
+        {
+          "voice": "us_m1",
+          "text": "There is a file, actually. It's just that it only shows the first page. The second page, the one with the signature, isn't there."
+        },
+        {
+          "voice": "us_f2",
+          "text": "Oh no. My scanner must have only picked up one page. Is it too late?"
+        },
+        {
+          "voice": "us_m1",
+          "text": "Not yet. But we review applications in the order they're completed, so yours won't be looked at until it's all in."
+        },
+        {
+          "voice": "us_f2",
+          "text": "So the longer I wait, the further back I go?"
+        },
+        {
+          "voice": "us_m1",
+          "text": "Pretty much. Upload the whole document today and you won't lose much ground."
+        },
+        {
+          "voice": "us_f2",
+          "text": "Then I'll scan it at the library this afternoon. Thanks for checking."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with the student's application?",
+          "opts": [
+            "Part of one document did not come through.",
+            "She uploaded the wrong bank details.",
+            "The application form was never received.",
+            "Her income statement was not signed."
+          ],
+          "skill": "detail",
+          "why": "The file 'only shows the first page'; the second page, with the signature, is missing because her scanner picked up only one page. The signature page exists but was not uploaded."
+        },
+        {
+          "q": "Why does the student want to send the missing page quickly?",
+          "opts": [
+            "Further delay would push her application back in the review order.",
+            "The office will reject any application that is not complete by today.",
+            "The library will not let her use its scanner after this afternoon.",
+            "Her grant will be reduced for every day the page is late."
+          ],
+          "skill": "inference",
+          "why": "Applications are reviewed in the order they are completed, so 'the longer I wait, the further back I go'. The officer says it is not too late, so there is no same-day rejection."
+        }
+      ]
+    },
+    {
+      "type": "announcement",
+      "topic": "bookstore",
+      "context": "Listen to an announcement in a campus bookstore.",
+      "voice": "uk_m1",
+      "text": "Attention, shoppers. The bookstore will close at two o'clock this afternoon and stay closed all day tomorrow for our annual stock count. If you need course materials before then, a pop-up counter will be running in the student union lobby tomorrow from ten until four. It'll stock the required texts for first-year courses only, so for anything else, please order online and choose campus pickup. Those orders will be ready when we reopen on Thursday morning. Returns and gift cards can't be handled at the pop-up counter, so please hold on to those until Thursday. Thanks for your patience.",
+      "questions": [
+        {
+          "q": "Why is the bookstore closing?",
+          "opts": [
+            "Staff need to count everything the store holds.",
+            "The textbooks are being moved to the student union.",
+            "The store is preparing for first-year orientation.",
+            "The online ordering system is being updated."
+          ],
+          "skill": "detail",
+          "why": "The store closes 'for our annual stock count', that is, to count its goods. The union counter is a temporary alternative, not a move."
+        },
+        {
+          "q": "What should a student who needs a book for an advanced course do?",
+          "opts": [
+            "Order it online and collect it later on campus",
+            "Buy it at the counter in the student union lobby",
+            "Use a gift card at the temporary counter tomorrow",
+            "Ask staff to deliver it to the classroom"
+          ],
+          "skill": "inference",
+          "why": "The pop-up counter stocks first-year texts only, and 'for anything else' students should order online and choose campus pickup. Gift cards cannot be used at the pop-up counter."
+        }
+      ]
+    },
+    {
+      "type": "announcement",
+      "topic": "hiking club",
+      "context": "Listen to the president of a student club speaking at the end of a meeting.",
+      "voice": "au_f1",
+      "text": "Okay, before everyone heads off, one more thing. The regional park service has offered our club eight places on a path-repair weekend at the end of the month. You'd spend two days working alongside park staff, rebuilding a section of the ridge path, and you'd sleep at their field station, which isn't normally open to the public. Food and transport are covered. The catch is that you need to have done at least two of our day hikes this term, because the work is on steep, rocky ground and they want people who can cope with it. If more than eight of you qualify, we'll draw names. The sign-up sheet's by the door, and it comes down at the end of tonight's meeting.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To offer members a chance at one of a few places on a special trip",
+            "To ask members to help the park service plan new hiking routes",
+            "To invite members on the club's next day hike to the ridge",
+            "To explain why the park's field station is closed to the public"
+          ],
+          "skill": "purpose",
+          "why": "The president describes eight places on a path-repair weekend and explains who can apply and how. The field station's usual closure is background information."
+        },
+        {
+          "q": "Why are only members who have done two day hikes eligible?",
+          "opts": [
+            "The work will be done on difficult terrain.",
+            "The park staff want to reward the club's most loyal members.",
+            "Transport is available only for experienced hikers.",
+            "Members must already know the route along the ridge."
+          ],
+          "skill": "inference",
+          "why": "The requirement exists 'because the work is on steep, rocky ground', and park staff want people 'who can cope with it'. It is about physical ability, not loyalty or knowing the route."
+        }
+      ]
+    },
+    {
+      "type": "announcement",
+      "topic": "bookstore",
+      "context": "Listen to an announcement in a campus bookstore.",
+      "voice": "us_f2",
+      "text": "Good morning, everyone. This is a reminder that all rental textbooks from the fall term must be returned by five p.m. this Saturday. After that, the rental automatically becomes a purchase, and the rest of the book's price will be charged to your student account. For some titles, that's well over a hundred dollars. You can drop rentals at the main counter or in the return slot by the side entrance. Light highlighting is fine, but books with water damage or missing pages will be treated as if they hadn't been returned. If you're not sure about a book's condition, bring it to the counter and we'll take a look.",
+      "questions": [
+        {
+          "q": "What happens if a student returns a rental book on Sunday?",
+          "opts": [
+            "The student is billed as though buying the book.",
+            "The student pays a small fee for each late day.",
+            "The book is accepted only at the main counter.",
+            "The rental is extended until the end of term."
+          ],
+          "skill": "detail",
+          "why": "After the Saturday deadline 'the rental automatically becomes a purchase', and the rest of the price is charged to the student's account. No daily fee is mentioned."
+        },
+        {
+          "q": "Which rental book would be accepted as a normal return?",
+          "opts": [
+            "One with a few passages lightly marked",
+            "One with several pages torn out",
+            "One that was left out in the rain",
+            "One that is brought back the following week"
+          ],
+          "skill": "inference",
+          "why": "'Light highlighting is fine', whereas water damage and missing pages mean the book is treated as unreturned. A book brought back the next week misses the deadline."
+        }
+      ]
+    },
+    {
+      "type": "talk",
+      "topic": "physics",
+      "title": "Sound Waves and Pitch",
+      "context": "Listen to part of a talk in a physics class.",
+      "voice": "us_m2",
+      "text": "Okay, so today we're connecting something you hear, pitch, with something you can measure. Sound is a pressure wave. A vibrating object, say a guitar string, pushes on the air next to it, squeezing it and then letting it spread out, over and over. Those squeezes travel outward, and when they reach your ear, your eardrum vibrates in step with them. Now, the number of squeezes arriving each second is the frequency, measured in hertz. And pitch is basically how your brain interprets frequency. More vibrations per second, higher note. So why does a short string sound higher than a long one? Because a shorter string, at the same tension, vibrates faster. A violinist pressing a finger down on a string is doing exactly that: shortening the part that's free to vibrate. Here's something people often mix up, though. Loudness is a separate property. It depends on how large the pressure changes are, not how frequent they are. So you can play the same note softly or loudly, and the pitch stays the same. Oh, and one more thing. Our hearing has limits. Young people can typically hear from about twenty hertz up to about twenty thousand, and that upper limit drops as we get older. Which is why a high whine that drives a teenager up the wall may be completely silent to the teenager's grandparents.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How the rate of a vibration relates to the note we hear",
+            "How musical instruments are designed to be heard over long distances",
+            "Why the human ear is more sensitive to loud sounds than soft ones",
+            "Why guitars and violins produce such different kinds of sound"
+          ],
+          "skill": "main_idea",
+          "why": "The professor sets out to connect pitch with 'something you can measure', explains frequency, and shows how faster vibration produces a higher note. The instruments are examples, not the topic."
+        },
+        {
+          "q": "According to the professor, why does pressing a finger on a violin string raise the note?",
+          "opts": [
+            "It shortens the section of the string that can vibrate.",
+            "It increases the size of the pressure changes in the air.",
+            "It makes the whole string tighter than it was before.",
+            "It stops the string from vibrating for very long."
+          ],
+          "skill": "detail",
+          "why": "The violinist is 'shortening the part that's free to vibrate', and a shorter string at the same tension vibrates faster. Larger pressure changes affect loudness, not pitch."
+        },
+        {
+          "q": "Why does the professor mention playing the same note softly or loudly?",
+          "opts": [
+            "To show that loudness and pitch depend on different features of a wave",
+            "To explain how a musician can make a note sound higher than before",
+            "To suggest that loud sounds travel faster than quiet sounds do",
+            "To illustrate how the eardrum is damaged by very loud music"
+          ],
+          "skill": "function",
+          "why": "He says loudness 'depends on how large the pressure changes are, not how frequent', and the example shows that changing loudness leaves pitch unchanged."
+        },
+        {
+          "q": "What does the professor imply about some high-pitched sounds?",
+          "opts": [
+            "They may be heard by young people but not by older people.",
+            "They are produced only by strings that are very short and tight.",
+            "They are more irritating to older listeners than to teenagers.",
+            "They cannot be measured in hertz like lower sounds can."
+          ],
+          "skill": "inference",
+          "why": "The upper limit of hearing 'drops as we get older', so a whine that annoys a teenager 'may be completely silent' to the grandparents. Older listeners cannot hear it, so it cannot annoy them more."
+        }
+      ]
+    },
+    {
+      "type": "talk",
+      "topic": "environmental science",
+      "title": "Where Microplastics Come From",
+      "context": "Listen to part of a talk in an environmental science class.",
+      "voice": "au_f1",
+      "text": "Right, microplastics. The usual definition is any piece of plastic smaller than five millimeters. And when people picture them, they tend to picture a bottle breaking up in the ocean. That does happen, but it's only part of the story. Researchers distinguish two kinds. Primary microplastics are made small on purpose, like the tiny beads that used to be added to some face scrubs. Several countries have banned those, which is good, but they were never the biggest source. Secondary microplastics are what you get when larger items break down. And some of the biggest contributors are things you might not think of as plastic waste at all. Car tires, for instance. They're partly synthetic rubber, and they shed particles every time they grip the road. Or your clothes. A load of polyester laundry can release a huge number of fibers into the wash water. Now, here's a headache for anyone trying to measure all this. Samples are usually collected by passing water through a filter, and anything smaller than the holes simply slips through. So when two studies report very different amounts, the first question to ask is what size of mesh they used. Part of what looks like a disagreement about the environment can really be a difference in method. And the very smallest particles, which may matter most for living things, are the hardest to count.",
+      "questions": [
+        {
+          "q": "According to the professor, what are primary microplastics?",
+          "opts": [
+            "Particles that were manufactured at a very small size",
+            "Fragments produced when bottles break up in the ocean",
+            "The largest pieces of plastic found in water samples",
+            "Fibers released from clothing during washing"
+          ],
+          "skill": "detail",
+          "why": "Primary microplastics 'are made small on purpose', like beads once added to face scrubs. Pieces from breaking bottles and laundry fibers are secondary microplastics."
+        },
+        {
+          "q": "Why does the professor mention car tires?",
+          "opts": [
+            "To illustrate a major source that people tend to overlook",
+            "To argue that tires should be banned like plastic beads",
+            "To explain how microplastics are collected from roads",
+            "To show that rubber is not really a form of plastic"
+          ],
+          "skill": "function",
+          "why": "She introduces tires as one of the biggest contributors that 'you might not think of as plastic waste at all'. She does not propose a ban or discuss how road samples are collected."
+        },
+        {
+          "q": "What can be inferred about two studies that report very different amounts of microplastics?",
+          "opts": [
+            "They may simply have used filters with different hole sizes.",
+            "One of them probably counted only primary microplastics.",
+            "They were almost certainly carried out in different oceans.",
+            "The more recent one is likely to be the more accurate."
+          ],
+          "skill": "inference",
+          "why": "Particles smaller than the filter holes slip through, so 'the first question to ask is what size of mesh they used'. The gap may reflect 'a difference in method' rather than in the environment."
+        },
+        {
+          "q": "What is the professor's attitude toward bans on plastic beads in face scrubs?",
+          "opts": [
+            "She approves of them but doubts they address the main problem.",
+            "She thinks they were introduced without enough evidence.",
+            "She believes they have largely solved the problem of microplastics.",
+            "She considers them less useful than better filters."
+          ],
+          "skill": "attitude",
+          "why": "She calls the bans 'good' but adds that such beads 'were never the biggest source', so the bans do not tackle the largest contributors."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr",
+      "voice": "us_m1",
+      "topic": "campus services",
+      "text": "Where can I get a replacement student card?",
+      "opts": [
+        "At the service desk in the main building.",
+        "I replaced mine last month.",
+        "Yes, it's a student card.",
+        "It costs about ten dollars."
+      ],
+      "skill": "purpose",
+      "why": "The question asks where. Only the reply naming a place answers it. The others give a past action, repeat the words or give a price."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_f1",
+      "topic": "social plans",
+      "text": "Would you like to come to my birthday dinner on Friday?",
+      "opts": [
+        "Thanks! What time should I get there?",
+        "My birthday is in June.",
+        "I've had dinner already.",
+        "Friday was really busy."
+      ],
+      "skill": "purpose",
+      "why": "This is an invitation. Accepting it and asking for the time is appropriate. The distractors repeat 'birthday', 'dinner' and 'Friday'."
+    },
+    {
+      "type": "lcr",
+      "voice": "uk_m1",
+      "topic": "transport",
+      "text": "Is this the right queue for the eleven o'clock bus?",
+      "opts": [
+        "Yes, it should be here any minute.",
+        "The queue was very long yesterday.",
+        "I'll write it down for you.",
+        "I usually take the train."
+      ],
+      "skill": "purpose",
+      "why": "The speaker wants to check that they are waiting in the right place. 'Yes' with a comment about the bus arriving answers that."
+    },
+    {
+      "type": "lcr",
+      "voice": "au_f1",
+      "topic": "hobbies",
+      "text": "How long have you been learning the cello?",
+      "opts": [
+        "About two years now.",
+        "It's a very long instrument.",
+        "At the music school downtown.",
+        "Until next summer."
+      ],
+      "skill": "purpose",
+      "why": "'How long have you been...' asks about a period up to now. Only 'About two years now' gives that. The others give a size, a place or a future time."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_m2",
+      "topic": "lost property",
+      "text": "I think I left my scarf in the lecture hall.",
+      "opts": [
+        "Let's go back and look before the next class.",
+        "Your scarf looked very warm this morning.",
+        "I left the building at about five.",
+        "The lecture was about European history."
+      ],
+      "skill": "inference",
+      "why": "The speaker has lost something. Offering to go back and look is the helpful response."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_f2",
+      "topic": "coursework",
+      "text": "Have you started the essay for Professor Ruiz yet?",
+      "opts": [
+        "Just the introduction so far.",
+        "He started teaching here last year.",
+        "Yes, I've met him once.",
+        "It's on the second floor."
+      ],
+      "skill": "purpose",
+      "why": "The question asks about progress on the essay. The reply describes how much has been done. The others answer questions about the professor or a place."
+    },
+    {
+      "type": "lcr",
+      "voice": "uk_f1",
+      "topic": "classes",
+      "text": "Could you save my seat while I grab a drink?",
+      "opts": [
+        "Of course. I'll keep it free for you.",
+        "I've saved all my files to the cloud.",
+        "I'll have a drink too, thanks.",
+        "The seats in here are very comfortable."
+      ],
+      "skill": "purpose",
+      "why": "This is a request to keep a seat free. Agreeing and saying how answers it. The distractors use 'save' and 'drink' in other ways."
+    },
+    {
+      "type": "lcr",
+      "voice": "au_m1",
+      "topic": "campus buildings",
+      "text": "Which floor is the photography studio on?",
+      "opts": [
+        "The third, next to the lifts.",
+        "It's open until nine tonight.",
+        "I don't own a camera, sorry.",
+        "Yes, it's right on the floor."
+      ],
+      "skill": "purpose",
+      "why": "'Which floor' asks for a location in the building. Only 'The third' answers it. The others give opening hours, talk about cameras, or take 'floor' literally."
+    },
+    {
+      "type": "conversation",
+      "topic": "clinic bill",
+      "context": "Listen to a conversation between a patient and a receptionist at a health clinic.",
+      "turns": [
+        {
+          "voice": "us_m1",
+          "text": "Hi. I got a bill from you for thirty dollars, but I haven't been here since March."
+        },
+        {
+          "voice": "au_f1",
+          "text": "Let me check. Ah, it's a missed appointment fee, for last Tuesday."
+        },
+        {
+          "voice": "us_m1",
+          "text": "But I called on Monday to cancel that appointment."
+        },
+        {
+          "voice": "au_f1",
+          "text": "Do you remember who you spoke to?"
+        },
+        {
+          "voice": "us_m1",
+          "text": "No, but it was in the morning. She said it was fine."
+        },
+        {
+          "voice": "au_f1",
+          "text": "Hmm, there's a note here. You're right. It says you called at ten fifteen. Someone just didn't cancel it in the system."
+        },
+        {
+          "voice": "us_m1",
+          "text": "So do I still have to pay?"
+        },
+        {
+          "voice": "au_f1",
+          "text": "No, I'll take the charge off now. You'll get a new statement by email."
+        },
+        {
+          "voice": "us_m1",
+          "text": "Thanks. Oh, and could I book a new checkup while I'm here?"
+        },
+        {
+          "voice": "au_f1",
+          "text": "Of course. How about next Thursday morning?"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did the man receive a bill?",
+          "opts": [
+            "The clinic thought he had missed an appointment.",
+            "He had not paid for his visit in March.",
+            "He canceled his appointment too late.",
+            "He booked a checkup without calling first."
+          ],
+          "skill": "detail",
+          "why": "The bill is 'a missed appointment fee', but he had called the day before to cancel, and staff forgot to cancel it in the system."
+        },
+        {
+          "q": "What will the receptionist do about the bill?",
+          "opts": [
+            "Remove the charge from his account",
+            "Ask him to pay half of the fee",
+            "Send it to the person he spoke to",
+            "Add it to the cost of his next checkup"
+          ],
+          "skill": "detail",
+          "why": "She says, 'I'll take the charge off now,' and a new statement will follow by email."
+        }
+      ]
+    },
+    {
+      "type": "conversation",
+      "topic": "retaking a course",
+      "context": "Listen to a conversation between a student and an assistant in the registrar's office.",
+      "turns": [
+        {
+          "voice": "us_f1",
+          "text": "Hi, I'd like to sign up to take Introduction to Biology again. I got a C last time, and I want to raise my average."
+        },
+        {
+          "voice": "uk_m1",
+          "text": "Sure. When did you take it?"
+        },
+        {
+          "voice": "us_f1",
+          "text": "Two years ago, in my first year."
+        },
+        {
+          "voice": "uk_m1",
+          "text": "Ah. Then I should mention something first. A new grade only replaces the old one if you retake the course within a year."
+        },
+        {
+          "voice": "us_f1",
+          "text": "So what happens after that?"
+        },
+        {
+          "voice": "uk_m1",
+          "text": "Both grades stay on your record, and both count in your average."
+        },
+        {
+          "voice": "us_f1",
+          "text": "Oh. So even an A wouldn't get rid of the C."
+        },
+        {
+          "voice": "uk_m1",
+          "text": "That's right. It would help a little, but not as much as you're hoping."
+        },
+        {
+          "voice": "us_f1",
+          "text": "Then I'd rather take a new course I'm actually interested in. Is there any space in Marine Biology?"
+        },
+        {
+          "voice": "uk_m1",
+          "text": "Let me check. Yes, there are three seats left."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student change her mind?",
+          "opts": [
+            "Her old grade would still count in her average.",
+            "The biology course is already full this term.",
+            "She would need to wait a year to retake it.",
+            "She has decided to change her major."
+          ],
+          "skill": "detail",
+          "why": "Because she took the course two years ago, 'Both grades stay on your record, and both count in your average', so retaking it would help less than she hoped."
+        },
+        {
+          "q": "What will the student probably do next?",
+          "opts": [
+            "Sign up for a different course",
+            "Retake the biology course anyway",
+            "Ask to have her C removed",
+            "Come back next year to register"
+          ],
+          "skill": "prediction",
+          "why": "She asks about space in Marine Biology, and the assistant says there are three seats left, so she will register for it instead."
+        }
+      ]
+    },
+    {
+      "type": "announcement",
+      "topic": "library",
+      "context": "Listen to an announcement in a university library.",
+      "voice": "uk_f1",
+      "text": "Good afternoon, library users. Our online booking system for group study rooms is not working at the moment because of a network problem. Until it's fixed, the rooms on the second floor will be available on a first-come, first-served basis. Please write your name and the time on the sheet on the door, and keep to a limit of two hours, so that other groups get a turn. If you already booked a room online for today, please show your confirmation email at the main desk. We expect the system to be working again by tomorrow morning. Thank you.",
+      "questions": [
+        {
+          "q": "What is the problem in the library?",
+          "opts": [
+            "Students cannot reserve study rooms online.",
+            "The study rooms on the second floor are closed.",
+            "The library's network is down on every floor.",
+            "The main desk cannot check confirmation emails."
+          ],
+          "skill": "detail",
+          "why": "The 'online booking system for group study rooms is not working'. The rooms themselves are still available."
+        },
+        {
+          "q": "What should students who booked a room earlier do?",
+          "opts": [
+            "Show their booking email at the main desk",
+            "Book the room again tomorrow morning",
+            "Write their names on the sheet at the main desk",
+            "Wait until the system is working again"
+          ],
+          "skill": "detail",
+          "why": "'If you already booked a room online for today, please show your confirmation email at the main desk.' The sheet is on the room door and is for everyone else."
+        }
+      ]
+    },
+    {
+      "type": "announcement",
+      "topic": "residence meeting",
+      "context": "Listen to an announcement made over the loudspeaker in a residence hall.",
+      "voice": "au_m1",
+      "text": "Hi, everyone. This is Sam from the residence office. Tonight's floor meeting was planned for seven o'clock in the common room. But the heating in the common room has stopped working, and it won't be fixed until tomorrow. So we're moving the meeting to the dining hall, and we'll start at seven thirty instead, once dinner has been cleared away. The meeting will be short, about half an hour, and we'll talk about the new laundry times. There'll be pizza, so please come along.",
+      "questions": [
+        {
+          "q": "Why has the place of the meeting changed?",
+          "opts": [
+            "The usual room has no working heating.",
+            "The common room is too small for everyone.",
+            "Pizza can only be served in the dining hall.",
+            "The common room is being painted."
+          ],
+          "skill": "detail",
+          "why": "'The heating in the common room has stopped working, and it won't be fixed until tomorrow.' Nothing is said about size or painting."
+        },
+        {
+          "q": "Why will the meeting start later than planned?",
+          "opts": [
+            "The dining hall must be cleared after dinner first.",
+            "Sam has to finish painting before he comes.",
+            "Residents need time to do their laundry.",
+            "The pizza will not arrive until seven thirty."
+          ],
+          "skill": "detail",
+          "why": "The meeting starts at seven thirty 'once dinner has been cleared away' in the dining hall."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr",
+      "voice": "us_f1",
+      "topic": "weather",
+      "text": "I should have brought a coat instead of trusting the forecast.",
+      "opts": [
+        "Got caught in that downpour, did you?",
+        "I trust the coat more than the forecast.",
+        "The forecast is on the back page.",
+        "Good thing it stayed dry, then."
+      ],
+      "skill": "inference",
+      "why": "The speaker regrets trusting the forecast, which implies the weather turned bad. A sympathetic question about getting rained on fits. Saying it stayed dry contradicts the implication."
+    },
+    {
+      "type": "lcr",
+      "voice": "uk_m1",
+      "topic": "group projects",
+      "text": "Let's just say the group meeting wasn't all sweetness and light.",
+      "opts": [
+        "Uh oh. Who fell out with whom?",
+        "Great, so everyone got on, then?",
+        "I didn't know there were snacks.",
+        "Just say it again, more slowly."
+      ],
+      "skill": "inference",
+      "why": "The understatement 'wasn't all sweetness and light' means there was conflict. Asking who disagreed responds to that. Concluding that everyone got on misses the irony."
+    },
+    {
+      "type": "lcr",
+      "voice": "au_f1",
+      "topic": "classmates",
+      "text": "I'll be amazed if he hands that report in on time.",
+      "opts": [
+        "He's never managed it before, has he?",
+        "I was amazed by the report as well.",
+        "He handed it in to her last week.",
+        "The time is written on the report."
+      ],
+      "skill": "inference",
+      "why": "The speaker expects the report to be late. The reply agrees by pointing to his history of lateness. Saying he already handed it in contradicts the remark."
+    },
+    {
+      "type": "lcr",
+      "voice": "us_m2",
+      "topic": "printing",
+      "text": "Funny how the printer always gives up just before a deadline.",
+      "opts": [
+        "Tell me about it. It's like it knows.",
+        "Yes, it's a very funny printer.",
+        "I'll move the deadline for you.",
+        "It gave up smoking last year."
+      ],
+      "skill": "inference",
+      "why": "'Funny how...' is ironic: the speaker is complaining that the printer fails at the worst moment. 'Tell me about it' shares the frustration. The others take 'funny' and 'gives up' literally."
+    },
+    {
+      "type": "conversation",
+      "topic": "print shop",
+      "context": "Listen to a conversation between a student and an employee at a print shop.",
+      "turns": [
+        {
+          "voice": "us_f2",
+          "text": "Hi, I collected my thesis copies this morning, and one stops at page eighty. The appendix is missing."
+        },
+        {
+          "voice": "au_m1",
+          "text": "Let me see. You're right. Looks like the printer jammed partway through and nobody caught it. That's on us, I'm afraid."
+        },
+        {
+          "voice": "us_f2",
+          "text": "The thing is, both copies have to be handed in to the graduate office by noon tomorrow."
+        },
+        {
+          "voice": "au_m1",
+          "text": "Okay. Reprinting the appendix is easy. It's the binding. The glue takes a full day to set."
+        },
+        {
+          "voice": "us_f2",
+          "text": "So it won't be ready in time?"
+        },
+        {
+          "voice": "au_m1",
+          "text": "Not the usual way. But I could take the copy apart, add the pages and use a spiral binding instead. Twenty minutes, tops."
+        },
+        {
+          "voice": "us_f2",
+          "text": "Would the graduate office accept a spiral binding, though? Their rules are pretty fussy."
+        },
+        {
+          "voice": "au_m1",
+          "text": "No idea, to be honest. Why don't you give them a ring while I make a start? No charge either way, obviously."
+        },
+        {
+          "voice": "us_f2",
+          "text": "I'll call them right now. Thanks."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What caused the problem with the student's thesis?",
+          "opts": [
+            "A machine fault that the shop failed to notice",
+            "A file that the student had uploaded incorrectly",
+            "Glue that did not have time to set properly",
+            "An appendix that was printed in the wrong order"
+          ],
+          "skill": "detail",
+          "why": "The employee says the printer 'jammed partway through and nobody caught it', and admits, 'That's on us.' The glue is mentioned only as a reason a normal rebind would be too slow."
+        },
+        {
+          "q": "Why does the employee suggest that the student phone the graduate office?",
+          "opts": [
+            "To check whether a quicker binding method would be acceptable",
+            "To ask for more time to submit the copies of her thesis",
+            "To find out how many printed copies the office requires",
+            "To complain that the shop has delayed her submission"
+          ],
+          "skill": "inference",
+          "why": "A spiral binding would be ready in time, but the student worries that the office's rules are 'pretty fussy', and the employee does not know whether it is allowed. The call is to settle that question."
+        }
+      ]
+    },
+    {
+      "type": "conversation",
+      "topic": "presentation nerves",
+      "context": "Listen to a conversation between two students in a study group.",
+      "turns": [
+        {
+          "voice": "au_f1",
+          "text": "Jonah, can I ask your advice? I'm presenting in seminar on Thursday and I'm already a wreck. Any tricks for nerves? Breathing exercises, that kind of thing?"
+        },
+        {
+          "voice": "us_m2",
+          "text": "Honestly? Ask to go on first."
+        },
+        {
+          "voice": "au_f1",
+          "text": "First? I signed up for last on purpose. I figured the extra time to practice would help."
+        },
+        {
+          "voice": "us_m2",
+          "text": "Extra practice, sure. But also two hours of sitting there watching everyone else and comparing yourself."
+        },
+        {
+          "voice": "au_f1",
+          "text": "Okay, that does sound like me. I'd be rewriting my slides in my head the whole time."
+        },
+        {
+          "voice": "us_m2",
+          "text": "Exactly. Go first and the waiting's over before it starts. Plus the audience is still fresh."
+        },
+        {
+          "voice": "au_f1",
+          "text": "But what if I'm not ready by then?"
+        },
+        {
+          "voice": "us_m2",
+          "text": "It's the same talk either way. Two more hours won't make or break it."
+        },
+        {
+          "voice": "au_f1",
+          "text": "Hmm. I'll email the professor tonight and see if someone will swap. But if it goes badly, I'm blaming you."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why had the woman chosen to present last?",
+          "opts": [
+            "She expected the delay to give her more time to prepare.",
+            "She wanted to learn from watching the other presenters.",
+            "The professor had asked her to finish the seminar.",
+            "The other students had already taken the earlier slots."
+          ],
+          "skill": "detail",
+          "why": "She says she signed up for last 'on purpose' because she 'figured the extra time to practice would help'. Watching others is what the man says would make her more anxious."
+        },
+        {
+          "q": "What does the man imply about the two extra hours?",
+          "opts": [
+            "They are unlikely to make much difference to the quality of her talk.",
+            "They would allow her to rewrite her slides completely.",
+            "They are the main reason her classmates present well.",
+            "They should be spent doing breathing exercises."
+          ],
+          "skill": "inference",
+          "why": "He says 'It's the same talk either way' and that two more hours 'won't make or break it', so waiting adds anxiety without improving the presentation."
+        }
+      ]
+    },
+    {
+      "type": "talk",
+      "topic": "geography",
+      "title": "Oasis Towns",
+      "context": "Listen to part of a talk in a geography class.",
+      "voice": "uk_f1",
+      "text": "Let's think about oases, and specifically about the towns that grew up around them. The textbook image is a pool ringed by palm trees in the middle of the sand. In reality, most oases depend on groundwater: water that fell as rain somewhere else, sometimes a very long time ago, and that reaches the surface through springs or is brought up through wells. So an oasis is, in a sense, a place where a hidden resource becomes reachable. Now, why did some of these places become substantial towns rather than just watering holes? Location, mostly. Caravans crossing the Sahara couldn't carry enough water for the whole journey, so their routes were strung between oases like beads on a thread. A town in the right spot could sell water, dates and fodder for the animals, and in return it collected tolls and traded. The date palm deserves a mention, too. Its shade let smaller crops grow underneath it, which made intensive farming possible in a place that, frankly, ought to be hostile to it. But, and this is the bit I want you to hold on to, the prosperity of these towns was borrowed, in two senses. Their water was often drawn faster than it was replaced, and their trade depended on routes they didn't control. When either changed, a thriving oasis town could shrink remarkably fast.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What allowed oasis towns to prosper and why that prosperity was fragile",
+            "How caravans managed to cross the Sahara without enough water",
+            "Why date palms are better suited to deserts than other crops",
+            "How modern wells have changed the appearance of oases"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the water source of oases, why some became towns through trade, and finally why their success was 'borrowed' and could collapse. Caravans and date palms are parts of that account."
+        },
+        {
+          "q": "According to the professor, where does the water at most oases come from?",
+          "opts": [
+            "Underground supplies that began as rain in other places",
+            "Rain that falls directly on the oasis each year",
+            "Pools that caravans dug along their routes",
+            "Rivers flowing across the desert from distant mountains"
+          ],
+          "skill": "detail",
+          "why": "Most oases 'depend on groundwater: water that fell as rain somewhere else', reaching the surface through springs or wells. The pool in the sand is described as the textbook image, not the reality."
+        },
+        {
+          "q": "Why does the professor compare caravan routes to beads on a thread?",
+          "opts": [
+            "To show that the routes were organized around a series of water stops",
+            "To suggest that caravans carried decorative goods for trade",
+            "To explain why oasis towns were usually built in straight lines",
+            "To emphasize how fragile the caravans' animals were"
+          ],
+          "skill": "function",
+          "why": "Because caravans could not carry enough water for the whole journey, routes were 'strung between oases'; the oases are the beads, linked by the route."
+        },
+        {
+          "q": "What does the professor mean by saying that the towns' prosperity was \"borrowed\"?",
+          "opts": [
+            "It rested on resources and routes that the towns could neither renew nor control.",
+            "It depended on money lent by the merchants who led the caravans.",
+            "It was copied from farming methods developed in other regions.",
+            "It lasted only during the seasons when caravans were traveling."
+          ],
+          "skill": "inference",
+          "why": "She explains the two senses: water 'drawn faster than it was replaced', and trade on 'routes they didn't control'. Neither foundation belonged securely to the towns."
+        }
+      ]
+    },
+    {
+      "type": "talk",
+      "topic": "literature",
+      "title": "The Rise of the Novel",
+      "context": "Listen to part of a talk in a literature class.",
+      "voice": "us_m1",
+      "text": "Alright, the rise of the novel. Literary historians often place it, in English at least, in the eighteenth century, with writers like Daniel Defoe and Samuel Richardson. Now, people were telling long stories in prose well before that, so what was actually new? A couple of things. One was a commitment to ordinary, particular experience. Instead of kings and legendary heroes, you get a shipwrecked sailor counting his supplies, or a servant girl writing letters about her employer. Robinson Crusoe and Pamela, if you want the titles. These characters live in a recognizable world, with prices, places and the passing of time. The critic Ian Watt called this formal realism. The other thing, and this is where it gets interesting, is that the novel grew up alongside a new kind of reader. Literacy was spreading, especially in towns, and circulating libraries let people borrow books they couldn't afford to buy. More readers had the time to read privately, silently, and for long stretches. So you could argue the novel didn't just reflect a new audience. It depended on one. I should add, though, that this account is very English-centered. Long prose fiction had flourished elsewhere much earlier. The Tale of Genji, from Japan, is roughly a thousand years old. So when we say the rise of the novel, what we really mean is the rise of one tradition of it.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What was new about the early English novel and what made it possible",
+            "Why eighteenth-century readers preferred letters to other kinds of fiction",
+            "How Ian Watt discovered the earliest novels written in English",
+            "Why Japanese fiction influenced writers such as Defoe and Richardson"
+          ],
+          "skill": "main_idea",
+          "why": "The professor identifies two developments, the focus on ordinary experience and the growth of a new readership, and then qualifies the English-centered account. Genji is mentioned as an earlier tradition, not an influence."
+        },
+        {
+          "q": "According to the professor, what did circulating libraries do?",
+          "opts": [
+            "They let readers use books they could not afford to own.",
+            "They published novels by writers such as Defoe.",
+            "They taught people in towns how to read.",
+            "They decided which novels were suitable for servants."
+          ],
+          "skill": "detail",
+          "why": "Circulating libraries 'let people borrow books they couldn't afford to buy'. Literacy spread separately; the libraries did not teach reading."
+        },
+        {
+          "q": "What does the professor suggest by saying that the novel depended on a new audience?",
+          "opts": [
+            "Its long form required readers with the means and time to read at length.",
+            "Novelists wrote mainly about the lives of the people who bought their books.",
+            "Readers paid novelists in advance to write particular kinds of stories.",
+            "Early novels were usually read aloud to large groups of listeners."
+          ],
+          "skill": "inference",
+          "why": "He links the novel to readers who could borrow books and had 'time to read privately, silently, and for long stretches', implying that such long works needed that kind of reading. Reading aloud to groups contradicts 'privately, silently'."
+        },
+        {
+          "q": "Why does the professor mention The Tale of Genji?",
+          "opts": [
+            "To qualify his account by pointing to a much older tradition",
+            "To give another example of eighteenth-century formal realism",
+            "To show that the English novel was copied from Japanese models",
+            "To argue that Genji is the greatest novel ever written"
+          ],
+          "skill": "function",
+          "why": "After saying the account is 'very English-centered', he cites Genji, about a thousand years old, to show that long prose fiction flourished elsewhere much earlier, so the 'rise' refers to one tradition only."
+        }
+      ]
+    }
+  ]
+}

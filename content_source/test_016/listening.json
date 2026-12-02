@@ -1,0 +1,798 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "studying",
+      "text": "Are you still up for studying together tonight, or should we push it back?",
+      "opts": ["Tomorrow would actually suit me better.", "I usually get up at around seven.", "Yes, I pushed it as hard as I could.", "We studied that topic last term."],
+      "skill": "inference",
+      "why": "The speaker asks whether to keep tonight's plan or postpone it. Suggesting tomorrow chooses to push it back. The other replies play on 'up', 'push' and 'studying'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "textbooks",
+      "text": "I can't believe the bookshop's charging ninety pounds for that textbook.",
+      "opts": ["Have you tried the library's reserve copy?", "Yes, it's about ninety pages long.", "The bookshop opens at nine, I think.", "I can believe it. I read it twice."],
+      "skill": "inference",
+      "why": "The speaker is complaining about a high price. A helpful reply suggests a free alternative. The others echo 'ninety', 'bookshop' and 'believe' without responding to the complaint."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "library",
+      "text": "I don't suppose you could swap shifts with me on Saturday? My cousin's getting married.",
+      "opts": ["Let me check my calendar, but it should be fine.", "I don't suppose it'll rain on Saturday.", "My shift finished an hour ago.", "She got married last summer, didn't she?"],
+      "skill": "purpose",
+      "why": "'I don't suppose you could...?' is a polite, indirect request. Agreeing after checking a calendar answers it. The others echo 'suppose' and 'shift' or treat the wedding as already past."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "job search",
+      "text": "Weren't you supposed to hear back about that job by now?",
+      "opts": ["They've pushed the decision back a week.", "I heard it from the back of the room.", "Yes, I was supposed to apply for it.", "It's a part-time job in the library."],
+      "skill": "inference",
+      "why": "The negative question shows the speaker expected news by now. The fitting reply explains the delay. 'I heard it from the back' plays on 'hear back'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "campus facilities",
+      "text": "This printer's been acting up all morning.",
+      "opts": ["Let's try the one in the computer lab, then.", "Was it in the school play this year?", "Yes, I printed mine this morning.", "It's on the top floor, near the stairs."],
+      "skill": "inference",
+      "why": "'Acting up' means not working properly, so the speaker has a problem. Suggesting another printer solves it. 'The school play' misunderstands 'acting'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "coursework",
+      "text": "Any chance you could feed my cat while I'm away this weekend?",
+      "opts": ["Sure. Just drop the key round before you go.", "Yes, I've been away a lot this term.", "I fed mine about an hour ago.", "The weekend went really quickly."],
+      "skill": "purpose",
+      "why": "'Any chance you could...?' is an informal request for a favor. The fitting reply agrees and mentions the key needed to get in. The others echo 'away', 'feed' and 'weekend' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "course selection",
+      "text": "I'm half tempted to drop economics. The math is way over my head.",
+      "opts": ["Have you tried the tutoring center first?", "Yes, the economics office is just ahead.", "I dropped off my laundry earlier.", "It's over by four o'clock on Fridays."],
+      "skill": "inference",
+      "why": "'Over my head' means too difficult to understand. Suggesting tutoring before giving up responds to that difficulty. The others misuse 'dropping', 'over' and 'head'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "The shuttle's running late again. We'll never make the lecture on time.",
+      "opts": ["Why don't we split a taxi?", "The lecture was really long.", "I ran there last week.", "Yes, it runs every day."],
+      "skill": "inference",
+      "why": "The speaker is worried about being late, so suggesting a faster way to get there is the natural reply. The lecture has not happened yet, and the other replies echo 'running'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "cafeteria",
+      "text": "Is it okay if I put some music on while we work, or would that distract you?",
+      "opts": ["Go ahead, as long as it's not too loud.", "I worked there last summer.", "The music festival was great this year.", "Sorry, I'm not okay today."],
+      "skill": "purpose",
+      "why": "The question asks for permission. 'Go ahead' gives it, with a reasonable condition. The others pick up 'work', 'music' and 'okay' without answering."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "assignments",
+      "text": "Do you reckon we'll get our essays back before the exam?",
+      "opts": ["I hope so. I really need the feedback.", "I reckon it's about two thousand words.", "We got back from the exam at noon.", "Yes, I wrote mine before the exam."],
+      "skill": "inference",
+      "why": "'Do you reckon...?' asks for an opinion about what will happen. 'I hope so' answers it and adds a reason. The others echo 'reckon', 'back' and 'exam'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "classes",
+      "text": "Sorry I'm late. Did I miss anything important?",
+      "opts": ["Just the announcements. We're starting group work now.", "No, I missed the bus this morning too.", "Yes, I'm sorry about it too.", "It's an important class for my major."],
+      "skill": "purpose",
+      "why": "The speaker wants to know what happened before he arrived. The correct reply tells him and says what is happening now. The others echo 'miss', 'sorry' and 'important'."
+    },
+    {
+      "type": "conversation", "topic": "campus job",
+      "context": "Listen to a conversation between a student worker and the manager of a campus cafeteria.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, Mark. Have you got a minute? It's about the closing shifts." },
+        { "voice": "au_m1", "text": "Sure, Priya. What's up?" },
+        { "voice": "us_f2", "text": "Well, on Tuesdays and Thursdays I'm always the one doing the dishes, while Leo and Sam wipe the tables. It's the hardest job, and it takes twice as long." },
+        { "voice": "au_m1", "text": "Hang on. I put you on dishes because you told me you didn't like dealing with customers." },
+        { "voice": "us_f2", "text": "That was back in September. I don't mind it now. I just think we should take turns." },
+        { "voice": "au_m1", "text": "Fair point. The thing is, Leo's got a sore wrist at the moment, so he can't really lift the racks." },
+        { "voice": "us_f2", "text": "Okay, so maybe Sam and I could swap each week?" },
+        { "voice": "au_m1", "text": "That works. I'll put a rotation on the schedule starting Monday. And if the dishes run late, make sure you record the extra time." },
+        { "voice": "us_f2", "text": "Great. Thanks, Mark." }
+      ],
+      "questions": [
+        {
+          "q": "What is the student's complaint?",
+          "opts": [
+            "She is always given the most tiring closing task.",
+            "She is not paid for the time she spends washing up.",
+            "She has to work more shifts than Leo and Sam do.",
+            "She is often asked to serve difficult customers."
+          ],
+          "skill": "main_idea",
+          "why": "She says she is 'always the one doing the dishes', which is 'the hardest job', and asks to take turns. She does not mention pay or the number of shifts."
+        },
+        {
+          "q": "Why did the manager originally give the student the dishes?",
+          "opts": [
+            "He believed she preferred not to deal with customers.",
+            "He thought she was faster at the job than the others.",
+            "He knew that Leo had hurt his wrist in September.",
+            "He wanted her to work at the back for training reasons."
+          ],
+          "skill": "detail",
+          "why": "The manager says, 'I put you on dishes because you told me you didn't like dealing with customers.' Leo's sore wrist explains only why Leo cannot share the job now."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "IT services",
+      "context": "Listen to a conversation between a student and a worker at the university IT help desk.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. My university email stopped working this morning. It says my account's been suspended." },
+        { "voice": "uk_f1", "text": "Let me have a look. Ah, right. You didn't complete the security update. Everyone had to do it by the fifteenth." },
+        { "voice": "us_m1", "text": "But I did. I changed my password last week, on my phone." },
+        { "voice": "uk_f1", "text": "Did you also set up the two-step verification? That was part of the same requirement." },
+        { "voice": "us_m1", "text": "Oh. I thought that part was optional. The email said it was recommended." },
+        { "voice": "uk_f1", "text": "The first email did. The follow-up made it compulsory. You're not the only one who missed that." },
+        { "voice": "us_m1", "text": "Great. I've got an assignment due at midnight, and I have to submit it through the portal." },
+        { "voice": "uk_f1", "text": "Don't panic. I can reactivate the account now, but you'll need to set up the verification before you leave the desk." },
+        { "voice": "us_m1", "text": "Fine. Let's do it right now." }
+      ],
+      "questions": [
+        {
+          "q": "Why was the student's account suspended?",
+          "opts": [
+            "He had not completed every part of a required update.",
+            "He had changed his password on an unapproved device.",
+            "He had ignored both emails about the update entirely.",
+            "He had submitted an assignment through the wrong portal."
+          ],
+          "skill": "detail",
+          "why": "He changed his password but did not set up two-step verification, which was 'part of the same requirement'. He did read the first email; he simply missed that the follow-up made verification compulsory."
+        },
+        {
+          "q": "What will the student probably do next?",
+          "opts": [
+            "Set up two-step verification at the help desk",
+            "Ask his professor for more time on the assignment",
+            "Go home and look for the follow-up email",
+            "Submit his assignment through his phone instead"
+          ],
+          "skill": "prediction",
+          "why": "The worker will reactivate the account if he sets up verification 'before you leave the desk', and he replies, 'Let's do it right now.'"
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "health clinic",
+      "context": "Listen to a conversation between a patient and a receptionist at a campus health clinic.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I've got an appointment at two fifteen with Doctor Mensah. I tried to check in at the screen by the door, but it keeps saying my date of birth doesn't match." },
+        { "voice": "au_f1", "text": "Sorry about that. It's not you. The check-in screen's been playing up since lunch. I'll do it by hand. Can I have your name?" },
+        { "voice": "us_m2", "text": "Tomás Rivera." },
+        { "voice": "au_f1", "text": "Thanks. Okay, you're checked in. Just so you know, Doctor Mensah's running about twenty minutes behind." },
+        { "voice": "us_m2", "text": "Oh. I have to be at work by three thirty. Is that going to be a problem?" },
+        { "voice": "au_f1", "text": "It might be tight. There's been a cancellation with Doctor Hall at two thirty, if you don't mind switching." },
+        { "voice": "us_m2", "text": "That's fine. It's only a prescription renewal." },
+        { "voice": "au_f1", "text": "Great. I'll move you over. Take a seat, and she'll call you shortly." }
+      ],
+      "questions": [
+        {
+          "q": "Why was the man unable to check in by himself?",
+          "opts": [
+            "The check-in screen was not working properly.",
+            "He had typed in the wrong date of birth.",
+            "He had arrived too early for his appointment.",
+            "His appointment had been booked under another name."
+          ],
+          "skill": "detail",
+          "why": "The receptionist explains that the screen 'has been playing up since lunch', meaning it has been malfunctioning. The man's details were correct, as she checks him in by hand without difficulty."
+        },
+        {
+          "q": "Why does the man agree to see a different doctor?",
+          "opts": [
+            "He is worried about getting to work on time.",
+            "He prefers to see Doctor Hall about prescriptions.",
+            "Doctor Mensah has cancelled all her appointments.",
+            "His usual doctor does not renew prescriptions."
+          ],
+          "skill": "inference",
+          "why": "After hearing that Doctor Mensah is twenty minutes behind, he says he must be at work by three thirty, and the receptionist offers an earlier slot. He accepts because his visit is simple and time is short."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "athletics",
+      "context": "Listen to a track coach speaking to the team before practice.",
+      "voice": "us_m1",
+      "text": "Okay, team, gather round before we warm up. Quick bit of news. The indoor track is closing from next Monday for about two weeks while they replace the surface. So for that period, we'll be training at Riverside Park instead. Same times, four to six, but meet at the boathouse, not the main gate, because that's where the running paths start. Bring an extra layer, since it gets chilly by the water. If it's pouring with rain, check the team group chat by two o'clock, and I'll let you know whether we're moving to the weight room. Any questions? Good. Let's get going.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To explain where the team will train during a closure",
+            "To introduce a new training schedule for the season",
+            "To warn the team about cold weather at the boathouse",
+            "To announce that the weight room is being repaired"
+          ],
+          "skill": "purpose",
+          "why": "The coach explains that the indoor track is closing for two weeks and that practice will move to Riverside Park. The times stay the same, and the weight room is only a possible backup."
+        },
+        {
+          "q": "What should athletes do if it is raining heavily on a practice day?",
+          "opts": [
+            "Look for a message from the coach in the early afternoon",
+            "Go straight to the weight room at four o'clock",
+            "Meet at the main gate of the park instead",
+            "Assume that practice has been cancelled"
+          ],
+          "skill": "detail",
+          "why": "The coach says, 'If it's pouring with rain, check the team group chat by two o'clock,' where he will say whether practice moves to the weight room. Moving is not automatic."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "department event",
+      "context": "Listen to an announcement made by a department secretary over the intercom.",
+      "voice": "uk_f1",
+      "text": "Good morning, everyone. This is Helen in the Biology office. A reminder that our annual department field trip to the Kestrel Bay rock pools is on Saturday the twelfth. There's room for thirty students on the coach, and places go to those who sign up in person here at the office by Wednesday afternoon. Please note that you must have completed the lab safety course this term to come along, and you'll need to bring a signed permission form, which you can pick up when you register. The trip itself is free, but lunch isn't provided, so do pack your own. Thank you.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "The conditions for joining a department trip",
+            "A new lab safety course for biology students",
+            "A change to the date of the department field trip",
+            "The cost of transport and lunch for a trip"
+          ],
+          "skill": "main_idea",
+          "why": "Helen reminds students about the trip and lists what they must do to go: sign up in person, have completed the safety course, and bring a permission form. The trip is free, and no date change is mentioned."
+        },
+        {
+          "q": "How must students register for the trip?",
+          "opts": [
+            "By going to the Biology office by Wednesday",
+            "By emailing the secretary a permission form",
+            "By signing a list on the coach on Saturday",
+            "By completing the safety course online"
+          ],
+          "skill": "detail",
+          "why": "Places go 'to those who sign up in person here at the office by Wednesday afternoon'. The permission form is collected when they register, not emailed."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "theater",
+      "context": "Listen to an announcement made by a house manager before a theater performance.",
+      "voice": "us_f1",
+      "text": "Good evening, ladies and gentlemen, and welcome to the Harbourside Theatre. Before tonight's performance begins, please note a new policy. Starting this season, latecomers won't be admitted to the main hall once the curtain is up. Instead, they'll be shown to a lounge in the lobby, where the performance can be watched on a screen, and they'll be taken to their seats at the interval. The one exception is the balcony, which has its own entrance at the back, so our ushers can bring late arrivals up there quietly. We'd also ask you to switch your phones off completely, as the signal can interfere with our sound system. Enjoy the show.",
+      "questions": [
+        {
+          "q": "Under the new policy, what happens to people with seats in the main hall who arrive after the performance has begun?",
+          "opts": [
+            "They watch on a screen until the interval.",
+            "They are moved to empty seats in the balcony.",
+            "They are given tickets for another evening.",
+            "They are seated quietly by the ushers at once."
+          ],
+          "skill": "detail",
+          "why": "Latecomers 'will be shown to a lounge in the lobby, where the performance can be watched on a screen', and seated at the interval. Only people with balcony seats can be brought in straight away."
+        },
+        {
+          "q": "Why can latecomers with balcony seats be let in?",
+          "opts": [
+            "They can reach their seats without passing through the main hall.",
+            "The balcony seats are more expensive than seats in the main hall.",
+            "The screen in the lobby cannot be seen from the balcony entrance.",
+            "There are always enough empty seats in the balcony for latecomers."
+          ],
+          "skill": "inference",
+          "why": "The balcony 'has its own entrance at the back', so ushers can take people up 'quietly' without disturbing the main audience. Price and empty seats are not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "linguistics", "title": "How Languages Disappear",
+      "context": "Listen to part of a talk in a linguistics class.",
+      "voice": "au_m1",
+      "text": "Okay, so last week we looked at how new languages emerge. Today, the opposite: how languages disappear. There are roughly seven thousand languages spoken in the world today, and linguists expect a large share of them to fall silent by the end of this century. Now, you might picture a language dying because its speakers die out, through some disaster. That does happen, but it's rare. Far more often, nobody dies at all. What happens is a shift. Picture a small community where everyone speaks the local language at home. Then a road gets built, jobs appear in the city, and the schools teach in the national language. Parents start thinking, quite reasonably, that their kids will get ahead if they speak the dominant language. So they use it at home. Their children grow up understanding the old language but answering in the new one. And the next generation? They may not understand it at all. So within three generations, a language can go from thriving to having only elderly speakers. That's why linguists say a language is endangered when children stop learning it. Actually, let me correct something I implied earlier. Being small isn't the danger. Some languages with just a few hundred speakers are perfectly healthy, because every child still picks them up. Size isn't the issue. Transmission is.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How languages are usually lost as families change languages over generations",
+            "Why some languages spread from cities into small rural communities",
+            "How linguists count the number of languages spoken in the world",
+            "Why national schools are required to teach in local languages"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that languages rarely die because speakers die; far more often there is 'a shift' across three generations as families adopt a dominant language. The count of languages is only background."
+        },
+        {
+          "q": "According to the professor, why do parents in the example stop using the local language at home?",
+          "opts": [
+            "They believe the dominant language will help their children succeed.",
+            "Their children refuse to speak the local language at school.",
+            "The local language is no longer understood by the grandparents.",
+            "The government has made the local language illegal to teach."
+          ],
+          "skill": "detail",
+          "why": "Parents think 'their kids will get ahead if they speak the dominant language', so they switch. The grandparents are the ones who still speak the old language."
+        },
+        {
+          "q": "Why does the professor mention languages with only a few hundred speakers?",
+          "opts": [
+            "To show that a small population does not by itself put a language at risk",
+            "To give examples of languages that will probably disappear this century",
+            "To explain why small communities often switch to the national language",
+            "To prove that a language needs thousands of speakers in order to survive"
+          ],
+          "skill": "function",
+          "why": "He corrects himself, saying 'Being small isn't the danger', and gives these languages as healthy examples because 'every child still picks them up'. The point is that transmission, not size, matters."
+        },
+        {
+          "q": "What can be inferred about a language that is spoken by many adults but is no longer learned by children?",
+          "opts": [
+            "It is in danger even though it has many speakers.",
+            "It is safe as long as its speakers remain numerous.",
+            "It will become healthy again once roads are built.",
+            "It will develop into a new and simpler language."
+          ],
+          "skill": "inference",
+          "why": "Linguists consider a language endangered 'when children stop learning it', and the professor stresses that 'Size isn't the issue. Transmission is.' A large adult population therefore does not make it safe."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "geology", "title": "Islands Over a Hotspot",
+      "context": "Listen to part of a talk in a geology class.",
+      "voice": "uk_f1",
+      "text": "Let's think about Hawaii for a moment. It sits right in the middle of the Pacific Plate, thousands of kilometers from the nearest plate boundary. And yet it's volcanic. Most volcanoes form where plates meet, so what's going on? The leading explanation is what we call a hotspot. Deep beneath the plate, an unusually hot region of the mantle sends up a plume of material that melts its way toward the surface and feeds volcanoes. Now, here's the clever part. The hotspot stays more or less in one place, but the plate above it keeps moving, slowly, only a few centimeters a year. So imagine holding a sheet of paper over a candle and sliding it along. You'd get a line of scorch marks, wouldn't you? That's essentially what we see in Hawaii: a chain of islands. The Big Island, at the southeastern end, sits over the hotspot today and still has active volcanoes. As you travel northwest along the chain, the islands get older, more eroded, and smaller, until eventually they sink below the waves altogether. Oh, and there's already a new volcano growing on the seafloor just southeast of the Big Island. It won't break the surface for tens of thousands of years, though, so don't book your holiday just yet.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How a stationary heat source produces a chain of islands of different ages",
+            "Why most of the world's volcanoes form where tectonic plates meet",
+            "How scientists measure the speed at which the Pacific Plate moves",
+            "Why the islands of Hawaii have fewer active volcanoes than before"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that a hotspot stays roughly in place while the plate moves over it, creating a line of islands that get older toward the northwest. Plate boundaries are mentioned only to set up the puzzle."
+        },
+        {
+          "q": "Why does the professor talk about a sheet of paper and a candle?",
+          "opts": [
+            "To illustrate how a moving surface over a fixed source leaves a trail",
+            "To show how heat from the mantle melts the rock above it",
+            "To explain why the oldest islands eventually sink beneath the sea",
+            "To compare the temperature of a hotspot with that of a flame"
+          ],
+          "skill": "function",
+          "why": "Sliding paper over a candle leaves 'a line of scorch marks', just as a plate moving over a fixed hotspot leaves 'a chain of islands'. The analogy is about the pattern, not about temperature."
+        },
+        {
+          "q": "According to the professor, what happens to the islands toward the northwest end of the chain?",
+          "opts": [
+            "They wear down and shrink over time and finally disappear underwater.",
+            "They grow larger as new lava continues to reach the surface.",
+            "They move back toward the hotspot and become active again.",
+            "They join together to form one larger island over time."
+          ],
+          "skill": "detail",
+          "why": "Moving northwest, 'the islands get older, more eroded, and smaller, until eventually they sink below the waves'. Only the Big Island, over the hotspot, has active volcanoes."
+        },
+        {
+          "q": "What does the professor imply about the volcano southeast of the Big Island?",
+          "opts": [
+            "It is now above the hotspot, but it is still far from becoming an island.",
+            "It has stopped growing since the plate carried it away from the hotspot.",
+            "It is the oldest volcano in the Hawaiian chain and is now sinking.",
+            "It will soon erupt and form a popular destination for tourists."
+          ],
+          "skill": "inference",
+          "why": "The new volcano is growing southeast of the Big Island, the end that sits over the hotspot, but it 'won't break the surface for tens of thousands of years'. Her joke about booking a holiday makes the same point."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "events",
+      "text": "Where can I sign up for the free swimming lessons?",
+      "opts": ["At the front desk of the sports center.", "They start next Monday at six.", "Yes, they're completely free.", "I learned to swim as a child."],
+      "skill": "purpose",
+      "why": "'Where...?' asks for a place. Only the front desk reply gives one. The others answer 'when', a yes/no question, or talk about the speaker's own swimming."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "moving in",
+      "text": "Want me to give you a hand with those bags?",
+      "opts": ["Yes, please. They're heavier than they look.", "My hands are fine, thanks.", "I bought the bags yesterday.", "They're from the bookstore."],
+      "skill": "purpose",
+      "why": "'Give you a hand' is an offer of help. The natural reply accepts it and gives a reason. 'My hands are fine' takes the idiom literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "How often does the library shuttle come?",
+      "opts": ["About every twenty minutes.", "It comes from downtown.", "The ride takes ten minutes.", "Yes, it came a minute ago."],
+      "skill": "purpose",
+      "why": "'How often...?' asks about frequency. 'Every twenty minutes' answers it. The others give a place, a length of time or a yes/no answer."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "lost items",
+      "text": "I've looked everywhere, but my bus pass seems to have disappeared.",
+      "opts": ["Have you tried your jacket pockets?", "Yes, I can find my way there.", "The bus is usually on time.", "I passed the exam as well."],
+      "skill": "inference",
+      "why": "The speaker has lost something. Suggesting a place to look is helpful. The other replies play on 'looked', 'bus' and 'pass'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "exams",
+      "text": "What time does the history exam start tomorrow?",
+      "opts": ["Nine thirty, in the main hall.", "It lasts about two hours.", "It was really difficult.", "Yes, I'll be there early."],
+      "skill": "purpose",
+      "why": "'What time...?' asks for a time. 'Nine thirty' gives it. The exam is tomorrow, so it cannot already have been difficult."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "common room",
+      "text": "Have you finished with the newspaper?",
+      "opts": ["Yes, go ahead and take it.", "I finish work at five.", "It's from this morning.", "I'm reading a new book."],
+      "skill": "purpose",
+      "why": "The question is really a request to read the newspaper. 'Go ahead and take it' gives permission. The others do not answer whether the speaker has finished."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "directions",
+      "text": "Excuse me, where can I put more money on my bus card?",
+      "opts": ["At the machine next to the ticket office.", "The bus leaves at twelve.", "My phone needs charging too.", "Yes, I have a bus card."],
+      "skill": "purpose",
+      "why": "The speaker is asking for a place to add money to a card. Only the reply naming a machine gives one. The others give a time, talk about charging a phone, or answer a yes/no question."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "food",
+      "text": "I'm starving. I didn't have time for breakfast this morning.",
+      "opts": ["There's a café next door. Let's go.", "I had breakfast at eight.", "Yes, it was a long morning.", "The time is ten o'clock."],
+      "skill": "inference",
+      "why": "'I'm starving' means 'I'm very hungry'. Suggesting a place to eat responds to that. The others pick up 'breakfast', 'morning' and 'time'."
+    },
+    {
+      "type": "conversation", "topic": "residence",
+      "context": "Listen to a conversation between two students in a residence kitchen.",
+      "turns": [
+        { "voice": "us_f1", "text": "Kwame, did you see the note on the fridge? Everything has to be out by tonight." },
+        { "voice": "au_m1", "text": "Tonight? I thought the fridge clean-out was on Sunday." },
+        { "voice": "us_f1", "text": "It was going to be. But the cleaners are coming tomorrow morning instead, so they moved it." },
+        { "voice": "au_m1", "text": "Oh no. I just bought food for the whole week." },
+        { "voice": "us_f1", "text": "You don't have to throw it away. Just take it out while they clean. Then put it back with your name on it." },
+        { "voice": "au_m1", "text": "But where can I keep it tonight?" },
+        { "voice": "us_f1", "text": "There's a big cooler in the common room. I'm putting my things in there. You can share it." },
+        { "voice": "au_m1", "text": "Thanks, Aiko. You're a lifesaver." }
+      ],
+      "questions": [
+        {
+          "q": "What did the man have wrong?",
+          "opts": [
+            "The day the fridge would be cleaned",
+            "The rule about labeling food",
+            "The time the cleaners would leave",
+            "The place where the note was posted"
+          ],
+          "skill": "detail",
+          "why": "He thought the clean-out was on Sunday, but it was moved to tonight because the cleaners are coming tomorrow morning."
+        },
+        {
+          "q": "What will the man probably do with his food tonight?",
+          "opts": [
+            "Put it in a cooler in the common room",
+            "Throw away anything without a label",
+            "Leave it in the fridge until Sunday",
+            "Take it back to the shop"
+          ],
+          "skill": "prediction",
+          "why": "Aiko says there is a cooler in the common room that he can share, and he thanks her. She tells him he does not have to throw the food away."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "gym",
+      "context": "Listen to a conversation between a student and a receptionist at a campus gym.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi. My cousin's visiting this weekend. Could I bring her to the gym with me?" },
+        { "voice": "uk_m1", "text": "Usually only members can come in, but you can get her a guest pass." },
+        { "voice": "us_f2", "text": "How much is that?" },
+        { "voice": "uk_m1", "text": "It's normally ten dollars, but every member gets one free pass a month." },
+        { "voice": "us_f2", "text": "Great. I haven't used mine yet." },
+        { "voice": "uk_m1", "text": "Okay. She'll need to bring photo ID, and you have to stay with her the whole time." },
+        { "voice": "us_f2", "text": "No problem. Can she use the pool too?" },
+        { "voice": "uk_m1", "text": "Yes, but only during open swim, from two to four on Saturday." },
+        { "voice": "us_f2", "text": "Perfect. Thanks so much." }
+      ],
+      "questions": [
+        {
+          "q": "Why will the student not have to pay for her cousin?",
+          "opts": [
+            "She still has this month's free pass.",
+            "Visitors can use the gym free on weekends.",
+            "Her cousin is a student at another college.",
+            "Her cousin will only use the swimming pool."
+          ],
+          "skill": "detail",
+          "why": "A guest pass is usually ten dollars, but members get one free pass a month, and she says, 'I haven't used mine yet.'"
+        },
+        {
+          "q": "What is one condition for the cousin's visit?",
+          "opts": [
+            "The student must stay with her at all times.",
+            "She must arrive before two o'clock.",
+            "She must become a member of the gym.",
+            "She can only use the gym on Sunday."
+          ],
+          "skill": "detail",
+          "why": "The receptionist says the cousin needs photo ID and 'you have to stay with her the whole time'. Two to four o'clock is only the time for open swim."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "running club",
+      "context": "Listen to a coach speaking to a running team before practice.",
+      "voice": "au_f1",
+      "text": "Hi, everyone. Before we start, I've got some good news. The city running club is holding a free coaching day on Saturday the ninth, and they've given our team six places. The day includes a training session with a professional runner, and lunch is free. If you'd like to go, write your name on the list by my office door before Friday. If more than six people sign up, I'll pick names out of a hat on Friday afternoon. The bus will leave from the sports center at eight in the morning. Okay, let's start with ten minutes of easy jogging.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "A chance for team members to go to a coaching day",
+            "A new professional coach who is joining the team",
+            "A race that the team will run in the city",
+            "A change to the team's usual practice times"
+          ],
+          "skill": "main_idea",
+          "why": "The coach explains that the city running club has offered the team six places at a free coaching day and tells them how to sign up."
+        },
+        {
+          "q": "What will happen if more than six people sign up?",
+          "opts": [
+            "The coach will choose names by chance.",
+            "The fastest runners will get the places.",
+            "The first six names on the list will go.",
+            "The club will be asked for more places."
+          ],
+          "skill": "detail",
+          "why": "The coach says, 'I'll pick names out of a hat on Friday afternoon', which means choosing at random."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "chemistry lab",
+      "context": "Listen to a lab instructor speaking to students before an experiment.",
+      "voice": "uk_m1",
+      "text": "Okay, everyone, before you start today's experiment, please listen carefully. First, put on your goggles and gloves. Second, check that your burner is turned off before you connect the gas. Third, measure exactly fifty milliliters of water with the measuring cylinder. Don't use the lines on the beaker, because they're not accurate. Then light the burner and heat the water until it boils, and write down how long that takes. When you finish, turn off the gas first. After that, leave the beaker to cool for five minutes before you touch it. If anything goes wrong, raise your hand and wait for me.",
+      "questions": [
+        {
+          "q": "Why should students use the measuring cylinder?",
+          "opts": [
+            "The lines on the beaker are not accurate.",
+            "The beaker is too small for the water.",
+            "The cylinder is easier to heat on the burner.",
+            "The instructor will check the cylinder later."
+          ],
+          "skill": "detail",
+          "why": "The instructor says not to use the lines on the beaker 'because they're not accurate'."
+        },
+        {
+          "q": "What should students do after they turn off the gas?",
+          "opts": [
+            "Wait a few minutes before touching the beaker",
+            "Write down how long the water took to boil",
+            "Raise their hands so the instructor can check",
+            "Take off their goggles and their gloves"
+          ],
+          "skill": "detail",
+          "why": "After turning off the gas, students should 'leave the beaker to cool for five minutes before you touch it'. The time is written down earlier, while the water is heating."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "course selection",
+      "text": "I'd give the Thursday lab a miss if I were you. It's a nightmare to get to.",
+      "opts": ["Thanks for the heads-up. I'll go for Monday's.", "I missed you on Thursday as well.", "I had a nightmare last night, actually.", "If I were you, I'd go on Thursday."],
+      "skill": "inference",
+      "why": "'Give something a miss' means avoid it, so the speaker is advising against the Thursday lab. 'Thanks for the heads-up' accepts the warning. The others misread 'miss', 'nightmare' and 'if I were you'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "social plans",
+      "text": "Fancy coming to the debate tonight, or is that not really your cup of tea?",
+      "opts": ["Honestly, I'd rather stay in and catch up on reading.", "Yes, I'd love a cup of tea, thanks.", "The debate was on last night, wasn't it?", "I fancy the green one, I think."],
+      "skill": "inference",
+      "why": "'Not your cup of tea' means not something you enjoy. The fitting reply politely declines the invitation. 'I'd love a cup of tea' takes the idiom literally."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "meetings",
+      "text": "You could've told me the meeting had been called off.",
+      "opts": ["Sorry. I only found out myself an hour ago.", "Okay, I'll call it off right away, then.", "Yes, I told everyone at the meeting.", "It was a very long meeting, wasn't it?"],
+      "skill": "purpose",
+      "why": "'You could've told me' is a complaint: the meeting was cancelled and the speaker came anyway. An apology with an explanation fits. The meeting has already been called off and did not take place."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "Don't tell me the reading list has changed again.",
+      "opts": ["Afraid so. Two new articles were added.", "Okay, I won't say anything about it.", "The reading room changes at five.", "I've read it again, from the start."],
+      "skill": "inference",
+      "why": "'Don't tell me...' expresses dismay at news the speaker suspects is true; it is not a real instruction. 'Afraid so' confirms the bad news. 'I won't say anything' takes the words literally."
+    },
+    {
+      "type": "conversation", "topic": "internship",
+      "context": "Listen to a conversation between a student and his internship supervisor.",
+      "turns": [
+        { "voice": "us_m1", "text": "Joanna, have you got a second? I'm applying for a master's program in urban planning, and I was wondering if you'd be willing to write me a reference." },
+        { "voice": "uk_f1", "text": "I'd be glad to, Ravi. When's it due?" },
+        { "voice": "us_m1", "text": "Well, that's the thing. It's due on Friday. I know that's cutting it fine." },
+        { "voice": "uk_f1", "text": "It is a bit. I'm at a conference on Wednesday and Thursday." },
+        { "voice": "us_m1", "text": "I completely understand if it's too much of a rush." },
+        { "voice": "uk_f1", "text": "No, I'll make it work. But I don't want to write something generic. Could you send me a list of the projects you've led here, and what the program's looking for?" },
+        { "voice": "us_m1", "text": "Absolutely. I'll email it tonight." },
+        { "voice": "uk_f1", "text": "And next time, give people a few weeks. Not everyone will bend over backwards for you." },
+        { "voice": "us_m1", "text": "Point taken. Thanks so much." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the supervisor ask the student for a list of his projects?",
+          "opts": [
+            "So that her letter can include specific details about him",
+            "So that she can decide whether he deserves a reference",
+            "So that she can send it to the program instead of a letter",
+            "So that he can take it with him to his interview"
+          ],
+          "skill": "purpose",
+          "why": "She says, 'I don't want to write something generic,' and asks for his projects and the program's requirements, so that the reference is specific. She has already agreed to write it."
+        },
+        {
+          "q": "What does the supervisor imply when she says that not everyone will bend over backwards for him?",
+          "opts": [
+            "Other people might refuse a request made at such short notice.",
+            "She is unlikely to have enough time to write a strong letter.",
+            "Most referees will expect him to write the reference himself.",
+            "The program is unlikely to accept a reference sent this late."
+          ],
+          "skill": "inference",
+          "why": "'Bend over backwards' means make a great effort to help. After advising him to 'give people a few weeks', she is warning that other referees may not rush to meet such a tight deadline."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "phone repair",
+      "context": "Listen to a conversation between a customer and an employee in a phone shop.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi. My phone's battery barely lasts till lunchtime now, so I guess I need a new phone." },
+        { "voice": "au_m1", "text": "Not necessarily. How old is it?" },
+        { "voice": "us_f2", "text": "About three years. I assumed it was just worn out." },
+        { "voice": "au_m1", "text": "The battery probably is, but the rest of the phone is likely fine. We can replace just the battery for sixty dollars. A new model would set you back at least six hundred." },
+        { "voice": "us_f2", "text": "Hmm. I'm a bit wary, honestly. A friend had her battery replaced somewhere, and the screen never worked properly afterwards." },
+        { "voice": "au_m1", "text": "That can happen with some cheaper repairs. We use the manufacturer's own parts, and every repair comes with a one-year guarantee." },
+        { "voice": "us_f2", "text": "And how long would it take?" },
+        { "voice": "au_m1", "text": "About an hour. You could grab lunch and come back." },
+        { "voice": "us_f2", "text": "Okay, you've talked me into it. Let's do the battery." }
+      ],
+      "questions": [
+        {
+          "q": "What does the employee suggest about the woman's phone?",
+          "opts": [
+            "It can keep working well with one new part.",
+            "It is too old to be worth repairing at all.",
+            "It needs both a new battery and a new screen.",
+            "It should be replaced with a cheaper model."
+          ],
+          "skill": "inference",
+          "why": "He says the battery is probably worn out 'but the rest of the phone is likely fine' and offers to replace only the battery, so a new phone is unnecessary."
+        },
+        {
+          "q": "Why is the woman hesitant at first about the repair?",
+          "opts": [
+            "Someone she knows had a problem after a similar repair.",
+            "She thinks sixty dollars is too much to pay for a battery.",
+            "She cannot leave her phone at the shop for an hour.",
+            "She has heard that the shop does not use original parts."
+          ],
+          "skill": "detail",
+          "why": "She says she is 'a bit wary' because a friend's screen 'never worked properly' after a battery replacement. The employee then reassures her about parts and the guarantee."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "computer science", "title": "What Makes a Virus a Virus",
+      "context": "Listen to part of a talk in a computer science class.",
+      "voice": "uk_m1",
+      "text": "Right, so today: computer viruses. People tend to call any harmful software a virus, but strictly speaking, a virus is one particular kind. Its defining feature is that it can't survive on its own. It has to attach itself to another program, a host, a bit like a biological virus needs a living cell. When you run the infected program, the virus code runs too, and it copies itself into other files. Compare that with a worm, which is a standalone program that spreads across networks by itself, without anyone opening anything. So why does the distinction matter? Well, it affects how quickly infections spread. Because a virus depends on people running infected files, it historically traveled slowly, on floppy disks passed between friends and colleagues. Worms, by contrast, can circle the globe in hours. Now, here's the interesting thing. Many viruses don't do any damage straight away. They lie dormant, sometimes for months, until a trigger, say a particular date, sets off what's called the payload, the part that actually does the harm. Why wait? Partly, it's strategic. The longer a virus stays hidden, the more copies it can make before anyone notices. Which, if you think about it, is exactly why antivirus software hunts for the code itself, rather than waiting for symptoms to appear.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What sets viruses apart from other harmful programs and how they behave",
+            "How antivirus software has developed since the days of floppy disks",
+            "Why worms cause more damage to computers than viruses usually do",
+            "How biological viruses and computer viruses infect their hosts"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines a virus by its need for a host, contrasts it with a worm, and explains its dormant period and payload. The biological comparison and antivirus software are brief points within this."
+        },
+        {
+          "q": "According to the professor, how is a worm different from a virus?",
+          "opts": [
+            "It spreads without being attached to another program.",
+            "It stays hidden for months before causing any damage.",
+            "It can only travel between computers on physical disks.",
+            "It needs a user to open an infected file before it acts."
+          ],
+          "skill": "detail",
+          "why": "A worm 'is a standalone program that spreads across networks by itself, without anyone opening anything', whereas a virus must attach to a host. Lying dormant is described as a feature of many viruses."
+        },
+        {
+          "q": "According to the professor, why did viruses once spread slowly?",
+          "opts": [
+            "They relied on people sharing and running infected files.",
+            "They had to wait for a particular date before copying themselves.",
+            "Networks at the time were too slow to carry the virus code.",
+            "Early antivirus programs removed most of them quickly."
+          ],
+          "skill": "detail",
+          "why": "He says that 'because a virus depends on people running infected files, it historically traveled slowly, on floppy disks passed between friends and colleagues'."
+        },
+        {
+          "q": "What can be inferred about why antivirus software looks for the virus code itself?",
+          "opts": [
+            "By the time damage appears, the virus may already have spread widely.",
+            "Most viruses never produce any harmful effects that could be noticed.",
+            "Searching for code is the only way to tell a virus from a worm.",
+            "Users are usually unable to describe the symptoms of an infection."
+          ],
+          "skill": "inference",
+          "why": "Viruses often stay dormant so that they can make 'more copies... before anyone notices'. Waiting for symptoms would mean acting only after the virus had spread, so the software searches for the code instead."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "archaeology", "title": "Machu Picchu",
+      "context": "Listen to part of a talk in an archaeology class.",
+      "voice": "au_m1",
+      "text": "Today we're looking at Machu Picchu, the Inca site high in the Andes of Peru. You've all seen the photos: stone buildings on a ridge, surrounded by steep green peaks. You'll often read that it was discovered in nineteen eleven by the American explorer Hiram Bingham. Well, that's a bit of a stretch. Local farmers knew exactly where it was. In fact, a few families were living and farming there when Bingham arrived. What he did was bring it to the world's attention. So what was it? Most archaeologists now think it was a royal estate, built in the fifteenth century for the emperor Pachacuti, a sort of country retreat rather than a city or a fortress. It was occupied for less than a century and then abandoned, around the time of the Spanish conquest. And interestingly, the Spanish never seem to have found it, which is one reason it survived so well. What really impresses engineers, though, is what you can't see. The site gets heavy rain, and building on a ridge between two fault lines is, frankly, asking for trouble. The Inca dealt with this by putting an enormous amount of work underground: deep foundations and layers of crushed stone that drain the water away. And the famous walls, with stones cut to fit so tightly that you can't slip a knife blade between them, use no mortar at all. During earthquakes, the stones shift slightly and then settle back into place.",
+      "questions": [
+        {
+          "q": "What is the professor's view of the claim that Bingham discovered Machu Picchu?",
+          "opts": [
+            "It ignores the local people who already knew the site well.",
+            "It is accurate, since no one had visited the site for centuries.",
+            "It is unfair to Bingham, who did more than he is given credit for.",
+            "It is impossible to check, because the records have been lost."
+          ],
+          "skill": "attitude",
+          "why": "He calls the claim 'a bit of a stretch' because 'local farmers knew exactly where it was' and some were living there. Bingham only brought it 'to the world's attention'."
+        },
+        {
+          "q": "According to the professor, what do most archaeologists now believe Machu Picchu was?",
+          "opts": [
+            "A country estate built for an Inca ruler",
+            "A fortress built to resist the Spanish",
+            "A large city that was home to farmers",
+            "A temple used only for religious festivals"
+          ],
+          "skill": "detail",
+          "why": "Most archaeologists think it was 'a royal estate... for the emperor Pachacuti, a sort of country retreat rather than a city or a fortress'."
+        },
+        {
+          "q": "What does the professor imply about the Spanish?",
+          "opts": [
+            "The site might have suffered more damage if they had reached it.",
+            "They arrived at the site shortly before it was abandoned.",
+            "They copied the Inca method of building walls without mortar.",
+            "They were the ones who told Bingham where to find the site."
+          ],
+          "skill": "inference",
+          "why": "He says the Spanish 'never seem to have found it, which is one reason it survived so well', implying that their arrival would probably have harmed it."
+        },
+        {
+          "q": "According to the professor, how did the builders deal with the heavy rain?",
+          "opts": [
+            "They placed drainage layers of crushed stone beneath the site.",
+            "They covered the walls with mortar to keep the water out.",
+            "They built the site on the lower slopes, away from the ridge.",
+            "They cut channels through the walls so rain could run off."
+          ],
+          "skill": "detail",
+          "why": "The Inca put 'an enormous amount of work underground: deep foundations and layers of crushed stone that drain the water away'. The walls use no mortar at all."
+        }
+      ]
+    }
+  ]
+}

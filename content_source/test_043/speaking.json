@@ -1,0 +1,67 @@
+{
+  "repeat": {
+    "context": "You are helping at a student art exhibition. Listen to the curator and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Please hang your coat in the back.",
+      "The doors open to visitors at six.",
+      "Please don't let anyone touch the sculptures near the entrance.",
+      "If someone asks about prices, there's a list at the desk.",
+      "Any painting that has a red sticker beside it has already been sold, I'm afraid.",
+      "When the artists arrive, could you show them where they'll be giving their short talks?",
+      "Before you leave, make sure the lights in the small gallery are switched off and the side door's been locked."
+    ]
+  },
+  "interview": {
+    "topic": "Globalization and culture",
+    "voice": "uk_m1",
+    "intro": "Thanks for taking part in our study on how global connections are changing everyday culture. I'll ask you a few questions. Just answer as naturally and fully as you can.",
+    "questions": [
+      {
+        "q": "To start with, could you tell me about a food, film or kind of music from another country that you enjoy regularly?",
+        "function": "personal experience",
+        "model": "One thing I enjoy a lot is Korean food, especially a dish called bibimbap. It's rice with vegetables, egg and a spicy sauce. I first tried it with a friend from Seoul, and now I make it at home about once a week. I like it because it's healthy, but it's also very tasty and colorful. It's also easy to change, so I can use whatever vegetables I have in the fridge. There's a small Korean restaurant near my campus too, so when I'm too busy to cook, I go there with friends.",
+        "stronger": "I'd have to say Korean food, and bibimbap in particular. It's basically a bowl of rice topped with vegetables, a fried egg and a chili paste called gochujang that you mix in yourself. A friend from Seoul introduced me to it during my first year, and I was hooked straight away. These days I make my own version almost every week. What I love is how flexible it is. You can throw in whatever's left in the fridge and it still works. And when I'm swamped with assignments, there's a tiny family-run place near campus that does a much better job than I do. So it's become a regular part of my routine.",
+        "tips": [
+          "Name one specific item and describe it briefly so the listener can picture it.",
+          "Explain how it became part of your life, with a short story about the first time.",
+          "Give at least one clear reason why you enjoy it."
+        ]
+      },
+      {
+        "q": "When you're traveling or eating out, do you tend to choose familiar international chains or small local places? Why is that?",
+        "function": "preference",
+        "model": "I usually choose small local places. When I travel, I want to experience something different, and international chains are the same everywhere. For example, last summer in Lisbon, I ate at a small family restaurant, and the owner explained every dish to us. That was much more memorable than a burger. Local places also help the local economy. However, I sometimes go to a chain when I'm in a hurry or when I'm not sure about the food. They're predictable, and that can be useful. But in general, local is my first choice.",
+        "stronger": "Given the choice, I'll almost always go local. Part of the point of traveling, for me, is that things should feel a little unfamiliar, and a chain restaurant is basically designed to feel the same in every city. Last summer in Lisbon, for instance, we wandered into a tiny place with maybe six tables, and the owner talked us through the whole menu. I still remember that meal, whereas I couldn't tell you a single fast-food meal I've had abroad. That said, I'm not completely against chains. If I'm at an airport at midnight, predictability is exactly what I want. So it depends on the situation, but local places are my default.",
+        "tips": [
+          "Make your preference clear in the first sentence.",
+          "Support it with a specific trip or meal rather than general statements.",
+          "Mention when the other option makes sense, then return to your main preference."
+        ]
+      },
+      {
+        "q": "Some people worry that globalization is making cities around the world look and feel more and more alike. Do you think local cultures are really disappearing?",
+        "function": "opinion",
+        "model": "I think some parts of local culture are disappearing, but not all of them. It's true that many city centers now have the same shops, coffee chains and clothing brands, so they look similar. But I think the deeper parts of culture, like language, family traditions and festivals, are still very strong. For example, in my home city, there are global brands everywhere, but people still celebrate traditional holidays in the same way as their grandparents. So I would say the surface of cities is changing, but local culture is not really disappearing.",
+        "stronger": "I'd say it's more complicated than simply disappearing. On the surface, yes, the main shopping streets in a lot of cities have become almost interchangeable, with the same coffee chains and the same fashion brands. But culture is much more than what's in shop windows. Language, food at home, the way people celebrate festivals or treat their elders, those things are surprisingly resilient. In my own city, the downtown is full of global brands, yet the neighborhood celebrations are as lively as ever. If anything, globalization sometimes makes people more conscious of their traditions, because they realize what makes them different. So I see change, but not really loss.",
+        "tips": [
+          "Avoid a simple yes or no; separating 'surface' changes from 'deeper' culture shows careful thinking.",
+          "Use an example from a place you know well.",
+          "End with a clear one-sentence conclusion that sums up your view."
+        ]
+      },
+      {
+        "q": "Looking twenty or thirty years ahead, do you think the spread of English as a global language will strengthen other languages or weaken them? What might be gained and what might be lost?",
+        "function": "prediction",
+        "model": "I think English will probably keep spreading, and that will weaken some smaller languages. The main gain is communication. People from different countries can work together, study abroad and share ideas more easily. But the loss could be serious. When young people use English online and at work, they may stop using their first language, especially if only a few people speak it. Then the language and the culture inside it, like stories and expressions, can disappear. So I think governments and schools need to protect local languages while people also learn English.",
+        "stronger": "My guess is that English will become even more dominant, at least in business, science and online. The gain is obvious: it gives people a shared tool, so a student in Brazil can collaborate with one in Vietnam without a translator. But I think the cost will fall unevenly. Big languages like Spanish or Arabic aren't really under threat. Smaller ones are, because once young people start seeing their first language as only useful at home, it can fade within a generation. And with it you lose things that don't translate, like jokes, proverbs and ways of describing the world. So the real question isn't English versus other languages, but whether communities make space for both."
+        ,
+        "tips": [
+          "This question asks for a prediction and a trade-off: state what you expect, then balance gains against losses.",
+          "Distinguishing between large and small languages makes the answer more precise.",
+          "Hedging language such as 'my guess is' or 'probably' sounds natural when talking about the future."
+        ]
+      }
+    ]
+  }
+}

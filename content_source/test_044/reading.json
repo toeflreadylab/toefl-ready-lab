@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "music",
+      "text": "A string instrument produces sound when a stretched string is set vibrating. On its [own], a vibrating string moves very [little] air and is barely [audible], so the vibration is [passed] through a bridge to a [hollow] body that amplifies it. The pitch [depends] on three factors: the string's length, its [tension] and its mass. Shortening the [vibrating] part, as a player does by pressing a finger [against] the fingerboard, [raises] the note.",
+      "why": [
+        "Fixed expression 'on its own', meaning by itself, without help.",
+        "'Very little' + uncountable noun 'air'; the string alone moves hardly any air.",
+        "Adjective after 'is barely'; a sound that can scarcely be heard is barely audible.",
+        "Passive 'is passed through', describing how the vibration travels to the body.",
+        "Adjective before 'body'; the body amplifies sound because it is empty inside, or hollow.",
+        "Singular verb for 'the pitch'; 'depends on' introduces the factors that control it.",
+        "One of the three properties of the string; how tightly it is stretched is its tension.",
+        "Participle used as an adjective: the part of the string that is vibrating, echoing 'vibrating string' above.",
+        "Fixed pattern 'press something against' a surface.",
+        "Singular verb for the gerund subject 'shortening'; a shorter string gives a higher note, so it raises the pitch."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "economics",
+      "text": "A minimum wage is the lowest hourly pay that employers may legally offer. Supporters [contend] that it lifts the [incomes] of low-paid workers and [reduces] poverty. Critics [counter] that if the minimum is set [too] high, firms may hire [fewer] people or replace them with [machines]. Empirical studies have [produced] mixed results, and many economists now [believe] that the effects depend [largely] on how high the wage is relative to local pay levels.",
+      "why": [
+        "Plural verb for 'supporters' followed by a 'that' clause; to contend is to argue or claim.",
+        "Plural noun after 'the'; what a minimum wage lifts is workers' earnings, or incomes.",
+        "Singular verb joined by 'and' to 'lifts', with the same subject 'it'; it lowers, or reduces, poverty.",
+        "Plural verb for 'critics'; to counter is to reply with an opposing argument.",
+        "'Too high' means higher than is sensible, the condition under which harm is feared.",
+        "Comparative quantifier before a plural noun: firms may employ a smaller number of people.",
+        "What workers might be replaced with: automated equipment, or machines.",
+        "Present perfect 'have produced' with 'results' as the object.",
+        "Plural verb for 'economists' followed by a 'that' clause expressing a view.",
+        "Adverb before 'on'; 'depend largely on' means depend mainly on."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "volunteering",
+      "title": "Memo to volunteers at a community food pantry",
+      "body": "# MEMO\nTo: All weekend volunteers, Eastside Community Pantry\nFrom: Ines Okonkwo, Volunteer Coordinator\nRe: Revised intake procedure for donated food\n\nEffective Saturday, 8 March, donated items will no longer be shelved on arrival. Instead:\n- Log each donation on the tablet at the intake bench, recording the donor's name only if a receipt is requested\n- Check best-before dates; anything within five days of expiry goes straight to the Monday meal program rather than onto the shelves\n- Opened or homemade items must be politely declined, however well meant\nThe two-person rule for lifting crates over 15 kg still applies. Volunteers who have not yet completed the tablet tutorial should arrive 20 minutes before their shift; shift leads will run it at the door.",
+      "questions": [
+        {
+          "q": "A donor brings a sealed jar of pasta sauce that reaches its best-before date in three days and does not want a receipt. What should the volunteer do?",
+          "opts": [
+            "Log it without a name and set it aside for the Monday meals",
+            "Decline it politely, since food so near its expiry is refused",
+            "Shelve it immediately, because sealed goods need no checking",
+            "Ask for the donor's name so that the gift is properly recorded"
+          ],
+          "skill": "inference",
+          "why": "Names are recorded 'only if a receipt is requested', and food within five days of expiry 'goes straight to the Monday meal program'. Only opened or homemade items are declined, and nothing is shelved on arrival any more."
+        },
+        {
+          "q": "What can be inferred about volunteers who have not done the tablet tutorial?",
+          "opts": [
+            "They will be trained on site just before they start work.",
+            "They will be kept away from the intake bench until March.",
+            "They will be asked to help with lifting crates instead.",
+            "They will need to complete the training online at home."
+          ],
+          "skill": "inference",
+          "why": "They 'should arrive 20 minutes before their shift', when 'shift leads will run it at the door', so the training happens on site. No restriction on their duties is mentioned, and the crate rule applies to everyone."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "part-time jobs",
+      "title": "Job advertisement on a city jobs board",
+      "body": "# Now Hiring: Weekend Gallery Attendant (part-time)\n**Harbourline Museum of Maritime History**\nWe are looking for a curious, unflappable person to welcome visitors, keep an eye on the galleries and answer questions about the collection.\n- 12 to 16 hours per week, Saturdays and Sundays, with occasional evening events\n- $19.50 per hour, rising to $21 after a three-month probationary period\n- No museum experience necessary; a full paid induction is provided\n- Conversational ability in a second language is an asset, not a requirement\nApplicants must be available on at least one of the two summer holiday weekends (July 4 to 6 or August 1 to 3), when visitor numbers peak. Send a CV and a short note naming the object in our online collection you would most like to talk about to jobs@harbourline.org by April 30. Applications without the note will not be considered.",
+      "questions": [
+        {
+          "q": "Why does the museum most likely ask applicants to name an object from its collection?",
+          "opts": [
+            "To see whether they have the curiosity the role calls for",
+            "To test how much they already know about maritime history",
+            "To decide which gallery each new attendant will look after",
+            "To learn which objects visitors are likely to ask about most"
+          ],
+          "skill": "inference",
+          "why": "The museum wants 'a curious' person who can 'answer questions about the collection', and the note shows interest in the objects. Expert knowledge cannot be the aim, since 'no museum experience' is needed, and gallery assignments are not mentioned."
+        },
+        {
+          "q": "Which applicant would be ruled out?",
+          "opts": [
+            "One who will be away on both peak holiday weekends",
+            "One who has never worked in a museum or gallery",
+            "One who speaks no language other than English",
+            "One who can work only twelve hours each week"
+          ],
+          "skill": "detail",
+          "why": "Applicants 'must be available on at least one of the two summer holiday weekends'. Experience is unnecessary, a second language is only 'an asset', and twelve hours falls within the stated range."
+        },
+        {
+          "q": "What does the advertisement indicate about the pay?",
+          "opts": [
+            "It goes up once a trial period has been completed.",
+            "It is higher for staff who speak a second language.",
+            "It includes a bonus for working at evening events.",
+            "It is not paid until the induction has been finished."
+          ],
+          "skill": "detail",
+          "why": "The rate rises 'to $21 after a three-month probationary period', which is a trial period. The induction is described as 'paid', and no language or evening bonus is offered."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "philosophy",
+      "title": "Choosing Behind the Veil",
+      "text": "In A Theory of Justice (1971), John Rawls proposed a thought experiment for testing principles of social justice. Imagine a group of people choosing the basic rules of their society from behind a \"veil of ignorance\". They know general facts about economics and human nature, but nothing about themselves: not their talents, their wealth, their sex, or their own idea of a good life. Because no one can tailor the rules to their own advantage, Rawls argued, whatever they agreed on would be fair.\n\nRawls further claimed that such choosers would be cautious. Unable to rule out ending up among the worst-off, they would secure equal basic liberties for everyone and accept economic inequalities only if those inequalities improved the position of the least advantaged, a condition he called the difference principle.\n\nCritics have pressed on both steps. Some, such as the economist John Harsanyi, argued that rational people facing uncertainty would maximize their expected welfare, and might therefore accept a society with a small, very poor minority if the average were high enough. Others object that people stripped of every attachment are too abstract to tell us much about real persons. Even so, the device endures, partly because it captures a familiar intuition: a rule is suspect if its authors knew in advance that they would benefit from it.",
+      "questions": [
+        {
+          "q": "According to the passage, why are the people in the thought experiment denied knowledge of themselves?",
+          "opts": [
+            "So that none of them can shape the rules in their own favor",
+            "So that they will settle on one shared idea of a good life",
+            "So that their choices reflect the views of real persons",
+            "So that they feel free to take greater risks than usual"
+          ],
+          "skill": "detail",
+          "why": "Rawls's reasoning is that 'no one can tailor the rules to their own advantage', which is what makes the agreement fair. The choosers do not know their idea of a good life, and the claim about real persons is a critics' objection, not Rawls's aim."
+        },
+        {
+          "q": "Which of the following would the difference principle permit?",
+          "opts": [
+            "A pay gap that leaves the poorest better off than they would be without it",
+            "A pay gap that raises average income while the poorest gain nothing",
+            "Restricting some liberties if doing so helps the least advantaged",
+            "Rewarding inborn talents generously, whatever the effect on others"
+          ],
+          "skill": "inference",
+          "why": "Inequalities are accepted 'only if those inequalities improved the position of the least advantaged'. A higher average alone is Harsanyi's criterion, and basic liberties are secured equally for everyone before inequalities are considered."
+        },
+        {
+          "q": "The word \"tailor\" in the passage is closest in meaning to",
+          "opts": [
+            "adapt",
+            "explain",
+            "restrict",
+            "announce"
+          ],
+          "skill": "vocabulary",
+          "why": "To tailor the rules to one's advantage is to adjust or adapt them so that they suit oneself."
+        },
+        {
+          "q": "What does the passage imply about Harsanyi's position?",
+          "opts": [
+            "It rejects the caution that Rawls attributed to the choosers.",
+            "It denies that ignorance of oneself makes a choice impartial.",
+            "It holds that no society should contain a very poor minority.",
+            "It accepts the difference principle but not equal liberties."
+          ],
+          "skill": "inference",
+          "why": "Rawls claimed the choosers 'would be cautious'; Harsanyi argued instead that they would maximize expected welfare and might accept a poor minority, which is the opposite of caution. The objection about abstraction belongs to other critics."
+        },
+        {
+          "q": "Why does the author mention \"a familiar intuition\" in the final sentence?",
+          "opts": [
+            "To account for the idea's lasting appeal despite the objections",
+            "To show that the critics' objections are ultimately mistaken",
+            "To explain how Rawls first arrived at the thought experiment",
+            "To suggest that real lawmakers usually know who will benefit"
+          ],
+          "skill": "function",
+          "why": "After presenting the criticisms, the author says 'Even so, the device endures, partly because' it captures this intuition. The author explains its survival without claiming that the critics are wrong."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "physics",
+      "title": "Why Steel Ships Float",
+      "text": "Any object immersed in a fluid is pushed upward by a force equal to the weight of the fluid it displaces. This statement, known as Archimedes' principle, explains why a pebble sinks while a steel ship weighing many thousands of tonnes stays afloat. The pebble, being denser than water, displaces less than its own weight in water even when fully submerged. A ship's hull, by contrast, encloses a large volume of air, so its average density is low; it settles until the water it pushes aside weighs exactly as much as the ship and its cargo, and then sinks no further.\n\nThe same reasoning accounts for a less obvious effect. Seawater is denser than fresh water because of the salt dissolved in it, so a given weight of seawater occupies less volume. A ship moving from the ocean into a freshwater river must therefore displace a larger volume to stay afloat, and it sits measurably lower. For this reason, cargo ships carry load-line markings that indicate how deeply they may safely be loaded in different kinds of water.\n\nSubmarines exploit the principle deliberately. By flooding tanks with seawater, a submarine increases its weight without changing its volume and descends; by forcing the water out with compressed air, it rises again.",
+      "questions": [
+        {
+          "q": "Why does the author mention a pebble in the first paragraph?",
+          "opts": [
+            "To set an object that sinks beside one that floats under the same rule",
+            "To show that small objects are unaffected by the upward force",
+            "To illustrate that materials denser than water cannot be used in ships",
+            "To explain why the upward force grows as an object goes deeper"
+          ],
+          "skill": "function",
+          "why": "The pebble and the steel ship are both explained by Archimedes' principle: one sinks, the other floats. The ship itself is made of steel, which is denser than water, so the passage does not claim dense materials are unusable."
+        },
+        {
+          "q": "According to the passage, why is the average density of a steel ship low?",
+          "opts": [
+            "Its hull contains a great deal of air.",
+            "Steel loses weight when it is in water.",
+            "Its cargo is lighter than the water around it.",
+            "The water beneath it pushes harder than it weighs."
+          ],
+          "skill": "detail",
+          "why": "The hull 'encloses a large volume of air, so its average density is low'. The upward push equals the ship's weight once it has settled; it is not greater."
+        },
+        {
+          "q": "What does the passage imply about a cargo ship loaded to its limit in seawater?",
+          "opts": [
+            "On entering a river, it could lie lower than is safe.",
+            "On entering a river, it would ride higher than before.",
+            "It would have to unload cargo before reaching the sea.",
+            "Its average density would increase in fresh water."
+          ],
+          "skill": "inference",
+          "why": "In fresh water a ship 'sits measurably lower', and load lines show how deeply ships 'may safely be loaded in different kinds of water', so a ship at its seawater limit would sink below a safe level in a river. The ship's own density does not change."
+        },
+        {
+          "q": "The word \"exploit\" in the passage is closest in meaning to",
+          "opts": [
+            "make use of",
+            "work against",
+            "test",
+            "explain"
+          ],
+          "skill": "vocabulary",
+          "why": "Submarines deliberately make use of Archimedes' principle by changing their weight in order to dive and rise."
+        },
+        {
+          "q": "What can be inferred about a submarine that has just flooded its tanks?",
+          "opts": [
+            "It now weighs more than the water it displaces.",
+            "It now displaces a larger volume of water.",
+            "It has released its compressed air into the sea.",
+            "Its upward force now exceeds its own weight."
+          ],
+          "skill": "inference",
+          "why": "Flooding increases the submarine's weight 'without changing its volume', so the upward force stays the same while the weight grows beyond it, and the vessel descends. Compressed air is used for rising, not diving."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "environmental science",
+      "text": "Reforestation means planting trees on land where forests have been cut down. It [can] help to slow climate change, [because] growing trees take carbon dioxide [from] the air. However, simply planting [as] many trees as possible is [not] always the best approach. Experts [recommend] using a mix of local species, [which] support more wildlife [and] are better [suited] to the local soil. Young trees also [need] care for several years before they can survive alone.",
+      "why": [
+        "Modal verb before the base form 'help'.",
+        "Conjunction giving the reason why trees slow climate change.",
+        "'Take something from' a place: trees remove carbon dioxide from the air.",
+        "Fixed pattern 'as many ... as possible'.",
+        "Negative 'not always': planting the most trees is sometimes not the best idea.",
+        "Plural verb for 'experts' followed by a gerund; to recommend doing something is to advise it.",
+        "Relative pronoun after a comma, referring to 'local species'.",
+        "Joins two verbs with the same subject: species support wildlife and are better suited.",
+        "'Better suited to' means more appropriate for.",
+        "Plural verb for 'young trees'; they require, or need, care."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "catering",
+      "title": "Catering order form from a campus café",
+      "body": "# Birchwood Café: Campus Catering Order Form\nOrders must be placed at least 48 hours before the event.\nItem | Serves | Price\nSandwich platter (vegetarian option available) | 10 | $45\nFruit and cheese tray | 12 | $38\nCoffee and tea service | 20 cups | $30\nMini pastries, two dozen | 12 | $24\n**Conditions**\n- Minimum order: $60\n- Free delivery to any campus building; off-campus delivery $15\n- Orders cancelled less than 24 hours before the event are charged in full",
+      "questions": [
+        {
+          "q": "A student club wants to order only a fruit and cheese tray. What problem will it have?",
+          "opts": [
+            "The order does not reach the minimum amount.",
+            "The tray does not serve enough people for a club.",
+            "The café delivers trays only to off-campus events.",
+            "The order has to be placed a week in advance."
+          ],
+          "skill": "detail",
+          "why": "The tray costs $38, but the minimum order is $60. Orders need only 48 hours' notice, and delivery on campus is free."
+        },
+        {
+          "q": "An organizer cancels her order 30 hours before the event. What will most likely happen?",
+          "opts": [
+            "She will not have to pay anything.",
+            "She will be charged the full price.",
+            "She will pay a fifteen-dollar fee.",
+            "She will be charged half the price."
+          ],
+          "skill": "inference",
+          "why": "Only orders cancelled 'less than 24 hours before the event' are charged, and 30 hours is more than 24. The fifteen-dollar charge is for off-campus delivery."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "room booking",
+      "title": "Subject: Booking confirmed: Room 3B, Thursday, November 14",
+      "body": "From: Library Room Bookings\nTo: Tomás Rivera\n\nDear Tomás,\n\nYour booking of Group Study Room 3B is confirmed for Thursday, November 14, from 6:00 to 8:00 p.m., for up to eight people. You can collect the key from the main desk after 5:45 p.m. Please bring your student card.\n\nPlease note one condition: the room must be left as you found it, with the tables moved back and the whiteboard cleaned. If it is not, your group will not be able to book rooms for the rest of the term.\n\nTo cancel, reply to this email by noon on the day of the booking.\n\nLibrary Room Bookings",
+      "questions": [
+        {
+          "q": "Why was this email sent?",
+          "opts": [
+            "To confirm a reservation and explain a rule",
+            "To remind a student to return a room key",
+            "To tell a student his booking was cancelled",
+            "To ask a student to clean a room he used"
+          ],
+          "skill": "purpose",
+          "why": "The email confirms the booking of Room 3B and states 'one condition' about how the room must be left. The group has not used the room yet."
+        },
+        {
+          "q": "What does Tomás need in order to get the key?",
+          "opts": [
+            "His student card",
+            "A printed copy of the email",
+            "A list of the people in his group",
+            "A deposit paid at the main desk"
+          ],
+          "skill": "detail",
+          "why": "He can collect the key from the main desk and is told to bring his student card. No printout, list or deposit is mentioned."
+        },
+        {
+          "q": "What will happen if the group leaves the tables out of place?",
+          "opts": [
+            "It will lose the right to book rooms this term.",
+            "It will have to pay a fee for extra cleaning.",
+            "It will be asked to come back the next day.",
+            "It will have its current booking cancelled."
+          ],
+          "skill": "inference",
+          "why": "If the room is not left as it was found, 'your group will not be able to book rooms for the rest of the term'. No fee is mentioned."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "geography",
+      "text": "Some of the driest places on Earth lie beside the sea. Along the coasts of Namibia and northern Chile, cold ocean currents [chill] the air above them, which [suppresses] the rising motion needed to [form] rain clouds. Instead, a [dense] fog rolls inland most mornings, [bringing] moisture to areas that may go years [without] measurable rainfall. Remarkably, [entire] ecosystems depend on it: certain [beetles] collect droplets on their backs, [while] lichens and cacti [absorb] water directly from the moist air.",
+      "why": [
+        "Plural verb for 'currents'; cold water cools, or chills, the air above it.",
+        "Singular verb after 'which', referring to the whole preceding clause; to suppress is to hold back or prevent.",
+        "'Needed to' + base verb; clouds take shape, or form.",
+        "Adjective before 'fog'; thick fog is 'dense fog', a common collocation.",
+        "Participle clause describing the result of the fog's movement; fog brings moisture.",
+        "'Go years without' something means pass years in which it does not happen.",
+        "Adjective meaning whole, before 'ecosystems'; it stresses how much depends on fog.",
+        "Plural noun for insects that 'collect droplets on their backs'.",
+        "Conjunction linking two contrasting examples in the same sentence.",
+        "Plural verb for 'lichens and cacti'; plants take in, or absorb, water."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "literature",
+      "title": "The Fair-Play Puzzle",
+      "text": "Detective fiction is often said to begin with Edgar Allan Poe's \"The Murders in the Rue Morgue\" (1841), but its classic form took shape only in the decades between the two world wars. Writers of this so-called Golden Age treated the novel as a contest with the reader. Every clue needed to solve the mystery had to be placed before the reader's eyes before the solution was revealed; in 1929 the novelist Ronald Knox went so far as to codify the convention in a list of mock commandments, forbidding, among other things, clues withheld from the reader and poisons unknown to science.\n\nThe contract imposed a peculiar discipline. An author had to be scrupulously honest and yet win, concealing a decisive detail in plain sight, perhaps by mentioning it in a list of trivial objects or by letting a character's misreading pass unchallenged. The reader's defeat, if it came, was meant to be felt as a fair one.\n\nNot everyone admired the result. Raymond Chandler complained in 1944 that such puzzles bore little relation to how crimes are actually committed, and the hard-boiled fiction he championed traded the intricate plot for atmosphere and moral ambiguity. Yet even his novels preserved the genre's founding premise: that beneath apparent disorder lies an explanation that patient attention can uncover.",
+      "questions": [
+        {
+          "q": "According to the passage, what did Knox's list of commandments do?",
+          "opts": [
+            "It put into writing rules that writers were already expected to observe.",
+            "It first proposed that readers should compete with authors to find the solution.",
+            "It was a serious attempt to stop crime writers from describing poisons.",
+            "It marked the point at which the genre's classic form began to emerge."
+          ],
+          "skill": "detail",
+          "why": "Knox went 'so far as to codify the convention', that is, he set down an existing rule; the contest with the reader was already how Golden Age writers worked. The commandments were 'mock', so not a serious ban, and the classic form had been developing since the end of the First World War."
+        },
+        {
+          "q": "The word \"scrupulously\" in the passage is closest in meaning to",
+          "opts": [
+            "strictly",
+            "cheerfully",
+            "cleverly",
+            "partly"
+          ],
+          "skill": "vocabulary",
+          "why": "An author who is scrupulously honest is honest with great care and without exception, that is, strictly honest."
+        },
+        {
+          "q": "What does the passage suggest about how a skilled author hid a decisive clue?",
+          "opts": [
+            "By making it visible but unlikely to attract the reader's attention",
+            "By holding it back until the chapter in which the solution appears",
+            "By giving it to a character who later lies about what it means",
+            "By describing it in language so vague that it could not be identified"
+          ],
+          "skill": "inference",
+          "why": "The clue was concealed 'in plain sight', for example among 'trivial objects', so it was shown but easy to overlook. Holding it back would break the rule that every clue be placed before the reader in advance."
+        },
+        {
+          "q": "Why does the author say that the reader's defeat \"was meant to be felt as a fair one\"?",
+          "opts": [
+            "To indicate that the reader's satisfaction depended on the author keeping to the rules",
+            "To suggest that most readers worked out the solution before the detective did",
+            "To criticize authors who made their mysteries too easy for readers to solve",
+            "To explain why novels of the Golden Age avoided any moral ambiguity"
+          ],
+          "skill": "function",
+          "why": "Because the author had to be honest and give every clue, a reader who failed could only blame himself; losing was acceptable because the contest had been fair. Moral ambiguity is associated with Chandler's fiction, and nothing suggests readers usually won."
+        },
+        {
+          "q": "What can be inferred about the author's view of the hard-boiled fiction that Chandler championed?",
+          "opts": [
+            "It abandoned the puzzle's methods without giving up its basic assumption.",
+            "It showed more accurately than earlier fiction how crimes are really solved.",
+            "It became popular mainly because readers had grown tired of puzzles.",
+            "It rejected the idea that a mystery can be cleared up by careful reasoning."
+          ],
+          "skill": "inference",
+          "why": "Hard-boiled fiction 'traded the intricate plot for atmosphere', yet it 'preserved the genre's founding premise' that patient attention can uncover an explanation. The claim about realism is Chandler's own complaint, which the author reports but does not endorse."
+        }
+      ]
+    }
+  ]
+}

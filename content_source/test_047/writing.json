@@ -1,0 +1,151 @@
+{
+  "build": [
+    {
+      "prompt": "Why didn't you hand in the lab report this morning?",
+      "pre": "I", "chunks": ["would have", "handed it in", "if the printer", "had been working"], "post": ".",
+      "sentence": "I would have handed it in if the printer had been working.",
+      "focus": "third conditional with past perfect continuous",
+      "why": "An unreal past result takes 'would have' + past participle, and the if-clause uses the past perfect, here in its continuous form 'had been working'."
+    },
+    {
+      "prompt": "Do you know when the exam results are coming out?",
+      "pre": "I have", "chunks": ["no idea", "when", "they're", "supposed to", "be released"], "post": ".",
+      "extra": ["are they"],
+      "sentence": "I have no idea when they're supposed to be released.",
+      "focus": "embedded question after 'have no idea'",
+      "why": "In an embedded question the subject comes before the verb ('when they're'), with no inversion, so 'are they' cannot be used. 'Be supposed to' is followed by the passive infinitive 'be released'."
+    },
+    {
+      "prompt": "Is the new seminar room an improvement?",
+      "pre": "It's", "chunks": ["nowhere near", "as cramped", "as", "the one", "we used", "before"], "post": ".",
+      "sentence": "It's nowhere near as cramped as the one we used before.",
+      "focus": "intensified negative comparison 'nowhere near as ... as'",
+      "why": "'Nowhere near' strengthens the pattern 'as + adjective + as'. The second 'as' is followed by the compared noun phrase, 'the one we used before', which contains a reduced relative clause."
+    },
+    {
+      "prompt": "Who told you about the summer research scholarship?",
+      "pre": "It was", "chunks": ["a professor", "whose seminar", "I'm taking", "who", "mentioned it"], "post": ".",
+      "sentence": "It was a professor whose seminar I'm taking who mentioned it.",
+      "focus": "it-cleft with a 'whose' relative clause",
+      "why": "The cleft 'It was ... who ...' highlights the person. Inside the focused noun phrase, 'whose seminar I'm taking' identifies which professor; the cleft's own 'who' clause follows it."
+    },
+    {
+      "prompt": "What made you decide to join the archaeology program?",
+      "pre": "It was", "chunks": ["the chance", "to do", "fieldwork abroad", "that", "won me", "over"], "post": ".",
+      "sentence": "It was the chance to do fieldwork abroad that won me over.",
+      "focus": "it-cleft; phrasal verb with object pronoun",
+      "why": "'The chance to do fieldwork abroad' is the focused element, followed by 'that' and the rest of the clause. With the phrasal verb 'win over', a pronoun object goes between the verb and the particle: 'won me over'."
+    },
+    {
+      "prompt": "How did the field trip go?",
+      "pre": "Having", "chunks": ["missed", "the first bus,", "we", "didn't reach", "the site", "until noon"], "post": ".",
+      "extra": ["missing"],
+      "sentence": "Having missed the first bus, we didn't reach the site until noon.",
+      "focus": "perfect participle clause; 'not ... until'",
+      "why": "'Having' + past participle forms a reduced clause showing an earlier action and its cause; 'having missing' is impossible. 'Not ... until noon' means the arrival happened only at noon."
+    },
+    {
+      "prompt": "Why is the old observatory closed to visitors?",
+      "pre": "The building,", "chunks": ["parts of which", "date back", "to the", "eighteenth century,", "is being", "restored"], "post": ".",
+      "sentence": "The building, parts of which date back to the eighteenth century, is being restored.",
+      "focus": "non-defining relative clause with 'parts of which'; present continuous passive",
+      "why": "'Parts of which' begins a non-defining relative clause inside commas. The main verb that follows agrees with 'the building' and is in the present continuous passive, 'is being restored'."
+    },
+    {
+      "prompt": "What did the reviewers think of your article?",
+      "pre": "So", "chunks": ["convincing", "was", "the evidence", "that", "they asked for", "only minor changes"], "post": ".",
+      "sentence": "So convincing was the evidence that they asked for only minor changes.",
+      "focus": "inversion after 'so + adjective'",
+      "why": "When 'so' + adjective begins the sentence for emphasis, the verb comes before the subject ('was the evidence'). The 'that' clause states the result."
+    },
+    {
+      "prompt": "Did the committee agree to fund your project?",
+      "pre": "Not until", "chunks": ["I had", "rewritten", "the budget", "did", "they", "agree", "to fund it"], "post": ".",
+      "extra": ["agreed"],
+      "sentence": "Not until I had rewritten the budget did they agree to fund it.",
+      "focus": "inversion after 'not until'",
+      "why": "A sentence opening with 'not until' + clause inverts the main clause: 'did they agree'. After 'did' the base form is needed, so 'agreed' is wrong."
+    },
+    {
+      "prompt": "Should I mention my part-time café job on the internship application?",
+      "pre": "Only if", "chunks": ["it's", "relevant", "to the position", "would I", "bother", "including it"], "post": ".",
+      "sentence": "Only if it's relevant to the position would I bother including it.",
+      "focus": "inversion after 'only if'; 'bother' + gerund",
+      "why": "'Only if' + clause at the front causes inversion in the main clause, 'would I'. 'Bother' can take a gerund, 'bother including it'."
+    }
+  ],
+  "email": {
+    "scenario": "You are a student in an urban studies course. While working on a group research project about weekend street markets, you went to Professor Haddad's office hours twice. She suggested interviewing vendors instead of relying only on a survey, and the project received a high grade. You would now like to read more about the subject. Write an email to Professor Haddad.",
+    "to": "Professor Haddad",
+    "subject_hint": "Thank you for your help with the market project",
+    "bullets": [
+      "Thank the professor and say how her advice helped",
+      "Explain which aspect of the topic you would like to explore further",
+      "Ask for suggestions for further reading"
+    ],
+    "keywords": [
+      ["thank", "grateful", "advice", "interviews", "vendors", "office hours", "helped", "grade"],
+      ["interested", "further", "explore", "learn more", "informal", "regulation", "aspect", "question"],
+      ["reading", "recommend", "suggest", "books", "articles", "sources", "authors", "list"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Thank you for your help with the market project\n\nDear Professor Haddad,\n\nI wanted to thank you for meeting with me twice during your office hours while we were working on our project about weekend street markets. Your suggestion to interview vendors instead of relying only on a survey made a real difference. The interviews gave us details that no questionnaire could have captured, and our group was delighted with the final grade.\n\nThe project has left me curious about one question in particular: how cities decide whether to regulate informal markets or simply leave them alone. Several vendors described very different rules in neighboring towns, and I would like to understand why.\n\nCould you recommend any books or articles that would be a good starting point for a non-specialist?\n\nThank you again for your time.\n\nKind regards,\nAmara Osei",
+    "why_effective": [
+      "The thanks are specific: the email names the advice (interviewing vendors) and explains what it changed, which sounds sincere rather than formulaic.",
+      "The follow-up interest grows naturally out of the project, using something the vendors actually said.",
+      "The request is clear and easy to answer, and 'for a non-specialist' tells the professor what level of reading is wanted.",
+      "The tone is polite and formal without being stiff, and the email is short enough to read in a minute."
+    ],
+    "phrases": [
+      "I wanted to thank you for ...",
+      "Your suggestion to ... made a real difference.",
+      "The project has left me curious about ...",
+      "I would like to understand why ...",
+      "Could you recommend any ... that would be a good starting point?",
+      "Thank you again for your time."
+    ],
+    "pitfalls": [
+      "Thanking the professor only in general terms without saying what her advice changed",
+      "Asking for 'some reading' without saying which aspect of the topic interests you",
+      "Making the request sound like an obligation, for example 'Please send me a reading list'"
+    ]
+  },
+  "discussion": {
+    "course": "Journalism",
+    "professor": "Doctor Mensah",
+    "prof_post": "Over the past two decades, many newspapers have moved their online articles behind paywalls, while others remain free and rely on advertising or donations. Supporters of paywalls say quality reporting is expensive and readers should pay for it. Critics argue that information citizens need should not depend on their ability to pay. What do you think? Should news be free to read online? Explain your reasons.",
+    "students": [
+      {
+        "name": "Ingrid",
+        "post": "I think basic news should be free. If only people who can afford subscriptions get reliable reporting, everyone else ends up relying on social media rumors. That is bad for public debate. Newspapers could keep their most detailed analysis for subscribers but leave the essential facts open to all."
+      },
+      {
+        "name": "Rahul",
+        "post": "I disagree. Free news has to be paid for by advertising, and that pushes newspapers toward sensational headlines that attract clicks. When readers pay directly, the newspaper works for them instead of for advertisers. Good journalism costs money, and paying for it is the only way to keep it independent."
+      }
+    ],
+    "keywords": ["paywall", "subscription", "advertising", "free", "access", "quality", "independent", "public", "readers", "donations"],
+    "sample": "In my view, the question is less whether news should be free than who should pay for it. Rahul makes a strong point that advertising rewards sensational headlines, but subscriptions create a different problem: they divide readers into the informed and the uninformed, as Ingrid says. I think a third model deserves more attention, which is reader support that is voluntary but visible. Some newspapers keep every article open and simply ask readers to contribute what they can. My local paper adopted this approach, and its reporting on our city council is read by everyone, including students like me who could never afford several subscriptions. The people who donate are paying partly for themselves and partly for their neighbors. This model is not perfect, since income is less predictable, but it protects both independence and access, which seem to me the two things that matter most.",
+    "why_effective": [
+      "It reframes the question in the first sentence, which shows independent thinking rather than simply choosing a side.",
+      "It engages with both classmates by name, granting each a valid point before moving on.",
+      "It adds a new idea, voluntary reader donations, with a concrete example from the writer's own town.",
+      "It acknowledges a weakness of its own proposal, which makes the conclusion more convincing."
+    ],
+    "vocab": [
+      { "term": "paywall", "meaning": "a system that stops people reading online content unless they pay" },
+      { "term": "sensational headlines", "meaning": "titles written to shock or excite readers rather than inform them" },
+      { "term": "deserve more attention", "meaning": "be worth considering more seriously than it is" },
+      { "term": "reader support", "meaning": "money given to a publication by its audience" },
+      { "term": "editorial independence", "meaning": "freedom for journalists to report without pressure from owners or advertisers" },
+      { "term": "an informed public", "meaning": "citizens who know enough about events to make good decisions" },
+      { "term": "less predictable income", "meaning": "money that arrives in amounts that are hard to plan for" }
+    ],
+    "structure_tip": "Reframe the question → grant one point to each classmate → propose a new option with a personal example → admit one weakness → conclude with the values that matter most.",
+    "pitfalls": [
+      "Simply repeating Ingrid's or Rahul's argument in different words",
+      "Talking about 'the media' in general without a concrete example of how a newspaper is funded",
+      "Ignoring the problem of cost and arguing only that information is important"
+    ]
+  }
+}

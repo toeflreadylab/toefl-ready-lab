@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking an evening cooking class. Listen to the chef and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Wash your hands before we start.",
+      "Every station has its own knife.",
+      "Chop the onion into small pieces of equal size.",
+      "Keep the handle of the pan turned away from the edge.",
+      "If the butter starts to smoke, take the pan off the heat straight away.",
+      "The dough that's resting under the towel needs another twenty minutes before we roll it.",
+      "Once the sauce is thick enough to coat the back of a spoon, stir in the herbs and serve."
+    ]
+  },
+  "interview": {
+    "topic": "Making decisions",
+    "voice": "uk_f1",
+    "intro": "Thanks for agreeing to take part in our study on how people make decisions. I'll ask you a few questions, starting with everyday choices. Please answer as fully as you can.",
+    "questions": [
+      {
+        "q": "To begin with, think about small daily choices, like what to eat or what to wear. Do you usually decide quickly, or do you take your time?",
+        "function": "personal experience",
+        "model": "For small things, I usually decide quite quickly. For example, in the morning I just wear whatever is clean and comfortable, and I don't think about it much. Food is a bit different, though. When I'm at a restaurant, I often read the whole menu and change my mind two or three times, and my friends sometimes laugh at me. I think that's because I don't eat out very often, so I want to choose well. But in general, I try not to waste energy on small decisions, because I'd rather save it for important things.",
+        "stronger": "On the whole, I'm pretty quick with everyday choices. My clothes, for instance, are almost on autopilot. I've got a few things I like, and I just grab whatever's clean. The one exception is food, oddly enough. Put a long menu in front of me and I'll go back and forth for ages, which drives my friends a bit crazy. I suppose it's because eating out is a treat for me, so I don't want to waste it on the wrong dish. But generally, I try to keep small decisions simple, because I'd rather save my mental energy for the ones that actually matter, like what courses to take.",
+        "tips": [
+          "Give a clear general answer first, then mention an exception to make the answer more interesting.",
+          "Use one concrete situation, such as choosing from a menu, instead of listing many examples.",
+          "Explain why you behave that way, not only what you do."
+        ]
+      },
+      {
+        "q": "Thanks. When you have to make a bigger decision, such as choosing a course or a job, do you prefer to decide on your own or to ask other people for advice? Why?",
+        "function": "preference",
+        "model": "For big decisions, I prefer to ask other people first, and then decide on my own. When I chose my major, I talked to my parents, a teacher I trusted, and an older student who was already studying it. Each person told me something different. The student, for example, explained how much work the program really was, which I didn't know. Talking to them helped me see things I had missed. But in the end, I made the final choice myself, because I'm the one who has to live with it.",
+        "stronger": "I'd say I gather advice, but I make the final call myself. When I was choosing my major, I deliberately spoke to three quite different people: my parents, a teacher I respected, and a third-year student already in the program. That last conversation was the most useful, actually, because she was honest about the workload in a way the brochures weren't. So other people are great for filling in my blind spots. That said, I don't like handing the decision over to anyone else. If it turns out to be a mistake, I want it to be my mistake, not something I did just because someone told me to.",
+        "tips": [
+          "You can choose a mixed answer, but make it clear what part other people play and what part you play.",
+          "A real example, such as choosing a major, makes your reason convincing.",
+          "Finish by returning to your main preference."
+        ]
+      },
+      {
+        "q": "Today, people can read hundreds of online reviews before buying almost anything. Do you think having so much information makes it easier or harder to make good decisions?",
+        "function": "opinion",
+        "model": "I think it often makes decisions harder. Of course, reviews are useful because they warn us about bad products. But when there are hundreds of reviews, many of them say opposite things, and it takes a long time to read them. Last year, I spent almost a week reading reviews before I bought headphones, and in the end I felt more confused than at the start. Also, some reviews are probably fake. So I think a little information is helpful, but too much can make people anxious and slow. It's better to read a few trusted reviews and then decide.",
+        "stronger": "Honestly, I think beyond a certain point it makes things harder. A handful of reviews is genuinely useful. It can stop you from buying something that breaks in a week. But once you're facing hundreds of them, contradicting each other, you start second-guessing everything. I remember spending the best part of a week comparing headphones last year, and by the end I was more unsure than when I started. There's also the question of trust, because some reviews are clearly written by the companies themselves. So my rule now is to pick two or three sources I trust, read those carefully, and then just commit to a choice.",
+        "tips": [
+          "State your view clearly, but admit one advantage of the other side.",
+          "Support your opinion with a short personal example.",
+          "End with a practical conclusion or rule, which makes the answer sound complete."
+        ]
+      },
+      {
+        "q": "Some people say that it's better to make a quick decision and correct it later than to wait until you're completely sure. To what extent would you go along with that?",
+        "function": "evaluation",
+        "model": "I mostly agree, but it depends on the situation. In many cases, waiting until you're completely sure means you never decide, because you can't know everything. For example, if you're choosing a club to join, it's better to try one and change if you don't like it. However, some decisions are hard to correct later, like signing a long rental contract or choosing a university. In those cases, I think it's worth taking more time. So my opinion is that we should decide quickly when a mistake is cheap, and slowly when it's expensive.",
+        "stronger": "I agree with it up to a point. The truth is that you're almost never completely sure, so waiting for certainty can turn into an excuse for doing nothing, and opportunities pass you by. If a decision is easy to reverse, like joining a club or trying a new study method, I think it's smarter to just start and adjust as you go. Where I'd disagree is with decisions that lock you in, such as signing a year-long lease or accepting a job in another city. A wrong move there is costly and hard to undo. So I'd put it this way: the right speed depends on how expensive it would be to change your mind.",
+        "tips": [
+          "For 'how far do you agree' questions, a qualified answer ('up to a point') is often strongest.",
+          "Contrast two kinds of situations, each with a quick example.",
+          "Finish with a general principle that sums up your position."
+        ]
+      }
+    ]
+  }
+}

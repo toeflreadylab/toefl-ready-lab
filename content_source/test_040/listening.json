@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "technology",
+      "text": "You wouldn't happen to have a spare charger for this kind of laptop?",
+      "opts": ["Only for another model, sorry. Try the help desk.", "I'd happily charge you a little less if I possibly could.", "It happened when the battery ran out.", "Yes, this kind of laptop is surprisingly light."],
+      "skill": "inference",
+      "why": "'You wouldn't happen to have...' is a tentative request to borrow something. The reply explains why the speaker cannot help and suggests an alternative. The others play on 'charge', 'happen' and 'this kind of laptop'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "dining hall",
+      "text": "I'd give the dining hall a miss tonight, if I were you.",
+      "opts": ["Why, what are they serving?", "Thanks, I'll give it back tonight.", "I didn't miss it at all, actually.", "Tonight's the only night I'm free."],
+      "skill": "inference",
+      "why": "To 'give something a miss' is to avoid it, so this is a warning about the food. Asking what is being served responds to that hint. The other replies misread 'give' and 'miss'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "course materials",
+      "text": "The bookshop's run out of the course reader, of all things.",
+      "opts": ["Maybe the library has a copy on reserve.", "I didn't know the bookshop had a running club.", "Of everything I bought, it was the cheapest.", "Reading week starts on Monday, I think."],
+      "skill": "inference",
+      "why": "'Run out of' means the shop has no copies left, and 'of all things' shows annoyance that it is the one essential item. Suggesting another source of the reader is helpful. The others echo 'run', 'all things' and 'reader'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "I'm not sure the professor will buy that excuse a second time.",
+      "opts": ["You're right. I'd better just tell him the truth.", "He bought it at the campus store last week, I think.", "The second time was much easier for me.", "I'm sure it costs less than last time."],
+      "skill": "inference",
+      "why": "Here 'buy' means believe: the professor probably will not accept the same excuse again. The fitting reply agrees and decides to be honest. The others treat 'buy' as a purchase or pick up 'second time'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "moving",
+      "text": "Honestly, I could do with a hand getting these boxes upstairs.",
+      "opts": ["Sure, I've got ten minutes before my seminar.", "Your hands look perfectly fine to me, honestly.", "They've been upstairs since last week.", "I moved upstairs last term, honestly."],
+      "skill": "purpose",
+      "why": "'I could do with a hand' is an indirect request for help. The reply offers help and says how much time is available. The other replies take 'hand' literally or repeat 'upstairs'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "seminars",
+      "text": "Weren't you supposed to be presenting in the seminar right about now?",
+      "opts": ["It got pushed back to Thursday, luckily.", "I'm not supposed to present anything to anyone.", "Yes, it's about the right size, I think.", "Thanks, it was a lovely present."],
+      "skill": "inference",
+      "why": "The negative question expresses surprise that the listener is not at the seminar. Explaining that the presentation was postponed answers that surprise. The others misread 'presenting' and 'right about'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "Fat chance of finding a parking space near the stadium on game day.",
+      "opts": ["Then let's just take the shuttle bus.", "Great, so we'll park right by the gate.", "The game was a lot of fun last year.", "Yes, the stadium has plenty of seats left."],
+      "skill": "inference",
+      "why": "'Fat chance' means there is almost no chance at all. Proposing the shuttle bus responds to the problem. Planning to park by the gate wrongly treats the remark as good news."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus facilities",
+      "text": "Is it just me, or is the heating in this lecture hall broken?",
+      "opts": ["It's not just you. I've kept my coat on.", "I think it's just you and me in here.", "The lecture was broken into two parts.", "No, I broke it yesterday by accident."],
+      "skill": "inference",
+      "why": "'Is it just me, or...' asks the listener to confirm a feeling, here that the hall is cold. Agreeing and giving evidence fits. The other replies react to 'just' and 'broken' in other senses."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "meetings",
+      "text": "You might want to double-check the room number before you set off.",
+      "opts": ["Why? Has the meeting been moved?", "I checked it twice, so it's a double room.", "I usually set off at about nine.", "The number's printed on my student card."],
+      "skill": "inference",
+      "why": "'You might want to...' is polite advice, and it hints that the room may have changed. Asking whether the meeting has moved picks up the hint. The others echo 'double', 'set off' and 'number'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "group work",
+      "text": "I take it the group project didn't go quite as planned?",
+      "opts": ["That's putting it mildly. Two dropped out.", "I took it home with me after class yesterday.", "The plan is on the second page.", "We planned it on Tuesday afternoon, remember?"],
+      "skill": "inference",
+      "why": "'I take it...' means 'I assume'. 'That's putting it mildly' confirms that things went even worse than suggested, and a reason follows. The others misread 'take' and 'planned'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "deadlines",
+      "text": "Correct me if I'm wrong, but isn't the essay due tomorrow, not Friday?",
+      "opts": ["You're right. They changed it on Monday.", "I'd be happy to correct your essay.", "Friday's when I usually go home.", "Wrong. The essays were all very good, actually."],
+      "skill": "inference",
+      "why": "'Correct me if I'm wrong' introduces a polite challenge to what the listener believes. Confirming the new date and explaining the change responds to it. The others misread 'correct', 'Friday' and 'wrong'."
+    },
+    {
+      "type": "conversation", "topic": "shared fridge",
+      "context": "Listen to a conversation between two students in the kitchen of a residence.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hey, Amara, got a second? It's about the fridge." },
+        { "voice": "au_f1", "text": "Sure. Is something wrong?" },
+        { "voice": "us_m1", "text": "That jar on the top shelf, the bubbly one? It sort of overflowed last night. It's all over my cheese and my lettuce." },
+        { "voice": "au_f1", "text": "Oh no, my sourdough starter. The kitchen must have been warmer than I thought. I'm so sorry." },
+        { "voice": "us_m1", "text": "It's fine. I just didn't know what it was, so I didn't want to throw it out." },
+        { "voice": "au_f1", "text": "That's kind of you. I'll wipe the shelf now and replace your cheese this afternoon." },
+        { "voice": "us_m1", "text": "Don't bother about the lettuce. It was on its last legs anyway." },
+        { "voice": "au_f1", "text": "Well, I'll get a bigger jar, and I'll keep it on the bottom shelf, so if it happens again, it's only my food." },
+        { "voice": "us_m1", "text": "Sounds good. And if the bread turns out well, I volunteer as taster." },
+        { "voice": "au_f1", "text": "Deal. The first slice is yours." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man start the conversation?",
+          "opts": [
+            "Something belonging to the woman has spoiled some of his food.",
+            "He wants to know whether he may throw away an old jar from the fridge.",
+            "The woman has been using space on his shelf of the fridge.",
+            "He would like the woman to teach him how to bake bread."
+          ],
+          "skill": "purpose",
+          "why": "He explains that her jar 'overflowed' and is 'all over my cheese and my lettuce'. He says he deliberately did not throw it out, and baking comes up only as a joke at the end."
+        },
+        {
+          "q": "What does the man mean when he says the lettuce was \"on its last legs\"?",
+          "opts": [
+            "It was nearly too old to eat, so she need not replace it.",
+            "It was the last of the lettuce left in the whole residence.",
+            "It had been pushed to the back of the bottom shelf.",
+            "It would have to be thrown away along with the jar."
+          ],
+          "skill": "inference",
+          "why": "Something 'on its last legs' is close to the end of its useful life. He says this right after 'Don't bother about the lettuce', so he is telling her that replacing it is unnecessary."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "final project data",
+      "context": "Listen to a conversation between a student and a teaching assistant.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, Callum. I still can't decide what data to use for the final project." },
+        { "voice": "uk_m1", "text": "OK. Option one is the transit data set we've posted. It's clean, it's big, and you could start tonight." },
+        { "voice": "us_f2", "text": "And the catch?" },
+        { "voice": "uk_m1", "text": "Nearly everyone's using it, so you'd need a really sharp question to stand out." },
+        { "voice": "us_f2", "text": "And if I run my own survey?" },
+        { "voice": "uk_m1", "text": "Then the question's entirely yours. But anything with human participants needs an ethics form signed first, and that's taking about two weeks right now." },
+        { "voice": "us_f2", "text": "Two weeks out of five. Hmm. My idea was whether night buses change how students study." },
+        { "voice": "uk_m1", "text": "Well, the posted data includes the night routes. You might get at that without a survey." },
+        { "voice": "us_f2", "text": "Oh, that would save me the wait. I'll go through the night-route columns this evening." }
+      ],
+      "questions": [
+        {
+          "q": "What is the main disadvantage of collecting her own data?",
+          "opts": [
+            "Getting approval would use up a large part of the available time.",
+            "Her results would be harder to compare with other students' work.",
+            "The teaching assistant would not be able to help with the analysis.",
+            "Too few students would be willing to answer a survey on the topic."
+          ],
+          "skill": "detail",
+          "why": "An ethics form is needed, and approval is 'taking about two weeks' out of the five she has. Standing out is the weakness of the posted data, not of her own survey."
+        },
+        {
+          "q": "What will the woman probably do next?",
+          "opts": [
+            "Check whether the posted data can answer her question",
+            "Fill in the ethics form so she can begin her survey",
+            "Choose a completely different research question",
+            "Ask other students which data set they have chosen"
+          ],
+          "skill": "prediction",
+          "why": "When the assistant points out that the posted data includes the night routes, she says she will 'go through the night-route columns this evening', avoiding the wait for approval."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "cafeteria",
+      "context": "Listen to a conversation between a student and the manager of a campus cafeteria.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hello there. Are you in charge of the kitchen? I wanted to mention something about the vegetarian hot meal." },
+        { "voice": "au_m1", "text": "I am. Go ahead." },
+        { "voice": "us_f1", "text": "My class ends at twelve forty, and by the time I get here, it's gone. That's happened every day this week." },
+        { "voice": "au_m1", "text": "Ah. You're not the first to tell me. We changed the recipe on Monday, and it's been far more popular than we expected." },
+        { "voice": "us_f1", "text": "Good news for the recipe, I suppose. Less so for me." },
+        { "voice": "au_m1", "text": "Fair point. We're doubling the batch from next week. Meanwhile, you can reserve a portion on the meal app before eleven, and we'll hold it behind the counter until two." },
+        { "voice": "us_f1", "text": "Really? I had no idea the app did that." },
+        { "voice": "au_m1", "text": "It's new. Just show your confirmation at the till." },
+        { "voice": "us_f1", "text": "Perfect. I'll try it tomorrow morning." }
+      ],
+      "questions": [
+        {
+          "q": "Why has the vegetarian dish been running out?",
+          "opts": [
+            "A change to the dish has made it more popular than expected.",
+            "The cafeteria has been receiving its deliveries too late.",
+            "The portions have been reduced since the start of the week.",
+            "Students have been reserving most of it on the new meal app."
+          ],
+          "skill": "detail",
+          "why": "The manager says the recipe was changed on Monday 'and it's been far more popular than we expected'. The reservation feature is offered as a solution, and the student had not heard of it."
+        },
+        {
+          "q": "What will the woman probably do tomorrow?",
+          "opts": [
+            "Reserve a portion through the app before eleven",
+            "Leave her class early to reach the cafeteria",
+            "Ask the manager to set a meal aside for her",
+            "Wait until next week, when the batch is doubled"
+          ],
+          "skill": "prediction",
+          "why": "The manager explains that portions can be reserved on the app before eleven, and she replies, 'I'll try it tomorrow morning.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "examination",
+      "context": "Listen to an announcement made by an invigilator before an exam.",
+      "voice": "us_m1",
+      "text": "Good morning, everyone. Before I hand out the papers, I need to correct something on the instruction sheet you were emailed last week. It says you may use a non-programmable calculator. That's wrong for this paper. For Economics two ten, calculators aren't permitted at all, so please put them in your bags under your chairs now. Any calculations on the paper have been designed to be done by hand. The rest of the sheet is correct. You have two hours, and you can't leave during the first thirty minutes or the last fifteen. If you finish in between, raise your hand and I'll collect your paper.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To withdraw a permission that was given in an earlier message",
+            "To explain how long students have to complete the exam",
+            "To remind students to bring their own calculators to the exam",
+            "To tell students that the exam paper has been rewritten"
+          ],
+          "skill": "purpose",
+          "why": "The invigilator corrects the instruction sheet, which wrongly allowed calculators. The timing rules are mentioned only to confirm that the rest of the sheet is correct."
+        },
+        {
+          "q": "What can be inferred about a student who finishes the exam after one hour and fifty minutes?",
+          "opts": [
+            "She must stay in her seat until the exam ends.",
+            "She may hand in her paper and leave right away.",
+            "She should put her paper in her bag under the chair.",
+            "She will be allowed to check her work with a calculator."
+          ],
+          "skill": "inference",
+          "why": "Students cannot leave 'during the last fifteen' minutes of the two hours, which begin at one hour forty-five. A student finishing at one hour fifty is inside that period and must stay."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "meal plans",
+      "context": "Listen to an announcement made in a campus cafeteria.",
+      "voice": "au_f1",
+      "text": "Hello, everyone, sorry to cut in on your meal. A quick reminder for students on the residence meal plan. The deadline to switch from the full plan to the flexible plan for next term is this Friday at five. After that, you'll stay on the full plan for the whole term, and the difference, which is around three hundred dollars, can't be refunded. You can switch online through the housing portal, or at the cashier's desk here between two and four. If you're happy with your current plan, you don't need to do anything at all. Enjoy the rest of your meal.",
+      "questions": [
+        {
+          "q": "What will happen to a student who wants the flexible plan but misses the deadline?",
+          "opts": [
+            "The student will remain on the more expensive plan for the term.",
+            "The student will be moved to the flexible plan a month later.",
+            "The student will get a refund of about three hundred dollars.",
+            "The student will have to pay a fee at the cashier's desk."
+          ],
+          "skill": "detail",
+          "why": "After Friday, 'you'll stay on the full plan for the whole term', and the difference of around three hundred dollars 'can't be refunded'."
+        },
+        {
+          "q": "Who needs to take action because of the announcement?",
+          "opts": [
+            "Only residents who want to change their plan",
+            "Every student who eats in the cafeteria",
+            "Only students who are new to the residence",
+            "All residents currently on the flexible plan"
+          ],
+          "skill": "inference",
+          "why": "The speaker says that students who are happy with their current plan 'don't need to do anything at all', so only those wishing to switch must act."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "department office",
+      "context": "Listen to an announcement made over the intercom in a university department.",
+      "voice": "us_f2",
+      "text": "Attention, please. This is Maria in the History Department office. Because of a leak in the ceiling, the department reading room on the third floor is closed from now until Monday. Staff are moving the reference books to a dry area, so please don't go in, even to collect your belongings. If you left anything there, come to the office and we'll fetch it for you. In the meantime, the graduate lounge on the second floor will be open to undergraduates for quiet study until six each day. Seminar groups that normally meet in the reading room should check their email for new rooms.",
+      "questions": [
+        {
+          "q": "What should a student who left a bag in the reading room do?",
+          "opts": [
+            "Ask the office staff to get it for her",
+            "Go in quickly to collect it before Monday",
+            "Wait until the reading room opens again",
+            "Look for it in the graduate lounge"
+          ],
+          "skill": "detail",
+          "why": "Students must not go in 'even to collect your belongings'; instead, 'come to the office and we'll fetch it for you'."
+        },
+        {
+          "q": "What can be inferred about the graduate lounge?",
+          "opts": [
+            "Undergraduates are not normally allowed to study there.",
+            "It is where the reference books are being stored.",
+            "Seminar groups will meet there instead of in the reading room.",
+            "It will stay open late while the reading room is closed."
+          ],
+          "skill": "inference",
+          "why": "Saying it 'will be open to undergraduates' during the closure implies that this is a temporary exception. Seminar groups are told to check their email for new rooms, and the lounge closes at six."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "biology", "title": "Two Pumps in One",
+      "context": "Listen to part of a talk in a biology class.",
+      "voice": "au_m1",
+      "text": "OK, so today, the heart. And I want you to stop thinking of it as one pump. It's really two pumps sitting side by side, sharing a wall and beating together. The right side collects blood coming back from the body, blood that's given up most of its oxygen, and sends it on a short trip through the lungs. The left side receives that blood once it's been loaded with oxygen again, and pushes it out to everywhere else. Your brain, your muscles, the tips of your toes. Now, a question. If you cut a heart open, which side would you expect to have the thicker muscle? Right, the left. It has to drive blood around the entire body, whereas the right side only has to reach the lungs, which are just next door. Each side has two chambers. The upper one, the atrium, is thin-walled, a kind of waiting room, and the ventricle below does the heavy pumping. Between them, and at the exits, there are valves. Think of them as one-way doors. Pressure builds up behind them, and they swing open. Blood tries to flow backward, and they slam shut. That's actually what you hear through a stethoscope. The familiar lub-dub isn't the muscle squeezing. It's valves closing. Oh, and one more thing for the exam. Blood from the lungs returns to the left atrium, not the right. People mix that up every year.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "The heart works as a pair of pumps serving two separate circuits.",
+            "The left side of the heart does all of the heart's real pumping.",
+            "Doctors can judge the strength of a heart by the sound it makes.",
+            "Blood passes through the lungs before it ever enters the heart."
+          ],
+          "skill": "main_idea",
+          "why": "The professor asks students to think of the heart as 'two pumps sitting side by side', one sending blood to the lungs and the other to the rest of the body, and builds the talk around that idea. Both sides pump; the left is simply stronger."
+        },
+        {
+          "q": "According to the professor, why is the muscle on the left side thicker?",
+          "opts": [
+            "It must push blood much farther than the right does.",
+            "It has to receive blood that has already lost its oxygen.",
+            "It contains more valves than the right side does.",
+            "It works continuously while the right side rests."
+          ],
+          "skill": "detail",
+          "why": "The left side has to drive blood 'around the entire body', while the right side 'only has to reach the lungs'. It is the right side that receives blood that has given up its oxygen."
+        },
+        {
+          "q": "Why does the professor compare the valves to one-way doors?",
+          "opts": [
+            "To explain how they keep blood moving in only one direction",
+            "To show that the atrium is a place where blood is stored",
+            "To suggest that the valves open more slowly than they close",
+            "To illustrate how the heart muscle squeezes the blood out"
+          ],
+          "skill": "function",
+          "why": "He explains that the valves open when pressure builds behind them and 'slam shut' when blood tries to flow backward, which is what a one-way door does. The waiting-room image describes the atrium, not the valves."
+        },
+        {
+          "q": "What does the professor imply with his final remark?",
+          "opts": [
+            "Students often confuse which chamber receives blood from the lungs.",
+            "The details of the heart's chambers will not appear on the exam.",
+            "He made a mistake earlier in the talk about the left atrium.",
+            "Textbooks disagree about where blood from the lungs goes."
+          ],
+          "skill": "inference",
+          "why": "He says the point is 'for the exam' and that 'people mix that up every year', so it is a common error he wants students to avoid. He does not correct anything he said earlier."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "sociology", "title": "The Digital Divide Moves",
+      "context": "Listen to part of a talk in a sociology class.",
+      "voice": "us_f1",
+      "text": "When the term digital divide caught on, back in the nineteen nineties, the worry was fairly simple. Some households had a computer and an internet connection, and some didn't. So the obvious fix was access. Wire up schools, put computers in libraries, bring prices down. And to a large extent, that's happened, at least in wealthier countries. Most of you probably can't remember life without a phone in your pocket. So, problem solved? Well, not quite. Researchers noticed that once people had access, the gap didn't disappear. It moved. Some sociologists call this the second-level divide, and it's about skills and about what people actually do online. Picture two teenagers with the same phone. One uses it to compare university programs, fill in a scholarship application, and teach herself some coding. The other mostly uses it for entertainment. Not because he's less capable, but because nobody around him has shown him the other uses, or because filling in long forms on a small screen with a limited data plan is a real chore. And here's the uncomfortable part. People who already have more education and resources tend to get more out of the same technology. So in some cases, access alone can actually widen inequality rather than narrow it. That's why many programs now put their money into training and support, not just devices.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How worry about technology and inequality has moved from ownership to use",
+            "Why the price of computers fell so quickly during the nineteen nineties",
+            "How teenagers can be taught to use their phones for coding and study",
+            "Why libraries were more important than schools in spreading internet access"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that the original divide was about access, and that the gap then 'moved' to skills and the ways people use technology. The teenagers are an illustration, and prices and libraries are only part of the background."
+        },
+        {
+          "q": "Why does the professor describe two teenagers with the same phone?",
+          "opts": [
+            "To show that equal access can bring very different benefits",
+            "To argue that phones are less useful than home computers",
+            "To suggest that one teenager is more talented than the other",
+            "To explain why scholarships now require online applications"
+          ],
+          "skill": "function",
+          "why": "Both have the same device, yet one uses it for education and opportunity and the other mostly for entertainment, illustrating the second-level divide. She explicitly says the second teenager is not 'less capable'."
+        },
+        {
+          "q": "According to the professor, what is one reason the second teenager uses his phone mainly for entertainment?",
+          "opts": [
+            "No one around him has shown him its other uses.",
+            "He is not as able as the first teenager.",
+            "His school does not allow phones in class.",
+            "His phone is an older and slower model."
+          ],
+          "skill": "detail",
+          "why": "The professor gives two reasons: 'nobody around him has shown him the other uses', and long forms on a small screen with limited data are a chore. She rules out lower ability, and the phones are the same."
+        },
+        {
+          "q": "What does the professor suggest about programs that provide only devices?",
+          "opts": [
+            "They may help people who are already advantaged more than others.",
+            "They have closed the digital divide in most wealthy countries.",
+            "They are more effective than programs that offer training.",
+            "They have failed because few people actually use the devices."
+          ],
+          "skill": "inference",
+          "why": "Because people with more education 'tend to get more out of the same technology', access alone 'can actually widen inequality'. This is why programs now fund training as well as devices."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus services",
+      "text": "Do you know where I can print something on campus?",
+      "opts": ["Try the library. There are printers on every floor.", "Yes, I printed my essay last Thursday.", "I don't know what it says, sorry.", "The campus is much bigger than I thought."],
+      "skill": "purpose",
+      "why": "The speaker is asking for a place to print. Only the reply that names a place answers the question. The others answer a yes/no question or comment on the campus."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classes",
+      "text": "Could you save me a seat if you get there first?",
+      "opts": ["Sure, I'll leave my jacket on the chair beside me.", "I saved all my files on a memory stick.", "I usually get there by bus.", "First, I need to buy a coffee."],
+      "skill": "purpose",
+      "why": "This is a request to keep a seat free. The reply agrees and says how. The others use 'save', 'get there' and 'first' in different ways."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "social plans",
+      "text": "Are you coming to Sanjay's birthday picnic on Saturday?",
+      "opts": ["I'd love to, but I'm working that day.", "His birthday is in March, I think.", "I came on Saturday morning.", "It was a great picnic last year."],
+      "skill": "purpose",
+      "why": "The question asks whether the listener will attend. The reply gives an answer, a polite refusal with a reason. The others talk about the date, the past or a previous picnic."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "library",
+      "text": "Excuse me, is anyone using this chair?",
+      "opts": ["No, it's free. Help yourself.", "I used it in my first year.", "It's a very comfortable chair.", "Yes, I'm using my laptop."],
+      "skill": "purpose",
+      "why": "The speaker wants to know if the chair is free to take. The reply says it is and invites the speaker to use it. The others misunderstand what is being asked."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "studying",
+      "text": "Why don't we study together for the biology test?",
+      "opts": ["Good idea. How about tomorrow afternoon?", "Because the test is on Monday.", "I studied until midnight yesterday.", "We don't have that test together."],
+      "skill": "inference",
+      "why": "'Why don't we...?' is a suggestion, not a real question about a reason. Accepting and proposing a time fits. 'Because...' wrongly answers it as a why-question."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "cafeteria",
+      "text": "The coffee machine on this floor is out of order again.",
+      "opts": ["We could grab one from the kiosk downstairs.", "Could I get a tall latte, please?", "Yes, the order came this morning.", "I ordered mine online last week."],
+      "skill": "inference",
+      "why": "The machine is broken, so the speakers need another option. Suggesting another café solves the problem. The others misread 'out of order' or ignore the problem."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "directions",
+      "text": "How long does it take to walk to the station from here?",
+      "opts": ["About fifteen minutes, if you walk fast.", "The trains leave every half hour.", "I took the train there last week.", "The station has a new cafe."],
+      "skill": "purpose",
+      "why": "'How long does it take' asks for an amount of time. Only the reply giving a walking time answers it. The others mention trains or the station."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "everyday problems",
+      "text": "I can't find my room keys anywhere.",
+      "opts": ["Did you check your coat pocket?", "I found them very useful.", "Yes, there are keys everywhere.", "My keyboard works fine, thanks."],
+      "skill": "inference",
+      "why": "The speaker has lost the keys and needs help. Suggesting a place to look is a helpful response. The others echo 'find', 'anywhere' and 'keys'."
+    },
+    {
+      "type": "conversation", "topic": "floor dinner",
+      "context": "Listen to a conversation between two students in the kitchen of a residence.",
+      "turns": [
+        { "voice": "uk_f1", "text": "So, for the floor dinner on Friday, I think we should each cook half of the menu." },
+        { "voice": "us_m2", "text": "Hmm, I'm not sure. You're a much better cook than I am." },
+        { "voice": "uk_f1", "text": "That's not true. Your rice was great last week." },
+        { "voice": "us_m2", "text": "Thanks, but two dishes for thirty people is a lot for me. What if you cook, and I do all the shopping and the washing up?" },
+        { "voice": "uk_f1", "text": "The washing up after thirty people? That's a big job." },
+        { "voice": "us_m2", "text": "I don't mind. I'd rather do that than ruin the curry." },
+        { "voice": "uk_f1", "text": "OK, but you're making the rice, at least." },
+        { "voice": "us_m2", "text": "Fine, the rice I can do. I'll go shopping on Thursday." }
+      ],
+      "questions": [
+        {
+          "q": "What do the speakers disagree about?",
+          "opts": [
+            "How to share the work for a meal they are preparing",
+            "Which dishes they should serve at the floor dinner",
+            "Whether thirty people are too many to invite",
+            "Who cooked the rice at last week's dinner"
+          ],
+          "skill": "main_idea",
+          "why": "She wants each of them to cook half of the menu, while he prefers to shop and wash up instead of cooking. The dishes and the number of guests are not in dispute."
+        },
+        {
+          "q": "What does the man finally agree to do?",
+          "opts": [
+            "Shop, make the rice and wash the dishes",
+            "Cook half of the dishes on the menu",
+            "Make the curry while she does the shopping",
+            "Wash up only, while she does everything else"
+          ],
+          "skill": "detail",
+          "why": "He offers to do 'all the shopping and the washing up', and then accepts her condition: 'Fine, the rice I can do.'"
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "cleaning charge",
+      "context": "Listen to a conversation between two students in the kitchen of a residence.",
+      "turns": [
+        { "voice": "us_f2", "text": "Did you see the email from the residence office? Everyone in our kitchen has been charged fifteen dollars." },
+        { "voice": "au_m1", "text": "What for?" },
+        { "voice": "us_f2", "text": "A cleaning fee. They say the oven was dirty at the inspection last week." },
+        { "voice": "au_m1", "text": "But I cleaned the oven on Sunday. I even took a photo of it on my phone." },
+        { "voice": "us_f2", "text": "Really? When was the inspection?" },
+        { "voice": "au_m1", "text": "Monday morning, I think. So someone must have used it on Sunday night." },
+        { "voice": "us_f2", "text": "Maybe. Either way, we shouldn't all have to pay. Could you send your photo to the office?" },
+        { "voice": "au_m1", "text": "Sure. I'll ask them to look at the date on it, too." },
+        { "voice": "us_f2", "text": "Great. And I'll put a note on the oven asking people to clean up after themselves." }
+      ],
+      "questions": [
+        {
+          "q": "What problem are the students discussing?",
+          "opts": [
+            "They have been charged a fee because of a dirty oven.",
+            "Their oven stopped working before last week's inspection.",
+            "They forgot to pay their share of a cleaning service.",
+            "The residence office lost the photos they sent."
+          ],
+          "skill": "main_idea",
+          "why": "The woman says everyone in the kitchen has been charged fifteen dollars as 'a cleaning fee' because the oven was dirty at the inspection."
+        },
+        {
+          "q": "What will the man do?",
+          "opts": [
+            "Send the office a photo showing that he cleaned the oven",
+            "Clean the oven again before the next inspection",
+            "Pay the fee and ask the others to pay him back",
+            "Put a note on the oven reminding people to clean it"
+          ],
+          "skill": "detail",
+          "why": "She asks him to send his photo to the office, and he agrees and will ask them to check its date. The note is the woman's task."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "swimming pool",
+      "context": "Listen to an announcement made by a lifeguard at a campus swimming pool.",
+      "voice": "uk_m1",
+      "text": "Good evening, swimmers. Next Sunday afternoon, from two to four, the pool is holding its first family fun swim. Students and staff are welcome to bring children aged four to twelve. There will be floating games and a short race for the older children. There are two conditions. First, children under eight must stay within arm's reach of an adult in the water at all times. Second, every child needs a swimming wristband from the front desk. The wristbands are free, but we only have sixty, so please collect yours this week. Lane swimming won't be available during the event.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "A special swimming event for children and their families",
+            "New safety rules for all swimmers at the pool",
+            "A swimming race for students and staff members",
+            "A change to the times when lane swimming is offered"
+          ],
+          "skill": "main_idea",
+          "why": "The lifeguard describes the 'family fun swim' next Sunday and the conditions for joining it. The race is only for older children, and lane swimming is mentioned only as unavailable during the event."
+        },
+        {
+          "q": "What must a parent of a six-year-old do during the event?",
+          "opts": [
+            "Stay close to the child in the water",
+            "Sign the child up for the short race",
+            "Pay for a wristband at the front desk",
+            "Watch the child from the side of the pool"
+          ],
+          "skill": "detail",
+          "why": "Children under eight 'must stay within arm's reach of an adult in the water at all times'. The wristbands are free, and watching from the side is not enough."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "airport",
+      "context": "Listen to an announcement at an airport gate.",
+      "voice": "au_f1",
+      "text": "Good afternoon, passengers on flight four two seven to Halifax. We're sorry to tell you that this flight is delayed by about two hours, because the aircraft is arriving late from Toronto. The new departure time is five fifteen. Because of the delay, each passenger can receive a meal voucher worth fifteen dollars, which you can use at any restaurant in this part of the terminal. Please collect your voucher at this desk, and have your boarding pass ready. If you have a connecting flight in Halifax, please speak to a member of staff now, so we can check your connection.",
+      "questions": [
+        {
+          "q": "Why is the flight delayed?",
+          "opts": [
+            "The plane is arriving late from another city.",
+            "The weather in Halifax is too bad for landing.",
+            "The crew has not yet arrived at the airport.",
+            "A problem was found with the plane's engine."
+          ],
+          "skill": "detail",
+          "why": "The speaker says the flight is delayed 'because the aircraft is arriving late from Toronto'. Weather, crew and engines are not mentioned."
+        },
+        {
+          "q": "What should passengers with a connecting flight do?",
+          "opts": [
+            "Talk to a member of staff right away",
+            "Use their voucher before five fifteen",
+            "Book a new connecting flight online",
+            "Wait until they land to ask for help"
+          ],
+          "skill": "detail",
+          "why": "Passengers with connections should 'speak to a member of staff now, so we can check your connection'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "travel plans",
+      "text": "Well, that's the last time I let Marcus organize the transport.",
+      "opts": ["Why, what did he get wrong this time?", "Good, so he'll organize it again next time.", "It was the last bus of the night, too.", "I'll let you know when the coach arrives."],
+      "skill": "inference",
+      "why": "'That's the last time I let...' signals annoyance after something went wrong. Asking what happened responds to the complaint. Saying he will organize it again contradicts the speaker's meaning."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "favors",
+      "text": "I'd be grateful for a ride to the station, if it's not out of your way.",
+      "opts": ["Sure, hop in. It's on my way.", "I'm not out of anything, thanks.", "The station closes at midnight.", "No, I rode my bike there."],
+      "skill": "inference",
+      "why": "'I'd be grateful for...' is an indirect request for a ride. Offering one fits. The others misread 'out of your way' or react only to 'station' or 'ride'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "deadlines",
+      "text": "Funny how the printer only ever breaks the night before a deadline.",
+      "opts": ["Tell me about it. I'm off to the copy shop.", "I didn't find the joke very funny either.", "The deadline was the night before, wasn't it?", "Yes, it only prints at night these days."],
+      "skill": "inference",
+      "why": "'Funny how...' is ironic: the speaker is complaining about bad timing, not describing something amusing. 'Tell me about it' shows shared frustration, and the speaker has a practical plan. The others take 'funny' and 'night' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "competitions",
+      "text": "You could've knocked me over with a feather when they announced the winner.",
+      "opts": ["So you really didn't see that coming?", "Were you badly hurt when you fell over?", "I'll find you a softer pillow, then.", "They announced it just after nine."],
+      "skill": "inference",
+      "why": "The idiom means the speaker was extremely surprised. Checking that the result was unexpected responds to that feeling. The others take 'knocked over' and 'feather' literally or answer a question about time."
+    },
+    {
+      "type": "conversation", "topic": "sharing the kitchen",
+      "context": "Listen to a conversation between two students in the kitchen of a residence.",
+      "turns": [
+        { "voice": "us_m1", "text": "Ingrid, heads up. My lab group's coming over on Sunday at seven. I was hoping to cook them dinner here." },
+        { "voice": "uk_f1", "text": "Sunday? Ah. That's when I do my meal prep. I usually take over the whole kitchen from five till eight or so." },
+        { "voice": "us_m1", "text": "Right, the famous ten containers. Any chance you could do it Saturday?" },
+        { "voice": "uk_f1", "text": "I'm working a double shift on Saturday. Sunday's honestly my only window." },
+        { "voice": "us_m1", "text": "Hmm. What eats up most of the time?" },
+        { "voice": "uk_f1", "text": "The oven, really. Trays of vegetables, then the chicken." },
+        { "voice": "us_m1", "text": "So what if you start at three and grab the oven first? I only need the hob, and not until half six." },
+        { "voice": "uk_f1", "text": "Three's doable if I skip the gym. And I'll clear my containers off the table so your lot have room." },
+        { "voice": "us_m1", "text": "You're a lifesaver. I'll save you a plate." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the woman move her cooking to another day?",
+          "opts": [
+            "Her job leaves her no other free time that weekend.",
+            "Her food has to be cooked on the day she eats it.",
+            "The kitchen is reserved by others on Saturdays.",
+            "She needs the oven at the same time every week."
+          ],
+          "skill": "detail",
+          "why": "She is 'working a double shift on Saturday', so 'Sunday's honestly my only window'. Nothing is said about other bookings or a need for fresh food."
+        },
+        {
+          "q": "What does the woman imply she will give up in order to start earlier?",
+          "opts": [
+            "A planned workout",
+            "Her shift at work",
+            "Part of her cooking",
+            "The dinner itself"
+          ],
+          "skill": "inference",
+          "why": "She says starting at three is 'doable if I skip the gym', meaning she will miss her exercise session that day. Her work shift is on Saturday, and she still plans to cook everything."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "polling app",
+      "context": "Listen to a conversation between two classmates after a lecture.",
+      "turns": [
+        { "voice": "us_f2", "text": "Did the polling app work for you in there? Mine just kept spinning, and then the session closed." },
+        { "voice": "au_m1", "text": "Same here, for the last three questions. I'm guessing the hall wifi gave up again." },
+        { "voice": "us_f2", "text": "Great. Those count toward participation, don't they?" },
+        { "voice": "au_m1", "text": "Five percent, spread over the whole term. One session's hardly the end of the world." },
+        { "voice": "us_f2", "text": "Still, it's the second time this month. I'd rather it didn't become a habit." },
+        { "voice": "au_m1", "text": "Fair enough. Apparently the app keeps a record of your answers even when they don't go through. You can take a screenshot." },
+        { "voice": "us_f2", "text": "Oh, clever. And send it to Professor Adeyemi?" },
+        { "voice": "au_m1", "text": "I'd send it to the TA, actually. She's the one who enters the marks. And she actually answers her email." },
+        { "voice": "us_f2", "text": "Point taken. I'll do it tonight, before I forget." }
+      ],
+      "questions": [
+        {
+          "q": "What does the man mean when he says one session is \"hardly the end of the world\"?",
+          "opts": [
+            "Missing a few answers will have little effect on her grade.",
+            "The professor is likely to cancel the participation marks.",
+            "The wifi problem will probably be fixed by next week.",
+            "There are still several sessions left before the term ends."
+          ],
+          "skill": "inference",
+          "why": "He has just explained that participation is only five percent spread over the whole term, so a few lost answers from one session matter very little. Nothing is said about cancelling the marks or fixing the wifi."
+        },
+        {
+          "q": "Why does the man recommend contacting the teaching assistant?",
+          "opts": [
+            "She records the marks and is more likely to reply.",
+            "She is responsible for the wifi in the lecture hall.",
+            "She asked students to report problems with the app.",
+            "The professor has told students not to email him."
+          ],
+          "skill": "detail",
+          "why": "He says the assistant is 'the one who enters the marks' and that 'she actually answers her email', implying the professor is slower to respond."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "agriculture and food science", "title": "Terraces: Engineering on a Slope",
+      "context": "Listen to part of a talk in an agriculture class.",
+      "voice": "uk_m1",
+      "text": "Let's turn to terraces. If you've seen pictures of the rice terraces in the mountains of the northern Philippines, or the stone terraces of the Andes, you probably thought of them as beautiful. And they are. But above all, they're a piece of water engineering. Think about what rain does on a bare slope. It runs straight downhill, picks up speed, and takes the topsoil with it. A terrace interrupts that. By cutting the hillside into level steps, each one held up by a wall of stone or packed earth, you turn one long slope into many short flat ones. Water slows down, sits for a while, and soaks in. So you lose less soil and keep more moisture, which in a dry season can be the difference between a harvest and no harvest. Now, here's the catch, and it tends to get left off the postcards. Terraces aren't built once. They're maintained, constantly. Walls slump, channels clog, and every rainy season brings repairs. That takes a great deal of labor, and it works only as long as there's a community willing to supply it. So what happens when young people move to the cities and the terraces are abandoned? You might expect the hillside simply to go back to how it was. It doesn't, at least not gently. Untended walls collapse, and soil that's built up behind them over generations can wash away in a few seasons.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "Terraces protect soil and water but depend on continual upkeep.",
+            "Terraces were built mainly to make mountain farms look attractive.",
+            "Rice grows better on terraces than any other crop does.",
+            "Modern farming has made terraces unnecessary in most places."
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains how terraces control water and soil, then stresses that they must be 'maintained, constantly' and can fail when abandoned. Their beauty is mentioned only to be set aside."
+        },
+        {
+          "q": "According to the professor, how do terraces help crops during a dry season?",
+          "opts": [
+            "They let more rainwater soak into the ground.",
+            "They shade the soil from the strongest sunlight.",
+            "They carry water down from rivers higher up.",
+            "They allow farmers to grow crops that need less water."
+          ],
+          "skill": "detail",
+          "why": "On the level steps, 'water slows down, sits for a while, and soaks in', so more moisture is kept in the soil. Shade, rivers and crop choice are not mentioned."
+        },
+        {
+          "q": "Why does the professor mention postcards?",
+          "opts": [
+            "To suggest that popular images leave out an important drawback",
+            "To show that terraces attract large numbers of tourists",
+            "To recommend a source of photographs for a class project",
+            "To argue that terraces are less beautiful than people think"
+          ],
+          "skill": "function",
+          "why": "He says the 'catch', the constant maintenance, 'tends to get left off the postcards': attractive pictures do not show the labor involved. He has already agreed that terraces are beautiful."
+        },
+        {
+          "q": "What does the professor imply about a terrace system that has been abandoned?",
+          "opts": [
+            "Its soil may be lost quickly once the walls give way.",
+            "It soon returns to the condition of a natural slope.",
+            "It can easily be restored by a small group of farmers.",
+            "It becomes better at holding water over time."
+          ],
+          "skill": "inference",
+          "why": "He rejects the idea that the hillside simply goes back to how it was: untended walls collapse, and soil built up over generations 'can wash away in a few seasons'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "ecology", "title": "Grasslands That Need Fire",
+      "context": "Listen to part of a talk in an ecology class.",
+      "voice": "us_m2",
+      "text": "So, here's a puzzle. Across much of the central United States, there's enough rain to support trees. So why were huge areas of it open prairie rather than forest? A big part of the answer is fire. Grasslands don't just survive fire. Many of them depend on it. Start with the grasses themselves. A grass plant keeps its growing points low, at or even below the soil surface, and much of its mass is underground, in the roots. So when a fire sweeps through, it burns off last year's dead leaves, but the part that matters is largely untouched. Within weeks, there's new green growth. In fact, a burned patch often greens up sooner than an unburned one, because the blackened ground warms faster in spring, and there's no mat of dead material shading the new shoots. Now compare a young tree. Its growing tissue is up in the air, exposed. A fire every few years kills most seedlings before they're big enough to survive it. So fire tilts the competition toward grass. And you can see what happens when you take fire away. In parts of the Great Plains, decades of putting fires out have let woody plants, eastern redcedar is a notorious one, spread into what used to be open prairie. Once those trees close in, getting the grassland back is far harder than keeping it would have been. Which is why many land managers now set controlled burns on purpose.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How regular fires help prevent grasslands from turning into woodland",
+            "Why the central United States receives too little rain for forests",
+            "How land managers protect prairie wildlife from controlled burns",
+            "Why eastern redcedar recovers from fire faster than other trees"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that fire spares grasses but kills tree seedlings, and that without fire, woody plants invade the prairie. He says at the start that there is enough rain for trees."
+        },
+        {
+          "q": "According to the professor, why does a burned patch often turn green sooner?",
+          "opts": [
+            "The darkened ground heats up more quickly in spring.",
+            "The ashes provide water for the young shoots.",
+            "The fire kills insects that feed on new leaves.",
+            "The roots grow deeper after the leaves are burned."
+          ],
+          "skill": "detail",
+          "why": "He gives two reasons: 'the blackened ground warms faster in spring', and no dead material shades the new shoots. Ash, insects and deeper roots are not mentioned."
+        },
+        {
+          "q": "Why are young trees more easily killed by fire than grasses are?",
+          "opts": [
+            "Their growing tissue is above the ground and exposed.",
+            "Their roots hold less water than grass roots do.",
+            "Their leaves burn at a much lower temperature.",
+            "They grow only in places where fires are frequent."
+          ],
+          "skill": "relationship",
+          "why": "Grasses keep their growing points at or below the soil, while a young tree's growing tissue 'is up in the air, exposed', so fire destroys it before the seedling can grow large."
+        },
+        {
+          "q": "What does the professor imply about the spread of trees such as eastern redcedar?",
+          "opts": [
+            "It is much easier to prevent than to reverse.",
+            "It is a natural stage that improves the prairie.",
+            "It was caused mainly by changes in rainfall.",
+            "It can be stopped by planting more grass seed."
+          ],
+          "skill": "inference",
+          "why": "He says that once the trees close in, 'getting the grassland back is far harder than keeping it would have been', and that this is why managers burn on purpose. The spread is blamed on fire suppression, not rainfall."
+        }
+      ]
+    }
+  ]
+}

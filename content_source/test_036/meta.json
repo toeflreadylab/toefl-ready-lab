@@ -1,0 +1,226 @@
+{
+  "number": 36,
+  "tier": "advanced",
+  "title": "Oasis Towns and Anchored Minds",
+  "topics": [
+    "project-based learning",
+    "corporate social responsibility",
+    "clothing and identity",
+    "the anchoring effect",
+    "work songs",
+    "prices ending in ninety-nine",
+    "thought experiments",
+    "sound waves and pitch",
+    "microplastics",
+    "oasis towns",
+    "the rise of the novel",
+    "advertising to children",
+    "advertising"
+  ],
+  "vocab": [
+    {
+      "word": "acquire",
+      "pos": "verb",
+      "ipa": "/əˈkwaɪər/",
+      "def": "to gain or come to have something",
+      "example": "A garment acquires meaning only among people who know how to read it.",
+      "syn": [
+        "gain",
+        "obtain"
+      ],
+      "colloc": [
+        "acquire knowledge",
+        "acquire a meaning"
+      ],
+      "fa": "به دست آوردن؛ کسب کردن",
+      "source": "reading"
+    },
+    {
+      "word": "seize on",
+      "pos": "phrasal verb",
+      "ipa": "/ˈsiːz ɒn/",
+      "def": "to take hold of an idea or figure eagerly and use it",
+      "example": "People seize on whatever figure happens to be at hand.",
+      "syn": [
+        "grab",
+        "latch onto"
+      ],
+      "colloc": [
+        "seize on an idea",
+        "seize on a mistake"
+      ],
+      "fa": "چسبیدن به؛ فوراً استفاده کردن از",
+      "source": "reading"
+    },
+    {
+      "word": "sobering",
+      "pos": "adjective",
+      "ipa": "/ˈsoʊbərɪŋ/",
+      "def": "making you feel serious and slightly worried",
+      "example": "Expertise reduces the effect without eliminating it, which is a sobering finding.",
+      "syn": [
+        "troubling",
+        "serious"
+      ],
+      "colloc": [
+        "a sobering thought",
+        "a sobering reminder"
+      ],
+      "fa": "تأمل‌برانگیز؛ نگران‌کننده",
+      "source": "reading"
+    },
+    {
+      "word": "latent",
+      "pos": "adjective",
+      "ipa": "/ˈleɪtnt/",
+      "def": "present but hidden or not yet noticed",
+      "example": "The scenario exposed a contradiction already latent in a familiar belief.",
+      "syn": [
+        "hidden",
+        "dormant"
+      ],
+      "colloc": [
+        "latent potential",
+        "a latent conflict"
+      ],
+      "fa": "نهفته؛ پنهان",
+      "source": "reading"
+    },
+    {
+      "word": "deliberately",
+      "pos": "adverb",
+      "ipa": "/dɪˈlɪbərətli/",
+      "def": "on purpose, after thinking about it",
+      "example": "Some upmarket stores deliberately avoid prices ending in ninety-nine.",
+      "syn": [
+        "intentionally",
+        "on purpose"
+      ],
+      "colloc": [
+        "deliberately avoid",
+        "deliberately ignore"
+      ],
+      "fa": "عمداً؛ آگاهانه",
+      "source": "reading"
+    },
+    {
+      "word": "modest",
+      "pos": "adjective",
+      "ipa": "/ˈmɒdɪst/",
+      "def": "not large in size or amount",
+      "example": "The evidence for both effects is real but modest.",
+      "syn": [
+        "small",
+        "limited"
+      ],
+      "colloc": [
+        "a modest effect",
+        "a modest increase"
+      ],
+      "fa": "اندک؛ متوسط",
+      "source": "reading"
+    },
+    {
+      "word": "shed",
+      "pos": "verb",
+      "ipa": "/ʃed/",
+      "def": "to let small pieces or particles come off",
+      "example": "Car tires shed particles every time they grip the road.",
+      "syn": [
+        "release",
+        "give off"
+      ],
+      "colloc": [
+        "shed particles",
+        "shed fibers"
+      ],
+      "fa": "ریختن؛ جدا کردن (ذرات)",
+      "source": "listening"
+    },
+    {
+      "word": "substantial",
+      "pos": "adjective",
+      "ipa": "/səbˈstænʃl/",
+      "def": "large in size or importance",
+      "example": "Some oases became substantial towns rather than just watering holes.",
+      "syn": [
+        "considerable",
+        "sizable"
+      ],
+      "colloc": [
+        "a substantial town",
+        "a substantial amount"
+      ],
+      "fa": "قابل‌توجه؛ بزرگ",
+      "source": "listening"
+    },
+    {
+      "word": "intensive",
+      "pos": "adjective",
+      "ipa": "/ɪnˈtensɪv/",
+      "def": "involving a lot of effort or activity in a small area or time",
+      "example": "The shade of date palms made intensive farming possible in the desert.",
+      "syn": [
+        "concentrated",
+        "thorough"
+      ],
+      "colloc": [
+        "intensive farming",
+        "an intensive course"
+      ],
+      "fa": "فشرده؛ متمرکز",
+      "source": "listening"
+    },
+    {
+      "word": "flourish",
+      "pos": "verb",
+      "ipa": "/ˈflʌrɪʃ/",
+      "def": "to develop and be successful",
+      "example": "Long prose fiction had flourished elsewhere much earlier.",
+      "syn": [
+        "thrive",
+        "prosper"
+      ],
+      "colloc": [
+        "flourish in",
+        "a flourishing trade"
+      ],
+      "fa": "شکوفا شدن؛ رونق یافتن",
+      "source": "listening"
+    },
+    {
+      "word": "go the extra mile",
+      "pos": "phrase",
+      "ipa": "/ɡoʊ ði ˌekstrə ˈmaɪl/",
+      "def": "to make more effort than is expected or required",
+      "example": "Our TA really went the extra mile with that feedback.",
+      "syn": [
+        "make a special effort",
+        "go above and beyond"
+      ],
+      "colloc": [
+        "go the extra mile for someone",
+        "willing to go the extra mile"
+      ],
+      "fa": "بیش از حد انتظار زحمت کشیدن",
+      "source": "listening"
+    },
+    {
+      "word": "back to the drawing board",
+      "pos": "phrase",
+      "ipa": "/ˌbæk tə ðə ˈdrɔːɪŋ bɔːrd/",
+      "def": "starting again because a plan or attempt has failed",
+      "example": "We're back to the drawing board with the survey, I'm afraid.",
+      "syn": [
+        "back to square one",
+        "start over"
+      ],
+      "colloc": [
+        "go back to the drawing board",
+        "send someone back to the drawing board"
+      ],
+      "fa": "از نو شروع کردن؛ بازگشت به نقطهٔ اول",
+      "source": "listening"
+    }
+  ]
+}

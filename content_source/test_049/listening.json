@@ -1,0 +1,799 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "applications",
+      "text": "Would you have time to proofread my personal statement before tomorrow?",
+      "opts": ["Sure. Send it over and I'll read it tonight.", "I stated my opinion yesterday.", "The proof arrived this morning.", "Yes, I read that statement last week."],
+      "skill": "purpose",
+      "why": "'Would you have time to ...?' is a polite request for help. The fitting reply agrees and says when. The others echo 'proofread', 'statement' and 'time' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "exams",
+      "text": "I'd take whatever he says about the exam with a pinch of salt.",
+      "opts": ["Really? He sounded so sure of himself.", "He says it's on the twelfth.", "I'll take it with me, then.", "Yes, I've already taken the exam."],
+      "skill": "inference",
+      "why": "To take something 'with a pinch of salt' is to doubt it. The natural reaction is surprise that the source is unreliable. The other replies treat 'take' literally or report what he said, which misses the warning."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus facilities",
+      "text": "Don't tell me the photocopier on the third floor has jammed again.",
+      "opts": ["Afraid so. I've called the help desk.", "I won't tell a soul, I promise.", "It's on the third floor, by the stairs.", "No, I didn't tell you that."],
+      "skill": "inference",
+      "why": "'Don't tell me ...' expresses frustrated expectation, not a request for silence. Confirming the bad news and mentioning a step taken fits. The others take 'don't tell me' literally or give a location nobody asked for."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "hiring",
+      "text": "Between you and me, I think the committee's already made up its mind.",
+      "opts": ["So the interviews are just for show?", "I'll sit between the two of you.", "The committee meets on Mondays.", "I made it up myself, actually."],
+      "skill": "inference",
+      "why": "The speaker confides that the decision is already taken. The reply draws the implication that the remaining process is a formality. The distractors misuse 'between', 'committee' and 'made up'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "transport",
+      "text": "I'm not sure the bus is worth it when it's this nice out.",
+      "opts": ["Walk, then? I could use the fresh air.", "It costs about two dollars, I think.", "Yes, the bus is very comfortable.", "I'm sure it left on time today."],
+      "skill": "inference",
+      "why": "The speaker is hinting that walking would be better in good weather. Proposing to walk picks up the hint. Giving the fare takes 'worth it' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "social plans",
+      "text": "Fancy grabbing a bite after the seminar, or are you completely swamped?",
+      "opts": ["Swamped, sadly. Could we do Friday?", "The seminar was a bit dry.", "Yes, it's in the seminar room.", "No, nothing bit me."],
+      "skill": "purpose",
+      "why": "'Fancy grabbing a bite?' is an invitation to eat, and 'swamped' means very busy. The correct reply declines for that reason and suggests another day. 'Bite' is misread in one distractor."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "group projects",
+      "text": "So much for finishing the project before the weekend.",
+      "opts": ["What held things up this time?", "Yes, it finishes on Sunday.", "Thanks so much for helping.", "It was much bigger than that."],
+      "skill": "inference",
+      "why": "'So much for ...' signals that a plan has failed. Asking what caused the delay responds to that. The distractors pick up 'so much' and 'finishing' in other senses."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "assignments",
+      "text": "You might want to double-check that figure before you hand it in.",
+      "opts": ["Why, does it look off to you?", "I'll hand it to you twice.", "The figure is on page six.", "Yes, I checked in at the desk."],
+      "skill": "inference",
+      "why": "'You might want to ...' is a polite warning that something seems wrong. Asking whether the number looks incorrect responds to that. 'Double' and 'hand' are taken literally in the distractors."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "courses",
+      "text": "I've half a mind to drop the course altogether.",
+      "opts": ["Is it really that bad?", "Only half of it is required.", "Mind you don't drop it.", "It's held all together."],
+      "skill": "inference",
+      "why": "'I've half a mind to' means the speaker is seriously considering it. Asking whether things are that bad responds to the frustration. The others play on 'half', 'mind' and 'drop'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "compliments",
+      "text": "Has anyone ever told you you'd make a brilliant tour guide?",
+      "opts": ["Ha, you're not the first to say so.", "No, the tour starts at noon.", "I told them about the guide.", "Yes, the guidebook is great."],
+      "skill": "inference",
+      "why": "The question is really a compliment. A modest, amused acceptance fits. The distractors respond to 'tour' and 'guide' as if a real tour were being discussed."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "scheduling",
+      "text": "The way the schedule's looking, Thursday's pretty much off the table.",
+      "opts": ["Wednesday, then? Or is that out too?", "Put it back on the table, please.", "The schedule looks very neat.", "We met on Thursday, I think."],
+      "skill": "inference",
+      "why": "'Off the table' means no longer possible. The reply proposes another day and checks it. The distractors treat 'table' and 'looking' literally."
+    },
+    {
+      "type": "conversation", "topic": "lost property",
+      "context": "Listen to a conversation between a student and a cafeteria manager.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hi, sorry to bother you. I think I left a travel mug here at lunch yesterday. It's blue and hand-painted, with a cork lid. My grandmother made it." },
+        { "voice": "us_m1", "text": "Let me check the bin. Hmm, umbrellas, a calculator, nothing blue, I'm afraid." },
+        { "voice": "au_f1", "text": "Oh no. I was sure I'd left it by the window." },
+        { "voice": "us_m1", "text": "Hang on. If it was sitting on a table, the dish crew might've taken it for one of ours and washed it with everything else." },
+        { "voice": "au_f1", "text": "So it could be back there?" },
+        { "voice": "us_m1", "text": "Could have been. The trouble is, anything unclaimed in the dish room gets boxed up for campus security on Friday mornings." },
+        { "voice": "au_f1", "text": "And today's Friday." },
+        { "voice": "us_m1", "text": "Right, and the van's already been. But security holds things for a month. Their office is in the Pryor Building, open till four." },
+        { "voice": "au_f1", "text": "Then I'll head over after my lab. Thanks so much." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the manager mention the dish crew?",
+          "opts": [
+            "They may have mistaken the mug for cafeteria property.",
+            "They are the people in charge of the lost-property bin.",
+            "They found an umbrella and a calculator yesterday.",
+            "They have been told not to wash personal belongings."
+          ],
+          "skill": "inference",
+          "why": "He suggests the crew 'might've taken it for one of ours', meaning they could have treated the mug as a cafeteria cup. Nothing links them to the bin or to the items found in it."
+        },
+        {
+          "q": "What will the student most likely do?",
+          "opts": [
+            "Go to the security office later in the day",
+            "Wait in the cafeteria until the van returns",
+            "Ask the dish crew to search their shelves",
+            "Come back to the cafeteria next Friday"
+          ],
+          "skill": "prediction",
+          "why": "The unclaimed items have already gone to security, which is open until four, and she says she will 'head over after my lab'."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank clerk.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Hi. There's a fee on my statement I can't make sense of. A foreign transaction charge, four dollars twenty." },
+        { "voice": "us_f2", "text": "Let me look. It's on a purchase from Northline Outdoor Gear, on the twelfth." },
+        { "voice": "uk_m1", "text": "But they're local. I ordered online, but they've got a shop across town." },
+        { "voice": "us_f2", "text": "That's the thing. Their website takes payment through a company based overseas, so as far as our system knows, you bought it abroad." },
+        { "voice": "uk_m1", "text": "Well, how was I meant to know that?" },
+        { "voice": "us_f2", "text": "Honestly, you couldn't have. I can't cancel it myself, but since it's the first one on your account, I can request a one-off refund. They're usually approved." },
+        { "voice": "uk_m1", "text": "I'd appreciate that." },
+        { "voice": "us_f2", "text": "And if you shop online a lot, we have a card with no foreign fees. There's a small yearly charge, mind you." },
+        { "voice": "uk_m1", "text": "I think I'll pass. I'll just watch where things are processed from now on." }
+      ],
+      "questions": [
+        {
+          "q": "Why was the customer charged the fee?",
+          "opts": [
+            "The store's payments are handled by a firm in another country.",
+            "He bought the goods while he was traveling outside the country.",
+            "The shop across town added the charge to its online prices.",
+            "His account does not normally allow purchases made online."
+          ],
+          "skill": "inference",
+          "why": "The clerk explains that the website 'takes payment through a company based overseas', so the bank's system treats the purchase as foreign."
+        },
+        {
+          "q": "What does the man decide about the card the clerk mentions?",
+          "opts": [
+            "He will not take it and will be more careful instead.",
+            "He will apply for it once the refund has gone through.",
+            "He will take it only if the yearly charge is dropped.",
+            "He will use it just for his purchases from Northline."
+          ],
+          "skill": "detail",
+          "why": "He says 'I think I'll pass' and that he will 'watch where things are processed from now on'."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "student clubs",
+      "context": "Listen to a conversation between two members of a student film society.",
+      "turns": [
+        { "voice": "us_f1", "text": "So, good news: Saturday's screening sold out. Bad news: we barely covered the cost of the hall." },
+        { "voice": "au_m1", "text": "How? We sold every seat." },
+        { "voice": "us_f1", "text": "The ticketing site takes a cut. Fifty cents a ticket plus a percentage. It adds up." },
+        { "voice": "au_m1", "text": "Ouch. Couldn't we just take cash at the door?" },
+        { "voice": "us_f1", "text": "I'm not walking home with a cash box, thanks. Besides, the union doesn't allow it." },
+        { "voice": "au_m1", "text": "Fair enough. What about the union's own booking system? I thought that was free for clubs." },
+        { "voice": "us_f1", "text": "It is, but every event has to be registered two weeks ahead, and we've never been that organized." },
+        { "voice": "au_m1", "text": "There's a first time for everything. The spring program's already fixed, isn't it?" },
+        { "voice": "us_f1", "text": "True. I suppose I could enter the whole term in one go." },
+        { "voice": "au_m1", "text": "Then let's do that and keep the ticket price where it is." }
+      ],
+      "questions": [
+        {
+          "q": "What problem are the students discussing?",
+          "opts": [
+            "Charges from an online service reduced their income.",
+            "Fewer tickets were sold than the hall could hold.",
+            "The hall raised its rent just before the screening.",
+            "Cash taken at the door went missing after the event."
+          ],
+          "skill": "main_idea",
+          "why": "The screening sold out, but 'the ticketing site takes a cut', so the club barely covered the hall. Cash at the door is only a suggestion that is rejected."
+        },
+        {
+          "q": "What will the woman probably do?",
+          "opts": [
+            "Register the term's screenings with the union well in advance",
+            "Add fifty cents to the ticket price for each future screening",
+            "Begin selling tickets for cash at the entrance to the hall",
+            "Ask the hall to lower its rent for the spring program"
+          ],
+          "skill": "prediction",
+          "why": "The union's system is free but needs two weeks' notice; since the spring program is fixed, she says she 'could enter the whole term in one go', and they agree to keep the price."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus gym",
+      "context": "Listen to an announcement at a campus gym.",
+      "voice": "uk_f1",
+      "text": "Good evening, everyone. A quick word about a change that starts next Monday. Between four and eight on weekday evenings, when the cardio area is at its busiest, the treadmills, bikes and rowing machines will be limited to thirty minutes per person. You'll need to reserve a slot on the tablet by the entrance; just tap your membership card. The one exception is members on the rehabilitation program run by the campus physiotherapy clinic. If your physiotherapist has given you a written plan, show it at the front desk, and we'll add a note to your account so you can book up to an hour. Outside those evening hours, nothing changes.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To introduce a time limit on some machines at busy times",
+            "To announce that the cardio area will open earlier",
+            "To explain how members can join a rehabilitation program",
+            "To ask members to stop using the tablet at the entrance"
+          ],
+          "skill": "purpose",
+          "why": "The speaker announces a thirty-minute limit on cardio machines between four and eight on weekdays. The rehabilitation program is mentioned only as an exception."
+        },
+        {
+          "q": "What must a member on the rehabilitation program do to book longer sessions?",
+          "opts": [
+            "Show a plan from a physiotherapist at the desk",
+            "Reserve two slots one after the other on the tablet",
+            "Come to the gym outside the busiest hours",
+            "Ask the clinic to phone the gym on their behalf"
+          ],
+          "skill": "detail",
+          "why": "Members with 'a written plan' should 'show it at the front desk', and a note on their account will let them book up to an hour."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "bookstore",
+      "context": "Listen to an announcement in a campus bookstore.",
+      "voice": "us_m2",
+      "text": "Attention, shoppers. At eleven this morning, the building will be testing its fire alarm. The alarm will sound for about a minute, and you don't need to leave. However, if it keeps ringing for more than two minutes, treat it as real. In that case, please don't use the main doors on Campus Way. They're partly blocked by a textbook delivery this morning. Instead, leave through the side exits beside the stationery section, and gather by the bike racks across the lawn so staff can check that everyone's out. Please leave any unpaid items on the nearest shelf. Thank you.",
+      "questions": [
+        {
+          "q": "According to the speaker, when should shoppers leave the building?",
+          "opts": [
+            "If the alarm sounds for longer than expected",
+            "As soon as the alarm starts at eleven",
+            "When a member of staff gives the signal",
+            "Once the delivery has been cleared away"
+          ],
+          "skill": "detail",
+          "why": "The test lasts about a minute and needs no action, but 'if it keeps ringing for more than two minutes, treat it as real'."
+        },
+        {
+          "q": "Why are shoppers told to avoid the main doors?",
+          "opts": [
+            "A delivery is partly in the way there.",
+            "They lead away from the gathering point.",
+            "They are kept locked during alarm tests.",
+            "They are reserved for staff in an emergency."
+          ],
+          "skill": "detail",
+          "why": "The main doors are 'partly blocked by a textbook delivery this morning'. Nothing is said about locking them or reserving them for staff."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus transport",
+      "context": "Listen to an announcement made by the driver of a campus shuttle.",
+      "voice": "au_f1",
+      "text": "Hi, all. A few of you have asked, so here's how to use the new bike rack on the front of the shuttle. First, tell me you're loading a bike, so I don't pull away. Then squeeze the handle on top of the rack and fold it down. Lift your bike in with the front wheel toward the curb, and pull the support arm up over the front tire. Give the bike a shake to make sure it's secure. When you get off, let me know before you step down, and unload in the same steps, just in reverse. And remember, the rack only takes two bikes. If it's full, you'll have to catch the next shuttle.",
+      "questions": [
+        {
+          "q": "What should a passenger with a bike do first?",
+          "opts": [
+            "Tell the driver about the bike",
+            "Squeeze the handle on the rack",
+            "Pay an extra fare for the bike",
+            "Lift the bike in by its front wheel"
+          ],
+          "skill": "detail",
+          "why": "The driver says 'First, tell me you're loading a bike, so I don't pull away.' Squeezing the handle and lifting the bike come afterwards."
+        },
+        {
+          "q": "What does the driver imply about a third passenger who wants to bring a bike?",
+          "opts": [
+            "They will not be able to travel on this shuttle with it.",
+            "They may bring the bike on board and stand with it.",
+            "They should load it in the reverse order from the others.",
+            "They must put the bike on the curb side of the rack."
+          ],
+          "skill": "inference",
+          "why": "The rack 'only takes two bikes', and when it is full 'you'll have to catch the next shuttle'. Bringing bikes inside is never offered."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "literature", "title": "Writing the Mind in Motion",
+      "context": "Listen to part of a talk in a literature class.",
+      "voice": "uk_f1",
+      "text": "Okay, today's term is one you'll meet all over modernist criticism: stream of consciousness. Now, here's something people often don't realize. It wasn't coined by a literary critic at all. It comes from psychology. William James used it in eighteen ninety to argue that thought isn't a chain of separate links. It flows, with half-formed impressions and associations constantly running into one another. A few decades later, novelists set out to put that flow on the page. Think of Virginia Woolf in Mrs Dalloway, where a single sentence can drift from a woman buying flowers to memories of her youth without so much as a paragraph break. Or Joyce, who ends Ulysses with page after page of one character's thoughts and almost no punctuation. Now, the obvious reaction is, well, that's just transcription, isn't it? Write down whatever pops into your head. But try it. What you get is either dull or unreadable. These passages feel spontaneous precisely because every association has been chosen. Actually, let me put that more carefully. The technique doesn't copy the mind. It builds a convincing imitation of one, which is a far harder thing to do. So when you read these passages for Thursday, look for the seams, the places where you can catch the author's hand at work.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What the technique is and why it is less spontaneous than it seems",
+            "How William James's psychology was received by literary critics",
+            "Why modernist novels are harder to read than earlier fiction",
+            "How Woolf and Joyce differed in their use of punctuation"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains where the term comes from, gives two examples, and argues that the technique is a crafted imitation rather than raw transcription."
+        },
+        {
+          "q": "According to the professor, where does the term stream of consciousness come from?",
+          "opts": [
+            "A psychologist's account of how thinking works",
+            "A review of one of Virginia Woolf's novels",
+            "An essay in which Joyce described his method",
+            "A debate among critics about modernist style"
+          ],
+          "skill": "detail",
+          "why": "She says the term 'wasn't coined by a literary critic' but 'comes from psychology': William James used it to describe thought as flowing."
+        },
+        {
+          "q": "Why does the professor invite students to try writing down whatever comes into their heads?",
+          "opts": [
+            "To show that unshaped thought makes poor literature",
+            "To prepare them for a writing exercise on Thursday",
+            "To demonstrate how James gathered his evidence",
+            "To help them follow Joyce's lack of punctuation"
+          ],
+          "skill": "function",
+          "why": "She predicts the result will be 'either dull or unreadable', which supports her claim that the novels' effect comes from careful selection. Thursday is for reading, not writing."
+        },
+        {
+          "q": "What is the professor's view of the technique?",
+          "opts": [
+            "It creates a skillfully constructed illusion of thought.",
+            "It records the mind more faithfully than earlier methods.",
+            "It is praised by critics more than it really deserves.",
+            "It suits some kinds of character better than others."
+          ],
+          "skill": "attitude",
+          "why": "She says it 'doesn't copy the mind' but 'builds a convincing imitation of one, which is a far harder thing to do'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "linguistics", "title": "Two Languages, One Head",
+      "context": "Listen to part of a talk in a linguistics class.",
+      "voice": "us_m1",
+      "text": "So, a common picture of the bilingual brain is a kind of switch. You're speaking Spanish, the English is off. Flip the switch, and the Spanish goes dark. It's a neat image. It's also, as far as we can tell, wrong. One of the clearest demonstrations comes from eye-tracking. Picture Russian-English bilinguals sitting in front of a display of objects, and they're told, in English, to pick up the marker. Now, among the objects is a stamp, and the Russian word for stamp is marka. What happens? Their eyes flick to the stamp more often than to unrelated objects, even though everything's in English and nobody's mentioned Russian. Both languages, in other words, are active at once, competing. So speaking just one means constantly holding the other back. And that led to a really attractive idea. If bilinguals spend all day suppressing a language, maybe they get extra practice in mental control generally, you know, focusing, ignoring distractions. Some early studies seemed to back this up. Here's where I'd urge a bit of caution, though. Larger studies, with bigger and better-matched groups, have often failed to find any advantage at all. That doesn't mean it isn't there. It may be small, or it may only show up in certain people. But I'd be wary of anyone selling bilingualism as brain training.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Evidence that both languages stay active, and a claim built on that",
+            "How bilinguals learn to switch one language off while using the other",
+            "Why eye-tracking is the most reliable method in language research",
+            "Why learning a second language in childhood improves concentration"
+          ],
+          "skill": "main_idea",
+          "why": "The professor rejects the switch model using eye-tracking evidence, then evaluates the idea that this constant competition improves mental control."
+        },
+        {
+          "q": "According to the professor, what did the eye-tracking experiments show?",
+          "opts": [
+            "Listeners glanced at an object whose name in their other language sounded similar.",
+            "Listeners looked at the stamp only when the instructions were given in Russian.",
+            "Listeners were slower to find objects whose English names they rarely used.",
+            "Listeners ignored any object that had no name in one of their two languages."
+          ],
+          "skill": "detail",
+          "why": "Told in English to pick up the 'marker', the bilinguals looked at the stamp, whose Russian name 'marka' sounds similar, 'even though everything's in English'."
+        },
+        {
+          "q": "According to the professor, why might using only one language take extra effort for a bilingual?",
+          "opts": [
+            "The other language has to be held back the whole time.",
+            "Each word must first be translated from the other language.",
+            "The weaker language takes a long time to switch off fully.",
+            "Attention keeps moving between two separate brain regions."
+          ],
+          "skill": "inference",
+          "why": "Because both languages are 'active at once, competing', speaking one 'means constantly holding the other back'. The professor rejects the idea that a language is switched off."
+        },
+        {
+          "q": "What is the professor's view of the claim that bilingualism improves general mental control?",
+          "opts": [
+            "It is plausible but has not been reliably confirmed.",
+            "It has been conclusively disproved by larger studies.",
+            "It applies to every bilingual person to a small degree.",
+            "It accounts for what the eye-tracking studies found."
+          ],
+          "skill": "attitude",
+          "why": "He urges 'caution' because larger studies often found no advantage, yet adds 'that doesn't mean it isn't there'. He neither accepts nor rejects it outright."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "campus services",
+      "text": "Do you know where I can pick up a bus pass for the term?",
+      "opts": ["Try the service desk in the main lobby.", "I passed the exam last term.", "It costs about eighty dollars.", "Yes, the bus comes every ten minutes."],
+      "skill": "purpose",
+      "why": "The speaker is asking where to go. Only the first reply names a place. The others answer how much, or misread 'pass' and 'bus'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "everyday requests",
+      "text": "Would you mind closing the door? It's quite drafty in here.",
+      "opts": ["Not at all. I can feel it too.", "I've never minded the cold.", "It closes at nine tonight.", "The door is on the left."],
+      "skill": "purpose",
+      "why": "'Would you mind ...?' is a polite request, and 'Not at all' means the listener is happy to do it. The other replies misuse 'mind' and 'closing'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "directions",
+      "text": "How long does it take to walk to the train station from here?",
+      "opts": ["About fifteen minutes, if you hurry.", "It's just across from the bank.", "I took the train yesterday.", "Every half hour or so."],
+      "skill": "purpose",
+      "why": "'How long' asks for a length of time. 'Every half hour' gives a frequency, and the others give a place or a past event."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "studying",
+      "text": "Why don't we study together for Friday's quiz?",
+      "opts": ["Good idea. How about the library?", "Because I was really busy.", "The quiz was quite easy.", "On Friday morning."],
+      "skill": "purpose",
+      "why": "'Why don't we ...?' is a suggestion, not a real question about reasons. Accepting and proposing a place fits. 'Because I was busy' answers the literal 'why'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "everyday problems",
+      "text": "I've looked everywhere, and I still can't find my keys.",
+      "opts": ["Have you looked in your bag?", "They're key points, I agree.", "I can find it on my phone.", "Anywhere is fine with me."],
+      "skill": "inference",
+      "why": "The speaker has a problem, so a helpful suggestion is the natural reply. The others play on 'keys', 'find' and 'everywhere'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "student clubs",
+      "text": "Who's in charge of booking a room for the chess club?",
+      "opts": ["I think Priya usually handles that.", "It's in the student center.", "The meeting went well.", "I booked a flight."],
+      "skill": "purpose",
+      "why": "'Who' asks for a person. Only the first reply names one. The others give a place, a comment or an unrelated booking."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus food",
+      "text": "The cafeteria's run out of vegetarian options again.",
+      "opts": ["Again? That's twice this week.", "I'll run over there later.", "Yes, the options are listed.", "I'm not a fast runner."],
+      "skill": "inference",
+      "why": "The speaker is complaining about a repeated problem. Sharing the annoyance fits. The others misuse 'run' and 'options'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "transport",
+      "text": "Excuse me, does this bus go all the way downtown?",
+      "opts": ["No, you'll want the number nine.", "Yes, I told her already.", "It's a very old bus.", "Downtown is busy today."],
+      "skill": "purpose",
+      "why": "The speaker needs to know whether to board. The correct reply answers and points to the right bus. The others do not answer the question."
+    },
+    {
+      "type": "conversation", "topic": "residence life",
+      "context": "Listen to a conversation between two students in a residence kitchen.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hey, Aditi, could I borrow your cast-iron pan? I want to make pancakes for my study group." },
+        { "voice": "uk_f1", "text": "Sorry, Marcus, I'd rather not. It took me months to season it properly, and soap ruins it." },
+        { "voice": "us_m2", "text": "I wouldn't use soap, I promise." },
+        { "voice": "uk_f1", "text": "That's what the last person said. Honestly, it's nothing personal." },
+        { "voice": "us_m2", "text": "No, I get it. I'll just use the dented one from the cupboard." },
+        { "voice": "uk_f1", "text": "Everything sticks to that. Why don't you take my nonstick pan instead? It's great for pancakes, and you can wash it however you like." },
+        { "voice": "us_m2", "text": "Really? That'd be brilliant." },
+        { "voice": "uk_f1", "text": "Just don't use a metal spatula on it. There's a wooden one in my drawer." },
+        { "voice": "us_m2", "text": "Deal. I'll save you a couple of pancakes." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the woman refuse to lend her cast-iron pan?",
+          "opts": [
+            "She is worried it will be washed the wrong way.",
+            "She needs it herself to cook dinner later.",
+            "She thinks it is too heavy for pancakes.",
+            "She has already lent it to someone else."
+          ],
+          "skill": "detail",
+          "why": "She spent months seasoning it and 'soap ruins it'; the last borrower broke the same promise not to use soap."
+        },
+        {
+          "q": "What does the woman ask the man to do?",
+          "opts": [
+            "Use a wooden spatula with her pan",
+            "Wash her pan without using soap",
+            "Bring the pan back by this evening",
+            "Make some pancakes for her friends"
+          ],
+          "skill": "detail",
+          "why": "She says, 'Just don't use a metal spatula on it. There's a wooden one in my drawer.' The nonstick pan can be washed however he likes."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "phone shop",
+      "context": "Listen to a conversation between a customer and an employee at a phone shop.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. I'd like to trade in my old phone for the credit you're advertising. The sign says the offer runs until the end of the month, right?" },
+        { "voice": "au_m1", "text": "Ah, that sign's out of date, I'm afraid. The offer was cut short. It ends this Sunday." },
+        { "voice": "us_f1", "text": "This Sunday? Good thing I came in today, then." },
+        { "voice": "au_m1", "text": "Definitely. Have you got the phone with you?" },
+        { "voice": "us_f1", "text": "Yes, it's right here. But I haven't backed anything up yet." },
+        { "voice": "au_m1", "text": "Then I'd do that first. Once we reset it, your photos and messages are gone for good." },
+        { "voice": "us_f1", "text": "Could I do it at home tonight and come back tomorrow?" },
+        { "voice": "au_m1", "text": "Sure. We're open till six on Saturdays. Just bring some photo ID as well." },
+        { "voice": "us_f1", "text": "Okay. Tomorrow it is." }
+      ],
+      "questions": [
+        {
+          "q": "What had the woman believed about the trade-in offer?",
+          "opts": [
+            "That it lasted longer than it actually does",
+            "That it was open only to new customers",
+            "That she would need to show a receipt",
+            "That it had already ended last week"
+          ],
+          "skill": "detail",
+          "why": "She thought it ran 'until the end of the month', but the employee says it ends this Sunday."
+        },
+        {
+          "q": "What will the woman do before she returns to the shop?",
+          "opts": [
+            "Save the information stored on her phone",
+            "Reset her phone to its original settings",
+            "Look for a newer phone to trade in",
+            "Call ahead to reserve a new phone"
+          ],
+          "skill": "prediction",
+          "why": "She has not backed anything up, and the employee warns that a reset erases everything, so she will back it up at home tonight. The shop does the reset."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "air travel",
+      "context": "Listen to an announcement at an airport gate.",
+      "voice": "uk_m1",
+      "text": "Good afternoon, passengers on flight two one four to Lisbon. We'll begin boarding in about ten minutes. Please have your boarding pass ready, and your passport open at the photo page. We'll board by group number, which is printed on your boarding pass. Families with small children and anyone who needs extra help may board first. Today's flight is very full, so if your carry-on bag doesn't fit in the sizer next to the desk, please bring it to the desk now. We'll tag it and check it through to Lisbon free of charge. Thank you.",
+      "questions": [
+        {
+          "q": "What should passengers have ready when they board?",
+          "opts": [
+            "Their passport open at the photo page",
+            "A tag for each piece of hand luggage",
+            "A receipt for their checked baggage",
+            "A form for families with children"
+          ],
+          "skill": "detail",
+          "why": "Passengers should have the boarding pass ready and the 'passport open at the photo page'. Tags are attached by staff to oversized bags."
+        },
+        {
+          "q": "What should passengers with large carry-on bags do?",
+          "opts": [
+            "Take them to the desk before boarding",
+            "Board with the first group of passengers",
+            "Pay a fee to check them through to Lisbon",
+            "Leave them inside the sizer by the desk"
+          ],
+          "skill": "detail",
+          "why": "Bags that do not fit the sizer should be brought 'to the desk now' and will be checked 'free of charge'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "theater",
+      "context": "Listen to an announcement made by a theater manager before a performance.",
+      "voice": "us_f2",
+      "text": "Good evening, and welcome to the Ashgrove Theater. Tonight's performance begins in ten minutes, at seven thirty, so please take your seats now. Once the doors close at seven thirty, latecomers will not be let in until the intermission, about fifty minutes into the show. If you leave during the first half, you'll also have to wait until the intermission to come back in. If you'd like a drink at the intermission, order it at the lobby bar before seven twenty-five, and it'll be waiting for you. Please switch off your phones. Enjoy the show.",
+      "questions": [
+        {
+          "q": "What will happen to people who arrive after seven thirty?",
+          "opts": [
+            "They will have to wait until the intermission to go in.",
+            "They will be given seats at the back of the theater.",
+            "They will not be allowed to see the show at all.",
+            "They will be asked to wait at the bar in the lobby."
+          ],
+          "skill": "detail",
+          "why": "'Latecomers will not be let in until the intermission, about fifty minutes into the show.'"
+        },
+        {
+          "q": "Why should audience members go to the bar before seven twenty-five?",
+          "opts": [
+            "To order a drink that will be ready at the break",
+            "To buy a ticket for the second half of the show",
+            "To find their seats before the doors are closed",
+            "To leave their phones there during the show"
+          ],
+          "skill": "purpose",
+          "why": "Drinks ordered 'before seven twenty-five' will be 'waiting for you' at the intermission."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "weekend plans",
+      "text": "Well, there goes my plan for a quiet weekend.",
+      "opts": ["Why, what's come up?", "Where did it go?", "Quiet weekends are the best.", "Yes, you planned it well."],
+      "skill": "inference",
+      "why": "'There goes my plan' means something has ruined it. Asking what happened is the fitting reply. 'Where did it go?' takes 'goes' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "group projects",
+      "text": "I wouldn't put it past him to forget the meeting altogether.",
+      "opts": ["Nor would I. Shall we text him a reminder?", "He walked right past it, actually.", "I'll put it on the table for him.", "The meeting was altogether too long."],
+      "skill": "inference",
+      "why": "'I wouldn't put it past him' means the speaker thinks he is quite capable of forgetting. Agreeing and proposing a reminder fits. The others misread 'past', 'put' and 'altogether'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "research",
+      "text": "You've got your work cut out for you with that dissertation topic.",
+      "opts": ["Tell me about it. The sources are all over the place.", "I cut it out of an old newspaper.", "Yes, my work is all finished now.", "The topics were handed out on Monday."],
+      "skill": "inference",
+      "why": "To have your work cut out is to face a difficult task. 'Tell me about it' agrees emphatically and names the difficulty. 'Cut it out' is taken literally in a distractor."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "presentations",
+      "text": "Far be it from me to criticize, but those slides are a little crowded.",
+      "opts": ["Fair enough. I'll trim some of the text.", "They're far from the screen, I know.", "Yes, the room was very crowded.", "I'll criticize them myself later."],
+      "skill": "inference",
+      "why": "'Far be it from me to criticize, but ...' introduces a polite criticism: the slides have too much on them. Accepting it and promising to cut text is appropriate. The others misuse 'far' and 'crowded'."
+    },
+    {
+      "type": "conversation", "topic": "registration",
+      "context": "Listen to a conversation between a student and an assistant in the registrar's office.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi, I'd like to drop Introduction to Ceramics. I've bitten off more than I can chew this term. I've got till Friday to drop without it showing up, haven't I?" },
+        { "voice": "uk_m1", "text": "For most courses, yes. Let me pull it up. Ah. Ceramics is a seven-week block course, and those run on their own calendar. The clean drop date was last Tuesday." },
+        { "voice": "us_f1", "text": "You're joking. Nobody mentioned that." },
+        { "voice": "uk_m1", "text": "It's buried on the block-course page, to be fair to you. You can still withdraw, but you'd get a W on your record." },
+        { "voice": "us_f1", "text": "Which looks great to grad schools, I'm sure." },
+        { "voice": "uk_m1", "text": "One W won't sink you. But there's another route. You could switch to auditing. You'd keep attending, ungraded, and it doesn't count against you. The catch is the instructor has to sign off, by this Thursday." },
+        { "voice": "us_f1", "text": "Then I'd better catch her after class tomorrow." }
+      ],
+      "questions": [
+        {
+          "q": "What had the student wrongly assumed?",
+          "opts": [
+            "That her course followed the usual drop calendar",
+            "That a withdrawal would show up as a failing grade",
+            "That auditing needed nobody else's permission",
+            "That she could drop the course after it ended"
+          ],
+          "skill": "inference",
+          "why": "She thought she had until Friday, the general deadline, but her course is 'a seven-week block course' with 'its own calendar', whose drop date has passed."
+        },
+        {
+          "q": "What does the student imply when she says a W \"looks great to grad schools\"?",
+          "opts": [
+            "She fears it could hurt her future applications.",
+            "She thinks admissions offices rarely notice it.",
+            "She hopes it will explain her heavy workload.",
+            "She expects the instructor to remove it later."
+          ],
+          "skill": "attitude",
+          "why": "The remark is sarcastic: she means a W would look bad, and the assistant reassures her that 'one W won't sink you'."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "museum visit",
+      "context": "Listen to a conversation between a student and a guide at a museum.",
+      "turns": [
+        { "voice": "au_m1", "text": "Excuse me. I'm writing a paper on early printed maps, and I've only got about forty minutes. Where would you start?" },
+        { "voice": "us_f2", "text": "Honestly? Not where most people do. The big cartography gallery downstairs is lovely, but it's mostly later material, and on a Saturday you'll be peering over shoulders." },
+        { "voice": "au_m1", "text": "Ah. So what's the alternative?" },
+        { "voice": "us_f2", "text": "The print study room on the third floor. They rotate things out of storage, and this month it's sixteenth-century woodcut maps. Right up your street." },
+        { "voice": "au_m1", "text": "It really is. Can I just walk in?" },
+        { "voice": "us_f2", "text": "You can, but it shuts for lunch at twelve thirty and doesn't reopen till two." },
+        { "voice": "au_m1", "text": "And it's, what, ten past twelve?" },
+        { "voice": "us_f2", "text": "Quarter past. So I wouldn't dawdle. And take the stairs. The lift is painfully slow." },
+        { "voice": "au_m1", "text": "Right, I'm off. Thanks a lot." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the guide advise against starting in the main cartography gallery?",
+          "opts": [
+            "Its maps are mostly too recent, and it will be crowded.",
+            "It is closed on Saturdays while exhibits are rotated.",
+            "Its sixteenth-century maps have been put into storage.",
+            "Visitors are not allowed to take notes in front of maps."
+          ],
+          "skill": "detail",
+          "why": "She says it is 'mostly later material' and that on a Saturday he will be 'peering over shoulders', which means crowds."
+        },
+        {
+          "q": "What does the guide imply when she says she \"wouldn't dawdle\"?",
+          "opts": [
+            "He has little time before the study room closes.",
+            "The stairs will save him several minutes over the lift.",
+            "The study room is about to change its display.",
+            "He should finish his paper before the museum closes."
+          ],
+          "skill": "inference",
+          "why": "It is a quarter past twelve and the room shuts at twelve thirty, so he must hurry. The advice about the stairs follows from this but is not what 'dawdle' refers to."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "geology", "title": "Frozen by Definition",
+      "context": "Listen to part of a talk in a geology class.",
+      "voice": "au_f1",
+      "text": "Let's start with a definition, because it trips people up. Permafrost is ground that stays at or below zero degrees Celsius for at least two years in a row. Notice what's missing from that definition. Ice. Permafrost is defined by temperature, not by what's in it. So you can have permafrost in bedrock with almost no ice at all, and you can have silty ground packed with lenses and wedges of ice, sometimes more ice than soil. That distinction matters enormously once things warm up. Above the permafrost sits the active layer, which thaws every summer and refreezes every winter. As the climate warms, that layer deepens. Now, if the ground beneath is dry rock, a bit of thawing changes very little. But if it's ice-rich, the ice melts, the water drains away, and the ground simply slumps. You get buckled roads, tilting buildings, and drunken forests, as they're called, where trees lean every which way. Engineers have known this for a long time, by the way. The Trans-Alaska Pipeline, built in the nineteen seventies, runs above ground for long stretches on supports fitted with heat pipes. In winter they draw heat out of the ground and keep it frozen, so the warm oil doesn't thaw the very thing holding the pipeline up. Which tells you something. The problem isn't cold ground. It's cold ground that's about to stop being cold.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why the ice in frozen ground decides how much harm thawing does",
+            "How engineers discovered that permafrost holds large amounts of ice",
+            "Why the active layer above permafrost is thinning as the climate warms",
+            "How the Trans-Alaska Pipeline was designed to carry oil in the cold"
+          ],
+          "skill": "main_idea",
+          "why": "The professor separates the definition (temperature) from ice content and shows that ice-rich ground slumps when it thaws while dry rock barely changes. The active layer is said to be deepening, not thinning."
+        },
+        {
+          "q": "According to the professor, what defines permafrost?",
+          "opts": [
+            "Its temperature over a period of time",
+            "The amount of ice that it contains",
+            "The depth of the layer lying above it",
+            "The kind of soil or rock it is made of"
+          ],
+          "skill": "detail",
+          "why": "Permafrost is ground 'at or below zero degrees Celsius for at least two years in a row'; it is 'defined by temperature, not by what's in it'."
+        },
+        {
+          "q": "What can be inferred about permafrost that consists mainly of bedrock?",
+          "opts": [
+            "Thawing would cause comparatively little sinking of the surface.",
+            "It does not count as permafrost, since it contains no ice.",
+            "It thaws far more quickly than silty ground does.",
+            "It is where drunken forests are most often found."
+          ],
+          "skill": "inference",
+          "why": "If the ground beneath is dry rock, 'a bit of thawing changes very little'; slumping happens where melting ice drains away. Ice-poor bedrock still counts as permafrost under the temperature definition."
+        },
+        {
+          "q": "Why does the professor mention the Trans-Alaska Pipeline?",
+          "opts": [
+            "To show that engineers have long worked to keep such ground frozen",
+            "To give an example of a structure damaged by thawing ground",
+            "To explain how warm oil is used to heat towns in the far north",
+            "To argue that pipelines are safer when they are laid underground"
+          ],
+          "skill": "function",
+          "why": "Introduced with 'Engineers have known this for a long time', the pipeline's heat pipes keep the ground frozen so warm oil does not thaw it. It illustrates prevention, not damage."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "computer science", "title": "Setting Up the Problem",
+      "context": "Listen to part of a talk in a computer science class.",
+      "voice": "us_m2",
+      "text": "Who were the first programmers? You'll sometimes hear Ada Lovelace, who in the eighteen forties wrote out a method for calculating a series of numbers on Charles Babbage's Analytical Engine. Fair enough, though the machine was never built, so her program never ran. Today I want to talk about the first people whose programs did run, on ENIAC, the huge electronic computer completed in the United States at the end of the Second World War. The engineers who designed the hardware were men, and they got the headlines. The job of making it actually solve problems went to six women recruited from a team that had been calculating artillery tables by hand. And there was no manual. No programming languages. To program ENIAC, you studied wiring diagrams, worked out how to break a problem into steps the machine could perform, and then physically set switches and plugged in cables, hundreds of them. When something went wrong, you had to find where, which could mean crawling inside the thing. Now here's the telling part. When ENIAC was shown to the press in nineteen forty-six, the women weren't introduced. Why? Partly because the people in charge assumed the hard intellectual work was the hardware, and setting it up was a clerical chore, like typing. The irony, of course, is that the decades since have shown the opposite. Building machines got cheaper and easier. Telling them what to do is where the difficulty, and the money, ended up.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The first programmers' work and why it was undervalued",
+            "How the engineers of ENIAC designed its hardware",
+            "Why Lovelace is wrongly called the first programmer",
+            "How programming languages replaced cables and switches"
+          ],
+          "skill": "main_idea",
+          "why": "The professor describes what the six women did to program ENIAC and why they were overlooked. Lovelace is acknowledged, not dismissed as wrong."
+        },
+        {
+          "q": "According to the professor, what did programming ENIAC involve?",
+          "opts": [
+            "Planning a problem in steps and then wiring the machine by hand",
+            "Typing instructions into the machine in an early programming language",
+            "Calculating artillery tables by hand and comparing them with its output",
+            "Following a manual written by the engineers who designed the hardware"
+          ],
+          "skill": "detail",
+          "why": "Programmers broke problems 'into steps the machine could perform' and then 'physically set switches and plugged in cables'. There was 'no manual' and 'no programming languages'."
+        },
+        {
+          "q": "Why does the professor mention Ada Lovelace?",
+          "opts": [
+            "To set aside an earlier claim and focus on programs that actually ran",
+            "To show that women had been operating computers since the eighteen forties",
+            "To argue that her method was later used in programming ENIAC",
+            "To contrast her published work with the six women's lack of training"
+          ],
+          "skill": "function",
+          "why": "He grants her claim ('Fair enough') but notes her program 'never ran', then turns to 'the first people whose programs did run'."
+        },
+        {
+          "q": "What does the professor imply about the assumption made by those in charge of ENIAC?",
+          "opts": [
+            "It had the relative difficulty of the two tasks backwards.",
+            "It was accurate at the time, though it no longer is.",
+            "It was shared by the six women who ran the machine.",
+            "It explains why the machine was completed so quickly."
+          ],
+          "skill": "inference",
+          "why": "He calls it ironic that 'the decades since have shown the opposite': programming, not building hardware, is where 'the difficulty' lies. His description of the women's work shows it was never mere clerical work."
+        }
+      ]
+    }
+  ]
+}

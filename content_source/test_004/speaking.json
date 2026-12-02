@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking part in a kayaking trip on a lake. Listen to your guide and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Put your life jacket on now.",
+      "Hold the paddle with both hands.",
+      "Keep your feet flat on the bottom of the kayak.",
+      "Stay close to the shore until everyone's ready.",
+      "If you get tired, raise your paddle in the air and I'll come to you.",
+      "The island that you can see on the left is where we'll stop for lunch.",
+      "Before we head back, make sure your bag's closed tightly, because the wind usually picks up in the afternoon."
+    ]
+  },
+  "interview": {
+    "topic": "Travel experiences",
+    "voice": "us_f2",
+    "intro": "Hello, and thanks for agreeing to take part in our survey about travel. I'm going to ask you a few questions about your own experiences and opinions. Please answer as fully as you can.",
+    "questions": [
+      {
+        "q": "To begin with, how often do you travel, and where do you usually go?",
+        "function": "personal experience",
+        "model": "I don't travel very often, maybe two or three times a year. Most of the time, I visit my grandparents, who live in a small town about four hours from my city. I usually go there by train during the holidays. It's very relaxing, because the town is quiet and there's a beautiful river nearby. Once a year, my family also tries to go somewhere new. Last summer, for example, we spent a week by the sea. So my trips are mostly short and simple, but I always enjoy them.",
+        "stronger": "I'd say I travel two or three times a year, though most of those trips are fairly short. The one I make most often is to my grandparents' town, which is about four hours away by train. I actually look forward to the journey itself, because it's a chance to read or just watch the countryside go by. The town is very peaceful, and there's a river where my grandfather and I go walking every evening. On top of that, my family tries to explore somewhere new once a year. Last summer, we rented a small apartment by the sea for a week, which was a nice change from our usual routine.",
+        "tips": [
+          "Answer both parts: how often, then where you go.",
+          "Add one or two concrete details (how you travel, what the place is like) so the answer sounds real.",
+          "Finish with a short summary sentence instead of stopping suddenly."
+        ]
+      },
+      {
+        "q": "Do you prefer to plan every detail of a trip in advance, or to decide things as you go? Please explain why.",
+        "function": "preference",
+        "model": "I prefer to plan most things in advance. If I book my transport and hotel early, I usually pay less, and I don't have to worry about finding a place to sleep at night. For example, on a trip with friends last year, we didn't book anything, and we spent hours looking for a room. That was very stressful. However, I don't plan every single hour. I like to leave some free time to walk around and discover things by chance. So, I plan the important parts and keep the rest flexible.",
+        "stronger": "On the whole, I'm a planner, at least when it comes to the essentials. Booking transport and accommodation ahead of time is usually cheaper, and it means I'm not wandering around a strange city late at night looking for a bed. I learned that the hard way, actually. A couple of years ago, some friends and I decided to be spontaneous, and we ended up spending most of our first evening going from hostel to hostel. That said, I don't like having every hour scheduled. Some of my best travel memories come from simply getting lost in a neighborhood and stumbling on a market or a little cafe. So it's a balance: fixed basics, flexible days.",
+        "tips": [
+          "State your preference clearly in the first sentence.",
+          "Support it with a short personal story that shows what happens without planning.",
+          "Mentioning the other side briefly ('However...', 'That said...') makes the answer more balanced."
+        ]
+      },
+      {
+        "q": "Some people believe that travelling abroad is the best way to learn about other cultures. Do you agree, or can people learn just as much without leaving home?",
+        "function": "opinion",
+        "model": "I mostly agree that travelling is the best way. When you visit another country, you can see how people live every day, try their food, and hear their language. You understand things that books cannot really show. However, not everyone can afford to travel. People can still learn a lot at home, for example by watching films, reading novels, or talking to international students. But I think these things are only a start. In my opinion, there is no real replacement for being in the place yourself.",
+        "stronger": "I'd mostly agree, yes. Reading about a culture gives you facts, but travelling gives you the details you'd never find in a book, like how people greet each other or how long a family dinner really lasts. Those small things are often what help you understand a place. Having said that, I don't think travel is the only way. It's expensive, and plenty of people simply can't do it. You can learn a great deal through films and novels, or by getting to know international students in your own city. Still, I think those are a starting point rather than a substitute, because experiencing a culture firsthand changes how you see it.",
+        "tips": [
+          "Choose a side, even if you accept that the other view has some truth.",
+          "Give a specific example of something you can only learn by being in a place.",
+          "Use contrast language such as 'having said that' or 'however' to show balance."
+        ]
+      },
+      {
+        "q": "In the future, more people may decide to travel less often in order to protect the environment. Do you think that would be a good trade-off? Why or why not?",
+        "function": "evaluation",
+        "model": "I think it would be a reasonable trade-off, but only up to a point. Flying produces a lot of pollution, so if people took fewer long flights, it would really help the environment. Instead of three short trips by plane, a person could take one longer trip, or travel by train when possible. On the other hand, travel is important for understanding other people, and many towns depend on tourists for jobs. So I don't think people should stop travelling completely. They should just travel less often and more carefully.",
+        "stronger": "I think it's a fair trade-off, as long as it doesn't go too far. Air travel has a real environmental cost, so cutting back on short weekend flights, for instance, seems like a sensible sacrifice. People could take fewer but longer trips, or choose the train for shorter distances, and lose very little in terms of experience. What I wouldn't want, though, is for travel to become something only the rich can justify. Tourism supports millions of jobs, and meeting people from other places builds understanding in a way nothing else does. So rather than giving up travel altogether, I'd argue for travelling less often but more thoughtfully, and staying longer when we do go.",
+        "tips": [
+          "This question asks you to judge a trade-off: say what is gained, what is lost, and where you stand.",
+          "Offer a practical middle path (fewer but longer trips, trains instead of planes).",
+          "Conditional language ('if people took fewer flights, it would...') is natural here and shows range."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just joined the student radio station. Listen to the producer and repeat what he says.",
+    "voice": "us_m2",
+    "sentences": [
+      "Welcome to the radio station.",
+      "Please keep your phone on silent.",
+      "The red light means we're on the air.",
+      "Always test your microphone before the show starts.",
+      "If a caller says something rude, you can politely end the call.",
+      "Every song that you play has to come from the approved list in the binder.",
+      "Before you leave the studio, make sure the next host has arrived and your headphones are back on the hook."
+    ]
+  },
+  "interview": {
+    "topic": "Music in everyday life",
+    "voice": "au_f1",
+    "intro": "Hi, and thanks for taking part in our study on the role of music in students' daily lives. I'm going to ask you four questions. Just answer naturally and as fully as you can.",
+    "questions": [
+      {
+        "q": "Let's begin with your daily routine. When do you usually listen to music, and what kind of music do you listen to?",
+        "function": "personal experience",
+        "model": "I usually listen to music in the morning when I walk to campus, and sometimes in the evening when I'm cooking. On the way to class, I like pop music or something with a fast beat, because it wakes me up and puts me in a good mood. In the evening, I prefer slower music, like jazz or acoustic songs, because it helps me relax after a long day. I don't really listen to music while I study, though, because I find it hard to concentrate. So music is mostly part of my free time.",
+        "stronger": "Music is pretty much part of my whole day, but it changes with my mood. On my twenty-minute walk to campus, I'll put on something upbeat, usually pop or Latin music, because it gets me energized before an early class. In the evenings it's a completely different story. While I'm cooking dinner, I tend to play jazz or acoustic covers, which help me wind down after a busy day. The one time I avoid music is when I'm studying, because I catch myself listening to the lyrics instead of reading. So I'd say I use music almost like a switch, to speed myself up or slow myself down.",
+        "tips": [
+          "Answer both parts of the question: when you listen and what type of music.",
+          "Give a reason for each choice, for example how the music makes you feel.",
+          "A small contrast (when you do not listen to music) makes the answer more interesting."
+        ]
+      },
+      {
+        "q": "Thanks. Do you prefer listening to recorded music or going to live performances? Why?",
+        "function": "preference",
+        "model": "I prefer live performances, even though I don't go very often. When you're at a concert, the sound is much more powerful, and you can feel the energy of the crowd. For example, last year I saw a local band at a small club near campus, and it was much more exciting than listening to their songs on my phone. Recorded music is more convenient and cheaper, of course, so I listen to it every day. But if I have the choice and the money, I always choose live music.",
+        "stronger": "If I had to choose, I'd go for live performances, although realistically most of my listening is recorded. There's something about being in the same room as the musicians that a recording can't capture. Last spring, I went to see a small folk band at a café near campus, and when the whole audience started singing along, it felt like we were all part of the show. That kind of shared moment just doesn't happen with earphones. Recorded music definitely has its advantages, since it's cheap, convenient and available anywhere. But for me it's more like background, whereas a live show is an experience I actually remember.",
+        "tips": [
+          "State your preference clearly at the start.",
+          "Use one specific memory, such as a concert you attended, as support.",
+          "Mention one advantage of the other option before returning to your choice."
+        ]
+      },
+      {
+        "q": "Some people think music classes in schools are less important than subjects like math and science. Do you agree? Please explain your opinion.",
+        "function": "opinion",
+        "model": "I don't agree. Math and science are very important, but music classes also teach useful skills. When students learn an instrument, they have to practise regularly, so they learn patience and discipline. Playing in a school band also teaches teamwork, because everyone has to listen to each other. In my school, I played the clarinet, and it was one of the few places where I felt relaxed and creative. I think schools should keep music classes, even if they don't get as many hours as math.",
+        "stronger": "I'd disagree with that, at least partly. I understand why math and science get more hours, since they lead directly to so many careers. But music builds skills that are harder to measure. Learning an instrument teaches you to practise a little every day and to cope with making mistakes, and playing in an ensemble teaches you to listen carefully to other people. When I played the clarinet in my high school band, it was honestly the one class where I didn't feel pressure about grades, and I think that balance helped my other subjects too. So I wouldn't call music less important, just important in a different way.",
+        "tips": [
+          "Show that you understand the other view before giving your own.",
+          "Name concrete skills that music develops, such as discipline or teamwork.",
+          "Finish with a clear one-sentence conclusion."
+        ]
+      },
+      {
+        "q": "Today, almost any song can be streamed instantly for a small monthly fee. How do you think this has changed the way people value music, and is that change mostly positive?",
+        "function": "evaluation",
+        "model": "I think streaming has made music less special in some ways. In the past, people bought an album and listened to it many times, so they knew every song. Now we can skip a song after ten seconds, and we often don't even know the artist's name. On the other hand, streaming lets people discover music from all over the world. For example, I found a Korean band through a playlist that I would never have heard otherwise. So overall, I think the change is mostly positive, but we listen less carefully than before.",
+        "stronger": "It's a real trade-off, I think. On one hand, streaming has made music almost too easy to get. When my parents were young, buying an album was a small investment, so they'd play it over and over and really get to know it. Now it's tempting to skip a track after a few seconds, and music can turn into background noise. On the other hand, the variety is incredible. I discovered a Malian guitarist through a recommended playlist, which simply wouldn't have happened twenty years ago. So on balance I'd call the change positive, mainly because it opens doors to new artists, but I do think it's worth making time to listen to a whole album now and then.",
+        "tips": [
+          "This question has two parts: describe the change, then judge whether it is positive.",
+          "Balance one disadvantage and one advantage, then give your overall view with 'on balance' or 'overall'.",
+          "Comparing the past and the present gives your answer a clear structure."
+        ]
+      }
+    ]
+  }
+}

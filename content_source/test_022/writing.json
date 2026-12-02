@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Where did you leave your bike?",
+      "pre": "I", "chunks": ["locked it", "outside", "the", "science building"], "post": ".",
+      "sentence": "I locked it outside the science building.",
+      "focus": "verb + object + prepositional phrase of place",
+      "why": "The object pronoun 'it' follows the verb directly, and the place phrase 'outside the science building' comes after the object."
+    },
+    {
+      "prompt": "Are you coming to the beach clean-up on Sunday?",
+      "pre": "Yes, but", "chunks": ["I'll", "be", "a little", "late"], "post": ".",
+      "extra": ["being"],
+      "sentence": "Yes, but I'll be a little late.",
+      "focus": "future with will + be + adjective",
+      "why": "After the modal 'will' we need the base form 'be', not 'being'; the modifier 'a little' comes directly before the adjective 'late'."
+    },
+    {
+      "prompt": "Who is the woman in the green coat?",
+      "pre": "She's the professor", "chunks": ["who", "taught", "my", "first-year", "writing class"], "post": ".",
+      "sentence": "She's the professor who taught my first-year writing class.",
+      "focus": "defining relative clause",
+      "why": "'Who' follows the noun it describes, 'the professor', and is the subject of 'taught'; 'my first-year writing class' is the object noun phrase."
+    },
+    {
+      "prompt": "Do you know where the club meeting is tonight?",
+      "pre": "I have no idea", "chunks": ["which", "room", "they've", "booked", "for it"], "post": ".",
+      "extra": ["have they"],
+      "sentence": "I have no idea which room they've booked for it.",
+      "focus": "embedded question",
+      "why": "Inside an embedded question the word order is subject + verb ('they've booked'), so the question order 'have they' is not used."
+    },
+    {
+      "prompt": "Did you two enjoy that crowded little cafe near the station?",
+      "pre": "It was", "chunks": ["too", "noisy", "for us", "to have", "a real conversation"], "post": ".",
+      "sentence": "It was too noisy for us to have a real conversation.",
+      "focus": "too + adjective + for + object + infinitive",
+      "why": "'Too' comes before the adjective, 'for us' names the people affected, and the infinitive 'to have' shows what was impossible."
+    },
+    {
+      "prompt": "Why are the lights off in the lecture hall?",
+      "pre": "The power", "chunks": ["has been", "switched off", "while", "they", "repair", "the wiring"], "post": ".",
+      "extra": ["switching"],
+      "sentence": "The power has been switched off while they repair the wiring.",
+      "focus": "present perfect passive + time clause",
+      "why": "The passive needs 'has been' + past participle 'switched off'; 'switching' would be active. 'While' introduces the clause explaining the reason and duration."
+    },
+    {
+      "prompt": "Any plans for that exchange grant, in case you get it?",
+      "pre": "If I won it, I", "chunks": ["would", "spend", "a semester", "studying", "abroad"], "post": ".",
+      "alt": [["would", "spend", "a semester", "abroad", "studying"]],
+      "sentence": "If I won it, I would spend a semester studying abroad.",
+      "focus": "second conditional + spend time doing",
+      "why": "An imaginary situation takes 'would' + base verb in the main clause. The pattern 'spend + time + -ing' puts 'a semester' before 'studying'."
+    },
+    {
+      "prompt": "What did your academic advisor tell you?",
+      "pre": "She", "chunks": ["advised", "me", "to drop", "one of", "my electives"], "post": ".",
+      "extra": ["dropping"],
+      "sentence": "She advised me to drop one of my electives.",
+      "focus": "verb + object + infinitive (reported advice)",
+      "why": "'Advise' is followed by an object and then a to-infinitive: 'advised me to drop'. 'One of' must be followed by a plural noun phrase."
+    },
+    {
+      "prompt": "Is the library worth visiting during exam week?",
+      "pre": "Not only", "chunks": ["does", "it", "stay open", "until midnight,", "but it also"], "post": "offers free coffee.",
+      "sentence": "Not only does it stay open until midnight, but it also offers free coffee.",
+      "focus": "negative inversion with 'not only ... but also'",
+      "why": "After 'Not only' at the start of a sentence, the auxiliary comes before the subject ('does it stay'). The second part follows normal order with 'but it also'."
+    },
+    {
+      "prompt": "Why did your group project take so long?",
+      "pre": "We", "chunks": ["spent", "weeks", "waiting for", "the data", "we had", "requested"], "post": ".",
+      "sentence": "We spent weeks waiting for the data we had requested.",
+      "focus": "spend time + -ing; relative clause without a pronoun",
+      "why": "'Spend' + time + -ing gives 'spent weeks waiting for'. 'We had requested' describes 'the data' with the relative pronoun omitted, and the past perfect shows the request came first."
+    }
+  ],
+  "email": {
+    "scenario": "You are a second-year environmental science student. You have applied for a summer internship with the Coastal Wetlands Trust, a conservation organisation. The application requires a letter of recommendation from a professor. Last fall you took Professor Mbeki's ecology course and did well on a group project about wetland plants. Write an email to Professor Mbeki.",
+    "to": "Professor Mbeki",
+    "subject_hint": "Recommendation letter for a summer internship",
+    "bullets": [
+      "Remind the professor who you are and describe the internship",
+      "Ask whether the professor would be willing to write a recommendation",
+      "Give the deadline and offer information that could help"
+    ],
+    "keywords": [
+      ["your course", "last fall", "ecology", "project", "internship", "summer", "wetlands", "student"],
+      ["recommendation", "reference", "letter", "willing", "would you", "support", "write"],
+      ["deadline", "due", "by", "submit", "send", "resume", "information", "attach"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request for a recommendation letter\n\nDear Professor Mbeki,\n\nI hope you are well. I took your ecology course last fall, and I am writing to ask for your help with an internship application.\n\nI have applied for a summer internship with the Coastal Wetlands Trust, where interns help monitor birds and plants in salt marshes. Our group project on wetland plants was my favourite part of your course, so this position feels like a natural next step for me.\n\nWould you be willing to write a short letter of recommendation for me? It is due on March 15 and can be uploaded directly on the Trust's website. If it would be useful, I can send you my resume, our project report and the job description.\n\nThank you very much for considering my request.\n\nBest regards,\nSofia Mendes",
+    "why_effective": [
+      "The opening reminds the professor which course the student took, so she can place the student immediately.",
+      "It links the internship to work done in the professor's course, which gives the professor something specific to write about.",
+      "The request itself is polite and direct ('Would you be willing...?') and leaves the professor free to say no.",
+      "It states the deadline and how to submit, and it offers materials that make the professor's task easier.",
+      "Each bullet point has its own short paragraph, and the tone stays formal throughout."
+    ],
+    "phrases": [
+      "I am writing to ask for your help with ...",
+      "... feels like a natural next step for me",
+      "Would you be willing to ...?",
+      "It is due on ... and can be uploaded ...",
+      "If it would be useful, I can send you ...",
+      "Thank you very much for considering my request."
+    ],
+    "pitfalls": [
+      "Assuming the professor will agree and writing 'Please send the letter by Friday' instead of asking politely",
+      "Forgetting to mention the deadline or how the letter should be submitted",
+      "Not reminding the professor which course you took or what work you did"
+    ]
+  },
+  "discussion": {
+    "course": "Energy Policy",
+    "professor": "Doctor Fernandes",
+    "prof_post": "This week we are comparing ways to cut carbon emissions from electricity. Nuclear power produces almost no carbon dioxide while it runs, and it can generate electricity day and night. On the other hand, new plants are expensive and slow to build, and the question of long-term waste storage is still controversial. Should nuclear power be part of our response to climate change? Why or why not?",
+    "students": [
+      {
+        "name": "Mei",
+        "post": "I think it has to be. Solar and wind are great, but they depend on the weather, and we still can't store enough energy for calm, dark winter nights. Nuclear plants provide steady power without burning coal or gas. If we leave them out, we'll end up relying on fossil fuels for longer."
+      },
+      {
+        "name": "Jonas",
+        "post": "I'm not convinced. A new reactor can take more than ten years to build, and the costs often rise far above the original budget. We don't have that much time. The same money invested in wind, solar and better batteries would cut emissions faster, and it wouldn't leave us with waste to manage for thousands of years."
+      }
+    ],
+    "keywords": ["nuclear", "emissions", "renewable", "reliable", "cost", "waste", "existing plants", "storage", "climate change", "fossil fuels"],
+    "sample": "I believe nuclear power should be part of the solution, but probably not in the way most people imagine. Jonas is right that new reactors take a long time and often go over budget, so I would not put most of our money into building them. However, many countries already have nuclear plants that are safe and working well. Keeping those plants running for another twenty years costs far less than building new ones, and it avoids the risk Mei describes of falling back on coal and gas. In my home region, for example, an older plant was nearly closed a few years ago. Because it stayed open, the region could close two coal plants instead. In short, I think the smartest approach is to protect the nuclear capacity we already have while investing new money in renewables and storage.",
+    "why_effective": [
+      "It takes a clear but qualified position in the first sentence.",
+      "It accepts part of Jonas's argument and builds on it instead of simply disagreeing.",
+      "It adds a new idea neither student raised: keeping existing plants open rather than building new ones.",
+      "A concrete example from the writer's region makes the argument believable.",
+      "The conclusion combines both classmates' concerns into a practical policy."
+    ],
+    "vocab": [
+      { "term": "go over budget", "meaning": "cost more money than was planned" },
+      { "term": "fall back on", "meaning": "use something as a second choice when other options fail" },
+      { "term": "emissions", "meaning": "gases such as carbon dioxide released into the air" },
+      { "term": "existing capacity", "meaning": "the amount of production already available" },
+      { "term": "steady power", "meaning": "electricity that is supplied at a constant level" },
+      { "term": "long-term storage", "meaning": "keeping something safely for a very long time" },
+      { "term": "a qualified position", "meaning": "an opinion that is held with some limits or conditions" }
+    ],
+    "structure_tip": "Give a qualified position → agree with part of one classmate's point → add a new idea → support it with a specific example → conclude with a practical recommendation.",
+    "pitfalls": [
+      "Repeating Mei's point about weather and storage without adding anything new",
+      "Using technical figures you are not sure about instead of a simple, clear example",
+      "Discussing only safety accidents, which the professor's question does not focus on"
+    ]
+  }
+}

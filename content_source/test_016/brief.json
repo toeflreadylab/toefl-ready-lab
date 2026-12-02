@@ -1,0 +1,172 @@
+{
+ "number": 16,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "music",
+     "topic": "rhythm and the brain"
+    },
+    {
+     "discipline": "economics",
+     "topic": "comparative advantage"
+    }
+   ],
+   "daily": [
+    {
+     "format": "webpage",
+     "subject": "an FAQ about a campus service"
+    },
+    {
+     "format": "email",
+     "subject": "a reminder about a deadline or renewal"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "philosophy",
+     "topic": "the social contract"
+    },
+    {
+     "discipline": "physics",
+     "topic": "static electricity"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "environmental science",
+     "topic": "air quality in cities"
+    }
+   ],
+   "daily": [
+    {
+     "format": "webpage",
+     "subject": "rules for borrowing equipment"
+    },
+    {
+     "format": "notice",
+     "subject": "a change to opening hours"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "geography",
+     "topic": "mountain passes and trade"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "literature",
+     "topic": "magical realism"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a misunderstanding about a rule or deadline"
+    },
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a sports coach before practice",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a department secretary over an intercom",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "a new rule with an exception"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "linguistics",
+     "topic": "why languages die"
+    },
+    {
+     "discipline": "geology",
+     "topic": "how islands form from hotspots"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a misunderstanding about a rule or deadline"
+    },
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a sports coach before practice",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "one speaker is reluctant and is persuaded"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "computer science",
+     "topic": "computer viruses"
+    },
+    {
+     "discipline": "archaeology",
+     "topic": "Machu Picchu"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "tell the housing office you want to change rooms and explain why",
+  "discussion": {
+   "course": "Art and Society",
+   "question": "whether public money should be spent on public art"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new barista at the campus cafe listening to the supervisor",
+  "interview_topic": "Social media use"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

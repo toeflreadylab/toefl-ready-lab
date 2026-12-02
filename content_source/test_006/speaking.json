@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are helping at a book fair on campus. Listen to the organizer and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Please wear your name badge.",
+      "The doors open at ten o'clock.",
+      "Children's books go on the tables near the entrance.",
+      "If someone asks about prices, they're written inside each cover.",
+      "Customers who want to pay by card should go to the main desk.",
+      "When a table starts looking empty, bring more books from the boxes in the back.",
+      "Before you leave tonight, please help us pack the unsold books so the charity can collect them tomorrow."
+    ]
+  },
+  "interview": {
+    "topic": "Hobbies and free time",
+    "voice": "us_m2",
+    "intro": "Thanks for joining us today. We're doing a study on how young people spend their free time, and I'd like to ask you a few questions. Please answer as fully as you can.",
+    "questions": [
+      {
+        "q": "Let's begin with an easy one. What do you usually do in your free time, and how did you first get interested in it?",
+        "function": "personal experience",
+        "model": "In my free time, I usually play the guitar. I practice for about thirty minutes almost every evening, and on weekends I sometimes play with two friends who also enjoy music. I got interested in it when I was fourteen. My uncle left his old guitar at our house, and I started watching online lessons to learn a few songs. At first my fingers hurt a lot, but I kept going because it felt great to play a song I really liked. Now it's the best way for me to relax after studying.",
+        "stronger": "Most evenings, you'll find me playing the guitar. It's usually just half an hour, but it's the part of the day I look forward to most. I actually got into it by accident. When I was fourteen, my uncle left his old guitar at our place while he was traveling, and out of boredom I started following free online lessons. The first few weeks were tough, honestly. My fingertips were sore, and everything sounded terrible. But the moment I managed to play a whole song from start to finish, I was hooked. These days I even play with a couple of friends on weekends, and it's become my main way of switching off after classes.",
+        "tips": [
+          "Answer both parts of the question: what you do now, and how it started.",
+          "A short story with one concrete detail (who, when, what happened) makes the answer more interesting.",
+          "Use past tenses for how you started and the present simple for what you do now."
+        ]
+      },
+      {
+        "q": "Thanks. Do you prefer hobbies that you do on your own, or activities that you do with other people? Why?",
+        "function": "preference",
+        "model": "I prefer activities that I do with other people. For example, I play basketball with a group of classmates every Saturday morning. Playing with others keeps me motivated, because if I don't show up, the team doesn't have enough players. It's also a good way to see my friends when we're all busy with classes. Of course, sometimes I like to read alone to relax. But in general, I enjoy hobbies more when I can share them, because we laugh a lot and push each other to improve.",
+        "stronger": "On the whole, I'd go for group activities. Every Saturday, I play basketball with a group of classmates, and I think the social side is what keeps me committed. If I were jogging alone, I could easily find an excuse to stay in bed, but when five people are counting on me to make up a team, I always turn up. It's also one of the few times in the week when we're all together, since our class schedules are so different. That said, I do value some quiet time, usually with a novel before bed. But for me, the main point of a hobby is to have fun, and fun is simply easier to find with other people.",
+        "tips": [
+          "State your preference clearly in the first sentence.",
+          "Give one reason with a real example, such as a weekly activity.",
+          "You can mention the other side briefly, but return to your choice at the end."
+        ]
+      },
+      {
+        "q": "Some people say that students today don't have enough free time because of their studies and part-time jobs. Do you agree with that? Why or why not?",
+        "function": "opinion",
+        "model": "I partly agree. Many students today are under a lot of pressure. They have classes, homework, and often a part-time job to pay for rent or food. For example, my roommate works twenty hours a week, so she almost never has a free evening. However, I think some students do have free time, but they spend it on their phones without noticing. So the problem is not only a lack of time. It's also how we use it. In my opinion, schools could help by teaching students how to plan their week.",
+        "stronger": "I'd say it's partly true, but it's a bit more complicated than that. There's no doubt that many students are under real pressure. Rent and tuition are expensive, so a lot of people combine full-time study with a part-time job. My roommate, for instance, works about twenty hours a week, and she rarely gets an evening off. At the same time, I think free time is sometimes lost rather than missing. It's very easy to spend two hours scrolling through videos and then feel you never had a break. So I'd argue that students need two things: more realistic workloads, and better habits for protecting the free time they already have.",
+        "tips": [
+          "'I partly agree' is a useful way to give a balanced opinion, but explain both parts.",
+          "Support each side with something specific, such as a friend's work hours.",
+          "End with a clear conclusion or a suggestion."
+        ]
+      },
+      {
+        "q": "Looking ahead, do you think technology will change the way people spend their free time in the future? In what ways?",
+        "function": "prediction",
+        "model": "Yes, I think technology will change our free time a lot. First, more people will probably do their hobbies online, like playing games with friends in other countries or taking classes from home. Virtual reality might also let people travel or visit museums without leaving their room. This could be good, because hobbies will be cheaper and easier to try. On the other hand, people might spend less time outside and less time with friends face to face. So I think we will need to find a balance between online and real-life activities.",
+        "stronger": "I'm fairly sure it will, and in some ways it already has. Looking ahead, I imagine more and more hobbies moving online. You can already learn to cook or paint from experts on the other side of the world, and virtual reality might soon let people explore a museum or a mountain without leaving home. The upside is that hobbies will become cheaper and more accessible, especially for people in small towns. The risk, though, is that we lose the physical and social side of free time. So my guess is that the most popular hobbies will be the ones that use technology to bring people together rather than keep them apart.",
+        "tips": [
+          "Use language for predictions: 'will probably', 'might', 'I imagine', 'my guess is'.",
+          "Give one positive and one negative effect, each with an example.",
+          "Finish with your overall prediction so the answer has a clear ending."
+        ]
+      }
+    ]
+  }
+}

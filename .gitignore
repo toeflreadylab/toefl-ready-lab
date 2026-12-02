@@ -1,0 +1,8 @@
+# personal data created while practising (kept local)
+database/store/*
+database/recordings/*
+backups/*
+!database/store/.gitkeep
+!database/recordings/.gitkeep
+!backups/.gitkeep
+__pycache__/

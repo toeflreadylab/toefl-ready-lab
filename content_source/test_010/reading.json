@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "the chemistry of baking",
+      "text": "Baking a cake is really a series of chemical reactions. When the batter [is] heated, baking powder [releases] small bubbles of carbon dioxide [gas]. These bubbles [become] trapped in the thick mixture, [which] makes the cake rise. At the [same] time, proteins from the eggs [harden] and hold the new shape in place. Near the end, sugars on the [surface] react with proteins and turn [brown], which [gives] the crust its rich flavor.",
+      "why": [
+        "Auxiliary for the passive 'is heated' after the singular subject 'the batter'.",
+        "Verb for 'baking powder' followed by its object 'small bubbles'; the powder lets out gas.",
+        "Carbon dioxide is a gas; noun completing 'carbon dioxide gas'.",
+        "Plural present verb for 'these bubbles' before the adjective 'trapped'.",
+        "Relative pronoun referring to the whole previous idea; 'which makes the cake rise'.",
+        "Fixed expression 'at the same time'.",
+        "Verb for 'proteins'; the eggs become firm and so can 'hold the new shape'.",
+        "Noun after 'on the'; the outside of the cake is where the crust forms.",
+        "Colour word after 'turn'; a baked crust becomes brown.",
+        "Singular verb in the 'which' clause; 'give something its flavor' is the pattern."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "the gut microbiome",
+      "text": "The human gut is home to trillions of tiny living things. Most of [these] are bacteria, and together they [are] called the gut microbiome. Many of [them] help us digest fiber that our [bodies] cannot break down on their [own]. In return, the bacteria receive a warm, [safe] place to live. Scientists [have] also found that these microbes [support] the immune system. A varied [diet] seems to keep this community [healthy].",
+      "why": [
+        "Demonstrative pronoun referring back to 'tiny living things' after 'most of'.",
+        "Plural auxiliary for the passive 'are called' after 'they'.",
+        "Object pronoun after 'many of', referring to the bacteria.",
+        "Plural noun after 'our'; the human body cannot digest fiber alone.",
+        "Fixed expression 'on their own', meaning without help.",
+        "Adjective joined to 'warm'; the gut is a protected place for the bacteria.",
+        "Auxiliary for the present perfect 'have found' with the plural 'scientists'.",
+        "Plural verb for 'these microbes' with the object 'the immune system'; they help it.",
+        "Noun after 'a varied'; what we eat affects the bacteria.",
+        "Adjective after 'keep this community'; a good diet keeps the bacteria in good condition."
+      ],
+      "alt": { "1": ["those"] }
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "campus events",
+      "title": "Subject: You're invited: Peer Mentor Thank-You Dinner",
+      "body": "From: Office of Student Success\nTo: All spring peer mentors\n\nDear mentors,\n\nTo thank you for your work this year, we are hosting a dinner on Thursday, April 17, at 6:30 p.m. in the Riverside Room of Halvorsen Hall. Each mentor may bring one guest.\n\nPlease reply to this email by Friday, April 11, and tell us whether you will attend, whether you are bringing a guest, and whether you have any food allergies. We must give final numbers to the caterer on that day, so we cannot accept later replies.\n\nIf you are unable to come, your certificate of appreciation will be sent to your campus mailbox.\n\nWarm regards,\nAmara Okonkwo\nOffice of Student Success",
+      "questions": [
+        {
+          "q": "Why will replies sent after April 11 not be accepted?",
+          "opts": [
+            "The number of diners must be confirmed then.",
+            "The Riverside Room must be booked that day.",
+            "The certificates will be printed on that date.",
+            "The guests' names must be sent to Halvorsen Hall."
+          ],
+          "skill": "detail",
+          "why": "Amara writes that the office must 'give final numbers to the caterer on that day', so it needs to know how many people will eat. Room bookings and certificate printing are not mentioned."
+        },
+        {
+          "q": "What can be inferred about a mentor who cannot attend the dinner?",
+          "opts": [
+            "They will still be thanked for their work.",
+            "They will be invited to a dinner later in the year.",
+            "They must collect a certificate from the office.",
+            "They should send a guest in their place."
+          ],
+          "skill": "inference",
+          "why": "Mentors who cannot come will have their 'certificate of appreciation' sent to their campus mailbox, so they are still recognized. They do not have to collect it in person."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "part-time jobs",
+      "title": "Advertisement in a shop window",
+      "body": "# Now Hiring: Weekend Assistant\n**Green Leaf Bike & Board, 214 Lakeshore Road**\nWe're looking for a friendly, reliable student to work Saturdays and Sundays, 10 a.m. to 4 p.m., starting May 3.\n**What you'll do:**\n- Greet customers and handle bike rentals\n- Keep the shop floor clean and organized\n- Help with simple repairs (we'll train you!)\n**What we need:**\n- Availability on both weekend days through August\n- Ability to lift up to 20 kg\n- Experience with bikes is a plus, but not required\n**Pay:** $17 an hour, plus a 30% staff discount\nTo apply, bring your résumé to the shop in person. No phone calls, please.",
+      "questions": [
+        {
+          "q": "Which of the following is a requirement for the job?",
+          "opts": [
+            "Being free every weekend for the summer",
+            "Having worked in a bicycle shop before",
+            "Owning a bike that customers can rent",
+            "Being able to begin work before May"
+          ],
+          "skill": "detail",
+          "why": "The shop needs someone available 'on both weekend days through August'. Experience is 'a plus, but not required', and the job starts on May 3."
+        },
+        {
+          "q": "What does the advertisement suggest about applicants who know little about repairs?",
+          "opts": [
+            "They can still be hired and taught on the job.",
+            "They should take a repair course before applying.",
+            "They will be paid less than experienced staff.",
+            "They will be asked to work only at the counter."
+          ],
+          "skill": "inference",
+          "why": "Repairs are listed with the note 'we'll train you', and bike experience is not required, so such applicants can be hired and trained. Different pay rates are not mentioned."
+        },
+        {
+          "q": "How should a person apply for the position?",
+          "opts": [
+            "By visiting the shop with a résumé",
+            "By calling the shop to arrange a time",
+            "By emailing a résumé to the manager",
+            "By completing a form on the website"
+          ],
+          "skill": "detail",
+          "why": "The advertisement says to 'bring your résumé to the shop in person' and asks for no phone calls. Email and online forms are not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "sociology",
+      "title": "The Changing Household",
+      "text": "For much of history, many people lived in large households. Grandparents, parents, children, and sometimes aunts and uncles shared one home and worked together, often on a family farm. Sociologists call this arrangement the extended family.\n\nDuring the nineteenth and twentieth centuries, industrialization changed this pattern in many countries. As factories and offices replaced farms as the main source of work, young adults moved to cities to find jobs. They often left their relatives behind and formed smaller households of two parents and their children, a group known as the nuclear family. Small apartments in crowded cities also made it difficult for several generations to live together.\n\nIn recent decades, households have become even more varied. More people now live alone, many couples have fewer children or none, and single-parent families have become common. Researchers link these changes to longer periods of education, the rising number of women in paid work, and greater acceptance of different ways of living.\n\nHowever, the extended family has not disappeared. In some places, high housing costs have led adult children to stay with their parents longer, and grandparents frequently help to care for young children. In other words, families are adapting to new conditions rather than simply getting smaller.",
+      "questions": [
+        {
+          "q": "According to the passage, why did many young adults leave their extended families during industrialization?",
+          "opts": [
+            "They moved to places where jobs were available.",
+            "Their family farms became too small to share.",
+            "They wanted more space than a shared home offered.",
+            "Their parents preferred to live on their own."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 2 says that as factories and offices replaced farms, 'young adults moved to cities to find jobs'. The other reasons are not given."
+        },
+        {
+          "q": "The word \"varied\" in the passage is closest in meaning to",
+          "opts": [
+            "diverse",
+            "crowded",
+            "stable",
+            "costly"
+          ],
+          "skill": "vocabulary",
+          "why": "The sentences after 'varied' list many different kinds of household: people living alone, couples with few or no children, and single parents. 'Varied' therefore means diverse."
+        },
+        {
+          "q": "What can be inferred from paragraph 3 about the nuclear family today?",
+          "opts": [
+            "It is now one of several common household types.",
+            "It has become the most popular way of living.",
+            "It is found mainly in rural areas and on farms.",
+            "It is rapidly disappearing in every country."
+          ],
+          "skill": "inference",
+          "why": "Paragraph 3 describes people living alone, childless couples and single-parent families becoming common, so the two-parent family is no longer the only usual pattern. Nothing says it is disappearing everywhere."
+        },
+        {
+          "q": "Why does the author mention high housing costs in paragraph 4?",
+          "opts": [
+            "To explain why some generations still share a home",
+            "To show why more people now choose to live alone",
+            "To argue that cities should build smaller apartments",
+            "To give a reason why couples have fewer children"
+          ],
+          "skill": "function",
+          "why": "The paragraph argues that the extended family 'has not disappeared', and high housing costs are given as a reason adult children stay with their parents longer."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Family forms change as economic and social life changes.",
+            "The extended family disappeared because it was inefficient.",
+            "Industrialization made families larger and more varied.",
+            "Living alone is now the most common type of household."
+          ],
+          "skill": "main_idea",
+          "why": "The passage traces how households shifted with industrialization and later social changes, and ends by saying families are 'adapting to new conditions'. It states that the extended family has not disappeared."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "agriculture and food science",
+      "title": "Crops for Dry Seasons",
+      "text": "Droughts are among the greatest threats to farming. When the rain fails, crops wilt, stop growing, and produce little or no grain. For this reason, scientists and farmers have long searched for plants that can survive with less water.\n\nSome crops are naturally tolerant of dry conditions. Sorghum and millet, for example, have deep roots that reach water far below the surface, and the leaves of sorghum can roll up during hot weather, which reduces the amount of water lost to the air. These grains have been grown for thousands of years in dry parts of Africa and Asia.\n\nPlant breeders try to bring similar traits into crops such as maize and wheat. One traditional method is to grow many varieties, select those that perform best in dry years, and cross them with high-yielding plants. This process is reliable but slow, often taking ten years or more. Newer techniques allow scientists to identify genes linked to drought tolerance, so they can choose the right parent plants more quickly.\n\nDrought-resistant crops are not a complete solution, however. Even the hardiest plant needs some water, and harvests usually fall when a drought is long and severe. Most experts therefore see these crops as one tool, to be used alongside better irrigation and careful soil management.",
+      "questions": [
+        {
+          "q": "According to the passage, how does rolling up its leaves help sorghum?",
+          "opts": [
+            "It limits the water that escapes from the plant.",
+            "It allows the leaves to collect more rainwater.",
+            "It protects the grain from hot, strong winds.",
+            "It helps the roots to grow deeper in the soil."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 2 says leaf rolling 'reduces the amount of water lost to the air'. Deep roots are a separate feature."
+        },
+        {
+          "q": "The word \"traits\" in the passage is closest in meaning to",
+          "opts": [
+            "features",
+            "seeds",
+            "methods",
+            "regions"
+          ],
+          "skill": "vocabulary",
+          "why": "Breeders want to bring 'similar traits' such as deep roots and water-saving leaves into other crops. These are features of the plants."
+        },
+        {
+          "q": "Why does the author mention that traditional breeding can take ten years or more?",
+          "opts": [
+            "To show the advantage of newer techniques",
+            "To prove that traditional methods do not work",
+            "To argue that wheat is harder to breed than maize",
+            "To suggest that farmers should grow only sorghum"
+          ],
+          "skill": "function",
+          "why": "The slowness of the old method is followed by newer techniques that let scientists choose parent plants 'more quickly'. The old method is called 'reliable', so it does work."
+        },
+        {
+          "q": "What can be inferred about drought-resistant crops during a long, severe drought?",
+          "opts": [
+            "They will probably produce less than in a normal year.",
+            "They will produce more grain than in a wet year.",
+            "They will need less irrigation than in a mild drought.",
+            "They will be unaffected if the soil is well managed."
+          ],
+          "skill": "inference",
+          "why": "The passage says 'harvests usually fall when a drought is long and severe' and that even the hardiest plant needs some water, so these crops are likely to yield less than usual."
+        },
+        {
+          "q": "Which statement best describes the author's view of drought-resistant crops?",
+          "opts": [
+            "They are helpful but cannot solve the problem alone.",
+            "They will soon remove the risk of crop failure.",
+            "They are less useful than traditional grains.",
+            "They take too long to develop to be worthwhile."
+          ],
+          "skill": "attitude",
+          "why": "The last paragraph says they are 'not a complete solution' and should be one tool alongside irrigation and soil management, a balanced but positive view."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "coral bleaching",
+      "text": "Corals are small animals that live together in large groups. Many corals [get] much of their food from tiny algae [that] live inside their bodies. The algae [also] give corals their bright [colors]. When the sea [water] becomes too warm, the corals push [the] algae out. Without them, the corals turn [white], and this is called [bleaching]. If the water cools [down] soon, the corals can [recover].",
+      "why": [
+        "Verb for the plural subject 'many corals' followed by 'their food'; corals get food from algae.",
+        "Relative pronoun introducing the clause that describes the algae.",
+        "Adverb before the verb 'give'; it adds a second thing the algae do.",
+        "Plural noun after 'bright'; the algae make corals colorful.",
+        "'Sea water' — what becomes too warm for the corals.",
+        "Article before 'algae'; the same algae already mentioned.",
+        "Colour word after 'turn'; without colorful algae, corals lose their color.",
+        "The name of the process, given by 'this is called'.",
+        "Phrasal verb 'cool down'.",
+        "Base verb after 'can'; corals get healthy again when the water cools."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "campus recreation",
+      "title": "Instructions on the Recreation Center website",
+      "body": "# How to Get Your Pool Pass\n- Step 1: Log in to the Recreation website with your student number.\n- Step 2: Choose \"Pool Pass\" and pick a term.\n- Step 3: Pay the $25 fee online.\n- Step 4: Bring your student card to the pool desk. Staff will put a sticker on it.\nYou cannot swim until your card has a sticker.\nStudents who live in residence get the pass free. They can skip Step 3.",
+      "questions": [
+        {
+          "q": "What must every student do before swimming for the first time?",
+          "opts": [
+            "Have a sticker added to their card",
+            "Pay twenty-five dollars at the pool",
+            "Show a receipt to the pool staff",
+            "Live in a student residence"
+          ],
+          "skill": "detail",
+          "why": "Step 4 and the note say no one can swim until their card has a sticker from the pool desk. The fee is paid online, and residence students do not pay."
+        },
+        {
+          "q": "What is true about students who live in residence?",
+          "opts": [
+            "They do not pay for a pass.",
+            "They do not need a student card.",
+            "They sign up at the pool desk.",
+            "They get a pass for every term."
+          ],
+          "skill": "detail",
+          "why": "Residence students 'get the pass free' and 'can skip Step 3', the payment step. They still follow the other steps."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "transport",
+      "title": "Timetable at the campus dock",
+      "body": "# Campus Dock to Harbor Island Ferry (Monday to Friday)\nLeaves Campus Dock | Arrives Harbor Island | Notes\n7:15 a.m. | 7:40 a.m. | -\n9:00 a.m. | 9:25 a.m. | -\n12:30 p.m. | 12:55 p.m. | No bikes\n4:45 p.m. | 5:10 p.m. | -\n6:30 p.m. | 6:55 p.m. | Last ferry\nThe ferry is free with a student card.\nWeekend times are different. See the notice board at the dock.",
+      "questions": [
+        {
+          "q": "Which ferry can a student with a bicycle NOT take?",
+          "opts": [
+            "The 12:30 p.m. ferry",
+            "The 9:00 a.m. ferry",
+            "The 4:45 p.m. ferry",
+            "The 6:30 p.m. ferry"
+          ],
+          "skill": "detail",
+          "why": "The note 'No bikes' appears only next to the 12:30 p.m. departure."
+        },
+        {
+          "q": "How long does the trip to Harbor Island take?",
+          "opts": [
+            "About 25 minutes",
+            "About 15 minutes",
+            "About 40 minutes",
+            "About an hour"
+          ],
+          "skill": "detail",
+          "why": "Every ferry arrives 25 minutes after it leaves, for example 7:15 to 7:40."
+        },
+        {
+          "q": "What does the timetable suggest about Saturdays?",
+          "opts": [
+            "The ferry may leave at other times.",
+            "The ferry does not run at all.",
+            "Students must pay for the ferry.",
+            "The last ferry leaves at 6:30 p.m."
+          ],
+          "skill": "inference",
+          "why": "The timetable is for Monday to Friday and says 'Weekend times are different', so Saturday departures may not match. It does not say there is no weekend service."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "earthquake-resistant buildings",
+      "text": "Engineers cannot prevent earthquakes, but they can design buildings that survive them. One common [approach] is base isolation, in [which] a building rests on flexible [bearings] rather than directly on the [ground]. When the earth shakes, these [pads] absorb much of the [motion], so the structure above moves [far] less. Tall towers may [also] contain heavy dampers that [swing] against the building's sway, [reducing] the movement felt by people inside.",
+      "why": [
+        "Noun after 'one common'; base isolation is a method, or approach.",
+        "Relative pronoun after the preposition 'in'; 'in which' refers to base isolation.",
+        "Plural noun after 'flexible'; a building rests on bearings, as 'these pads' later confirms.",
+        "Contrasted with the bearings: without isolation, a building sits directly on the ground.",
+        "Plural noun after 'these' referring back to the flexible bearings.",
+        "Noun after 'much of the'; the pads absorb the shaking movement.",
+        "Intensifier before the comparative 'less'; 'far less' means much less.",
+        "Adverb between 'may' and 'contain', adding a second technique.",
+        "Verb for 'dampers'; a heavy weight moves back and forth against the sway.",
+        "Present participle introducing the result of the dampers' movement."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "education",
+      "title": "Learning Through Independence",
+      "text": "In the early twentieth century, the Italian physician Maria Montessori developed an approach to education that still shapes many schools today. After working with young children in a poor district of Rome, she concluded that children learn most effectively not by listening to an adult but by engaging actively with their surroundings.\n\nSeveral features distinguish a Montessori classroom. Children of different ages, typically spanning three years, share one room, so younger pupils observe older ones, and older pupils reinforce their own knowledge by helping. Instead of rows of desks facing a teacher, the room contains carefully designed materials on low shelves, and children choose which activity to pursue and for how long. Many materials are self-correcting: a set of wooden cylinders, for instance, fits into its block only when each piece is placed in the right hole, so a child can detect and fix a mistake without being told.\n\nThe teacher's role shifts accordingly. Rather than lecturing the whole class, the teacher observes each child closely and introduces new materials when the child seems ready.\n\nCritics have questioned whether so much freedom suits every learner, and studies comparing Montessori and conventional schools have produced mixed results. Nevertheless, ideas once considered unusual, such as learning by doing, are now widely accepted.",
+      "questions": [
+        {
+          "q": "According to the passage, what led Montessori to her view of how children learn?",
+          "opts": [
+            "Her own work with children in Rome",
+            "Her unhappiness with medical work",
+            "Studies comparing types of schools",
+            "Complaints from classroom teachers"
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says she reached her conclusion 'after working with young children in a poor district of Rome'. Comparison studies are mentioned only later, as evidence about her method."
+        },
+        {
+          "q": "What can be inferred about mixed-age classrooms?",
+          "opts": [
+            "Both younger and older pupils are expected to gain.",
+            "Older pupils spend most of their time teaching.",
+            "They make it harder for teachers to watch pupils.",
+            "They were common in Italy before Montessori."
+          ],
+          "skill": "inference",
+          "why": "Younger pupils learn by observing older ones, while older pupils 'reinforce their own knowledge by helping', so the arrangement is meant to benefit both groups. Nothing suggests helping takes most of their time."
+        },
+        {
+          "q": "Why does the author mention a set of wooden cylinders?",
+          "opts": [
+            "To show how a child can find errors alone",
+            "To show that the materials are expensive",
+            "To explain how older pupils help younger ones",
+            "To describe a toy used only by the youngest pupils"
+          ],
+          "skill": "function",
+          "why": "The cylinders illustrate 'self-correcting' materials: a piece fits only in the right hole, so the child can 'detect and fix a mistake without being told'."
+        },
+        {
+          "q": "The word \"conventional\" in the passage is closest in meaning to",
+          "opts": [
+            "traditional",
+            "private",
+            "successful",
+            "modern"
+          ],
+          "skill": "vocabulary",
+          "why": "Conventional schools are contrasted with Montessori schools, meaning ordinary, traditional schools that follow the usual teacher-led approach."
+        },
+        {
+          "q": "How does the author present the research on Montessori schools?",
+          "opts": [
+            "As not clearly showing that they are better",
+            "As proving the method works for every child",
+            "As showing that ordinary schools do better",
+            "As too limited to be taken seriously"
+          ],
+          "skill": "attitude",
+          "why": "The studies 'have produced mixed results', so they neither prove nor disprove the method's advantage. The author does not dismiss the research."
+        }
+      ]
+    }
+  ]
+}

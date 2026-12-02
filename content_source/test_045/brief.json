@@ -1,0 +1,172 @@
+{
+ "number": 45,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "technology",
+     "topic": "the zipper"
+    },
+    {
+     "discipline": "history",
+     "topic": "the postal service"
+    }
+   ],
+   "daily": [
+    {
+     "format": "social_post",
+     "subject": "a question to a community group with replies"
+    },
+    {
+     "format": "email",
+     "subject": "a reply to a complaint or request"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "art history",
+     "topic": "landscape painting"
+    },
+    {
+     "discipline": "climate and weather",
+     "topic": "tornado formation"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "zoology",
+     "topic": "dolphin sleep"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "how to use a shared machine"
+    },
+    {
+     "format": "email",
+     "subject": "a reply to a complaint or request"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "medicine and health",
+     "topic": "prosthetic limbs"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "astronomy",
+     "topic": "how stars are born"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "student and coach",
+     "situation": "one speaker changes their mind after new information"
+    },
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "one speaker changes their mind after new information"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a train station announcement",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a sports coach before practice",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "an orientation leader to new students",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "chemistry",
+     "topic": "how soap cleans"
+    },
+    {
+     "discipline": "biology",
+     "topic": "how octopuses change color"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and career counselor",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a sports coach before practice",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "a service disruption and what to do"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two roommates",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and coach",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "sociology",
+     "topic": "role conflict"
+    },
+    {
+     "discipline": "agriculture and food science",
+     "topic": "food fermentation traditions"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "request information about a part-time job at the campus bookstore",
+  "discussion": {
+   "course": "Library Science",
+   "question": "whether printed books still matter in a digital age"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student at a computer lab orientation listening to the technician",
+  "interview_topic": "Consumer choices and ethics"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just started work as a barista at the campus café. Listen to your supervisor and repeat what she says.",
+    "voice": "us_f2",
+    "sentences": [
+      "Welcome to the café team, Jordan.",
+      "Always wash your hands before your shift.",
+      "We start making drinks at seven thirty sharp.",
+      "Check the dates on the milk every morning before we open.",
+      "If a customer asks for oat milk, there's an extra charge of fifty cents.",
+      "The cups that are kept on the top shelf are only for iced drinks.",
+      "When it gets really busy at lunchtime, focus on getting the orders right rather than working fast."
+    ]
+  },
+  "interview": {
+    "topic": "Social media use",
+    "voice": "au_f1",
+    "intro": "Hi, and thanks for taking part in our study on how students use social media. I'll ask you four questions. Just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To start with, which social media apps do you use most often, and roughly how much time do you spend on them on a typical day?",
+        "function": "personal experience",
+        "model": "I mostly use two apps: one for photos and short videos, and a messaging app to keep in touch with my family and friends. On a typical day, I probably spend around two hours on them altogether, although it's split into lots of short moments, like when I'm waiting for the bus or taking a break from studying. In the evening I sometimes watch videos for longer than I planned. I've actually started checking the screen-time report on my phone, and it's usually a bit higher than I expect. So I'm trying to cut down a little.",
+        "stronger": "The two I use most are a photo and video app and a messaging app, which is really how my family stays in touch, since we're spread across three countries. If I'm honest, I spend about two hours a day on them, but it rarely feels like that, because it's broken up into dozens of tiny moments, while I'm queuing for coffee or between lectures. The evenings are the dangerous part. I'll open the app to check one thing and look up forty minutes later. A few weeks ago I turned on the daily screen-time report, and seeing the actual number was a bit of a wake-up call, so now I'm trying to keep it under ninety minutes.",
+        "tips": [
+          "Answer both parts: which apps and how much time.",
+          "Approximate language such as 'around', 'about' or 'roughly' sounds natural for estimates.",
+          "Add one honest detail, for example when you use the apps most, to make the answer personal."
+        ]
+      },
+      {
+        "q": "Some people keep their social media accounts private, while others share everything publicly. Which would you choose for yourself, and for what reasons?",
+        "function": "preference",
+        "model": "I prefer keeping my accounts private. The main reason is that I like to control who sees my photos and posts. I share things like family dinners or trips with friends, and I don't want strangers looking at them. Another reason is my future career. I know that some employers look at candidates' social media, and I don't want an old post to cause problems. Of course, people who are artists or who run a small business probably need public accounts to reach more people. But for me, private is more comfortable.",
+        "stronger": "I'd definitely choose private. For me, social media is about staying close to people I actually know, so I don't see the point of letting strangers scroll through my family photos. There's also a practical side. Employers increasingly look people up online, and something I posted as a teenager could easily be taken out of context years later. Keeping things private gives me a bit of breathing room. That said, I completely understand why some people go public. A friend of mine sells handmade jewelry, and her public account is basically her shop window. So I'd say it depends on what you're using it for, but for personal use, private makes far more sense.",
+        "tips": [
+          "State your preference clearly in the first sentence.",
+          "Give two different reasons, such as privacy and future employers.",
+          "Mention a situation where the other choice makes sense to show balanced thinking."
+        ]
+      },
+      {
+        "q": "Many schools now ban phones during the school day, partly because of social media. Is that a sensible policy, in your view, and what makes you say so?",
+        "function": "opinion",
+        "model": "I think it's mostly a good idea, especially for younger students. When I was in high school, many of my classmates checked their phones all the time, even during lessons, and it was obvious they weren't paying attention. Social media apps are designed to keep you scrolling, so it's very hard for teenagers to ignore them. A ban during class time removes that temptation. However, I don't think phones should be completely forbidden. Students might need to contact their parents in an emergency. So my ideal rule would be phones in lockers during lessons, but available at lunch.",
+        "stronger": "On the whole, I'm in favor, at least during lessons. These apps are deliberately built to grab attention, so asking a fourteen-year-old to simply ignore the notifications is a bit unrealistic. In my old school, phones were banned in classrooms in my final year, and the difference was noticeable. People actually talked to each other at break instead of staring at screens. Having said that, I'd stop short of a total ban. Parents reasonably want to reach their kids, and learning to manage technology is a skill in itself. So rather than pretending phones don't exist, I think schools should keep them out of lessons and use the rest of the time to teach students how to use them sensibly.",
+        "tips": [
+          "Give a clear position, even if it is a qualified one such as 'mostly yes'.",
+          "Support it with an example from your own school experience.",
+          "Finish with the rule you would choose, so the answer ends with a concrete proposal."
+        ]
+      },
+      {
+        "q": "Some people say social media has made us more connected but also lonelier. How would you evaluate that claim, and do you think people will use social media differently in the future?",
+        "function": "evaluation",
+        "model": "I think the claim is partly true. Social media definitely helps us stay connected with people who live far away. For example, I can talk to my cousins abroad every week. But it can also make people feel lonely, because they compare their lives with the perfect pictures they see online, and they spend less time meeting friends in person. In the future, I think people will become more careful. Many of my friends already take breaks from social media or delete apps during exams. So I expect people will use it in a more balanced way.",
+        "stronger": "I think there's real truth in both halves of that statement, and they're not actually contradictory. Social media is brilliant at maintaining relationships across distance. I speak to my cousins in Canada every week, which would have been unthinkable for my parents' generation. The loneliness comes when it starts replacing face-to-face contact instead of adding to it, and when people measure their ordinary lives against everyone else's highlights. As for the future, I suspect we'll see a gradual shift toward smaller, private groups rather than broadcasting to hundreds of followers. Among my friends, that's already happening. People seem to be getting tired of performing for an audience, and they want something closer to real conversation.",
+        "tips": [
+          "Evaluate the claim rather than simply agreeing: say which part is true and why.",
+          "Answer the second question about the future with careful language such as 'I suspect' or 'I expect'.",
+          "Use a short personal example to support each half of your answer."
+        ]
+      }
+    ]
+  }
+}

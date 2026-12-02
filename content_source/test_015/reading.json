@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "astronomy",
+      "text": "Mars is often called the Red Planet because of its distinctive color. The reddish tint [comes] from iron oxide, the [same] compound that forms rust [on] old metal on Earth. Fine [dust] [rich] in this mineral [covers] much of the surface, [and] strong winds regularly lift it [into] the thin atmosphere. As a [result], even the Martian sky [often] appears pinkish or butterscotch in color. Scientists still debate exactly how the iron was oxidized billions of years ago.",
+      "why": [
+        "Singular verb for 'the reddish tint'; a color 'comes from' a substance.",
+        "Fixed pattern 'the same ... that': Martian iron oxide is identical to rust on Earth.",
+        "Preposition of place: rust forms on the surface of old metal.",
+        "A fine, powdery material that covers a surface and can be lifted by wind.",
+        "Adjective in the pattern 'rich in' something: the dust contains a lot of the mineral.",
+        "Singular verb for 'dust'; dust 'covers' a surface.",
+        "Conjunction joining two complete clauses about the dust.",
+        "Preposition of movement after 'lift it': the wind carries dust up into the air.",
+        "Fixed linking phrase 'As a result' introducing a consequence.",
+        "Adverb of frequency before the verb 'appears'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "chemistry",
+      "text": "Crystallization is the process by which atoms or molecules arrange themselves into a highly ordered structure. It [often] begins when a liquid solution [holds] more dissolved material [than] it can normally keep [at] a given temperature. Particles then [begin] to gather around tiny [starting] points called nuclei. If the solution [cools] slowly, the particles have [time] to settle into their [proper] positions, and large, well-formed crystals [result]. Rapid cooling, by contrast, usually produces many small crystals.",
+      "why": [
+        "Adverb of frequency placed before the main verb 'begins'.",
+        "Singular verb for 'a liquid solution'; a solution 'holds' dissolved material.",
+        "Comparative 'more ... than' completes the comparison.",
+        "Preposition in the expression 'at a given temperature'.",
+        "Verb followed by an infinitive: particles 'begin to gather'.",
+        "Collocation 'starting points': the nuclei are where crystals first form.",
+        "Verb for 'the solution'; slow cooling contrasts with 'rapid cooling' later.",
+        "'Have time to' do something: slow cooling gives particles the chance to settle.",
+        "Collocation 'proper positions': each particle goes to its correct place in the structure.",
+        "Intransitive verb meaning 'are produced as a consequence', matching 'produces' in the next sentence."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "volunteering",
+      "title": "Flyer on a residence hall noticeboard",
+      "body": "# Volunteers Wanted: Mill Creek Clean-Up Day\nSaturday, April 12 | 9:00 a.m.–1:00 p.m.\nThe Halverson University Green Society needs 40 volunteers to clear litter and plant native shrubs along the Mill Creek trail.\n- No experience needed. Gloves, tools and water are provided.\n- Wear sturdy shoes, as the creek bank can be muddy.\n- Volunteers under 18 must bring a signed permission form.\n- Meet at the boathouse parking lot. A free shuttle leaves the Student Center at 8:30 a.m.\n**Sign up by Wednesday, April 9**, on the Green Society webpage so that we can order the right number of lunches. Everyone who stays until 1:00 gets a free lunch and a Green Society T-shirt.\nIn case of heavy rain, the event moves to Saturday, April 19.",
+      "questions": [
+        {
+          "q": "Why are volunteers asked to sign up by April 9?",
+          "opts": [
+            "The organizers need to know how much food to order.",
+            "The shuttle from the Student Center has limited seats.",
+            "Permission forms must be checked before the event.",
+            "The event might be moved to a different Saturday."
+          ],
+          "skill": "purpose",
+          "why": "The flyer asks people to sign up by April 9 'so that we can order the right number of lunches'. Seats on the shuttle are not said to be limited, and the rain date has nothing to do with the sign-up deadline."
+        },
+        {
+          "q": "What can be inferred about a volunteer who leaves the event at 11:00 a.m.?",
+          "opts": [
+            "They will miss out on the lunch and the T-shirt.",
+            "They will need to bring a signed permission form.",
+            "They will have to provide their own gloves and tools.",
+            "They will be asked to return on April 19 to finish."
+          ],
+          "skill": "inference",
+          "why": "Only 'everyone who stays until 1:00' receives a free lunch and a T-shirt, so someone leaving at 11:00 will not get them. Permission forms are for volunteers under 18, and gloves and tools are provided for everyone."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "shared housing",
+      "title": "Group chat between three roommates",
+      "body": "Priya: OK, new chore plan now that Marco has moved out. There are only three of us, so we need to split up his jobs.\nJonah: He did the trash and recycling, right? I can take those. They're collected on Tuesdays, and I'm up early that day for my eight o'clock class anyway.\nPriya: Perfect. That leaves the bathroom. I already do the kitchen, so...\nLin: I'll do the bathroom, but only every other week. I'm at my sister's every second weekend.\nPriya: Fair enough. I'll cover the weeks you're away, then.\nJonah: What about vacuuming? To be honest, Marco never actually did it.\nLin: Ha, true. Let's just do it together whenever we have people over.\nPriya: Works for me. I'll put the new list on the fridge tonight.",
+      "questions": [
+        {
+          "q": "Why did Priya start the conversation?",
+          "opts": [
+            "To share out tasks that a former roommate used to do",
+            "To complain that Marco never did any of the vacuuming",
+            "To ask her roommates to help her find a new tenant",
+            "To plan a time when they could invite friends over"
+          ],
+          "skill": "purpose",
+          "why": "Priya opens by saying they need a new chore plan now that Marco has moved out and that 'we need to split up his jobs'. It is Jonah, not Priya, who mentions that Marco never vacuumed."
+        },
+        {
+          "q": "Why does Jonah offer to take care of the trash and recycling?",
+          "opts": [
+            "He is already awake early on the collection day.",
+            "He would rather not clean the bathroom himself.",
+            "Marco asked him to take over those particular jobs.",
+            "His room is the closest one to the recycling bins."
+          ],
+          "skill": "detail",
+          "why": "Jonah explains that the trash is collected on Tuesdays and that he is 'up early that day' for an eight o'clock class. He says nothing about disliking bathroom cleaning or about Marco's wishes."
+        },
+        {
+          "q": "What can be inferred about how the bathroom will be cleaned?",
+          "opts": [
+            "Priya and Lin will take turns, week by week.",
+            "Lin will clean it every week from now on.",
+            "Jonah will do it when Priya is busy in the kitchen.",
+            "It will be cleaned only before guests arrive."
+          ],
+          "skill": "inference",
+          "why": "Lin will clean the bathroom 'every other week', and Priya will 'cover the weeks you're away', so the two of them alternate. Cleaning before guests is the plan for vacuuming, not for the bathroom."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "biology",
+      "title": "Flowers of the Night",
+      "text": "Most people picture bees and butterflies when they think of pollination, but many plants rely on animals that work after dark. Flowers pollinated at night tend to share a set of features that would be pointless in daylight. Because color is hard to see in the dark, they are usually white or pale, which makes them stand out in moonlight, and they advertise themselves mainly through strong scents released in the evening.\n\nBats and moths, two of the best-known night pollinators, nevertheless favor different designs. Bat-pollinated flowers, such as those of many agaves and the baobab tree, are large and sturdy enough to withstand a visitor that may weigh as much as a small bird. They often hang below or stand clear of the leaves, giving a flying bat easy access, and they produce large quantities of nectar to satisfy an animal with high energy needs. Their smell is frequently musty or fruity rather than sweet.\n\nMoth flowers, by contrast, are often slender tubes with nectar hidden at the bottom, reachable only by an insect with a long tongue. Studying a Madagascan orchid whose tube was roughly thirty centimeters deep, Charles Darwin predicted that a moth with an equally long tongue must exist. His prediction was confirmed decades later, when such a moth was discovered.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, why are flowers that open at night usually white or pale?",
+          "opts": [
+            "Light colors can still be seen in dim light.",
+            "Pale petals give off a stronger scent at night.",
+            "Bright colors would attract daytime insects instead.",
+            "Pale flowers need less energy from the plant to produce."
+          ],
+          "skill": "detail",
+          "why": "The passage says color is hard to see in the dark and that white or pale petals 'stand out in moonlight'. Scent is a separate feature, and nothing is said about daytime insects or energy costs."
+        },
+        {
+          "q": "The word \"withstand\" in the passage is closest in meaning to",
+          "opts": [
+            "tolerate",
+            "attract",
+            "notice",
+            "feed"
+          ],
+          "skill": "vocabulary",
+          "why": "Bat flowers must be 'sturdy enough to withstand' a heavy visitor, that is, strong enough to tolerate its weight without being damaged."
+        },
+        {
+          "q": "Why does the author mention that a bat may weigh as much as a small bird?",
+          "opts": [
+            "To explain why bat flowers must be strongly built",
+            "To show that bats are larger than most moths",
+            "To suggest that birds also visit flowers at night",
+            "To compare how well bats and birds can fly"
+          ],
+          "skill": "function",
+          "why": "The weight is given as the reason the flowers are 'large and sturdy enough to withstand' their visitors. Bats may well be larger than moths, but that is not the point the comparison makes."
+        },
+        {
+          "q": "What can be inferred about a night flower with a sweet scent and a long, narrow tube?",
+          "opts": [
+            "It is more likely to be pollinated by moths than by bats.",
+            "It probably stays closed until the sun has fully risen.",
+            "It is probably too fragile for any animal to land on.",
+            "It probably produces more nectar than bat flowers do."
+          ],
+          "skill": "inference",
+          "why": "Bat flowers usually smell musty or fruity 'rather than sweet', while moth flowers are 'slender tubes' with nectar at the bottom. A sweet-smelling, tube-shaped flower therefore matches the moth design."
+        },
+        {
+          "q": "Why does the author mention Charles Darwin's prediction?",
+          "opts": [
+            "To show how closely a pollinator can be matched to a flower",
+            "To argue that moths matter more than bats as pollinators",
+            "To suggest that such orchids grow only in Madagascar",
+            "To explain why the flowers that moths visit are pale"
+          ],
+          "skill": "purpose",
+          "why": "Darwin reasoned from the depth of the orchid's tube that a moth with an equally long tongue had to exist, and he was proved right. The example shows how precisely flower and pollinator fit each other."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "sociology",
+      "title": "Friends of Friends",
+      "text": "Most people assume that their closest friends are the most useful contacts when they need something, such as a new job. In 1973, the American sociologist Mark Granovetter published a study that challenged this idea. He interviewed professionals in a Boston suburb who had recently changed jobs and asked how they had learned about the openings. Many had heard of the position from someone they saw only occasionally, and few had been told by a close friend.\n\nGranovetter called relationships of this kind weak ties: acquaintances and former colleagues. His reasoning concerned information. Close friends tend to know one another, move in the same circles and therefore share most of the same news. A person's acquaintances, in contrast, belong to other circles, so they are more likely to hear about things the person has never heard of. A weak tie can thus act as a bridge between otherwise separate groups.\n\nThe argument should not be pushed too far. Strong ties remain far more reliable when what people need is emotional support or practical help in a crisis, and people usually choose whom to turn to accordingly. The lesson is narrower: for finding out something new, a wide network of casual contacts can be worth more than a small circle of close friends.",
+      "questions": [
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Casual acquaintances can supply news that close friends often cannot.",
+            "Close friends are less trustworthy than strangers when people look for work.",
+            "Most professionals find new jobs through newspaper advertisements.",
+            "A large network of contacts is always better than a few friends."
+          ],
+          "skill": "main_idea",
+          "why": "The passage reports Granovetter's finding that people often learn of opportunities through weak ties, because acquaintances know different things from close friends. It does not say friends are untrustworthy, and it warns against claiming that wide networks are better for every purpose."
+        },
+        {
+          "q": "According to paragraph 2, why are acquaintances more likely than close friends to bring a person new information?",
+          "opts": [
+            "They belong to other circles and so hear different news.",
+            "They have more free time to look for job openings.",
+            "They know more about the job market than friends do.",
+            "They are more willing to share news with strangers."
+          ],
+          "skill": "relationship",
+          "why": "Close friends 'move in the same circles' and share the same news, whereas acquaintances 'belong to other circles'. The passage does not mention free time, expertise or willingness to share."
+        },
+        {
+          "q": "What can be inferred about a person whose close friends all know one another?",
+          "opts": [
+            "That person may keep hearing the same news from different people.",
+            "That person will find it easy to hear about unusual openings.",
+            "That person probably has no acquaintances outside the group.",
+            "That person is likely to receive less support in a crisis."
+          ],
+          "skill": "inference",
+          "why": "Because close friends who know one another 'share most of the same news', the information reaching such a person overlaps. The passage says strong ties are the most reliable in a crisis, so the idea that such a person gets less support reverses its point."
+        },
+        {
+          "q": "Why does the author say that the argument \"should not be pushed too far\"?",
+          "opts": [
+            "To point out that weak ties are not better for every purpose",
+            "To suggest that Granovetter's study was badly designed",
+            "To argue that close friends matter less than people think",
+            "To warn that acquaintances cannot be trusted with news"
+          ],
+          "skill": "function",
+          "why": "The sentence is followed by the reminder that strong ties are 'far more reliable' for emotional and practical support. The author is limiting the claim, not criticizing the study or the value of friends."
+        },
+        {
+          "q": "The word \"accordingly\" in the passage is closest in meaning to",
+          "opts": [
+            "appropriately",
+            "immediately",
+            "differently",
+            "cautiously"
+          ],
+          "skill": "vocabulary",
+          "why": "People choose whom to turn to 'accordingly', that is, in a way that suits what they need: support from close friends in a crisis. The closest meaning is appropriately."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "agriculture and food science",
+      "text": "The Green Revolution was a period of rapid growth in farm output that began in the middle of the twentieth century. Plant breeders [developed] new varieties of wheat and rice [that] produced far more grain [per] plant. These crops, [however], needed large amounts [of] fertilizer and water [to] reach their full yield. In countries [such] as India and Mexico, harvests [rose] sharply, and the risk of [food] shortages fell. Critics later pointed [out] that the new methods also caused problems for soil and water supplies.",
+      "why": [
+        "Past tense verb for 'plant breeders'; breeders 'develop' new varieties.",
+        "Relative pronoun introducing a clause about the new varieties.",
+        "Preposition meaning 'for each': more grain per plant.",
+        "Linking word between commas showing contrast with the benefit just described.",
+        "'Large amounts of' something: the quantity phrase needs 'of'.",
+        "Infinitive of purpose: the inputs were needed in order to reach the full yield.",
+        "Fixed phrase 'such as' introducing examples.",
+        "Past tense of 'rise'; harvests went up sharply.",
+        "Collocation 'food shortages', linked to the size of harvests.",
+        "Phrasal verb 'point out', meaning to mention a problem."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "campus facilities",
+      "title": "Notice on the door of a campus computer lab",
+      "body": "# Kessler Library Computer Lab: New Hours\nFrom Monday, October 6, the computer lab on the ground floor will open at 10 a.m. instead of 8 a.m. on weekdays. It will now close at 11 p.m. instead of 9 p.m.\nWeekend hours (noon–6 p.m.) will stay the same.\nThis change follows a student survey in which most students said they use the lab in the evening.\nNeed a computer before 10 a.m.? Laptops can be borrowed from the main desk on the first floor.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the notice?",
+          "opts": [
+            "To say that the lab will open and close later on weekdays",
+            "To announce that the lab will now be closed at weekends",
+            "To ask students to fill in a survey about using the lab",
+            "To explain how students can buy a laptop at the main desk"
+          ],
+          "skill": "main_idea",
+          "why": "The notice explains that on weekdays the lab will open at 10 a.m. instead of 8 a.m. and close at 11 p.m. instead of 9 p.m. The survey has already happened, and weekend hours stay the same."
+        },
+        {
+          "q": "A student needs a computer at 8:30 a.m. on a Tuesday in October. What should she do?",
+          "opts": [
+            "Borrow a laptop from the desk on the first floor",
+            "Use a computer in the lab on the ground floor",
+            "Wait until the lab opens at noon that day",
+            "Come back to the lab at the weekend instead"
+          ],
+          "skill": "detail",
+          "why": "On weekdays the lab will not open until 10 a.m., but 'laptops can be borrowed from the main desk on the first floor'. Noon is the opening time only at weekends."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "academic support",
+      "title": "Webpage: Writing Center FAQ",
+      "body": "# Writing Center: Frequently Asked Questions\n**Who can use the Writing Center?**\nAll students, from first year to graduate level.\n**Do I need an appointment?**\nAppointments are recommended. You can book a 30-minute session online. Drop-in visits are possible on Fridays only.\n**Will a tutor correct my essay for me?**\nNo. Tutors help you plan, organize and improve your writing, but they will not edit or correct it for you.\n**What should I bring?**\nYour assignment instructions and your draft, either printed or on a laptop.\n**Is there a cost?**\nNo. Sessions are free. However, if you miss two booked sessions without cancelling, you will not be able to book online for the rest of the term.",
+      "questions": [
+        {
+          "q": "What is true about drop-in visits?",
+          "opts": [
+            "They are possible on one day of the week.",
+            "They last for thirty minutes at most.",
+            "They are only for graduate students.",
+            "They must be booked online in advance."
+          ],
+          "skill": "detail",
+          "why": "The page says 'Drop-in visits are possible on Fridays only.' The thirty-minute length is given for booked sessions, and all students can use the center."
+        },
+        {
+          "q": "What can a student expect a tutor to do?",
+          "opts": [
+            "Help make the essay better organized",
+            "Correct the grammar mistakes in the draft",
+            "Print a copy of the draft for the session",
+            "Explain the assignment instructions to them"
+          ],
+          "skill": "detail",
+          "why": "Tutors 'help you plan, organize and improve your writing' but 'will not edit or correct it'. Students bring the instructions and draft themselves."
+        },
+        {
+          "q": "What will probably happen to a student who misses two booked sessions without cancelling?",
+          "opts": [
+            "The student will lose the ability to book online that term.",
+            "The student will have to pay for any future sessions.",
+            "The student will need to bring a printed copy of the draft.",
+            "The student will be removed from the course they are taking."
+          ],
+          "skill": "inference",
+          "why": "The page warns that after two missed sessions 'you will not be able to book online for the rest of the term'. Sessions stay free; no payment is mentioned."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "ecology",
+      "text": "Peatlands are wetlands in which dead plant material accumulates faster than it decays. Because the [ground] is waterlogged, oxygen is [scarce], and the microbes that [would] normally break down leaves and mosses [work] very slowly. Over millennia, this [partly] decomposed matter builds up into [thick] layers of peat. Although peatlands [cover] [only] about three percent of the land surface, they are estimated to hold more carbon than all the world's forests. When they are [drained] for farming, the peat dries out and [releases] its carbon as carbon dioxide.",
+      "why": [
+        "The surface of the land that is soaked with water; collocation with 'waterlogged'.",
+        "Adjective meaning 'in short supply', explaining why microbes are slowed.",
+        "Modal expressing what microbes do under normal conditions but not here.",
+        "Plural verb for 'the microbes'; microbes 'work slowly' when oxygen is lacking.",
+        "Adverb modifying 'decomposed': the matter has not fully broken down.",
+        "Adjective describing the size of the layers built up over a very long time.",
+        "Verb for 'peatlands' with an area as object: they 'cover' part of the land.",
+        "Adverb stressing a small amount, which sets up the contrast with 'Although'.",
+        "Passive participle after 'are': wetlands are drained, that is, water is removed.",
+        "Singular verb for 'the peat'; drying peat 'releases' carbon into the air."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "architecture",
+      "title": "Hanging by a Thread",
+      "text": "Of all bridge designs, the suspension bridge is the one that can span the greatest distances. Its principle is deceptively simple. Two main cables are draped over tall towers and anchored at each end in massive blocks of concrete or in solid rock. From these cables hang vertical steel rods, called suspenders, which carry the roadway, or deck. The weight of the deck and its traffic passes up through the suspenders into the cables, which carry it to the tops of the towers and, at either end, to the anchorages.\n\nThe design is efficient because the cables work only in tension. A slender steel member that would buckle if it were pushed can carry an enormous load when it is pulled, so the cables can be remarkably thin for what they support. Each main cable is usually built up on site from thousands of parallel wires, so the failure of any single wire hardly matters.\n\nLightness, however, has a price. In 1940, only months after it opened, the Tacoma Narrows Bridge in Washington State twisted itself apart in a wind of moderate strength. Its engineers had underestimated how a thin, flexible deck could interact with steady wind. Today, designs are tested as scale models in wind tunnels, and decks are shaped to let air flow smoothly around and through them.",
+      "questions": [
+        {
+          "q": "The word \"deceptively\" in the passage is closest in meaning to",
+          "opts": [
+            "misleadingly",
+            "elegantly",
+            "genuinely",
+            "originally"
+          ],
+          "skill": "vocabulary",
+          "why": "A principle that is 'deceptively simple' looks simpler than it really is, so it is misleadingly simple. The detailed explanation that follows shows that the design involves more than first appears."
+        },
+        {
+          "q": "According to paragraph 1, what is the role of the anchorages?",
+          "opts": [
+            "They secure the ends of the main cables.",
+            "They hold up the towers from underneath.",
+            "They take the weight of the suspenders directly.",
+            "They join the deck to the land at each bank."
+          ],
+          "skill": "detail",
+          "why": "The cables are 'anchored at each end in massive blocks of concrete or in solid rock', and the load reaches the anchorages through the cables. The suspenders hang from the cables, not from the anchorages."
+        },
+        {
+          "q": "According to the passage, why can the cables of a suspension bridge be so thin?",
+          "opts": [
+            "A member that is only pulled does not risk buckling.",
+            "Steel wires are far stronger than solid steel rods.",
+            "The towers support most of the weight of the deck.",
+            "Thousands of wires weigh almost nothing in total."
+          ],
+          "skill": "relationship",
+          "why": "Because the cables 'work only in tension', they avoid buckling, which would happen 'if it were pushed', and so can carry huge loads while staying thin. The passage does not compare wires with solid rods."
+        },
+        {
+          "q": "What does the author imply by saying that the failure of a single wire hardly matters?",
+          "opts": [
+            "The cable's strength does not rely on any one part.",
+            "Single wires break regularly during normal use.",
+            "Broken wires are replaced during each inspection.",
+            "Cables made from one thick wire were tried first."
+          ],
+          "skill": "inference",
+          "why": "A cable built from thousands of parallel wires shares the load among them, so losing one makes little difference. The passage says nothing about how often wires break or how they are replaced."
+        },
+        {
+          "q": "Why does the author mention the Tacoma Narrows Bridge?",
+          "opts": [
+            "To illustrate a danger of a light, flexible design",
+            "To show that early bridges could not carry heavy traffic",
+            "To explain why modern decks are made much heavier",
+            "To argue that wind tunnels make testing unnecessary"
+          ],
+          "skill": "function",
+          "why": "The paragraph opens 'Lightness, however, has a price', and the bridge is the example: its thin, flexible deck was torn apart by a moderate wind. Modern decks are shaped to let air pass, not simply made heavier."
+        }
+      ]
+    }
+  ]
+}

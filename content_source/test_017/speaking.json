@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just started working at the campus bookstore. Listen to the manager and repeat what he says.",
+    "voice": "us_m2",
+    "sentences": [
+      "Welcome to the campus bookstore.",
+      "Your first shift starts at nine.",
+      "Please wear your name badge at all times.",
+      "Textbooks are shelved by department and then by course.",
+      "If a student asks for a book we don't have, check the online catalog.",
+      "We accept returns within two weeks, as long as the customer still has the receipt.",
+      "During the first week of term, when the lines get really long, we'll open the second register near the back."
+    ]
+  },
+  "interview": {
+    "topic": "Managing time",
+    "voice": "au_f1",
+    "intro": "Thanks for taking part in our study on how students organize their time. I'll ask you four questions, and you'll have about forty-five seconds for each answer.",
+    "questions": [
+      {
+        "q": "Let's start with your routine. How do you usually plan your week, and do you use anything in particular, like a calendar or an app, to keep track of things?",
+        "function": "personal experience",
+        "model": "I usually plan my week on Sunday evening. I sit down with my phone and put all my classes, assignments and shifts into a calendar app. I give each thing a different color, so I can see quickly how busy each day is. I also keep a short paper list on my desk with the three most important tasks for the day. Crossing things off that list makes me feel good. My system isn't perfect, and some weeks I forget to plan, but when I do it, I feel much less stressed.",
+        "stronger": "Sunday evening is my planning time. I spend about twenty minutes with my calendar app, blocking out classes, deadlines and my two shifts at the library, and I color-code everything so I can tell at a glance which days are going to be tight. The app handles the big picture, but for day-to-day tasks I still rely on a sticky note on my laptop with just three priorities. I've found that a long to-do list actually makes me procrastinate, whereas three items feel manageable. Honestly, the system falls apart when I skip the Sunday session, which tells me the planning itself matters more than the tool I use.",
+        "tips": [
+          "Answer both parts: how you plan and what tool you use.",
+          "Describe a specific moment in your routine, such as Sunday evening, to sound concrete.",
+          "Finish with a short comment on how well the system works for you."
+        ]
+      },
+      {
+        "q": "Some students like to work in long blocks of several hours, while others prefer short sessions with frequent breaks. Which way works better for you, and why?",
+        "function": "preference",
+        "model": "I prefer short sessions with regular breaks. I usually study for about forty minutes and then take a ten-minute break to walk around or get a drink. If I try to study for three hours without stopping, I lose concentration and start checking my phone. Short sessions help me stay focused, and the breaks give me something to look forward to. For example, when I studied for my chemistry exam, I did four short sessions a day, and I remembered much more than when I used to study all night.",
+        "stronger": "I'm definitely a short-session person. My rhythm is roughly forty minutes of focused work followed by a ten-minute break away from my desk. When I've tried marathon sessions, I notice that after the first hour I'm reading the same paragraph three times and absorbing nothing. Short blocks keep the pressure on, because I know a break is coming, and that makes it easier to resist my phone. The one exception is writing essays. Once I'm in the flow, stopping every forty minutes can break my train of thought, so I'll stretch the session. But for reviewing or memorizing, short and frequent wins every time.",
+        "tips": [
+          "State your preference in the first sentence.",
+          "Explain what happens when you use the other method, to make your reason clear.",
+          "An exception (for example, essay writing) shows more developed thinking."
+        ]
+      },
+      {
+        "q": "Many universities now offer workshops on time management. Do you think time management is a skill that can really be taught, or is it more a matter of personality?",
+        "function": "opinion",
+        "model": "I think time management can be taught, at least partly. Some people are naturally more organized, that's true. But many techniques are simple, like breaking a big project into small steps or setting your own deadlines before the real one. Nobody is born knowing these things. In my first year, I attended a workshop where we learned to estimate how long tasks really take. It changed the way I plan. Of course, a workshop alone isn't enough. You need to practice the techniques for a few weeks before they become habits.",
+        "stronger": "I'd say it's mostly teachable, although personality plays a role in how easily it comes to you. Some of my friends are naturally organized, but even they rely on techniques that someone showed them, like splitting a big assignment into smaller pieces with their own mini-deadlines. In my first year, a workshop taught me that I consistently underestimated how long reading took, roughly by half. Just knowing that made my plans far more realistic. Where workshops fall short is follow-up. People leave inspired, try the methods for a week, and slip back into old habits. So I think the skill can be taught, but it has to be practiced until it sticks.",
+        "tips": [
+          "Take a clear position, even if it is 'mostly teachable'.",
+          "Give one example of a technique that can be learned.",
+          "Mention a limitation to show balanced thinking."
+        ]
+      },
+      {
+        "q": "Some people say that being constantly connected through phones and messages makes it harder to manage time today than in the past. Others say technology makes it easier. What's your view?",
+        "function": "evaluation",
+        "model": "I think technology does both, but overall it makes time management harder for most people. On the positive side, we have calendars, reminders and apps that help us plan. These are really useful. However, phones also interrupt us all the time with messages and notifications. Every interruption breaks our concentration, and it takes time to focus again. In the past, people had fewer tools, but they also had fewer distractions. So I believe technology is helpful only if we control it, for example by turning off notifications when we study.",
+        "stronger": "I'd argue technology is a double-edged sword here. The planning tools are genuinely better than anything previous generations had: shared calendars, automatic reminders, apps that track how long tasks take. The problem is that the same device that organizes your day is also the one constantly interrupting it. Each notification only costs a few seconds, but getting back into deep concentration can take much longer, and those losses add up over a day. So I don't think technology itself makes things harder. It's that it shifts the challenge from organizing time to protecting attention. People who manage that, by silencing their phones or scheduling time for messages, probably do better than anyone could in the past.",
+        "tips": [
+          "Weigh both sides before giving your overall judgment.",
+          "Explain why interruptions matter, not just that they happen.",
+          "End with a condition or practical suggestion, such as turning off notifications."
+        ]
+      }
+    ]
+  }
+}

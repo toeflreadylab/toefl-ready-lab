@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "literature",
+      "text": "Fairy tales from very different cultures often share the same basic patterns. Events [frequently] happen in threes: three brothers set out on a journey, or a hero [must] pass three tests. The youngest [child], who is often [overlooked] by the family, usually succeeds in the task [that] defeated the older ones. Folklorists have [collected] thousands of such tales and [sorted] them into types, [which] allows scholars to compare versions of the [same] story across [continents].",
+      "why": [
+        "Adverb of frequency before the verb 'happen'; patterns of three occur often.",
+        "Modal of obligation before the base verb 'pass': the hero is required to pass the tests.",
+        "Noun after 'the youngest', referring back to the brothers and sisters in a family.",
+        "Passive participle after 'is often': the youngest is ignored or not noticed by the family.",
+        "Relative pronoun introducing a clause that describes 'the task'.",
+        "Present perfect participle after 'have'; folklorists have gathered thousands of tales.",
+        "Second participle joined by 'and': the tales were arranged 'into types'.",
+        "Relative pronoun after a comma, referring to the whole act of sorting tales into types.",
+        "Fixed phrase 'versions of the same story'; the story is compared with itself across regions.",
+        "Plural noun after 'across' naming very large areas of the world; it echoes 'very different cultures'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "linguistics",
+      "text": "Languages that descend from a common ancestor are grouped into families. English, for [example], belongs to the Indo-European family, [along] with Hindi, Persian and Spanish. Linguists [identify] such relationships by comparing basic [words], such as numbers and terms [for] family members, which are [rarely] borrowed from other languages. When [regular] sound correspondences appear across many of [these] words, chance can be ruled [out]. Some languages, [however], have no known relatives at all; Basque is the best-known example in Europe.",
+      "why": [
+        "Fixed phrase 'for example', introducing English as a case of a language family member.",
+        "Fixed phrase 'along with', adding other members of the same family.",
+        "Verb for the plural subject 'linguists'; they recognize relationships 'by comparing' words.",
+        "Plural noun after 'basic'; numbers and family terms are examples of basic vocabulary.",
+        "Preposition in 'terms for something': words used to name family members.",
+        "Adverb of frequency; basic words are seldom taken from other languages, which makes them reliable evidence.",
+        "Adjective before 'sound correspondences'; patterns that repeat systematically cannot be chance.",
+        "Demonstrative referring back to the basic words just mentioned; 'those' is also possible.",
+        "Phrasal verb 'rule out': chance can be excluded as an explanation.",
+        "Contrast marker set off by commas: unlike English, some languages have no relatives."
+      ],
+      "alt": { "8": ["those"] }
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "lost and found",
+      "title": "Post in the Westbrook Residence community group",
+      "body": "Priya Natarajan: **FOUND** this morning on the bench outside the Westbrook laundry room: a set of keys on a green lanyard with a small metal turtle attached. There's a bike-lock key and what looks like a mailbox key, but no room key.\n\nI didn't hand them in at the front desk because it closes at 5 p.m. on weekends, and I figured the owner might need them tonight. Send me a message describing anything else that's on the ring and I'll bring the keys to you. If nobody has claimed them by Monday, I'll leave them with the desk staff.",
+      "questions": [
+        {
+          "q": "Why did Priya decide not to take the keys to the front desk right away?",
+          "opts": [
+            "She thought the owner might want them after the desk closed.",
+            "The desk staff will not accept items found outside the building.",
+            "She expected to see the owner in the laundry room later that day.",
+            "The keys did not include a key to any room in the residence."
+          ],
+          "skill": "detail",
+          "why": "She explains that the desk 'closes at 5 p.m. on weekends' and that the owner 'might need them tonight'. The missing room key is mentioned only as part of the description."
+        },
+        {
+          "q": "Why does Priya most likely ask the owner to describe something else on the ring?",
+          "opts": [
+            "To check that she gives the keys to the right person",
+            "To help the desk staff label the keys correctly on Monday",
+            "Because the turtle makes it hard to tell whose keys they are",
+            "Because she wants to know which mailbox the small key opens"
+          ],
+          "skill": "inference",
+          "why": "Priya has already described the lanyard and the turtle publicly, so anyone could repeat those details. Asking about other items on the ring lets her confirm that the person really owns the keys."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "online shopping",
+      "title": "Order confirmation from an online furniture store",
+      "body": "# Larkspur Home and Study: Order Confirmation\nThank you, Mateo Ferreira. Your order was placed on 9 October.\nItem | Quantity | Price\nDesk mat, felt | 1 | $29.00\nDesk chair, grey | 1 | $79.00\nCable organizers, set of three | 2 | $24.00\nDelivery | | $0.00\nTotal | | $132.00\n**Delivery:** The desk mat and cable organizers ship together and should arrive on 13 or 14 October. The chair is sent directly from the manufacturer and will arrive separately within 7–10 working days.\n- Large items are delivered to the building entrance only.\n- Delivery is free on orders over $120. If you cancel part of this order, a $12 delivery charge may be added.\nTo change your delivery address, contact us before 6 p.m. on 10 October.",
+      "questions": [
+        {
+          "q": "What can be inferred about Mateo's order?",
+          "opts": [
+            "It will not all reach him at the same time.",
+            "It will be complete by 14 October at the latest.",
+            "It included a charge of twelve dollars for delivery.",
+            "It will be carried up to the door of his apartment."
+          ],
+          "skill": "inference",
+          "why": "The mat and organizers arrive on 13 or 14 October, while the chair comes separately from the manufacturer within 7–10 working days. Delivery cost nothing, and large items go only to the building entrance."
+        },
+        {
+          "q": "If Mateo cancels the chair, what will most likely happen?",
+          "opts": [
+            "He may have to pay for delivery.",
+            "His mat and organizers will be delayed.",
+            "The manufacturer will contact him.",
+            "His whole order will be cancelled."
+          ],
+          "skill": "inference",
+          "why": "Without the $79 chair, the order falls to $53, below the $120 needed for free delivery, and the confirmation warns that a $12 charge may be added if part of the order is cancelled."
+        },
+        {
+          "q": "What should Mateo do if he wants his order sent somewhere else?",
+          "opts": [
+            "Get in touch with the store by the evening of 10 October",
+            "Ask the chair manufacturer to change the address",
+            "Wait at the building entrance when the organizers are delivered",
+            "Cancel the order and place it again from the new address"
+          ],
+          "skill": "detail",
+          "why": "The confirmation says to 'contact us before 6 p.m. on 10 October' to change the delivery address. Nothing suggests contacting the manufacturer or re-ordering."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geology",
+      "title": "When the Ground Gives Way",
+      "text": "A sinkhole is a depression in the ground that forms when the surface layer collapses into a space below. Most sinkholes occur in regions underlain by limestone, gypsum or other rocks that dissolve slowly in water. Rainwater absorbs carbon dioxide from the air and soil, becoming weakly acidic, and as it seeps through cracks in limestone it gradually widens them into channels and caves. Landscapes shaped by this process are known as karst.\n\nGeologists distinguish two main types. In a cover-subsidence sinkhole, loose sandy soil trickles down into openings in the rock, and the surface sags into a shallow bowl over many years. In a cover-collapse sinkhole, the overlying soil contains enough clay to hold together for a time, bridging a growing cavity beneath it. When the cavity finally becomes too wide, the roof fails abruptly, sometimes within hours.\n\nHuman activity can hasten such collapses. Pumping large amounts of groundwater lowers the water table, removing the support that the water gave to the roofs of cavities. Heavy rain after a long drought can have a similar effect, as can leaking pipes that concentrate water in one spot. For this reason, some regions with karst geology require ground surveys before major construction begins.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, how does rainwater widen cracks in limestone?",
+          "opts": [
+            "It turns slightly acidic and slowly dissolves the rock.",
+            "It freezes inside the cracks and forces them apart.",
+            "It carries sand that wears away the walls of the cracks.",
+            "It mixes with clay to form a soft layer that slides away."
+          ],
+          "skill": "detail",
+          "why": "Rainwater absorbs carbon dioxide and becomes 'weakly acidic', and limestone is one of the rocks that 'dissolve slowly in water'. Freezing, sand and clay are not part of this explanation."
+        },
+        {
+          "q": "What can be inferred about a cover-collapse sinkhole?",
+          "opts": [
+            "It may give little visible warning before it forms.",
+            "It develops in soil that contains almost no clay.",
+            "It takes longer to form than a cover-subsidence sinkhole.",
+            "It usually sinks into a shallow bowl over many years."
+          ],
+          "skill": "inference",
+          "why": "The clay-rich soil holds together over a growing cavity until the roof 'fails abruptly, sometimes within hours'. Because the surface stays intact until then, there is little to see beforehand. The slow bowl describes the other type."
+        },
+        {
+          "q": "The word \"hasten\" in the passage is closest in meaning to",
+          "opts": [
+            "speed up",
+            "predict",
+            "prevent",
+            "reveal"
+          ],
+          "skill": "vocabulary",
+          "why": "The paragraph lists human actions that make collapses happen sooner, such as pumping groundwater. To hasten something is to make it happen faster."
+        },
+        {
+          "q": "According to paragraph 3, why can heavy pumping of groundwater lead to a sinkhole?",
+          "opts": [
+            "It takes away water that helped hold up the roof of a cavity.",
+            "The vibration of the pumps cracks the limestone near the well.",
+            "The pumped water is returned to the ground in a single spot.",
+            "It makes the groundwater that remains much more acidic."
+          ],
+          "skill": "relationship",
+          "why": "Lowering the water table removes 'the support that the water gave to the roofs of cavities'. Concentrating water in one spot is how leaking pipes cause problems, not pumping."
+        },
+        {
+          "q": "Why does the author mention ground surveys at the end of the passage?",
+          "opts": [
+            "To give one way in which people respond to the risk",
+            "To explain how geologists first identified karst landscapes",
+            "To argue that building in karst regions should be banned",
+            "To suggest that leaking pipes are the main cause of sinkholes"
+          ],
+          "skill": "function",
+          "why": "After explaining how human activity can trigger collapses, the author notes that some regions 'require ground surveys before major construction' — a practical precaution. Surveys are not presented as a ban or as a historical discovery."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "computer science",
+      "title": "Recognition Rather Than Recall",
+      "text": "A user interface is the part of a computer system that people actually see and touch: the screens, menus, buttons and messages through which they give instructions and receive results. Early computers had no interface in the modern sense. Operators fed in stacks of punched cards and waited, sometimes for hours, for a printout. Later, command-line systems let users type instructions directly, but only those who had memorized the exact commands could work efficiently.\n\nThe graphical user interface, developed at the Xerox research center in Palo Alto in the 1970s and made popular by personal computers in the 1980s, changed this by relying on recognition rather than recall. Instead of remembering a command, users could see the available options as icons and menus and simply point at the one they wanted. Familiar metaphors helped as well: documents were stored in folders, and unwanted files were dragged to a trash can.\n\nDesigners today still test interfaces by watching ordinary people attempt real tasks. A feature that seems obvious to the programmer who built it may be invisible to someone else, and a user who makes the same error again and again is usually revealing a flaw in the design rather than in themselves.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what was a weakness of command-line systems?",
+          "opts": [
+            "They suited only people who knew the commands by heart.",
+            "They made users wait several hours for printed results.",
+            "They could not show the results of a task on a screen.",
+            "They required instructions to be entered on punched cards."
+          ],
+          "skill": "detail",
+          "why": "Only users 'who had memorized the exact commands could work efficiently'. Waiting hours for printouts and punched cards belong to the earlier systems."
+        },
+        {
+          "q": "The word \"recall\" in the passage is closest in meaning to",
+          "opts": [
+            "remembering",
+            "returning",
+            "cancelling",
+            "repairing"
+          ],
+          "skill": "vocabulary",
+          "why": "The next sentence contrasts 'remembering a command' with seeing the options, so recall here means bringing something back from memory, not returning or cancelling a product."
+        },
+        {
+          "q": "Why does the author mention folders and a trash can?",
+          "opts": [
+            "To show how everyday objects made the screen easier to understand",
+            "To suggest that early graphical systems often lost users' files",
+            "To name the first programs that were written at Palo Alto",
+            "To explain why some people still prefer to type commands"
+          ],
+          "skill": "function",
+          "why": "They are given as examples of 'familiar metaphors' that 'helped': ideas from ordinary office life made the new interface easy to grasp."
+        },
+        {
+          "q": "What can be inferred about programmers from paragraph 3?",
+          "opts": [
+            "They may misjudge how easy their own designs are to use.",
+            "They usually test their programs on other programmers only.",
+            "They should be held responsible for every mistake users make.",
+            "They tend to prefer command lines to graphical interfaces."
+          ],
+          "skill": "inference",
+          "why": "A feature 'that seems obvious to the programmer who built it may be invisible to someone else', so the builder is not a reliable judge of how clear it is. 'Every mistake' goes beyond the passage, which says 'usually'."
+        },
+        {
+          "q": "What does the author suggest about a user who keeps making the same mistake?",
+          "opts": [
+            "The interface is probably what needs changing.",
+            "The user has probably not been trained properly.",
+            "The task is likely too complex for a computer.",
+            "The user would do better with typed commands."
+          ],
+          "skill": "inference",
+          "why": "Repeated errors are 'usually revealing a flaw in the design rather than in themselves', so the fault most likely lies with the interface, not the person."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "archaeology",
+      "text": "Obsidian is a natural glass that forms when lava cools very quickly. Because it [breaks] into extremely sharp edges, ancient people [used] it to make knives and arrowheads. Each volcano [produces] obsidian with its [own] chemical makeup, a kind [of] fingerprint. By testing a tool, archaeologists [can] tell which volcano [the] stone came from. Tools found hundreds of kilometers [away] from any source show that obsidian [was] traded over long [distances].",
+      "why": [
+        "Present simple verb for 'it'; glass breaks into sharp pieces.",
+        "Past tense verb for 'ancient people': they used it to make tools.",
+        "Third-person singular verb for 'each volcano'; a volcano produces obsidian.",
+        "'Its own' means belonging only to that volcano.",
+        "Fixed phrase 'a kind of'.",
+        "Modal before the base verb 'tell', meaning 'are able to'.",
+        "Article before the noun 'stone', referring to the tool already mentioned.",
+        "'Far away from' or 'hundreds of kilometers away from' a place.",
+        "Past passive: obsidian 'was traded' by people long ago.",
+        "Plural noun after 'long'; 'over long distances' is a common collocation."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "campus events",
+      "title": "Flyer on a residence notice board",
+      "body": "# Free Clothing Repair Workshop\nLearn to sew on a button and fix a torn seam!\nWednesday, 15 November | 6–8 p.m.\nCraft Room, Hadley Student Center\n- Needles, thread and scissors are provided.\n- Bring one item of clothing that needs fixing.\n- Only 12 places. Sign up at the Sustainability Office by Monday.\nNo experience needed!",
+      "questions": [
+        {
+          "q": "What should people bring to the workshop?",
+          "opts": [
+            "Something to wear that is damaged",
+            "Their own needles and thread",
+            "A pair of sharp scissors",
+            "A completed sign-up form"
+          ],
+          "skill": "detail",
+          "why": "The flyer says to 'Bring one item of clothing that needs fixing'. Needles, thread and scissors are provided."
+        },
+        {
+          "q": "What is true about the workshop?",
+          "opts": [
+            "People have to register before it starts.",
+            "It is only for people who can already sew.",
+            "It takes place at the Sustainability Office.",
+            "It runs every Wednesday in November."
+          ],
+          "skill": "detail",
+          "why": "There are only 12 places, and people must sign up 'by Monday'. The workshop is held in the Craft Room, and no experience is needed."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "food",
+      "title": "Menu board at a campus café",
+      "body": "# Juniper Café: Lunch Menu\nItem | Price\nSoup of the day with bread | $6.50\nChicken wrap | $8.00\nVegetable curry with rice | $9.50\nFruit smoothie | $4.50\n**Lunch deal (11 a.m.–2 p.m.):** any wrap or curry with a smoothie for $11.00\n**Tuesday special:** soup is half price all day\n- Show your student card for 10% off. This discount cannot be used with the lunch deal.",
+      "questions": [
+        {
+          "q": "A customer without a student card orders the soup on a Tuesday. How much does she pay?",
+          "opts": [
+            "$3.25",
+            "$6.50",
+            "$5.85",
+            "$4.50"
+          ],
+          "skill": "detail",
+          "why": "Soup normally costs $6.50, and on Tuesdays it is half price, so it costs $3.25. Without a student card, there is no further discount."
+        },
+        {
+          "q": "A student buys a chicken wrap and a smoothie at noon. What is the lowest price she can pay?",
+          "opts": [
+            "$11.00",
+            "$11.25",
+            "$12.50",
+            "$10.00"
+          ],
+          "skill": "inference",
+          "why": "Separately the items cost $12.50, or $11.25 with the 10% student discount. The lunch deal costs $11.00, which is cheaper, but the two offers cannot be combined."
+        },
+        {
+          "q": "When can a customer get the curry and a smoothie for $11.00?",
+          "opts": [
+            "At lunchtime on any day",
+            "On Tuesdays only",
+            "Only with a student card",
+            "Whenever the café is open"
+          ],
+          "skill": "detail",
+          "why": "The lunch deal runs from 11 a.m. to 2 p.m., and no particular day is mentioned. The student card is not required; in fact its discount cannot be used with the deal."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "technology",
+      "text": "Most smartphones today use capacitive touchscreens. Beneath the glass [lies] a fine grid of transparent wires, [which] carry a small, steady electrical [charge]. Because the human body [conducts] electricity, a fingertip placed on the [surface] draws some of this charge [away] at that point, and the device [calculates] the location from the resulting [drop]. This explains [why] such screens fail to respond to an ordinary glove: the fabric [prevents] the finger from disturbing the field.",
+      "why": [
+        "Singular verb in an inverted sentence ('Beneath the glass lies a grid'); the subject 'grid' follows the verb.",
+        "Non-defining relative pronoun after a comma, referring to the wires.",
+        "Collocation 'electrical charge'; it is referred to again as 'this charge'.",
+        "Third-person singular verb for 'the human body'; a body conducts electricity.",
+        "Noun after 'on the': the finger touches the outside face of the screen.",
+        "'Draw something away' means take it from a place.",
+        "Third-person singular verb for 'the device'; it works out the position mathematically.",
+        "Noun after 'the resulting': removing charge causes a fall in its level.",
+        "'This explains why' introduces the reason for a fact.",
+        "Pattern 'prevent someone from doing something'; the fabric stops the finger affecting the field."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "history",
+      "title": "A Road That Was Never One Road",
+      "text": "The term \"Silk Road\" calls to mind a single highway along which caravans carried Chinese silk to Rome. The reality was considerably messier. The name itself was coined only in 1877, by the German geographer Ferdinand von Richthofen, and it describes not one route but a shifting web of overland and sea paths that linked China, Central Asia, Persia, India and the Mediterranean from roughly the second century BCE onward.\n\nFew merchants, if any, traveled the full distance. Goods typically moved in relays from one market town to the next, and each intermediary added a margin. By the time silk reached Roman buyers, its price reflected dozens of such transactions, and Romans had only hazy notions of where it came from. Silk, moreover, was only one commodity among many: horses, glassware, spices, paper and precious metals moved in both directions.\n\nArguably, the network's most enduring cargo was not material at all. Buddhism spread from India into China along these routes, and techniques such as papermaking gradually traveled westward. Diseases traveled too; historians widely believe that the plague of the fourteenth century reached the Mediterranean partly along these trade corridors. Ideas, in short, proved far more durable than any bale of silk.",
+      "questions": [
+        {
+          "q": "Why does the author begin by describing \"a single highway\"?",
+          "opts": [
+            "To present a popular image that the passage goes on to correct",
+            "To describe the main route that Roman merchants actually used",
+            "To explain why Richthofen chose that particular name in 1877",
+            "To show how quickly silk could be carried from China to Rome"
+          ],
+          "skill": "function",
+          "why": "The next sentence, 'The reality was considerably messier', shows that the single-highway picture is a misleading impression. The rest of the paragraph replaces it with a 'shifting web' of routes."
+        },
+        {
+          "q": "According to paragraph 1, what is true of the name \"Silk Road\"?",
+          "opts": [
+            "It was invented long after the trade began.",
+            "It was first used by Roman buyers of silk.",
+            "It originally referred only to a sea route.",
+            "It was given by Chinese officials to one road."
+          ],
+          "skill": "detail",
+          "why": "The name 'was coined only in 1877', many centuries after the trade that began around the second century BCE. It was created by a German geographer, not by Romans or Chinese officials."
+        },
+        {
+          "q": "What can be inferred about why silk was so expensive in Rome?",
+          "opts": [
+            "Many traders along the way each took a share.",
+            "Roman buyers wanted silk carried the whole way.",
+            "Chinese producers kept the supply deliberately low.",
+            "Merchants had to pay for long voyages by sea."
+          ],
+          "skill": "inference",
+          "why": "Goods moved in relays, 'each intermediary added a margin', and the final price 'reflected dozens of such transactions'. Supply limits and the cost of sea voyages are not mentioned."
+        },
+        {
+          "q": "The word \"hazy\" in the passage is closest in meaning to",
+          "opts": [
+            "vague",
+            "accurate",
+            "romantic",
+            "recent"
+          ],
+          "skill": "vocabulary",
+          "why": "Because silk passed through so many hands, Romans did not know clearly where it came from. Hazy notions are unclear, vague ones."
+        },
+        {
+          "q": "What does the author suggest about the long-term importance of the network?",
+          "opts": [
+            "Its exchange of beliefs and skills outlasted its trade in goods.",
+            "It mattered mainly because of the luxury silk it carried west.",
+            "It spread disease far more effectively than it spread ideas.",
+            "It was the route by which Buddhism reached the Mediterranean."
+          ],
+          "skill": "inference",
+          "why": "The author calls the network's 'most enduring cargo' non-material and concludes that 'ideas... proved far more durable than any bale of silk'. Buddhism is said to have spread into China, not to the Mediterranean."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Will we see you at the statistics review session this evening?",
+      "pre": "I'd", "chunks": ["come", "if I", "didn't have", "to work", "until nine"], "post": ".",
+      "sentence": "I'd come if I didn't have to work until nine.",
+      "focus": "second conditional; have to + base verb",
+      "why": "An unreal present situation uses 'would' in the main clause and the past simple in the if-clause. 'Have to' is followed by the base verb 'work'."
+    },
+    {
+      "prompt": "Why was the seminar moved online this week?",
+      "pre": "The professor", "chunks": ["who", "usually teaches", "it", "is away", "at a conference"], "post": ".",
+      "sentence": "The professor who usually teaches it is away at a conference.",
+      "focus": "defining relative clause inside the subject",
+      "why": "The relative clause 'who usually teaches it' comes directly after 'the professor', and the main verb 'is' follows the whole subject. 'Usually' goes before the main verb."
+    },
+    {
+      "prompt": "Has anyone said when the new library hours will be confirmed?",
+      "pre": "They're", "chunks": ["supposed", "to be", "announced", "by the end", "of the week"], "post": ".",
+      "extra": ["announcing"],
+      "sentence": "They're supposed to be announced by the end of the week.",
+      "focus": "be supposed to + passive infinitive",
+      "why": "The hours are announced by someone else, so the passive infinitive 'to be announced' is needed after 'supposed'; the active form 'announcing' does not fit."
+    },
+    {
+      "prompt": "What did the teaching assistant want to talk to you about?",
+      "pre": "She", "chunks": ["wanted to know", "whether", "I had", "finished", "the lab report"], "post": ".",
+      "extra": ["had I"],
+      "sentence": "She wanted to know whether I had finished the lab report.",
+      "focus": "embedded yes/no question with 'whether'",
+      "why": "An embedded question keeps statement word order (subject before auxiliary), so 'I had' is correct and 'had I' is not."
+    },
+    {
+      "prompt": "Is it worth joining the debate club?",
+      "pre": "It's worth it", "chunks": ["if you", "don't mind", "speaking", "in front of", "strangers"], "post": ".",
+      "sentence": "It's worth it if you don't mind speaking in front of strangers.",
+      "focus": "mind + -ing",
+      "why": "The verb 'mind' is followed by the -ing form, so 'don't mind speaking' is correct. 'In front of' takes a noun object, here 'strangers'."
+    },
+    {
+      "prompt": "How did the second draft of your essay turn out?",
+      "pre": "It was", "chunks": ["far more", "persuasive", "than the one", "I submitted", "last month"], "post": ".",
+      "sentence": "It was far more persuasive than the one I submitted last month.",
+      "focus": "intensified comparative; contact relative clause",
+      "why": "'Far' strengthens the comparative 'more persuasive'. 'The one I submitted' is a relative clause without 'that', and the time phrase comes at the end."
+    },
+    {
+      "prompt": "What happened with your scholarship application?",
+      "pre": "I", "chunks": ["was told", "that it", "would be", "reviewed", "again in May"], "post": ".",
+      "sentence": "I was told that it would be reviewed again in May.",
+      "focus": "passive reporting verb; future in the past passive",
+      "why": "'I was told' is the passive of 'someone told me'. In the reported clause 'will be reviewed' becomes 'would be reviewed'."
+    },
+    {
+      "prompt": "Which apartment did you decide on in the end?",
+      "pre": "I chose", "chunks": ["the one", "overlooking", "the park,", "despite", "the higher", "rent"], "post": ".",
+      "sentence": "I chose the one overlooking the park, despite the higher rent.",
+      "focus": "reduced relative clause; despite + noun phrase",
+      "why": "'Overlooking the park' is a reduced form of 'which overlooks the park'. 'Despite' is a preposition, so it is followed by a noun phrase, not a clause."
+    },
+    {
+      "prompt": "Did you expect the experiment to work on the first try?",
+      "pre": "Never", "chunks": ["did I", "imagine", "that it", "would succeed", "so quickly"], "post": ".",
+      "extra": ["I did"],
+      "sentence": "Never did I imagine that it would succeed so quickly.",
+      "focus": "negative inversion after 'Never'",
+      "why": "When a negative adverb such as 'never' begins the sentence, the auxiliary comes before the subject ('did I'), so 'I did' is wrong."
+    },
+    {
+      "prompt": "Do you think we should have started the project earlier?",
+      "pre": "Had we", "chunks": ["started", "a week sooner,", "we wouldn't", "be so", "rushed", "now"], "post": ".",
+      "alt": [["started", "a week sooner,", "now", "we wouldn't", "be so", "rushed"]],
+      "sentence": "Had we started a week sooner, we wouldn't be so rushed now.",
+      "focus": "inverted mixed conditional",
+      "why": "'Had we started' replaces 'If we had started' (a past condition), and the result clause 'wouldn't be so rushed now' describes the present."
+    }
+  ],
+  "email": {
+    "scenario": "You are an international student in the second year of an engineering degree. A local engineering company has offered you a paid twelve-week position this summer, starting on June 2. You know that you need a work permit before you can begin, but you are not sure which documents to prepare or how long the process takes. Write an email to the International Student Office.",
+    "to": "International Student Office",
+    "subject_hint": "Documents for a summer work permit",
+    "bullets": [
+      "Explain your situation and the job you have been offered",
+      "Ask which documents you need to apply for the permit",
+      "Ask about how long the process takes and whether you can get help in person"
+    ],
+    "keywords": [
+      ["offered", "position", "summer", "company", "engineering", "start", "june", "international student"],
+      ["documents", "letter", "passport", "transcript", "proof", "enrollment", "need", "prepare"],
+      ["how long", "process", "weeks", "appointment", "meet", "in person", "advisor", "time"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Documents needed for a summer work permit\n\nDear International Student Office,\n\nI am a second-year engineering student from Vietnam, and I have just been offered a paid twelve-week position at Corvan Engineering this summer, starting on June 2. I understand that I need a work permit before I can begin.\n\nCould you please tell me which documents I should prepare? For example, will I need a letter from the company, an official transcript, or proof that I will continue my studies in the fall?\n\nI would also like to know how long the process usually takes, as I am worried about the start date. If possible, I would be grateful for an appointment with an advisor to check my application before I submit it.\n\nThank you very much for your help.\n\nSincerely,\nMinh Tran",
+    "why_effective": [
+      "The first paragraph gives the key facts at once: who the writer is, the job, and the start date.",
+      "The question about documents is made concrete with examples, which makes it easy for the office to answer precisely.",
+      "The writer explains why timing matters, so the request for an appointment sounds reasonable rather than demanding.",
+      "Polite, formal phrases ('Could you please...', 'I would be grateful...') suit an email to a university office."
+    ],
+    "phrases": [
+      "I have just been offered ...",
+      "I understand that I need ...",
+      "Could you please tell me which ...?",
+      "For example, will I need ...?",
+      "I would also like to know how long ...",
+      "I would be grateful for an appointment with ...",
+      "Thank you very much for your help."
+    ],
+    "pitfalls": [
+      "Asking only 'What should I do?' without saying what job or start date is involved",
+      "Forgetting to ask about timing, which is the writer's main worry",
+      "Using an informal tone ('Hey, quick question') with a university office"
+    ]
+  },
+  "discussion": {
+    "course": "Entrepreneurship",
+    "professor": "Doctor Nakamura",
+    "prof_post": "This week we have looked at the paths that lead people into business. Some graduates join large, established companies, where they receive training and a steady salary. Others start their own businesses straight away, accepting more risk in exchange for independence. Each path offers different lessons and different costs. In your opinion, is it better for a young graduate to work for a large company or to start a business of their own? Why?",
+    "students": [
+      {
+        "name": "Amara",
+        "post": "I think a large company is the better choice for most graduates. You get structured training, experienced colleagues to learn from, and a salary that lets you pay off student loans. Starting a business without that foundation is a gamble, and most new businesses close within a few years."
+      },
+      {
+        "name": "Lucas",
+        "post": "I disagree. Young graduates have the fewest responsibilities they will ever have, so this is the best time to take a risk. In a big company you might spend years doing one narrow task, but running your own business forces you to learn everything at once, from marketing to accounting."
+      }
+    ],
+    "keywords": ["large company", "start a business", "risk", "experience", "training", "salary", "independence", "customers", "mistakes"],
+    "sample": "In my view, most graduates should work for a large company first, but with a clear plan to leave. Lucas is right that a new business teaches you everything at once. However, it also means making every mistake with your own money. A large company lets you learn from mistakes that someone else pays for. My cousin is a good example. She spent three years at a logistics firm, where she saw how delivery routes, contracts and customer complaints were handled on a huge scale. When she started her own courier service, she already knew which problems to expect and had contacts who became her first clients. A friend of hers opened a cafe straight after university and closed it within a year, mainly because she did not understand cash flow. So I would treat a big company as a paid apprenticeship for entrepreneurship, not as the final destination.",
+    "why_effective": [
+      "The opening sentence gives a clear position with a twist: join a company, but as a step toward starting a business.",
+      "It concedes Lucas's point by name and then shows what his argument overlooks.",
+      "It adds a new idea that neither student raised: learning from mistakes paid for by someone else.",
+      "Two contrasting real-life examples support the argument concretely.",
+      "The final sentence sums up the position with a memorable image, 'a paid apprenticeship'."
+    ],
+    "vocab": [
+      { "term": "a steady salary", "meaning": "regular pay that does not change much from month to month" },
+      { "term": "a gamble", "meaning": "an action that could bring success but carries a serious risk of failure" },
+      { "term": "on a huge scale", "meaning": "in very large amounts or numbers" },
+      { "term": "cash flow", "meaning": "the movement of money into and out of a business" },
+      { "term": "a paid apprenticeship", "meaning": "a period of learning a trade while earning money" },
+      { "term": "contacts", "meaning": "people you know who can help you professionally" },
+      { "term": "the final destination", "meaning": "the place or position where someone intends to stay" }
+    ],
+    "structure_tip": "Give a precise position → concede a point to a classmate by name → add your own new reason → support it with a concrete example (or a contrast) → close with a one-sentence summary.",
+    "pitfalls": [
+      "Repeating Amara's points about training and salary without adding a new reason",
+      "Saying 'both paths have advantages' and never choosing one",
+      "Writing a general essay about entrepreneurship that never answers the question about young graduates"
+    ]
+  }
+}

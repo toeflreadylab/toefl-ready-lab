@@ -1,0 +1,798 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "course selection",
+      "text": "If I were you, I'd steer clear of the two o'clock section.",
+      "opts": ["Why? Is the instructor that tough?", "I'll steer to the left, then.", "It starts at two, not three.", "Yes, I'm clear on that part."],
+      "skill": "inference",
+      "why": "To 'steer clear of' something is to avoid it, so the speaker is giving a warning. The natural reply asks for the reason. The other replies reuse 'steer', 'two' and 'clear' in unrelated senses."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "coursework",
+      "text": "You've got your work cut out for you, with three essays due on Friday.",
+      "opts": ["Tell me about it. I'll be up all week.", "No, I cut it out of the newspaper.", "Yes, I've finished cutting them.", "Friday suits me as well."],
+      "skill": "inference",
+      "why": "To 'have your work cut out' is to face a very difficult task. 'Tell me about it' agrees that the situation is hard. The distractors take 'cut out' literally or treat 'Friday' as an invitation."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "making plans",
+      "text": "Fancy grabbing a bite before the lecture, or are you snowed under?",
+      "opts": ["I could squeeze in a quick sandwich.", "It snowed quite a lot last night.", "I've already bitten into it.", "The lecture was really good."],
+      "skill": "purpose",
+      "why": "The speaker is inviting the listener to eat together, while allowing that they may be too busy ('snowed under'). Accepting with a time limit answers the invitation. The lecture has not happened yet, so it cannot have been good."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "campus facilities",
+      "text": "Don't tell me the printer's on the blink again.",
+      "opts": ["Afraid so. Try the one upstairs.", "I didn't blink, I promise.", "I won't tell anyone about it.", "It prints in color as well."],
+      "skill": "inference",
+      "why": "'On the blink' means not working properly, and 'Don't tell me...' expresses dread that it is true. The fitting reply confirms the bad news and suggests another printer. The others take 'blink' and 'tell' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "group work",
+      "text": "I'm not convinced everyone in our group is pulling their weight.",
+      "opts": ["Want me to raise it at the next meeting?", "It weighs about two kilos, I think.", "They pulled it over to the window.", "The project's due at the end of May."],
+      "skill": "inference",
+      "why": "Someone who is not 'pulling their weight' is not doing a fair share of the work. Offering to bring up the problem responds to that complaint. The others react to 'weight' and 'pulling' or give an unrequested deadline."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "studying",
+      "text": "Would it be an awful imposition to hang on to your lab notes till Monday?",
+      "opts": ["Not at all. I won't need them before then.", "No, the position has already been filled.", "Monday was terrible, actually.", "I borrowed them from Sam on Friday."],
+      "skill": "purpose",
+      "why": "Asking whether something would be 'an imposition' is a very polite way of making a request. Agreeing and adding a condition is the appropriate response. The others confuse 'imposition' with 'position' or treat Monday as already past."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "deadlines",
+      "text": "Reckon the professor'll let it slide if I hand it in a day late?",
+      "opts": ["I wouldn't bank on it.", "The slide's on page four.", "Hand it to me, then.", "About a day ago, I think."],
+      "skill": "inference",
+      "why": "To 'let it slide' is to overlook a problem without penalty. 'I wouldn't bank on it' means the listener doubts it. The other replies seize on 'slide', 'hand' and 'day'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "exams",
+      "text": "That's the last time I take Jenna's word for what's going to be on the exam.",
+      "opts": ["Ouch. Was it completely different?", "Her last word was 'good luck'.", "The exam's next Tuesday morning.", "Yes, it's the last one this term."],
+      "skill": "inference",
+      "why": "The speaker trusted Jenna's prediction, and it turned out to be wrong, so the exam has already taken place. Asking how different it was shows understanding. A future date for the exam contradicts the situation."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "shopping",
+      "text": "I could have sworn the bookstore said they'd hold the textbook for me.",
+      "opts": ["Maybe they put it under another name?", "Please don't swear in here.", "You can hold it while I pay.", "They've sold out of bookmarks."],
+      "skill": "inference",
+      "why": "'I could have sworn' means the speaker was sure, and implies that the book has not in fact been kept for them. Suggesting a possible mix-up responds to that. 'Swear' and 'hold' are misread in the distractors."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "meetings",
+      "text": "I take it the meeting's off, seeing as nobody's turned up.",
+      "opts": ["Looks that way. Shall we give it five more minutes?", "Turn it up a bit, then, if you can't hear.", "Take it off the table and put it on the shelf.", "It was a really useful meeting, I thought."],
+      "skill": "inference",
+      "why": "'I take it' introduces a conclusion: since nobody has arrived, the meeting seems to be cancelled. The fitting reply agrees cautiously and proposes waiting a little. The others misuse 'turn up' and 'take off'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus facilities",
+      "text": "I'm not one to complain, but it's absolutely freezing in this room.",
+      "opts": ["I'll see if someone can turn the heating up.", "The freezer's over there in the corner.", "No, this is room one, not room two.", "Right, you never complain about anything."],
+      "skill": "purpose",
+      "why": "Despite the polite opening, the speaker is complaining about the cold and indirectly asking for something to be done. Offering to get the heating turned up answers that. The other replies react only to individual words."
+    },
+    {
+      "type": "conversation", "topic": "financial aid",
+      "context": "Listen to a conversation between a student and a financial aid officer.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi. I've been trying to upload my bursary form since Monday, and the portal keeps telling me the file's corrupt. The deadline's Friday." },
+        { "voice": "uk_m1", "text": "Ah, you're not the first today. The upload page has been playing up ever since the system update. It isn't your file." },
+        { "voice": "us_f2", "text": "So what am I supposed to do? Just keep trying?" },
+        { "voice": "uk_m1", "text": "I wouldn't bother. Have you got a paper copy with you?" },
+        { "voice": "us_f2", "text": "No, just a PDF on my phone." },
+        { "voice": "uk_m1", "text": "That'll do. Email it to the aid office address with your student number in the subject line, and I'll log it as received today." },
+        { "voice": "us_f2", "text": "And that definitely counts? I'd hate to lose out on a technicality." },
+        { "voice": "uk_m1", "text": "It counts. I'll give you a reference number as well, so you've got proof." },
+        { "voice": "us_f2", "text": "Brilliant. I'll send it while I'm standing here." }
+      ],
+      "questions": [
+        {
+          "q": "Why has the student been unable to submit her form?",
+          "opts": [
+            "A fault on the website is rejecting uploads.",
+            "Her document was damaged when she saved it.",
+            "The office stopped accepting forms on Monday.",
+            "She does not have a paper copy with her."
+          ],
+          "skill": "detail",
+          "why": "The officer says the upload page 'has been playing up ever since the system update' and that 'it isn't your file'. The lack of a paper copy only matters for the solution, and the deadline is still to come."
+        },
+        {
+          "q": "Why does the officer give the student a reference number?",
+          "opts": [
+            "So that she can show her form was received in time",
+            "So that she can upload the file again once it is repaired",
+            "So that she can include it in the subject line of her email",
+            "So that she can collect her bursary payment on Friday"
+          ],
+          "skill": "purpose",
+          "why": "The student worries about missing out 'on a technicality', and the officer gives the number 'so you've got proof' that the form was logged as received that day. The student number, not the reference number, goes in the subject line."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "athletics",
+      "context": "Listen to a conversation between a student and his coach.",
+      "turns": [
+        { "voice": "us_m2", "text": "Coach, have you got a minute? I'm going to have to miss the meet on Saturday." },
+        { "voice": "au_f1", "text": "Saturday? Dev, that's the last qualifier. If you skip it, I can't put you forward for the regional championship. Those are the rules." },
+        { "voice": "us_m2", "text": "I know, and I hate it. It's a field trip for my geology class." },
+        { "voice": "au_f1", "text": "Couldn't you go on a different one? People swap all the time." },
+        { "voice": "us_m2", "text": "Not this time. It's the only trip, and the report on it is a third of the course grade." },
+        { "voice": "au_f1", "text": "Hang on, so it's compulsory? Well, that's a different kettle of fish. Required coursework counts as an excused absence, so your time from last week's meet would stand." },
+        { "voice": "us_m2", "text": "Really? Nobody ever mentioned that." },
+        { "voice": "au_f1", "text": "Nobody ever asks. Get your professor to email me saying the trip's mandatory, and I'll sort out the paperwork." },
+        { "voice": "us_m2", "text": "I'll catch her after class this afternoon." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the coach change her position?",
+          "opts": [
+            "She learns that the trip cannot be avoided.",
+            "She realizes the meet is not a qualifier after all.",
+            "She remembers that the rules were changed recently.",
+            "She discovers that the student has already qualified twice."
+          ],
+          "skill": "inference",
+          "why": "At first she suggests he go on another trip, but when she hears it is the only one and carries a third of the grade, she calls it compulsory and 'a different kettle of fish', since required coursework is excused."
+        },
+        {
+          "q": "What does the coach imply about the student's result from the previous meet?",
+          "opts": [
+            "It can count toward his place in the championship.",
+            "It was too slow to qualify him for the regional event.",
+            "It will have to be repeated at a later meet.",
+            "It was recorded incorrectly by the officials."
+          ],
+          "skill": "inference",
+          "why": "She says his time from last week's meet 'would stand', meaning it remains valid, so missing Saturday will not cost him the chance to be put forward."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "phone repair",
+      "context": "Listen to a conversation between a customer and an employee in a phone shop.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Hi. My phone barely lasts till lunchtime these days. I was hoping you could put a new battery in." },
+        { "voice": "us_m1", "text": "Sure, that's about sixty dollars and takes an hour. Oh, hang on, this is the Arden Four." },
+        { "voice": "uk_f1", "text": "Is that a problem?" },
+        { "voice": "us_m1", "text": "Not for the battery. But the maker stops security updates for this model at the end of the year." },
+        { "voice": "uk_f1", "text": "Meaning what? It'll just stop working?" },
+        { "voice": "us_m1", "text": "No, it'll carry on. But without updates, banking apps, for example, may eventually refuse to run on it." },
+        { "voice": "uk_f1", "text": "Hmm. I do all my banking on my phone. So I'd spend sixty dollars now and be back here in a few months anyway." },
+        { "voice": "us_m1", "text": "Quite possibly. If you trade it in today, we'd take forty off a new one." },
+        { "voice": "uk_f1", "text": "Then I'd rather put the money toward that. What have you got that isn't too pricey?" }
+      ],
+      "questions": [
+        {
+          "q": "Why does the woman decide against replacing the battery?",
+          "opts": [
+            "The phone may soon stop running apps she depends on.",
+            "The battery replacement would take longer than she has.",
+            "The employee tells her the phone will stop working this year.",
+            "A new battery would cost more than a new phone."
+          ],
+          "skill": "inference",
+          "why": "Without security updates, 'banking apps may eventually refuse to run on it', and she does all her banking on her phone. The employee explicitly says the phone 'will carry on' working."
+        },
+        {
+          "q": "What will the woman most likely do next?",
+          "opts": [
+            "Look at some reasonably priced phones",
+            "Have the battery replaced while she waits",
+            "Ask for sixty dollars off a new model",
+            "Return in a few months when updates stop"
+          ],
+          "skill": "prediction",
+          "why": "She decides to put the money toward a new phone and asks what they have 'that isn't too pricey'. The trade-in discount is forty dollars, not sixty."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "rail travel",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "uk_f1",
+      "text": "Good evening. This is a safety announcement for passengers on platform four. Because of engineering work, the platform has been narrowed at the far end, beyond the footbridge, and that section is now fenced off. Please don't wait there. The six fifteen service to Carlow Bay will arrive here in about ten minutes. Its front two carriages will stop alongside the fenced-off section, so their doors will remain locked. If your seat is reserved in one of those carriages, please board further back and walk through the train once you're on. And a reminder that fast trains pass through this platform without stopping. Keep behind the yellow line at all times, and keep children close to you.",
+      "questions": [
+        {
+          "q": "What are passengers with seats in the front two carriages told to do?",
+          "opts": [
+            "Get on further back and move forward inside the train",
+            "Cross the footbridge and wait at the far end of the platform",
+            "Wait on another platform until the fast trains have passed",
+            "Take a later service that will have its full eight carriages"
+          ],
+          "skill": "detail",
+          "why": "The announcer says these passengers should 'board further back and walk through the train once you're on', because the front doors will stay locked. Passengers are told not to wait at the far end."
+        },
+        {
+          "q": "Why will the doors of the front carriages stay locked?",
+          "opts": [
+            "They will stop beside an area that is closed off.",
+            "Those carriages are reserved for railway staff.",
+            "A fast train will be passing at the same moment.",
+            "The engineering work has damaged those carriages."
+          ],
+          "skill": "relationship",
+          "why": "The front two carriages 'will stop alongside the fenced-off section, so their doors will remain locked'. The fast trains are mentioned in a separate reminder."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "team sports",
+      "context": "Listen to a coach speaking to players before a practice.",
+      "voice": "au_m1",
+      "text": "Right, gather round, everyone. Before we start, I need to correct something I told you on Tuesday. I said the away game against Fairfield was this Saturday afternoon. It's actually Sunday morning, kickoff at ten, because their ground's being used for a tournament on Saturday. The bus leaves the gym car park at eight sharp. Second thing. I said you'd need your away kit. Turns out Fairfield play in white as well, so we'll be in our home colors after all. Pack the blue. And if you can't make Sunday, come and tell me after practice today. Don't send me a text on Saturday night.",
+      "questions": [
+        {
+          "q": "Why has the game been moved to Sunday?",
+          "opts": [
+            "The other team's ground is booked for another event.",
+            "The bus is not available on Saturday afternoon.",
+            "Fairfield asked for a morning kickoff.",
+            "Several players had a clash with Saturday."
+          ],
+          "skill": "detail",
+          "why": "The coach explains that Fairfield's 'ground's being used for a tournament on Saturday'. Nothing is said about the bus or about players' availability causing the change."
+        },
+        {
+          "q": "What does the coach want players who cannot attend to do?",
+          "opts": [
+            "Speak to him in person at the end of this session",
+            "Send him a message before Saturday night",
+            "Tell a teammate who will be on the bus",
+            "Write their names on a list in the gym"
+          ],
+          "skill": "detail",
+          "why": "He says, 'come and tell me after practice today', and specifically rules out a text on Saturday night."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "orientation",
+      "context": "Listen to an orientation leader speaking to new students.",
+      "voice": "us_f1",
+      "text": "Okay, listen up, because this is the one thing you really can't skip. To activate your student card, there are three steps, and they have to be done in order. First, upload a photo through the student portal. Plain background, no hats, no sunglasses. Second, wait for the email saying your photo's been approved. It usually takes a day. Then take some government ID to the card office in the Hawthorne Building, and they'll print your card on the spot. Third, and this is the one people forget, tap the card at any library gate before Friday. That's what links it to your account. Skip that, and it won't open your residence door after the weekend.",
+      "questions": [
+        {
+          "q": "When should students go to the card office?",
+          "opts": [
+            "Once they hear that their photo has been accepted",
+            "As soon as they have opened the student portal",
+            "After tapping their ID at a library gate",
+            "Before uploading a photo through the portal"
+          ],
+          "skill": "detail",
+          "why": "The second step is to 'wait for the email saying your photo's been approved' and then take ID to the card office. Tapping at the library gate comes last."
+        },
+        {
+          "q": "What does the speaker imply about students who do not tap their card at a library gate by Friday?",
+          "opts": [
+            "They will have trouble getting into their residence.",
+            "They will need to upload a new photo through the portal.",
+            "They will have to pay for a replacement card.",
+            "They will not be allowed to borrow library books."
+          ],
+          "skill": "inference",
+          "why": "Tapping the card 'links it to your account', and without it the card 'won't open your residence door after the weekend'. No fee or new photo is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "chemistry", "title": "Why Soap Works",
+      "context": "Listen to part of a talk in a chemistry class.",
+      "voice": "us_m2",
+      "text": "Okay, so here's something you've done thousands of times without thinking about the chemistry: washing greasy hands. Why doesn't water on its own do the job? Because water molecules are polar. They're attracted to each other, and they've got no interest in oil, which is nonpolar. So the grease just sits there. Soap gets around this by being, if you like, two-faced. A soap molecule is long and thin. One end, the head, carries an electric charge, so it's perfectly happy in water. The rest of it, a long tail of carbon and hydrogen, behaves like oil and avoids water. Now, put soap into water with a bit of grease, and the tails bury themselves in the grease while the heads stay facing out into the water. What you end up with are tiny spheres, called micelles, with the oil locked inside and a charged surface on the outside. And because that surface is attracted to water, the whole package simply rinses away. Let me add one wrinkle, though. If you've ever lived somewhere with hard water, you've probably seen a gray film on the bathtub. Hard water's full of dissolved calcium and magnesium, and those grab onto soap heads and form a solid that won't dissolve. That's your soap scum. It's one reason most laundry products today aren't really soaps at all, but synthetic detergents, which were designed to be far less bothered by hard water.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How the structure of soap allows water to carry away oil",
+            "Why synthetic detergents have replaced soap in most homes",
+            "How the minerals in hard water are removed from a household supply",
+            "Why polar molecules are attracted to one another"
+          ],
+          "skill": "main_idea",
+          "why": "Most of the talk explains how soap's charged head and oily tail form micelles that let grease rinse away. Detergents and hard water are a final 'wrinkle', and polarity is only the starting point."
+        },
+        {
+          "q": "According to the professor, why can't water alone remove grease?",
+          "opts": [
+            "Its molecules are not drawn to oil.",
+            "It is full of dissolved calcium and magnesium.",
+            "Its molecules carry no electric charge at all.",
+            "It forms a film over the surface of the grease."
+          ],
+          "skill": "detail",
+          "why": "Water molecules 'are attracted to each other, and they've got no interest in oil', so the grease stays put. Dissolved minerals explain soap scum, not the failure of plain water."
+        },
+        {
+          "q": "Why does the professor call soap two-faced?",
+          "opts": [
+            "Each molecule has two ends that respond to water in opposite ways.",
+            "Soap can be used both for washing hands and for doing laundry.",
+            "Soap cleans well in some places but leaves a film in others.",
+            "The surface of a micelle carries both positive and negative charges."
+          ],
+          "skill": "function",
+          "why": "He immediately explains that the head is 'perfectly happy in water' while the tail 'behaves like oil and avoids water'. The joke refers to these two opposite parts of one molecule."
+        },
+        {
+          "q": "What can be inferred about synthetic detergents?",
+          "opts": [
+            "They work better than soap where the water is rich in minerals.",
+            "They do not form micelles around particles of grease.",
+            "They are made mainly from calcium and magnesium.",
+            "They were developed in order to clean bathtubs."
+          ],
+          "skill": "inference",
+          "why": "Detergents were 'designed to be far less bothered by hard water', which contains dissolved calcium and magnesium that turn soap into scum, so they should clean better in such water. Nothing suggests they work without micelles."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "biology", "title": "Color Without Color Vision",
+      "context": "Listen to part of a talk in a biology class.",
+      "voice": "au_f1",
+      "text": "Alright, today it's octopuses, and how they manage to change color in less time than it takes you to blink. The key structures are called chromatophores. Picture a tiny elastic bag of pigment, red, yellow or brown, sitting in the skin. Around each bag there's a ring of tiny muscles, and those muscles are wired directly to the brain. When the muscles contract, they pull the bag open and stretch it out, so a dot of color spreads into a patch. Relax them, and it shrinks back to a speck you can barely see. Because it's nerves and muscles doing the work rather than hormones, the whole thing is incredibly fast. Underneath, there are other cells that don't contain pigment at all. They reflect light, and that's where the shimmering blues and greens come from. Now, here's the puzzle that's bothered researchers for decades. As far as anyone can tell, most octopuses are colorblind. Their eyes have only one kind of light-sensitive cell. So how does an animal that can't see color match its background so well? Honestly, we don't know yet. One intriguing finding is that the skin of at least one species contains the same light-detecting proteins that are found in eyes. That raises the possibility that, in a limited way, an octopus might sense light through its skin. But, and I want to stress this, that's still a hypothesis, not a settled answer.",
+      "questions": [
+        {
+          "q": "What does the professor mainly discuss?",
+          "opts": [
+            "How octopuses change color, and a question this raises",
+            "Why octopuses use color mainly to communicate with each other",
+            "How the eyes of octopuses differ from those of other animals",
+            "Why reflected light produces brighter colors than pigment"
+          ],
+          "skill": "main_idea",
+          "why": "She explains the mechanism of chromatophores and reflective cells, then turns to the unsolved puzzle of how a colorblind animal matches its background. Communication is never mentioned."
+        },
+        {
+          "q": "What happens when the muscles around a chromatophore contract?",
+          "opts": [
+            "The pigment is spread across a wider area.",
+            "The bag of pigment is squeezed shut.",
+            "The cell begins to reflect blue light.",
+            "A hormone is released into the skin."
+          ],
+          "skill": "detail",
+          "why": "Contracting muscles 'pull the bag open and stretch it out, so a dot of color spreads into a patch'. Blues and greens come from separate reflective cells, and hormones are said not to be involved."
+        },
+        {
+          "q": "According to the professor, why can octopuses change color so quickly?",
+          "opts": [
+            "The process is driven directly by nerves and muscles.",
+            "Their pigments react instantly to light falling on the skin.",
+            "Reflective cells beneath the skin respond before the pigment does.",
+            "They have only one kind of light-sensitive cell in their eyes."
+          ],
+          "skill": "relationship",
+          "why": "She says 'because it's nerves and muscles doing the work rather than hormones, the whole thing is incredibly fast'. The single type of eye cell relates to colorblindness, not to speed."
+        },
+        {
+          "q": "What is the professor's attitude toward the idea that octopuses may sense light through their skin?",
+          "opts": [
+            "She finds it promising but unproven.",
+            "She thinks it has already solved the puzzle.",
+            "She regards it as unlikely to be true.",
+            "She believes it applies to all octopus species."
+          ],
+          "skill": "attitude",
+          "why": "She calls the finding 'intriguing' but stresses that it is 'still a hypothesis, not a settled answer', and it concerns 'at least one species', not all of them."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "Excuse me, do you know if this bus goes downtown?",
+      "opts": ["No, you need the number nine.", "Yes, I know the driver well.", "It went down last week.", "About two dollars, I think."],
+      "skill": "purpose",
+      "why": "The speaker wants to know whether this bus is the right one. The correct reply says no and names the right bus. The others confuse 'know' and 'down' or answer a question about price."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday requests",
+      "text": "Could you help me carry these chairs to the hall?",
+      "opts": ["Sure, just give me a minute.", "The hall is on the left.", "They're very comfortable chairs.", "I carried mine yesterday."],
+      "skill": "purpose",
+      "why": "This is a request for help. Agreeing, with a short delay, is the natural answer. The others give a direction or comment on the chairs without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "studying",
+      "text": "Why don't we study together for the quiz tonight?",
+      "opts": ["Good idea. How about the library?", "Because I didn't study last night.", "The quiz was quite easy.", "Yes, it's together on one page."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a real question about reasons. The correct reply accepts it and proposes a place. The quiz has not happened yet, so it cannot have been easy."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "technology",
+      "text": "My laptop just died right in the middle of my essay.",
+      "opts": ["Oh no! Had you saved your work?", "I'm sorry, was it very old?", "It's in the middle of the desk.", "My essay is about history."],
+      "skill": "inference",
+      "why": "'Died' means the laptop suddenly stopped working. Asking whether the work was saved shows the right concern. The second reply treats 'died' as if a living thing had died."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "campus facilities",
+      "text": "How long does it take to walk to the stadium from here?",
+      "opts": ["About twenty minutes, I'd say.", "It's a very long stadium.", "I walked there on Sunday.", "It holds about ten thousand people."],
+      "skill": "purpose",
+      "why": "'How long does it take' asks about time. Only the first reply gives an amount of time. The others describe the stadium or a past visit."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus life",
+      "text": "My student card seems to have gone walkabout.",
+      "opts": ["Have you checked your coat pockets?", "I can find you a seat.", "It's a student discount.", "Yes, it's a nice card."],
+      "skill": "inference",
+      "why": "The speaker has lost something and needs help. Suggesting a place to look is a helpful response. The others repeat 'student' and 'card' without dealing with the problem."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "residence life",
+      "text": "Would you mind turning the music down a little?",
+      "opts": ["Sorry, I didn't realize it was so loud.", "No, I don't mind that song.", "It's down the hall on the right.", "I turned it off at the wall."],
+      "skill": "purpose",
+      "why": "This is a polite request to lower the volume. An apology shows the listener will do it. 'Down' and 'turning' are used in other senses in the distractors."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus food",
+      "text": "The cafeteria's run out of soup again.",
+      "opts": ["Let's try the café across the street.", "I ran there this morning.", "It's open until eight.", "The soup was very hot."],
+      "skill": "inference",
+      "why": "'Run out of' means there is none left. Suggesting another place to eat is a sensible reply. The second reply confuses 'run out' with running."
+    },
+    {
+      "type": "conversation", "topic": "career services",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi. I had a practice interview booked for ten this morning, but when I got here, the room was locked. Nobody told me anything." },
+        { "voice": "us_f2", "text": "I'm really sorry about that. The adviser who runs those sessions is away today. We sent emails at eight, but I can see yours went to an old address." },
+        { "voice": "au_m1", "text": "Oh. I changed my email last month. I guess I didn't update it here." },
+        { "voice": "us_f2", "text": "I can fix that right now. And I can offer you another session. There's one on Thursday at two." },
+        { "voice": "au_m1", "text": "Thursday's no good. I've got a lab then. Is there anything earlier?" },
+        { "voice": "us_f2", "text": "Wednesday at eleven? It's with a different adviser, but she's very experienced." },
+        { "voice": "au_m1", "text": "That works. My real interview is on Friday, so that's perfect timing." },
+        { "voice": "us_f2", "text": "Great. You're booked, and your email is updated too." }
+      ],
+      "questions": [
+        {
+          "q": "Why didn't the student know the session was cancelled?",
+          "opts": [
+            "The message went to an email he no longer uses.",
+            "The office forgot to send any messages at all.",
+            "He arrived too late to see the notice on the door.",
+            "The adviser told him the wrong day by mistake."
+          ],
+          "skill": "detail",
+          "why": "Emails were sent, but his 'went to an old address' because he changed his email last month and did not update it."
+        },
+        {
+          "q": "Why does the student not take the Thursday session?",
+          "opts": [
+            "He has a lab at that time.",
+            "His real interview is on Thursday.",
+            "He wants the same adviser as before.",
+            "Thursday is too close to Friday."
+          ],
+          "skill": "detail",
+          "why": "He says, 'Thursday's no good. I've got a lab then.' His real interview is on Friday, and he accepts a different adviser."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "computer help",
+      "context": "Listen to a conversation between a student and a worker at the IT help desk.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. I'm writing my thesis, and I'm scared of losing everything. I was going to buy an external hard drive. Is that what you'd recommend?" },
+        { "voice": "uk_m1", "text": "It's better than nothing. But drives can break or get lost, just like laptops." },
+        { "voice": "us_f1", "text": "So what would you do?" },
+        { "voice": "uk_m1", "text": "I'd use the university's cloud storage. It's free for students, and it saves your files automatically every few minutes." },
+        { "voice": "us_f1", "text": "Automatically? So I wouldn't have to remember to do it?" },
+        { "voice": "uk_m1", "text": "Exactly. And if you delete something by mistake, you can get older versions back for thirty days." },
+        { "voice": "us_f1", "text": "That sounds much better. How do I set it up?" },
+        { "voice": "uk_m1", "text": "Just log in with your student account on the IT website. It takes about five minutes." },
+        { "voice": "us_f1", "text": "Great. Then I'll keep my money for something else." }
+      ],
+      "questions": [
+        {
+          "q": "What does the student want advice about?",
+          "opts": [
+            "How to keep her thesis files safe",
+            "Which laptop to buy for her thesis",
+            "How to repair a broken hard drive",
+            "Where to print a copy of her thesis"
+          ],
+          "skill": "main_idea",
+          "why": "She is 'scared of losing everything' and asks whether an external drive is the best way to protect her work."
+        },
+        {
+          "q": "What is one advantage of the cloud storage, according to the man?",
+          "opts": [
+            "It saves files without the user doing anything.",
+            "It keeps deleted files for as long as you like.",
+            "It works even when the laptop has no internet.",
+            "It costs less than five dollars a month."
+          ],
+          "skill": "detail",
+          "why": "He says it 'saves your files automatically every few minutes'. Older versions can be recovered for thirty days only, and the service is free."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports club",
+      "context": "Listen to a coach speaking to a team before practice.",
+      "voice": "us_m1",
+      "text": "Okay, team, quick announcement before we warm up. Next month, the club is holding a five-kilometer charity fun run on Saturday the twelfth. Everyone is welcome, but there are a few conditions. First, you need to put your name on the sign-up sheet outside my office by next Friday. Second, you have to collect at least twenty dollars in donations. All the money will go toward a new playground at the community center. And if you're under eighteen, please bring a form signed by a parent. Every runner who finishes gets a free T-shirt.",
+      "questions": [
+        {
+          "q": "What must runners do by next Friday?",
+          "opts": [
+            "Add their names to a list",
+            "Collect their free T-shirts",
+            "Pay twenty dollars to the coach",
+            "Run five kilometers at practice"
+          ],
+          "skill": "detail",
+          "why": "Runners 'need to put your name on the sign-up sheet outside my office by next Friday'. The twenty dollars must be raised in donations, not paid to the coach."
+        },
+        {
+          "q": "Who needs to bring a signed form?",
+          "opts": [
+            "Runners who are younger than eighteen",
+            "Runners who collect more than twenty dollars",
+            "Runners who are not members of the club",
+            "Runners who want a free T-shirt"
+          ],
+          "skill": "detail",
+          "why": "The coach says, 'if you're under eighteen, please bring a form signed by a parent'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trip",
+      "context": "Listen to a trip leader speaking to students on a bus.",
+      "voice": "au_m1",
+      "text": "Okay, everyone, can I have your attention for a moment? I've just had a call from the museum. Their main exhibition hall has lost power, so it's closed this morning. The good news is that the rest of the museum is open, and they expect the hall to reopen after lunch. So here's the new plan. We'll start in the outdoor sculpture garden instead, and we'll have lunch a little earlier, at twelve. Then we'll visit the main hall at one thirty. That means we'll leave the museum at four instead of three thirty, so please let your families know you'll be home about half an hour later.",
+      "questions": [
+        {
+          "q": "Why has the plan for the day changed?",
+          "opts": [
+            "Part of the museum has no electricity.",
+            "The bus has arrived later than expected.",
+            "The sculpture garden is closed for lunch.",
+            "The whole museum is closed this morning."
+          ],
+          "skill": "detail",
+          "why": "The main exhibition hall 'has lost power, so it's closed this morning'. The rest of the museum is open."
+        },
+        {
+          "q": "What does the leader ask the students to do?",
+          "opts": [
+            "Tell their families they will be back later",
+            "Bring their own lunch to the sculpture garden",
+            "Meet at the main hall at three thirty",
+            "Call the museum before they arrive"
+          ],
+          "skill": "detail",
+          "why": "Because the group will leave at four instead of three thirty, students should 'let your families know you'll be home about half an hour later'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "transport",
+      "text": "I wouldn't say no to a lift, if you happen to be going my way.",
+      "opts": ["Hop in. Whereabouts are you headed?", "Sorry, the lift's out of order today.", "I happened to go that way yesterday.", "You don't have to say no, then."],
+      "skill": "inference",
+      "why": "'I wouldn't say no to...' is an understated way of saying the speaker would like a ride. The fitting reply offers one. The trap reply takes 'lift' in its other British sense, an elevator, which makes no sense with 'going my way'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "presentations",
+      "text": "Far be it from me to criticize, but your slides are a touch crowded.",
+      "opts": ["Fair enough. I'll trim them down.", "There was quite a crowd, wasn't there?", "Yes, it's far from the lecture hall.", "I'll touch them up with a brush."],
+      "skill": "inference",
+      "why": "'Far be it from me to criticize' politely introduces a criticism: the slides have too much on them. Accepting the point and promising to cut content is the natural reply. The others pick up 'crowded', 'far' and 'touch'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "residence life",
+      "text": "You'd think they'd have sorted out the wifi by now, wouldn't you?",
+      "opts": ["You would. It's been weeks.", "I think it's sorted by date.", "Now? I'll sort it out later.", "No, I wouldn't have thought so."],
+      "skill": "inference",
+      "why": "The speaker is complaining that the problem still has not been fixed, and the tag invites agreement. 'You would' agrees and adds to the complaint. The last reply grammatically echoes the tag but disagrees with an obvious grievance, which does not fit."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "friendship",
+      "text": "Not that it's any of my business, but are you and Marco still on speaking terms?",
+      "opts": ["Just about. We've patched things up a bit.", "He speaks three languages, actually.", "Yes, the term finishes in May.", "No, it's not really my business."],
+      "skill": "inference",
+      "why": "Being 'on speaking terms' means being friendly enough to talk after a disagreement. The fitting reply says the relationship is recovering. The others confuse 'speaking', 'terms' and 'business'."
+    },
+    {
+      "type": "conversation", "topic": "shared housing",
+      "context": "Listen to a conversation between two roommates.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Got a sec, Malik? It's nothing major, but I feel like I'm forever facing a mountain of pans when I get in." },
+        { "voice": "us_m2", "text": "Ah. Yeah, guilty as charged. I leave them to soak and then never get round to them." },
+        { "voice": "uk_f1", "text": "I know you're working all hours at the moment. I'm not having a go at you." },
+        { "voice": "us_m2", "text": "No, it's fair. It's just that by the time I'm back from the restaurant, it's gone midnight." },
+        { "voice": "uk_f1", "text": "So what if we swapped? I'll do the washing up every evening, and you take the bins and the bathroom at the weekend." },
+        { "voice": "us_m2", "text": "Seriously? You'd be doing something every single day. That hardly seems fair on you." },
+        { "voice": "uk_f1", "text": "Trust me, I'd much rather rinse a few pans each night than scrub that shower." },
+        { "voice": "us_m2", "text": "Then it's a deal. I'll do the bathroom this Saturday, before you change your mind." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's main complaint?",
+          "opts": [
+            "Dirty cookware keeps piling up.",
+            "Her roommate comes home too late.",
+            "The bathroom is never cleaned.",
+            "The bins are left full all week."
+          ],
+          "skill": "main_idea",
+          "why": "She says she is 'forever facing a mountain of pans', and the man admits leaving them to soak. His late hours explain the problem but are not her complaint."
+        },
+        {
+          "q": "Why is the woman happy with the arrangement she proposes?",
+          "opts": [
+            "She finds the job she is handing over more unpleasant.",
+            "She thinks the man will do the dishes better than she does.",
+            "She gets home from work later than the man does.",
+            "She will have the weekends free for her own job."
+          ],
+          "skill": "inference",
+          "why": "When the man worries that the deal is unfair to her, she says she would 'much rather rinse a few pans each night than scrub that shower', so for her the bathroom is the worse chore."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "athletics",
+      "context": "Listen to a conversation between a student and her swimming coach.",
+      "turns": [
+        { "voice": "au_f1", "text": "Coach, I'm in a bit of a bind. My advisor's away till Monday, and she's the only one who can sign my eligibility form. That's due Friday, isn't it?" },
+        { "voice": "us_m1", "text": "For most of the squad, yeah. But you transferred in this year, right? Transfers have till the end of the month." },
+        { "voice": "au_f1", "text": "Oh, thank goodness. I've been running around like a headless chicken all morning." },
+        { "voice": "us_m1", "text": "Hold your horses, though. Until that form's in, you can't swim in any meet. And the invitational is a week on Saturday." },
+        { "voice": "au_f1", "text": "So on paper I've got loads of time, but in practice I haven't." },
+        { "voice": "us_m1", "text": "Pretty much. Is there really nobody else in your department who can sign it?" },
+        { "voice": "au_f1", "text": "Well, the department head can, at a pinch. I'd just been hoping not to bother her." },
+        { "voice": "us_m1", "text": "I'd say this counts as a pinch." },
+        { "voice": "au_f1", "text": "Fair enough. I'll go and knock on her door this afternoon." }
+      ],
+      "questions": [
+        {
+          "q": "What does the student find out about the deadline for her form?",
+          "opts": [
+            "Her official deadline is later than she had assumed.",
+            "It was moved forward because of the invitational.",
+            "It applies only to members who are not transfers.",
+            "Her advisor has already asked for an extension."
+          ],
+          "skill": "detail",
+          "why": "She thought the form was due Friday, but as a transfer she has 'till the end of the month'. The rule for transfers is different, not absent, and the invitational does not change the deadline."
+        },
+        {
+          "q": "Why does the coach say \"Hold your horses\"?",
+          "opts": [
+            "To warn her that the extra time is less useful than it seems",
+            "To suggest that she should stop rushing to get to practice",
+            "To tell her that transfers cannot swim in the invitational",
+            "To advise her to wait until her advisor returns on Monday"
+          ],
+          "skill": "function",
+          "why": "Right after she relaxes, he points out that she cannot swim in any meet until the form is in, and the invitational comes before the end of the month. He wants the form signed sooner, not after Monday."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "sociology", "title": "Pulled in Two Directions",
+      "context": "Listen to part of a talk in a sociology class.",
+      "voice": "uk_m1",
+      "text": "Okay, let's continue from last time. We said a status is a position you occupy, say, student, daughter, employee, and a role is the set of behaviors people expect from whoever occupies it. Now, most of us hold several statuses at once, and that's where things get interesting. Role conflict is what happens when the expectations attached to two different statuses pull you in opposite directions. Take someone who's a full-time student and also a shift supervisor at a café. Exam week arrives, and two of her staff call in sick. As a supervisor, she's expected to cover. As a student, she's expected to be at the library. She can't do both, and whichever she chooses, somebody's going to be let down. Now, people often lump this together with something slightly different, which sociologists call role strain. Strain is tension within a single role. Think of a teaching assistant who's meant to be approachable and supportive, but who also has to give his students grades they won't like. Same role, competing demands. So how do people cope? Well, one common strategy is compartmentalizing, keeping roles apart in time and place. Another is simply ranking them, deciding which obligations come first. But I'd point out that these are individual fixes for what's often a structural problem. If workplaces won't make room for students, or universities won't make room for workers, no amount of personal juggling is going to make the conflict go away.",
+      "questions": [
+        {
+          "q": "According to the professor, what distinguishes role conflict from role strain?",
+          "opts": [
+            "Whether the clashing demands arise from one role or two",
+            "Whether the person involved is a student or an employee",
+            "Whether the tension is felt at work or in private life",
+            "Whether the person can rank their obligations or not"
+          ],
+          "skill": "detail",
+          "why": "Role conflict involves 'two different statuses' pulling in opposite directions, while role strain is 'tension within a single role'. The student and employee are just examples."
+        },
+        {
+          "q": "Why does the professor describe the student who supervises shifts at a café?",
+          "opts": [
+            "To illustrate obligations from separate positions that cannot both be met",
+            "To show how compartmentalizing allows people to manage several roles",
+            "To argue that students should avoid taking on jobs during exam periods",
+            "To give an example of tension within the role of a supervisor"
+          ],
+          "skill": "function",
+          "why": "Her duties as a supervisor and as a student clash in exam week, and 'she can't do both', which is the professor's definition of role conflict. Tension within one role is strain, illustrated separately by the teaching assistant."
+        },
+        {
+          "q": "What does the professor say compartmentalizing involves?",
+          "opts": [
+            "Keeping roles separate in time and place",
+            "Deciding which obligations come first",
+            "Asking others to take over some duties",
+            "Giving up one of the conflicting roles"
+          ],
+          "skill": "detail",
+          "why": "He defines it as 'keeping roles apart in time and place'. Deciding which obligations come first is ranking, a different strategy."
+        },
+        {
+          "q": "What does the professor suggest about the coping strategies he describes?",
+          "opts": [
+            "They leave the underlying causes of the conflict in place.",
+            "They work well for students but rarely for employees.",
+            "They are more effective than changes made by institutions.",
+            "They are needed only by people with an unusual number of roles."
+          ],
+          "skill": "attitude",
+          "why": "He calls them 'individual fixes for what's often a structural problem' and says personal juggling will not make the conflict go away while institutions fail to make room."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "agriculture and food science", "title": "Microbiology Before Microscopes",
+      "context": "Listen to part of a talk in a food science class.",
+      "voice": "us_f2",
+      "text": "So, fermentation. When people hear the word, they tend to think of beer and wine, but for most of human history its real job was to stop food going bad. Here's the basic chemistry, and I'll keep it brief. Take cabbage, add salt, and pack it down tightly so air can't get in. Salt-tolerant bacteria that are already on the leaves start eating the sugars and producing lactic acid. The acid builds up, and before long the place is far too sour for the microbes that cause spoilage. You've basically recruited one set of microbes to fend off another. Now, what fascinates me is how much of the microbiology these traditions got right centuries before anyone had seen a bacterium. Think of the practice of stirring a spoonful of yesterday's yogurt, or a lump of old dough, into the new batch. It goes by different names in different places, but what it does is introduce a population of microbes that's already proven itself. Or think of Korean households burying earthenware jars of kimchi in the ground for the winter. Why bother? Because the soil keeps the temperature cold but steady, so the kimchi neither freezes solid nor ferments too fast. Nobody needed a thermometer to work that out, just generations of trial and error. Mind you, I don't want to romanticize it. Trial and error means plenty of batches went wrong along the way. But what survived is, in effect, a kind of experimental record.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "Traditional methods of fermenting food embodied sound microbiology.",
+            "Fermentation was first developed in order to produce beer and wine.",
+            "Modern refrigeration has made traditional fermentation unnecessary.",
+            "Korean methods of fermentation are more scientific than others."
+          ],
+          "skill": "main_idea",
+          "why": "After explaining the basic chemistry, the professor stresses 'how much of the microbiology these traditions got right' long before bacteria were known, giving two examples. She says preservation, not drinks, was fermentation's real job."
+        },
+        {
+          "q": "According to the professor, how does lactic acid protect food?",
+          "opts": [
+            "It makes conditions too sour for spoilage microbes.",
+            "It draws out the sugars that harmful bacteria need.",
+            "It keeps air from reaching the surface of the food.",
+            "It kills the bacteria already present on the leaves."
+          ],
+          "skill": "detail",
+          "why": "As the acid builds up, the food becomes 'far too sour for the microbes that cause spoilage'. Air is kept out by packing, and the bacteria on the leaves are the ones that make the acid."
+        },
+        {
+          "q": "Why does the professor mention adding old yogurt to a new batch?",
+          "opts": [
+            "To show how cooks supplied microbes already known to work",
+            "To explain why yogurt keeps longer than fermented cabbage",
+            "To point out a practice that is found only in a few regions",
+            "To give an example of a tradition that often went wrong"
+          ],
+          "skill": "function",
+          "why": "She says the practice 'introduces a population of microbes that's already proven itself', an example of traditions getting the microbiology right. She notes it 'goes by different names in different places', so it is widespread."
+        },
+        {
+          "q": "Why does the professor say she doesn't want to romanticize these traditions?",
+          "opts": [
+            "To acknowledge that they were refined through many failures",
+            "To suggest that modern science has proved most of them wrong",
+            "To warn the class that fermented foods are often unsafe today",
+            "To admit that the reasons behind them remain largely unknown"
+          ],
+          "skill": "inference",
+          "why": "She adds that 'trial and error means plenty of batches went wrong along the way'; what survived is the result of that process. She does not say the traditions were wrong or are unsafe now."
+        }
+      ]
+    }
+  ]
+}

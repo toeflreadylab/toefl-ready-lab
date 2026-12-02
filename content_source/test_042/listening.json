@@ -1,0 +1,799 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "studying",
+      "text": "Please tell me you're not burning the midnight oil again tonight.",
+      "opts": ["Not if I can help it, but this essay's due at nine.", "No, the oil ran out last week.", "It was a really long night, wasn't it?", "Tonight's talk ends at midnight."],
+      "skill": "inference",
+      "why": "To 'burn the midnight oil' is to work late into the night, and the speaker is expressing concern. The fitting reply admits the plan reluctantly and gives the reason. The others pick up 'oil', 'night' and 'midnight' without answering."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "campus facilities",
+      "text": "I'd give the lab printer a miss today, if I were you.",
+      "opts": ["Why, is it jamming again?", "I didn't miss the lab, though.", "Yes, it gives very clear copies.", "The lab's on the fourth floor."],
+      "skill": "inference",
+      "why": "To 'give something a miss' means to avoid it, so the speaker is warning about the printer. Asking whether it is broken again responds to the warning. The distractors use 'miss' and 'give' in other senses or give a location."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "group work",
+      "text": "Reckon we could knock this assignment out by Friday?",
+      "opts": ["If we split it up, I don't see why not.", "Someone knocked on the door on Friday.", "No, I reckon it's on a Friday.", "We were out most of Friday, actually."],
+      "skill": "inference",
+      "why": "To 'knock something out' is to finish it quickly. The correct reply judges the plan possible on a condition. The others repeat 'knock', 'reckon' and 'Friday' without answering."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "advising",
+      "text": "Between you and me, I'm not sure the new advisor knows what she's doing.",
+      "opts": ["Funny, I got the same impression.", "She's sitting between us, I think.", "Yes, I'm the new advisor here.", "She'll do it once she's sure."],
+      "skill": "inference",
+      "why": "'Between you and me' marks a confidential opinion, here a doubt about the advisor's competence. Sharing that impression is a natural reply. The other replies misread 'between' or 'sure'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "social plans",
+      "text": "I could really do with a cup of tea before the seminar.",
+      "opts": ["Let's grab one, then. We've got ten minutes.", "What would you do with it?", "The seminar's about tea, isn't it?", "I'd say it lasts about two hours."],
+      "skill": "purpose",
+      "why": "'I could do with' something means 'I would like' or 'I need' it. The fitting reply takes it as a suggestion and agrees. Asking what he would do with it takes 'do with' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "exams",
+      "text": "Talk about bad timing. The internet went down just as I was submitting my essay.",
+      "opts": ["You're kidding. Did it go through in the end?", "Sure, let's talk after you submit it.", "The timer was set for an hour.", "It's down the hall on the left."],
+      "skill": "inference",
+      "why": "'Talk about bad timing' is an exclamation, not an invitation to talk. The fitting reply shows surprise and asks about the practical consequence. The others take 'talk', 'timing' and 'down' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "presentations",
+      "text": "Your presentation's tomorrow? You seem awfully calm about it.",
+      "opts": ["On the outside, maybe.", "Yes, the room's very quiet.", "The weather should be calm.", "I always present on Tuesdays."],
+      "skill": "inference",
+      "why": "The speaker is surprised at the listener's calm. Admitting that the calm is only on the surface answers that implied question. The other replies apply 'calm' to a room or the weather."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "grades",
+      "text": "Don't hold your breath waiting for the library to extend its hours.",
+      "opts": ["That unlikely, huh? What a pity.", "I can hold it for about a minute.", "They extended the building last year.", "I'll wait outside with you, then."],
+      "skill": "inference",
+      "why": "'Don't hold your breath' means 'don't expect it to happen soon, or at all'. The correct reply understands that longer hours are unlikely. The others take 'hold your breath', 'extend' and 'waiting' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "study groups",
+      "text": "I'm going to have to bow out of the choir this term.",
+      "opts": ["That's a shame. Is your schedule too full?", "Just bow at the end, then.", "The choir meets on the third floor.", "We'll go out after the choir sings."],
+      "skill": "purpose",
+      "why": "To 'bow out' is to withdraw from something. The fitting reply expresses regret and asks for the reason. The distractors respond to 'bow', 'choir' and 'out'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "money",
+      "text": "The rent's gone up again, so I'll have to tighten my belt.",
+      "opts": ["Tell me about it. Mine went up too.", "Your belt looks fine to me.", "It went up to the third floor.", "Then you'll need a bigger size."],
+      "skill": "inference",
+      "why": "To 'tighten your belt' is to spend less money. 'Tell me about it' shows sympathy from someone in the same situation. The other replies treat the belt as clothing or 'up' as a direction."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "borrowing",
+      "text": "Would it be a terrible imposition if I borrowed your bike over the weekend?",
+      "opts": ["Not at all, as long as I get it back by Monday.", "It was a terrible weekend, honestly.", "I borrowed it last weekend.", "The bike lane is on the left."],
+      "skill": "purpose",
+      "why": "This is a very polite request to borrow a bike; an 'imposition' is an unfair burden. 'Not at all' grants it, with a condition. The other replies echo 'terrible', 'borrowed' and 'bike'."
+    },
+    {
+      "type": "conversation", "topic": "grading",
+      "context": "Listen to a conversation between a student and her professor during office hours.",
+      "turns": [
+        { "voice": "us_f2", "text": "Professor Okonkwo, sorry to barge in. My lab report shows a zero online, and I definitely handed it in on time." },
+        { "voice": "uk_m1", "text": "Let's see. There's a submission from you on Tuesday night, yes. But when I opened it, it was an essay on Victorian poetry." },
+        { "voice": "us_f2", "text": "Oh no. That's for my literature class. I must have uploaded the wrong file." },
+        { "voice": "uk_m1", "text": "Happens more than you'd think. The trouble is, if I just accept a new file now, you've had three extra days the others didn't get." },
+        { "voice": "us_f2", "text": "I understand. But the report was finished. I could show you the version history." },
+        { "voice": "uk_m1", "text": "That would do it. If it was last saved before the deadline, I'll grade it as on time." },
+        { "voice": "us_f2", "text": "Great. I'll share the document with you this afternoon." },
+        { "voice": "uk_m1", "text": "Do. And next time, open the upload before you close the window." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the student receive a zero for her lab report?",
+          "opts": [
+            "She submitted a document intended for a different course.",
+            "She missed the deadline for handing in the report by three days.",
+            "The professor was unable to open the file that she uploaded.",
+            "Her report was confused with another student's essay."
+          ],
+          "skill": "detail",
+          "why": "The file the professor opened 'was an essay on Victorian poetry', which she says is 'for my literature class'. She submitted on time, and the file did open; it was simply the wrong one."
+        },
+        {
+          "q": "What will decide whether the professor grades the report as on time?",
+          "opts": [
+            "Evidence of when the file was last changed",
+            "Whether the other students agree to it",
+            "How the report compares with her essay",
+            "Whether she resubmits it before the weekend"
+          ],
+          "skill": "inference",
+          "why": "The professor worries that accepting a new file gives her extra time. The version history would show this is not so: 'If it was last saved before the deadline, I'll grade it as on time.'"
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "internship",
+      "context": "Listen to a conversation between an intern and his supervisor at a city planning office.",
+      "turns": [
+        { "voice": "au_m1", "text": "Morning, Renata. Have you by any chance seen a green folder? It had all Saturday's pedestrian counts in it, and it's not on my desk." },
+        { "voice": "us_f1", "text": "Green folder. Did you leave it on the big table by the window?" },
+        { "voice": "au_m1", "text": "I might have, yeah. Why?" },
+        { "voice": "us_f1", "text": "Because that table gets cleared every evening. Anything left on it goes in the recycling." },
+        { "voice": "au_m1", "text": "Oh, brilliant. Six hours on a street corner, gone." },
+        { "voice": "us_f1", "text": "Hang on, before you panic. Didn't you send me a photo of the first sheet on Saturday?" },
+        { "voice": "au_m1", "text": "I photographed all of them, actually. They're on my phone." },
+        { "voice": "us_f1", "text": "Then you've lost paper, not data. Type them into the spreadsheet this morning, and I'll check them against the photos after lunch." },
+        { "voice": "au_m1", "text": "Will do. And my folders live in the drawer from now on." }
+      ],
+      "questions": [
+        {
+          "q": "What does the supervisor suggest about the green folder?",
+          "opts": [
+            "It has probably been thrown out with other papers.",
+            "Someone may have filed it away in her office.",
+            "The intern most likely took it home with him.",
+            "It is still on the big table by the window."
+          ],
+          "skill": "inference",
+          "why": "She asks whether he left it on the table and explains that 'anything left on it goes in the recycling'. The intern's reaction, 'gone', shows he understands."
+        },
+        {
+          "q": "Why is the supervisor not seriously concerned?",
+          "opts": [
+            "The information survives in another form.",
+            "The counts can easily be repeated next weekend.",
+            "She only needed the first sheet for her report.",
+            "The cleaning staff keep paper for a few days."
+          ],
+          "skill": "inference",
+          "why": "The intern photographed every sheet, so, as she puts it, he has 'lost paper, not data'. She had received only one photo, but he says he has all of them on his phone."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "student clubs",
+      "context": "Listen to a conversation between two members of a student astronomy club.",
+      "turns": [
+        { "voice": "us_m2", "text": "Bad news, Saoirse. The mount on the big telescope won't track. I've swapped the batteries, and it just sits there." },
+        { "voice": "uk_f1", "text": "Brilliant timing, with sixty people coming on Friday. Is it the hand controller?" },
+        { "voice": "us_m2", "text": "Tried the spare. Same thing. I think it's the motor, and the supplier says repairs take three weeks." },
+        { "voice": "uk_f1", "text": "So do we call Friday off?" },
+        { "voice": "us_m2", "text": "I'd rather not. We've advertised it everywhere." },
+        { "voice": "uk_f1", "text": "Without tracking, though, things drift out of view in, what, a minute?" },
+        { "voice": "us_m2", "text": "At high magnification, less. At low power it's much more forgiving." },
+        { "voice": "uk_f1", "text": "Then let's keep it simple. Low power, the Moon and maybe Jupiter, and one of us stays at the eyepiece nudging it back between viewers." },
+        { "voice": "us_m2", "text": "Fine by me. I'll put a note online saying the faint galaxies are off." }
+      ],
+      "questions": [
+        {
+          "q": "What problem are the speakers discussing?",
+          "opts": [
+            "A telescope can no longer keep a target in view by itself.",
+            "The club's spare hand controller has gone missing.",
+            "More people have signed up for the event than expected.",
+            "The supplier has sent a motor that does not fit the mount."
+          ],
+          "skill": "main_idea",
+          "why": "The mount 'won't track', so objects 'drift out of view' unless someone moves the telescope. The spare controller was tried and did not help, and nothing suggests sixty people is too many."
+        },
+        {
+          "q": "What do the speakers decide to do?",
+          "opts": [
+            "Hold the event with a reduced program",
+            "Postpone the event until the motor is repaired",
+            "Borrow a working telescope from the supplier",
+            "Show only faint objects at high magnification"
+          ],
+          "skill": "detail",
+          "why": "They keep Friday's event but limit it to bright objects at low power, with someone re-aiming the telescope, and the man will announce that the faint galaxies are off."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "swimming pool",
+      "context": "Listen to an announcement made by a lifeguard at a university swimming pool.",
+      "voice": "au_f1",
+      "text": "Can I have everyone's attention, please? Sorry to interrupt your swim. We've had a problem with the water chemistry in the diving pool, so it's closed for the rest of the evening while we rebalance it. That means tonight's water polo training, which was meant to start in there at seven, is moving to lanes five to eight of the main pool, and it'll start at half past seven instead, once the public lane swim finishes. Lane swimmers, lanes one to four stay open until nine as usual. And to the diving club, I'm afraid there's nowhere for you tonight, but your coach knows and will be in touch.",
+      "questions": [
+        {
+          "q": "Why is water polo training being moved?",
+          "opts": [
+            "The pool it was due to use needs its water treated.",
+            "The main pool has been booked for diving practice.",
+            "The coach has been delayed until half past seven.",
+            "Lane swimmers need the entire main pool this evening."
+          ],
+          "skill": "detail",
+          "why": "Training was meant to take place in the diving pool, which is closed because of 'a problem with the water chemistry' while it is rebalanced. The later start is caused by the lane swim, not by the coach."
+        },
+        {
+          "q": "What does the lifeguard imply about the diving club?",
+          "opts": [
+            "Its members will not be able to train this evening.",
+            "It will share lanes five to eight with the water polo team.",
+            "Its members should ask the lifeguards to rebook a session.",
+            "It will be able to train after the lane swim ends at nine."
+          ],
+          "skill": "inference",
+          "why": "She says there is 'nowhere for you tonight' and that the coach 'will be in touch', so the session is cancelled and the coach, not the lifeguards, will arrange what happens next."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "laboratory safety",
+      "context": "Listen to an instructor speaking at the start of a chemistry lab session.",
+      "voice": "us_m1",
+      "text": "Okay, before anyone opens a bottle, one change to the rules. From today, nobody weighs out chemicals at their own bench. Everything gets weighed at the balance in the fume hood at the back, even the harmless stuff, because last week somebody's powder ended up all over a bench balance, and the next group's results were ruined. The one exception is the sodium chloride. You'll need a lot of it, and it's just table salt, so measure that at your bench with the scoops provided. Oh, and write down the reading before you lift your container off the balance, not after. You'd be amazed how many people forget.",
+      "questions": [
+        {
+          "q": "What led to the new rule?",
+          "opts": [
+            "Material spilled at one station affected other students' work.",
+            "Some of the chemicals were found to give off harmful fumes.",
+            "The balances at the benches had been giving wrong readings.",
+            "Students had been using more chemicals than they needed."
+          ],
+          "skill": "detail",
+          "why": "Somebody's powder 'ended up all over a bench balance, and the next group's results were ruined'. Even harmless substances must now be weighed in the hood, so fumes are not the reason."
+        },
+        {
+          "q": "Why may students weigh sodium chloride at their benches?",
+          "opts": [
+            "It is safe, and they will need a large amount of it.",
+            "It cannot be weighed accurately in the fume hood.",
+            "It has already been measured out for each group.",
+            "It will not be used until the end of the experiment."
+          ],
+          "skill": "detail",
+          "why": "The instructor gives two reasons: 'you'll need a lot of it, and it's just table salt'. Scoops are provided, but nothing is measured out in advance."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "air travel",
+      "context": "Listen to an announcement at an airport gate.",
+      "voice": "uk_m1",
+      "text": "Good afternoon, ladies and gentlemen. This is a final reminder for passengers on flight eight one four to Edinburgh. Boarding is well under way, and this gate will close in ten minutes, at two twenty. Passengers who are not at the gate by then will not be able to travel, and their checked bags will have to be taken off the aircraft, which could delay departure for everyone. Would passengers Anand Pillai and Grace Mensah please come to gate twenty-two immediately. And as this is a full flight, any cabin bag that doesn't fit in the frame by the desk will go in the hold, free of charge.",
+      "questions": [
+        {
+          "q": "Why does the speaker mention checked bags?",
+          "opts": [
+            "To explain how latecomers could hold up the whole flight",
+            "To remind passengers that bags must be checked at the gate",
+            "To warn passengers that some bags may travel on later flights",
+            "To explain why two passengers have been called to the gate"
+          ],
+          "skill": "function",
+          "why": "The bags of passengers who miss the deadline 'will have to be taken off the aircraft, which could delay departure for everyone'. The two passengers are called simply because they have not yet arrived."
+        },
+        {
+          "q": "What will happen to cabin bags that are too large?",
+          "opts": [
+            "They will be placed in the hold at no extra cost.",
+            "They must be checked in again at the main desk.",
+            "Their owners will be charged a fee at the gate.",
+            "They will be sent on to Edinburgh on a later flight."
+          ],
+          "skill": "detail",
+          "why": "Any cabin bag that does not fit the frame 'will go in the hold, free of charge'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "art history", "title": "Whose Great Wave?",
+      "context": "Listen to part of a talk in an art history class.",
+      "voice": "uk_f1",
+      "text": "Okay, so when you look at a Japanese woodblock print from the Edo period, say Hokusai's Great Wave, whose work are you looking at? The obvious answer is Hokusai's. And that's, well, about a quarter right. These prints were a team effort. It usually began with a publisher, who decided what would sell, a series of famous views, say, or portraits of popular actors, and paid for the whole thing. The designer, Hokusai in this case, produced a drawing in ink. A carver then pasted that drawing face down onto a block of cherry wood and cut straight through it, which means the drawing was destroyed in the process. Think about that for a second. The artist's own drawing didn't survive the making of his most famous picture. Then there's the printer. Each color needed its own block, sometimes a dozen or more, and the paper had to land in exactly the same position every time. The trick was a pair of guide marks cut into each block, a right-angled corner and a straight notch, that the printer lined the sheet up against. Get that wrong, and the colors slip, like a badly printed comic. And the result? Prints cheap enough for ordinary townspeople to buy. So when European painters later collected them as treasured works of art, they were, in a sense, collecting posters.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "The prints were the product of several specialists working together.",
+            "Hokusai changed the way that woodblock prints were designed in Japan.",
+            "European painters misunderstood how the prints had been sold.",
+            "Color printing required more blocks than designers expected."
+          ],
+          "skill": "main_idea",
+          "why": "The professor calls the prints 'a team effort' and goes through the roles of publisher, designer, carver and printer. Hokusai is used as an example, not as an innovator."
+        },
+        {
+          "q": "What happened to the designer's original drawing?",
+          "opts": [
+            "It was cut through as the block was carved.",
+            "It was kept by the publisher for later reprints.",
+            "It was sold separately to wealthy collectors.",
+            "It was pasted onto the sheet of the final print."
+          ],
+          "skill": "detail",
+          "why": "The carver pasted it onto the wood 'and cut straight through it', so 'the drawing was destroyed in the process'."
+        },
+        {
+          "q": "What were the guide marks on each block for?",
+          "opts": [
+            "Placing the sheet in the same spot for every color",
+            "Showing which color each block was meant to print",
+            "Identifying the workshop that had made the print",
+            "Guiding the carver while he cut through the drawing"
+          ],
+          "skill": "detail",
+          "why": "Because each color had its own block, 'the paper had to land in exactly the same position every time', and the printer 'lined the sheet up against' the marks."
+        },
+        {
+          "q": "What does the professor imply by saying that European painters were \"collecting posters\"?",
+          "opts": [
+            "Objects they treasured had been made as cheap popular goods.",
+            "Most of the prints they bought were later copies of originals.",
+            "They valued the prints chiefly as a form of advertising.",
+            "They hung the prints on walls rather than keeping them in albums."
+          ],
+          "skill": "inference",
+          "why": "Just before the remark she says the prints were 'cheap enough for ordinary townspeople to buy'. The comparison contrasts this everyday origin with their later status as 'treasured works of art'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "climate and weather", "title": "An Unfortunate Name",
+      "context": "Listen to part of a talk in a climate science class.",
+      "voice": "us_m2",
+      "text": "Alright, the greenhouse effect. Now, the name is actually a bit unfortunate, and I'll come back to why. Let's start with the basics. Sunlight arrives mostly as visible light, and the atmosphere lets most of that straight through to warm the ground. The warm ground then gives off energy of its own, but not as visible light. It gives it off as infrared, heat radiation, the kind you feel on your face near a campfire. And here's the important part. Nitrogen and oxygen, which make up almost all of the air, pretty much ignore infrared. But a few minor gases, water vapor, carbon dioxide, methane, absorb it and then send it back out in every direction, including back down toward the surface. So the ground ends up receiving energy from two sources, the sun and the sky. Without that, the planet's average temperature would be around minus eighteen degrees Celsius instead of about fifteen. So the effect itself isn't the villain. It's what makes the planet livable. The concern is about adding more of those gases and turning the effect up. Now, about that name. A real greenhouse stays warm mainly because the glass stops warm air from rising and blowing away, not because of anything to do with infrared. So the comparison is, let's say, loose. Which is why some people prefer the word blanket, though that's not perfect either.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How certain gases keep the ground warmer than it would otherwise be",
+            "Why scientists have stopped using the term greenhouse effect",
+            "How glass greenhouses were designed to trap infrared light",
+            "Why the amount of nitrogen and oxygen in the air is changing"
+          ],
+          "skill": "main_idea",
+          "why": "Most of the talk explains how infrared from the ground is absorbed and sent back down by a few gases. The remarks about the name are a side point, and the professor says some people prefer another word, not that scientists have abandoned the term."
+        },
+        {
+          "q": "According to the professor, what is true of nitrogen and oxygen?",
+          "opts": [
+            "They have little effect on the heat given off by the ground.",
+            "They absorb most of the visible light arriving from the sun.",
+            "They are found in the atmosphere only in small quantities.",
+            "They send infrared radiation back down toward the surface."
+          ],
+          "skill": "detail",
+          "why": "He says they 'make up almost all of the air' but 'pretty much ignore infrared'. Sending infrared back down is what the minor gases do."
+        },
+        {
+          "q": "What is the professor's attitude toward the greenhouse effect itself?",
+          "opts": [
+            "He considers it beneficial, though strengthening it is a concern.",
+            "He believes it is a recent development caused by human activity.",
+            "He thinks it is too weak to explain the planet's temperature.",
+            "He regards it as harmful and in need of being removed entirely."
+          ],
+          "skill": "attitude",
+          "why": "He says 'the effect itself isn't the villain. It's what makes the planet livable', while 'the concern is about adding more of those gases and turning the effect up'."
+        },
+        {
+          "q": "Why does the professor explain how a real greenhouse stays warm?",
+          "opts": [
+            "To show why the name is a misleading comparison",
+            "To give an everyday example of infrared absorption",
+            "To explain why warm air rises in the atmosphere",
+            "To show that glass and carbon dioxide work alike"
+          ],
+          "skill": "function",
+          "why": "He returns to the 'unfortunate' name: a greenhouse stays warm because glass stops warm air escaping, 'not because of anything to do with infrared', so the comparison is 'loose'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "classrooms",
+      "text": "Excuse me, are you saving this place for a friend?",
+      "opts": ["No, go ahead and sit down.", "I saved my essay twice, just in case.", "Yes, she's my best friend.", "It's a comfortable chair."],
+      "skill": "purpose",
+      "why": "The speaker wants to know whether the seat is free so that she can sit there. The correct reply says it is not being kept and invites her to sit. 'Saving' here means keeping a place, not saving money, and the friend's identity is not the point."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "What time does the next bus to the city center leave?",
+      "opts": ["In about ten minutes, I think.", "It's the blue one over there.", "It goes past the city hall.", "I left at about nine."],
+      "skill": "purpose",
+      "why": "The question asks for a time. Only the first reply gives one; the others describe the bus, its route or the listener's own departure."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "favors",
+      "text": "Could you help me move this sofa into the lounge?",
+      "opts": ["Sure. Which end should I take?", "Yes, it's a very big lounge.", "I moved house last year.", "I sat on it yesterday."],
+      "skill": "purpose",
+      "why": "This is a request for help. Agreeing and asking which end to lift answers it. The others comment on the lounge or the sofa, or use 'move' in a different sense."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "studying",
+      "text": "How about we quiz each other before the biology test?",
+      "opts": ["Good idea. How about Thursday?", "It's in room ten, I think.", "I studied biology last year.", "The test was quite easy."],
+      "skill": "purpose",
+      "why": "'How about we...?' is a suggestion. The fitting reply accepts it and proposes a day. The test has not happened yet, so it cannot have been easy, and the others give a place or past experience."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday life",
+      "text": "I think I've left my phone somewhere on campus.",
+      "opts": ["Have you tried calling it from mine?", "Yes, I left mine at home.", "Phones are on sale downstairs.", "The campus is busy today."],
+      "skill": "inference",
+      "why": "The speaker has a problem, and a helpful reply suggests a way to find the phone. The others repeat 'left', 'phone' and 'campus' without helping."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "travel",
+      "text": "How was your camping trip by the lake?",
+      "opts": ["Beautiful, but really cold.", "By train, mostly.", "Next weekend, I hope.", "It's very deep."],
+      "skill": "purpose",
+      "why": "'How was...?' asks for an opinion of an experience. The correct reply describes the trip. 'By train' answers a different 'how' question, and the trip is already over."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "classrooms",
+      "text": "Would it bother you if I turned the heating down? It's a bit warm in here.",
+      "opts": ["Not at all. Go ahead.", "Yes, it's a big heater.", "The bill came yesterday.", "It turns on at nine."],
+      "skill": "inference",
+      "why": "'Would it bother you if...?' asks permission, and 'Not at all' means the listener does not object. 'Yes' would actually mean that it does bother the listener, and the other replies do not respond to the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "courses",
+      "text": "I'm thinking of dropping my economics class.",
+      "opts": ["Really? I thought you liked it.", "I dropped it on the floor.", "It's in the economics building.", "I'll think about it on Monday."],
+      "skill": "inference",
+      "why": "To 'drop a class' is to stop taking it. The natural reply shows surprise. The other replies use 'drop', 'economics' and 'think' in other ways."
+    },
+    {
+      "type": "conversation", "topic": "opportunities",
+      "context": "Listen to a conversation between two classmates after a lecture.",
+      "turns": [
+        { "voice": "au_f1", "text": "Diego, you'll never guess. Professor Harlow just asked me to help out at the history conference next weekend." },
+        { "voice": "us_m1", "text": "Wow, that's great. Doing what?" },
+        { "voice": "au_f1", "text": "Mostly working at the registration desk. But volunteers can go to all the talks for free." },
+        { "voice": "us_m1", "text": "Isn't it really expensive to register?" },
+        { "voice": "au_f1", "text": "Over a hundred dollars, I think. The problem is, I promised my sister I'd help her move on Saturday." },
+        { "voice": "us_m1", "text": "Can't she move on Sunday instead?" },
+        { "voice": "au_f1", "text": "Probably not. But wait, the conference only needs me on Saturday morning. I could help her in the afternoon." },
+        { "voice": "us_m1", "text": "There you go. Just tell her you'll be a bit late." },
+        { "voice": "au_f1", "text": "Good idea. I'll call her tonight." }
+      ],
+      "questions": [
+        {
+          "q": "What has the woman been offered?",
+          "opts": [
+            "A chance to volunteer at an event and attend it free",
+            "A chance to present her own research at a conference",
+            "A job as the professor's assistant for the term",
+            "A discount on the fee for registering at a conference"
+          ],
+          "skill": "detail",
+          "why": "She will work at the registration desk, and 'volunteers can go to all the talks for free'. She is not presenting or being paid."
+        },
+        {
+          "q": "What will the woman probably do on Saturday?",
+          "opts": [
+            "Work at the conference and then help her sister",
+            "Help her sister move house for the whole day",
+            "Go to talks at the conference all afternoon",
+            "Ask her sister to move on Sunday instead"
+          ],
+          "skill": "prediction",
+          "why": "The conference needs her only in the morning, so she 'could help her in the afternoon' and will call her sister to say she will be late. She thinks Sunday is probably not possible."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "music",
+      "context": "Listen to a conversation between a student and the conductor of the university orchestra.",
+      "turns": [
+        { "voice": "us_f2", "text": "Sorry to bother you, Mister Novak. I've got a statistics exam on Friday, and I'd like to skip Thursday's rehearsal to study." },
+        { "voice": "au_m1", "text": "Hmm. Thursday's our last run-through before Saturday's concert." },
+        { "voice": "us_f2", "text": "I know. That's why I'm asking early." },
+        { "voice": "au_m1", "text": "Okay, here's the deal. You can miss Thursday, but you'll need to come to the string sectional on Wednesday evening. We'll go through the new piece slowly." },
+        { "voice": "us_f2", "text": "That's fine. What time is it?" },
+        { "voice": "au_m1", "text": "Seven o'clock, in the music room. And practice the last movement on your own on Thursday morning, at least thirty minutes." },
+        { "voice": "us_f2", "text": "No problem. Thank you so much." },
+        { "voice": "au_m1", "text": "And good luck with the exam." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student want to miss the rehearsal?",
+          "opts": [
+            "She needs time to prepare for a test.",
+            "She has a concert with another group.",
+            "She has to work on Thursday evening.",
+            "She would rather attend a sectional."
+          ],
+          "skill": "detail",
+          "why": "She says she has 'a statistics exam on Friday' and wants to 'skip Thursday's rehearsal to study'."
+        },
+        {
+          "q": "What must the student do in return?",
+          "opts": [
+            "Attend an extra session and practice alone",
+            "Play in only part of Saturday's concert",
+            "Rehearse with the orchestra on Friday instead",
+            "Listen to recordings of the concert at home"
+          ],
+          "skill": "detail",
+          "why": "The conductor requires her to come to the Wednesday string sectional and to practice the last movement 'on your own on Thursday morning'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports",
+      "context": "Listen to a coach speaking to a soccer team before practice.",
+      "voice": "us_f1",
+      "text": "Listen up, everyone, before we kick off. From today, phones stay in your bags during practice. No checking messages between drills, please. It slows us down, and last week we lost almost twenty minutes that way. There is one exception. The player who is filming drills for our video review can of course use a phone for that. That's Mia today. And if you're expecting a really important call, from a doctor or about a job, for example, tell me before practice starts, and you can keep your phone by the bench. Right, let's warm up with two laps.",
+      "questions": [
+        {
+          "q": "Why is the coach introducing the new rule?",
+          "opts": [
+            "Players have been wasting practice time.",
+            "Phones have been stolen from the bench.",
+            "Players have been filming without permission.",
+            "The team lost an important game last week."
+          ],
+          "skill": "detail",
+          "why": "Checking messages 'slows us down', and the team 'lost almost twenty minutes' last week. Filming is allowed for the video review."
+        },
+        {
+          "q": "What should a player who is waiting for an important call do?",
+          "opts": [
+            "Tell the coach before practice begins",
+            "Give the phone to Mia during practice",
+            "Leave practice before the drills start",
+            "Check for messages between the drills"
+          ],
+          "skill": "detail",
+          "why": "The coach says to 'tell me before practice starts', and then the phone can stay by the bench."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "residence life",
+      "context": "Listen to an announcement made over the loudspeaker in a student residence.",
+      "voice": "au_m1",
+      "text": "Good evening, Maple Hall. This is Sam from the front desk. This Saturday we're holding a pizza and movie night in the main lounge, starting at eight. It's free for all Maple Hall residents, but you need to sign up at the front desk by Thursday so we know how much pizza to order. You're welcome to bring one guest from another hall, but guests have to be signed up too, and they'll need to show a student card at the door. And please remember, food isn't allowed upstairs, so all pizza stays in the lounge. Thanks, and see you Saturday.",
+      "questions": [
+        {
+          "q": "What do residents have to do to attend?",
+          "opts": [
+            "Put their names on a list in advance",
+            "Pay for their pizza at the front desk",
+            "Bring a guest from another hall",
+            "Show a student card on Thursday"
+          ],
+          "skill": "detail",
+          "why": "Residents 'need to sign up at the front desk by Thursday'. The event is free, and bringing a guest is optional."
+        },
+        {
+          "q": "What is required of a guest from another hall?",
+          "opts": [
+            "Showing a student card at the door",
+            "Paying for the pizza that they eat",
+            "Arriving after eight o'clock",
+            "Signing up after Thursday"
+          ],
+          "skill": "detail",
+          "why": "Guests must be signed up too, and 'they'll need to show a student card at the door'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "responsibilities",
+      "text": "I'd have thought twice before agreeing to chair that committee, if I were you.",
+      "opts": ["Bit late for that now. I've already said yes.", "I chaired it twice last year, actually.", "The chair's in the committee room.", "Yes, I thought of you twice."],
+      "skill": "inference",
+      "why": "The speaker implies that taking the role was unwise. The fitting reply accepts that the warning comes too late. The others take 'twice' and 'chair' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "lectures",
+      "text": "Well, that lecture was all Greek to me.",
+      "opts": ["Mine too. Want to go through the slides together?", "I didn't know you spoke Greek.", "It was in the hall upstairs.", "Yes, it was about ancient Greece."],
+      "skill": "inference",
+      "why": "If something is 'all Greek to you', you cannot understand it at all. Admitting the same difficulty and suggesting joint review is a natural reply. The others take 'Greek' literally or give a location."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "planning",
+      "text": "You might want to clear that with the department before you book anything.",
+      "opts": ["Good point. I'll check with them first.", "I cleared my desk this morning.", "I've booked the whole department.", "It's just past the department building."],
+      "skill": "purpose",
+      "why": "To 'clear something with' someone is to get their approval. The speaker is giving advice, and the correct reply accepts it. The others use 'clear' and 'book' in other senses or give a location."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "research",
+      "text": "I'm not saying the figures are wrong, exactly, but I'd take them with a grain of salt.",
+      "opts": ["Fair enough. The sample was pretty small.", "I'll add less salt next time.", "Exactly. They're completely wrong.", "I took them on Monday morning."],
+      "skill": "inference",
+      "why": "To take something 'with a grain of salt' is to be skeptical of it. The fitting reply accepts this and gives a reason for doubt. 'Completely wrong' goes further than the speaker, who says the figures are not exactly wrong."
+    },
+    {
+      "type": "conversation", "topic": "repairs",
+      "context": "Listen to a conversation between a customer and a mechanic at a bicycle shop.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. I picked my bike up on Tuesday after the gear service, and I hate to say it, but it's still jumping gears on hills." },
+        { "voice": "uk_f1", "text": "Oh, that's not what we want to hear. Let me pop it on the stand. Which gears, mostly?" },
+        { "voice": "us_m1", "text": "The small ones at the back, when I'm pushing hard." },
+        { "voice": "uk_f1", "text": "Right. The adjustment's spot on, so it's not that. But look at this chain. It's stretched well past the point where it'll grip properly." },
+        { "voice": "us_m1", "text": "So I paid for a service that couldn't have fixed it?" },
+        { "voice": "uk_f1", "text": "In fairness, whoever did the service should have flagged it, and I'm sorry they didn't. A new chain's twenty-eight dollars. I'll fit it now, and there's no charge for the labor." },
+        { "voice": "us_m1", "text": "And if something else turns out to be worn?" },
+        { "voice": "uk_f1", "text": "Then I'll tell you before I touch it. No surprises." },
+        { "voice": "us_m1", "text": "Okay. That seems fair." }
+      ],
+      "questions": [
+        {
+          "q": "What does the mechanic conclude about the cause of the problem?",
+          "opts": [
+            "A part has worn out, and adjusting the gears could not cure it.",
+            "The gears were set up incorrectly when the bike was serviced.",
+            "The customer has been changing gear too forcefully on hills.",
+            "The chain fitted on Tuesday was the wrong size for the bike."
+          ],
+          "skill": "inference",
+          "why": "She finds that 'the adjustment's spot on' but the chain is badly stretched, which a service could not fix. No chain was fitted on Tuesday; she offers to fit one now."
+        },
+        {
+          "q": "How does the mechanic handle the customer's complaint?",
+          "opts": [
+            "She admits the shop fell short and waives part of the cost.",
+            "She insists the work was done properly and charges in full.",
+            "She refunds the full cost of the service done on Tuesday.",
+            "She advises him to take the bike to a specialist shop."
+          ],
+          "skill": "attitude",
+          "why": "She apologizes that the worn chain was not 'flagged' during the service and fits a new one without charging for labor. He still pays for the chain, so it is not a full refund."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "athletics",
+      "context": "Listen to a conversation between a student athlete and his track coach.",
+      "turns": [
+        { "voice": "us_m2", "text": "Coach, I keep going back and forth on this. Fifteen hundred or five thousand at the conference meet?" },
+        { "voice": "au_f1", "text": "Well, on paper the fifteen hundred's your event. Your times are better, no question." },
+        { "voice": "us_m2", "text": "But?" },
+        { "voice": "au_f1", "text": "But the field's stacked this year. Three of those guys have run under three forty-five. You'd be scrapping for sixth." },
+        { "voice": "us_m2", "text": "And the five thousand?" },
+        { "voice": "au_f1", "text": "Thinner field. You'd have a real shot at the top three, and that's points for the team. The catch is, you've only raced it once, and you went out way too fast." },
+        { "voice": "us_m2", "text": "Don't remind me. I was hanging on for dear life by the last lap." },
+        { "voice": "au_f1", "text": "Look, it's your call. But if you can sit back for the first two miles, I think the longer race suits you." },
+        { "voice": "us_m2", "text": "Patience isn't exactly my strong suit." },
+        { "voice": "au_f1", "text": "Then consider it good practice." }
+      ],
+      "questions": [
+        {
+          "q": "According to the coach, what is the main drawback of the shorter race?",
+          "opts": [
+            "The other runners in it are unusually strong this year.",
+            "His recent times in it have been rather disappointing.",
+            "It would earn fewer points for the team than usual.",
+            "He tends to start it far too fast and then fade."
+          ],
+          "skill": "detail",
+          "why": "The coach says 'the field's stacked', with three runners already under three forty-five, so he would be fighting for sixth. Starting too fast was a problem in his one five thousand."
+        },
+        {
+          "q": "What does the coach imply?",
+          "opts": [
+            "She favors the longer race, provided he can pace himself.",
+            "She thinks he should run both races and compare results.",
+            "She would prefer him to choose the race he is best at on paper.",
+            "She doubts he has the patience needed for either race."
+          ],
+          "skill": "inference",
+          "why": "Although she says 'it's your call', she adds that 'if you can sit back for the first two miles, I think the longer race suits you', and treats his impatience as something to practice, not a reason to avoid it."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "zoology", "title": "Good Enough to Fool",
+      "context": "Listen to part of a talk in a zoology class.",
+      "voice": "au_m1",
+      "text": "So, cuttlefish. If you've ever watched one change, you'll know it's spectacular. Within a fraction of a second, the skin goes from pale and plain to blotchy, striped, the lot. How? The skin is packed with tiny sacs of pigment, each ringed by muscles that are wired directly to the brain. Pull the muscles, the sac stretches and the color spreads. Relax them, and it shrinks back to a dot. Because it's nerves and muscles rather than hormones, it's fast. They can even raise little bumps on the skin to mimic the texture of rock or weed. Now here's the twist. Cuttlefish are, as far as we can tell, colorblind. They've got just one type of light receptor in the eye. So how on earth do they match their surroundings? Well, the short answer is, they don't, not exactly. Researchers have put them on artificial backgrounds, black and white checkerboards, and found that the animals use a small set of general patterns rather than copying what's under them. Fine gravel gets a mottled pattern. When the light squares are roughly the size of a white patch on the animal's own back, they switch to a bold, high-contrast pattern that breaks up their outline. In other words, they're not painting a portrait of the seabed. They're doing just enough to fool a predator's eye, which, frankly, is a much cleverer solution.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How an animal disguises itself without copying its background",
+            "Why predators struggle to see cuttlefish in shallow water",
+            "How cuttlefish gradually evolved the ability to see color",
+            "Why hormones control color change in most sea animals"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains how the color changes work and then that cuttlefish 'don't, not exactly' match their surroundings but use a few general patterns that are enough to fool predators."
+        },
+        {
+          "q": "According to the professor, why can cuttlefish change their appearance so quickly?",
+          "opts": [
+            "The change is driven directly by nerves and muscles.",
+            "Their skin contains many different kinds of pigment.",
+            "Hormones carry signals rapidly through their bodies.",
+            "The bumps on their skin reflect light from the seabed."
+          ],
+          "skill": "detail",
+          "why": "He says 'because it's nerves and muscles rather than hormones, it's fast'. The bumps change texture, not speed."
+        },
+        {
+          "q": "Why does the professor mention that cuttlefish have only one type of light receptor?",
+          "opts": [
+            "To raise a puzzle about how they manage to blend in",
+            "To explain why they prefer dark and rocky habitats",
+            "To suggest that their predators also lack color vision",
+            "To account for how quickly their color can change"
+          ],
+          "skill": "function",
+          "why": "Having one receptor type means they are probably colorblind, which leads to his question: 'So how on earth do they match their surroundings?'"
+        },
+        {
+          "q": "What can be inferred from the checkerboard experiments?",
+          "opts": [
+            "The animals react to the size of light areas around them.",
+            "The animals cannot change color on artificial surfaces.",
+            "The animals reproduce black and white patterns exactly.",
+            "The animals prefer backgrounds that resemble fine gravel."
+          ],
+          "skill": "inference",
+          "why": "The pattern changes when the light squares are 'roughly the size of a white patch' on the animal's back, so the size of light areas, not their color, guides the choice of pattern."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "medicine and health", "title": "Only as Good as the Biggest Hole",
+      "context": "Listen to part of a talk in a public health class.",
+      "voice": "us_f1",
+      "text": "Let's talk about herd immunity, which is one of those terms that gets used a lot and understood a little less. The basic idea is simple enough. An infection spreads by passing from one person to the next. If enough people are immune, a sick person mostly meets people who can't catch it, so each case leads, on average, to fewer than one new case, and the outbreak fizzles out. And crucially, that protects people who aren't immune themselves, like babies too young to be vaccinated. Now, how many is enough? It depends on how contagious the disease is. There's a neat rule of thumb. If one case would normally infect two others, you need about half the population immune. If it would infect ten, you need about ninety percent. Measles is among the most contagious diseases we know, so the target there is in the mid nineties. But here's where people go wrong. They treat that number as a national average, as if hitting ninety-five percent overall means everyone's safe. It doesn't work like that. People aren't evenly mixed. They cluster in schools, neighborhoods, communities. So a country can be above the threshold on paper and still have pockets where coverage is much lower, and that's exactly where outbreaks tend to start. Think of it less like a wall and more like a fishing net. A net's only as good as its biggest hole.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the talk?",
+          "opts": [
+            "To explain a concept and correct a common misreading of it",
+            "To argue that national vaccination targets should be raised",
+            "To compare how contagious several different diseases are",
+            "To describe how measles was eventually brought under control"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains how herd immunity works and how the threshold is set, then turns to 'where people go wrong': treating the threshold as a national average."
+        },
+        {
+          "q": "According to the professor, what determines the share of people who need to be immune?",
+          "opts": [
+            "How easily the disease passes between people",
+            "How many people are too young to be vaccinated",
+            "How long immunity lasts after vaccination",
+            "How densely the population lives in cities"
+          ],
+          "skill": "detail",
+          "why": "'It depends on how contagious the disease is': about half if one case infects two others, about ninety percent if it infects ten."
+        },
+        {
+          "q": "What can be inferred about a country where ninety-five percent of people are immune to measles?",
+          "opts": [
+            "It may still see outbreaks in some areas.",
+            "It will soon have eliminated measles entirely.",
+            "It no longer needs to vaccinate its babies.",
+            "It has gone well beyond the necessary level."
+          ],
+          "skill": "inference",
+          "why": "A country can be 'above the threshold on paper' and still have pockets of low coverage, 'exactly where outbreaks tend to start'. The target for measles is in the mid nineties, so ninety-five percent is not far above it."
+        },
+        {
+          "q": "Why does the professor compare herd immunity to a fishing net?",
+          "opts": [
+            "To stress that protection fails where it is weakest",
+            "To show that immunity slowly wears away over time",
+            "To suggest that a few people always escape infection",
+            "To illustrate how an infection passes between people"
+          ],
+          "skill": "function",
+          "why": "A net is 'only as good as its biggest hole', just as a population with high average coverage can still have pockets where outbreaks start."
+        }
+      ]
+    }
+  ]
+}

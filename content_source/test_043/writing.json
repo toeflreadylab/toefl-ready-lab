@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Have you decided which elective you're going to take?",
+      "pre": "I'm", "chunks": ["leaning", "toward", "the one", "on urban design"], "post": ".",
+      "sentence": "I'm leaning toward the one on urban design.",
+      "focus": "phrasal verb + pronoun 'one' with a prepositional phrase",
+      "why": "'Lean toward' means to prefer tentatively; 'the one' replaces 'the elective' and is followed by a prepositional phrase identifying it."
+    },
+    {
+      "prompt": "Why weren't you at the study session last night?",
+      "pre": "I", "chunks": ["was asked", "to cover", "a shift", "at the bookstore"], "post": ".",
+      "extra": ["asking"],
+      "sentence": "I was asked to cover a shift at the bookstore.",
+      "focus": "passive with infinitive",
+      "why": "The passive 'was asked' is followed by an infinitive ('to cover'). 'Asking' cannot follow 'I' without an auxiliary and would make the speaker the one making the request."
+    },
+    {
+      "prompt": "Do you know whether the seminar has been moved?",
+      "pre": "I have no idea", "chunks": ["whether", "it's been", "rescheduled", "or not"], "post": ".",
+      "alt": [["whether", "or not", "it's been", "rescheduled"]],
+      "sentence": "I have no idea whether it's been rescheduled or not.",
+      "focus": "embedded yes/no question with 'whether'",
+      "why": "An embedded question keeps statement word order (subject + verb). 'Or not' can follow the clause or come directly after 'whether'."
+    },
+    {
+      "prompt": "What did your advisor say about the travel grant?",
+      "pre": "She", "chunks": ["told me", "it was", "worth", "applying", "for"], "post": ".",
+      "extra": ["to apply"],
+      "sentence": "She told me it was worth applying for.",
+      "focus": "'worth' + gerund with a stranded preposition",
+      "why": "'Worth' is followed by an -ing form, not an infinitive. Because the subject 'it' is the object of 'apply for', the preposition stays at the end."
+    },
+    {
+      "prompt": "Is the new research center open yet?",
+      "pre": "It", "chunks": ["was supposed", "to have been", "completed", "by now"], "post": ".",
+      "sentence": "It was supposed to have been completed by now.",
+      "focus": "perfect passive infinitive",
+      "why": "'Was supposed to' + perfect passive infinitive ('to have been completed') describes an expected past result that did not happen; 'by now' marks the deadline."
+    },
+    {
+      "prompt": "Why did the committee turn down the club's proposal?",
+      "pre": "The", "chunks": ["budget", "the students", "submitted", "was", "far too", "ambitious"], "post": ".",
+      "sentence": "The budget the students submitted was far too ambitious.",
+      "focus": "contact (reduced) relative clause in a complex noun phrase",
+      "why": "The relative pronoun can be left out when it is the object: 'the budget (that) the students submitted'. The whole noun phrase is the subject of 'was'."
+    },
+    {
+      "prompt": "Did the professor warn you that the quiz would be graded?",
+      "pre": "Not once", "chunks": ["did she", "mention", "that it", "would count", "toward our grade"], "post": ".",
+      "extra": ["she did"],
+      "sentence": "Not once did she mention that it would count toward our grade.",
+      "focus": "negative inversion",
+      "why": "When a negative expression such as 'not once' begins the sentence, the auxiliary comes before the subject ('did she'). 'She did' keeps normal order and is therefore wrong here."
+    },
+    {
+      "prompt": "How did your group's experiment turn out?",
+      "pre": "Had we", "chunks": ["calibrated", "the sensors", "properly,", "the results", "would have been", "usable"], "post": ".",
+      "sentence": "Had we calibrated the sensors properly, the results would have been usable.",
+      "focus": "inverted third conditional",
+      "why": "'Had we calibrated' replaces 'If we had calibrated'; the result clause uses 'would have' + past participle for an unreal past outcome."
+    },
+    {
+      "prompt": "What did you make of the guest speaker's argument?",
+      "pre": "", "chunks": ["Compelling", "as", "it was,", "it overlooked", "several key", "counterexamples"], "post": ".",
+      "sentence": "Compelling as it was, it overlooked several key counterexamples.",
+      "focus": "concessive clause with adjective + 'as'",
+      "why": "'Adjective + as + subject + verb' is a formal way of saying 'Although it was compelling'; the main clause then states the weakness."
+    },
+    {
+      "prompt": "Why is the library extension so far behind schedule?",
+      "pre": "Having", "chunks": ["underestimated", "the cost", "of the foundations,", "the university", "had to", "seek more funding"], "post": ".",
+      "sentence": "Having underestimated the cost of the foundations, the university had to seek more funding.",
+      "focus": "perfect participle clause",
+      "why": "'Having' + past participle shows an earlier action that caused the main event; its subject must be the subject of the main clause, 'the university'."
+    }
+  ],
+  "email": {
+    "scenario": "You are a third-year chemistry student working on an independent research project. Your experiment requires readings to be taken every three hours over two days, but the teaching laboratory where the equipment is kept closes at 5 p.m. Write an email to the laboratory supervisor, Dr. Haddad.",
+    "to": "Dr. Haddad",
+    "subject_hint": "Request for after-hours lab access",
+    "bullets": [
+      "Explain why you need to use the equipment outside normal hours",
+      "Ask for permission and say exactly when you would like access",
+      "Explain how you will follow safety rules while working late"
+    ],
+    "keywords": [
+      ["experiment", "project", "readings", "every three hours", "closes", "measure", "research"],
+      ["permission", "would it be possible", "access", "until", "evening", "march", "dates"],
+      ["safety", "training", "sign in", "security", "partner", "procedure", "supervision"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request for evening access to the spectrophotometer\n\nDear Dr. Haddad,\n\nI am a third-year student working on an independent project with Professor Lin, and I am writing to ask whether I could use the spectrophotometer in Lab 214 outside normal hours.\n\nMy experiment measures how quickly a dye breaks down, so I need to take readings every three hours over two days. Unfortunately, several readings fall after the lab closes at 5 p.m.\n\nWould it be possible for me to work there until 9 p.m. on March 12 and 13? I have completed the department's safety training, and I would sign in with campus security and make sure my lab partner, Amir Rahimi, is present the whole time.\n\nThank you for considering my request. I am happy to discuss it in person.\n\nBest regards,\nElena Vasquez",
+    "why_effective": [
+      "The first paragraph introduces the writer and states the request in one sentence, so the supervisor knows at once what is being asked.",
+      "The reason is concrete and convincing: readings every three hours make after-hours work unavoidable.",
+      "The request names exact dates and an end time, which makes it easy for the supervisor to say yes.",
+      "It anticipates the supervisor's main concern, safety, with three specific measures: training, signing in, and a partner.",
+      "The tone is polite and formal without being stiff, and it ends by offering to discuss the matter."
+    ],
+    "phrases": [
+      "I am writing to ask whether I could ...",
+      "Unfortunately, several ... fall after ...",
+      "Would it be possible for me to ...?",
+      "I have completed the department's safety training",
+      "make sure ... is present the whole time",
+      "Thank you for considering my request.",
+      "I am happy to discuss it in person."
+    ],
+    "pitfalls": [
+      "Asking for access 'sometimes in the evening' without giving dates or times",
+      "Ignoring safety, which is the supervisor's first concern when someone works late",
+      "Explaining the chemistry of the project in detail and leaving no room for the request itself"
+    ]
+  },
+  "discussion": {
+    "course": "Higher Education",
+    "professor": "Doctor Esposito",
+    "prof_post": "This week we are examining how universities shape the first-year experience. A number of institutions require all first-year students to live in campus housing, arguing that it helps them adjust academically and socially. Others leave the choice to students and their families, pointing out that residence fees are high and that many students already live nearby. Should universities require first-year students to live on campus? Why or why not?",
+    "students": [
+      {
+        "name": "Ama",
+        "post": "I support the requirement. My first year in residence is where I made almost all of my close friends, mostly because we were always running into each other in the hallway or the dining hall. Students who commute often go straight home after class and never really feel part of the university, which can make them more likely to drop out."
+      },
+      {
+        "name": "Rafael",
+        "post": "I'm against it. Residence can cost thousands of dollars more than living with family, and for students from lower-income households that extra debt is a serious burden. If someone lives twenty minutes away, forcing them to pay for a dorm room seems unfair. Universities can build community in other ways, such as clubs and orientation programs."
+      }
+    ],
+    "keywords": ["residence", "campus housing", "first-year", "community", "cost", "independence", "commute", "requirement", "exemption", "adjust"],
+    "sample": "I think universities should require first-year students to live on campus, but only with generous exemptions. Rafael is right that cost matters, so students who live close to campus or cannot afford residence fees should be allowed to stay at home. However, I would add a reason that goes beyond the friendships Ama describes. Residence is a kind of training ground for independence. Students learn to manage their own time, budget for food, and negotiate with a roommate, but with resident advisors nearby if things go wrong. When I moved into residence, I had never organized my own week before, and having an advisor down the hall helped me survive my first exam period without panicking. Students who go straight from their parents' house to a private apartment in second year miss that middle step. A flexible requirement would give most students this supported start while protecting those for whom it would be a financial burden.",
+    "why_effective": [
+      "The opening sentence gives a clear but qualified position: a requirement with exemptions.",
+      "It engages with both classmates by name, accepting Rafael's concern and building on Ama's point rather than repeating it.",
+      "It adds a new idea that neither student raised: residence as a supported step toward independence.",
+      "A short personal example (the first exam period) makes the argument concrete.",
+      "The conclusion connects the new idea back to the cost concern, so the response feels balanced and complete."
+    ],
+    "vocab": [
+      { "term": "a training ground", "meaning": "a place where people develop skills before they need them for real" },
+      { "term": "a generous exemption", "meaning": "a broad permission not to follow a rule" },
+      { "term": "a financial burden", "meaning": "a cost that is hard for someone to pay" },
+      { "term": "a supported start", "meaning": "a beginning in which help is available when needed" },
+      { "term": "a middle step", "meaning": "a stage between two very different situations" },
+      { "term": "negotiate with someone", "meaning": "discuss a problem in order to reach an agreement" },
+      { "term": "feel part of something", "meaning": "feel that you belong to a group or community" }
+    ],
+    "structure_tip": "State a qualified position → accept one classmate's concern → build beyond the other classmate's point with a new reason → support it with a brief example → conclude by linking your reason to the concern you accepted.",
+    "pitfalls": [
+      "Repeating Ama's point about friendship without adding a different reason",
+      "Ignoring the cost argument completely, which makes the response seem one-sided",
+      "Writing only about university policy in general, with no concrete example"
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "biology",
+      "text": "Nitrogen makes up most of the air we breathe, but plants cannot use it in this form. Certain [bacteria] in the soil [change] nitrogen gas [into] compounds that roots [can] absorb. Some [kinds] of these bacteria live inside small lumps on the [roots] of beans and peas. Animals get the nitrogen they [need] by eating plants. When plants and animals [die], other bacteria [break] down their remains, and the nitrogen [returns] to the soil and the air.",
+      "why": [
+        "Plural noun after 'certain' and before 'in the soil'; tiny living things in soil are bacteria, as the next sentence confirms.",
+        "Plural verb for 'bacteria' in the pattern 'change something into something'.",
+        "Preposition completing 'change nitrogen gas into compounds'.",
+        "Modal before the base verb 'absorb'; it describes what roots are able to take in.",
+        "Plural noun after 'some' and before 'of these bacteria'; it means 'types'.",
+        "Noun after 'on the'; the lumps grow on the underground parts of the plants, the roots.",
+        "Verb after 'they'; animals take in the nitrogen that they need.",
+        "Verb for 'plants and animals' that leads to 'their remains'.",
+        "Phrasal verb 'break down', meaning to decompose dead material.",
+        "Singular verb for 'the nitrogen' followed by 'to'; the nitrogen goes back to the soil and air."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "sociology",
+      "text": "Neighborhoods are never fixed; they change as people move in and out. When an area becomes [popular], rents often [rise] quickly. Long-time residents may [find] it hard to [afford] their homes and [decide] to leave. At the [same] time, new shops and cafes open to serve the newcomers. Sociologists [study] these changes to understand [who] benefits and who [loses]. Their research can [help] cities protect older communities.",
+      "why": [
+        "Adjective after 'becomes'; an area that many people want to live in becomes popular, which explains rising rents.",
+        "Plural verb for 'rents' followed by 'quickly'; rents go up.",
+        "Base verb after the modal 'may' in the pattern 'find it hard to do something'.",
+        "Infinitive after 'hard to'; 'afford their homes' means to have enough money to pay for them.",
+        "Second base verb after 'may', joined by 'and'; residents choose to leave.",
+        "Fixed expression 'at the same time'.",
+        "Plural verb for 'sociologists'; researchers study changes.",
+        "Question word for a person, matching the second half 'and who loses'.",
+        "Verb contrasting with 'benefits'; some people gain and others lose.",
+        "Base verb after the modal 'can'; 'help someone do something'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "online shopping",
+      "title": "Order confirmation from a campus store",
+      "body": "# Order Confirmation: Campus Print & Supply\nOrder number: 48213\nCustomer: Ana Folau\nDate ordered: September 12\nItem | Qty | Price\nLined notebooks (pack of 5) | 2 | $14.00\nScientific calculator | 1 | $22.50\nDesk lamp | 1 | $18.00\nTotal paid | | $54.50\n**Delivery:** Your notebooks and calculator will be delivered to the mailroom in Kowalski Hall on September 15. The desk lamp is currently out of stock and will be sent separately by September 22. You will receive a text message when each package reaches the mailroom.\nItems may be returned within 30 days. Please keep this confirmation.",
+      "questions": [
+        {
+          "q": "What can be inferred about Ana's order?",
+          "opts": [
+            "She will collect her items on two different days.",
+            "Her desk lamp has been removed from the order.",
+            "She will need to pay an extra fee for the desk lamp.",
+            "All of her items will be delivered on September 22."
+          ],
+          "skill": "inference",
+          "why": "The notebooks and calculator arrive on September 15, but the lamp is out of stock and 'will be sent separately', so the order arrives in two parts. The lamp is still part of the paid order, and no extra fee is mentioned."
+        },
+        {
+          "q": "How will Ana find out that a package has arrived?",
+          "opts": [
+            "She will be sent a message on her phone.",
+            "She will see her name on a list in Kowalski Hall.",
+            "She will get an email with a new confirmation.",
+            "She will be called by the campus store."
+          ],
+          "skill": "detail",
+          "why": "The receipt says, 'You will receive a text message when each package reaches the mailroom.' The confirmation itself is something she should keep, not a new notice."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "catering",
+      "title": "Catering menu for student events",
+      "body": "# Green Fork Catering: Student Event Menu\nOrders must be placed at least 5 working days before your event. Minimum order: 10 people.\nItem | Price per person | Notes\nVegetable samosas | $4.00 | vegan\nChicken wraps | $6.50 | \nFruit platter | $3.50 | vegan\nRice salad | $3.00 | contains nuts\nCoffee and tea | $2.00 | \n**Conditions**\n- Student clubs get 10% off when they pay with a club account.\n- Delivery is free on campus. Off-campus delivery costs $15.\n- Orders cancelled less than 48 hours before the event cannot be refunded.\n- Please tell us about any allergies when you order.",
+      "questions": [
+        {
+          "q": "How can a student club reduce the cost of its order?",
+          "opts": [
+            "By paying for the food through the club's account",
+            "By ordering at least five working days in advance",
+            "By choosing only the items that are marked vegan",
+            "By ordering food for more than ten people"
+          ],
+          "skill": "detail",
+          "why": "Clubs 'get 10% off when they pay with a club account'. Ordering five days ahead and feeding at least ten people are requirements, not ways to save money."
+        },
+        {
+          "q": "A student wants to order samosas and coffee for a study group of eight people. What is the most likely result?",
+          "opts": [
+            "The order will be too small to be accepted.",
+            "The order will be delivered for an extra fee.",
+            "The student will have to choose vegan items.",
+            "The student will receive a refund of ten percent."
+          ],
+          "skill": "inference",
+          "why": "The menu sets a 'Minimum order: 10 people', so an order for eight does not meet the rule. Delivery fees apply only off campus, and the discount is for clubs."
+        },
+        {
+          "q": "What happens if a club cancels its order the day before the event?",
+          "opts": [
+            "It will not get its money back.",
+            "It will pay a fifteen-dollar fee.",
+            "It must place a new order within five days.",
+            "It will receive half of the payment back."
+          ],
+          "skill": "detail",
+          "why": "Cancelling one day before means less than 48 hours' notice, and such orders 'cannot be refunded'. The fifteen-dollar charge is for off-campus delivery."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "agriculture and food science",
+      "title": "Crop Rotation",
+      "text": "For thousands of years, farmers have noticed that growing the same crop in the same field year after year tends to produce smaller harvests. One of the oldest solutions to this problem is crop rotation: changing the crop grown in a field from one season to the next.\n\nRotation helps in several ways. Different plants take different amounts of nutrients from the soil, so a sequence of crops prevents any single nutrient from being used up. Legumes such as beans, peas and clover go further, because bacteria living in their roots add nitrogen to the soil. A field that grows clover one year can therefore support a demanding crop like wheat the next.\n\nRotation also interrupts the life cycles of pests. Many insects and plant diseases attack only one type of crop. When that crop is planted in the same place every year, these pests survive in the soil and multiply. If the field is used for a different plant, they lose their food source, and their numbers fall.\n\nIn the eighteenth century, many farmers in England adopted a four-year system of wheat, turnips, barley and clover. The turnips fed farm animals during the winter, and the clover restored the soil, so farms could produce more food without leaving any land empty.",
+      "questions": [
+        {
+          "q": "According to the passage, why are legumes especially useful in a rotation?",
+          "opts": [
+            "They add a nutrient to the soil instead of only removing one.",
+            "They grow faster than wheat and can be harvested twice a year.",
+            "They need fewer nutrients than any other type of crop.",
+            "They protect the roots of other crops from insects."
+          ],
+          "skill": "detail",
+          "why": "Legumes 'go further' than other crops because bacteria in their roots 'add nitrogen to the soil'. The passage does not compare their growth speed or say they protect other crops."
+        },
+        {
+          "q": "The word \"interrupts\" in the passage is closest in meaning to",
+          "opts": [
+            "breaks",
+            "shortens",
+            "follows",
+            "describes"
+          ],
+          "skill": "vocabulary",
+          "why": "Rotation 'interrupts' pests' life cycles: it breaks the cycle by taking away their food, so their numbers fall."
+        },
+        {
+          "q": "What can be inferred about an insect that feeds only on wheat?",
+          "opts": [
+            "It would become less common if a field grew barley the next year.",
+            "It would spread more quickly in fields where clover had been grown.",
+            "It would probably attack turnips once the wheat was harvested.",
+            "It would survive in the soil whatever crop was planted there."
+          ],
+          "skill": "inference",
+          "why": "Pests that attack one crop lose their food source when a different plant is grown, and 'their numbers fall'. A wheat-only insect could not simply move to turnips."
+        },
+        {
+          "q": "Why does the author mention the four-year system used in England?",
+          "opts": [
+            "To give a historical example of rotation used on real farms",
+            "To argue that turnips are more valuable than other crops",
+            "To show that rotation was invented in the eighteenth century",
+            "To explain why English farmers raised fewer animals than before"
+          ],
+          "skill": "function",
+          "why": "The final paragraph illustrates the ideas of the passage with a real system in which each crop had a purpose. The passage says rotation is very old, so it was not invented then."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Changing crops from season to season keeps soil productive and limits pests.",
+            "Farmers should plant legumes every year to increase the nitrogen in the soil.",
+            "Modern farms produce more food than farms did in the eighteenth century.",
+            "Insects and plant diseases are the main reason that harvests become smaller."
+          ],
+          "skill": "main_idea",
+          "why": "The passage explains that rotation protects soil nutrients and breaks pest cycles, then gives a historical example. Legumes are one part of a sequence, not a crop to plant every year."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "ecology",
+      "title": "Soil Erosion and Cover Crops",
+      "text": "Topsoil, the dark upper layer of the ground, contains most of the nutrients that plants need. It forms extremely slowly: in many regions, a layer just a few centimeters thick can take centuries to develop. Yet it can be lost in a single storm.\n\nErosion is the removal of soil by water or wind, and it is most serious when the ground is bare. Heavy rain breaks apart the loose surface, and water running downhill carries the soil into streams. In dry areas, strong winds can lift fine soil into the air. On many farms, fields are left bare for several months after the harvest, which is exactly when autumn and winter storms arrive.\n\nOne way to protect these fields is to plant cover crops, such as rye or clover, after the main harvest. Cover crops are not usually grown to be sold. Their leaves soften the impact of raindrops, and their roots hold the soil in place. When they are later cut down and left on the field, they also add organic matter, which helps the soil soak up water instead of letting it run off.\n\nCover crops do have costs, including seed and extra labor. Even so, many farmers find that healthier soil leads to better harvests over time.",
+      "questions": [
+        {
+          "q": "What can be inferred about a field that has lost its topsoil?",
+          "opts": [
+            "It may take a very long time for the field to recover naturally.",
+            "It can be repaired quickly by planting rye in the following season.",
+            "It will no longer be affected by heavy rain or strong winds.",
+            "It probably lost the soil gradually over a period of centuries."
+          ],
+          "skill": "inference",
+          "why": "Topsoil 'forms extremely slowly', taking centuries to build up, so a field that loses it cannot quickly get it back. The passage says soil can be lost 'in a single storm', not only over centuries."
+        },
+        {
+          "q": "According to the passage, why is the period after harvest a risky time for farm fields?",
+          "opts": [
+            "The ground is uncovered when stormy weather usually comes.",
+            "Farm machines break apart the surface of the soil.",
+            "Farmers remove the nutrients that plants have left behind.",
+            "Streams near the fields are more likely to flood their banks."
+          ],
+          "skill": "detail",
+          "why": "Fields are 'left bare for several months after the harvest, which is exactly when autumn and winter storms arrive', and erosion is worst on bare ground. Machines and flooding streams are not mentioned."
+        },
+        {
+          "q": "Why does the author point out that cover crops are not usually grown to be sold?",
+          "opts": [
+            "To make clear that their main purpose is protecting the soil",
+            "To suggest that farmers lose interest in them after the harvest",
+            "To explain why rye and clover are cheap to buy as seed",
+            "To show that cover crops are less healthy than main crops"
+          ],
+          "skill": "function",
+          "why": "Right after this statement, the author lists what cover crops do for the field: soften raindrops, hold soil and add organic matter. Their value lies in protection, not in sales."
+        },
+        {
+          "q": "The word \"impact\" in the passage is closest in meaning to",
+          "opts": [
+            "force",
+            "sound",
+            "amount",
+            "temperature"
+          ],
+          "skill": "vocabulary",
+          "why": "Leaves 'soften the impact of raindrops', meaning they reduce the force with which drops hit the ground and break apart the surface."
+        },
+        {
+          "q": "What does the author suggest about the costs of cover crops?",
+          "opts": [
+            "They are often worth paying because of later benefits.",
+            "They are too high for most farmers to accept.",
+            "They fall as soon as the cover crops are cut down.",
+            "They are mainly caused by the price of fertilizer."
+          ],
+          "skill": "inference",
+          "why": "The author admits that seed and labor cost money but adds that 'many farmers find that healthier soil leads to better harvests over time', suggesting the costs pay off. Fertilizer is not mentioned."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "architecture",
+      "text": "Early tall buildings had very thick walls. The walls at the [bottom] had to [carry] the weight of every floor [above] them, so buildings could not [grow] very high. In the [late] nineteenth century, builders began to [use] frames made of steel. The frame [held] up the building, and the walls only [kept] out the wind and [rain]. This simple idea made modern [skyscrapers] possible.",
+      "why": [
+        "Noun after 'at the'; the lowest walls support the most weight, so they are at the bottom.",
+        "Base verb after 'had to'; walls carry weight.",
+        "Preposition after 'every floor'; the floors higher up press down on the lowest walls.",
+        "Base verb after 'could not'; buildings could not become very tall.",
+        "Adjective before 'nineteenth century'; 'the late nineteenth century' means its final years.",
+        "Infinitive after 'began to'; builders used steel frames.",
+        "Past-tense verb in the phrasal verb 'hold up', meaning support.",
+        "Past-tense verb in the phrasal verb 'keep out', meaning stop something from coming in.",
+        "Weather noun joined to 'wind' by 'and'.",
+        "Plural noun for very tall buildings, the subject of the whole passage."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "grocery delivery",
+      "title": "Grocery delivery receipt",
+      "body": "# Fresh Basket Grocery Delivery\nOrder for: Kwame Mensah, Apartment 3B, 27 Linden Street\nDelivery time: Saturday, 10:00 a.m. to 12:00 p.m.\nItem | Qty | Price\nRice (2 kg) | 1 | $6.00\nEggs (12) | 1 | $4.50\nApples (1 kg) | 2 | $7.00\nDelivery fee | | $3.00\nTotal | | $20.50\nNot at home? Our driver will leave your bags with the building manager.",
+      "questions": [
+        {
+          "q": "When will Kwame's groceries arrive?",
+          "opts": [
+            "On Saturday morning",
+            "On Saturday afternoon",
+            "On Sunday morning",
+            "On the day he paid"
+          ],
+          "skill": "detail",
+          "why": "The delivery time is 'Saturday, 10:00 a.m. to 12:00 p.m.', which is in the morning."
+        },
+        {
+          "q": "What will happen if Kwame is out when the driver comes?",
+          "opts": [
+            "Someone in his building will keep the groceries.",
+            "The driver will bring the groceries back another day.",
+            "Kwame will have to pay the delivery fee again.",
+            "The bags will be left outside his apartment door."
+          ],
+          "skill": "detail",
+          "why": "The receipt says the driver 'will leave your bags with the building manager', a person who works in his building."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "equipment loans",
+      "title": "Care instructions for a borrowed camera",
+      "body": "# Media Lab: Caring for Your Loan Camera\n- Keep the camera in its padded bag when you are not using it.\n- Do not leave it in a car on hot days.\n- Charge the battery fully before you return it.\n- Clean the lens only with the soft cloth in the bag. Never use paper towels.\n- If the camera is dropped or stops working, stop using it and tell lab staff right away. Do not try to repair it yourself.\n- Late returns: $5 per day.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the instructions?",
+          "opts": [
+            "To explain how to look after a camera from the lab",
+            "To teach students how to take better photographs",
+            "To advertise new cameras that the lab has bought",
+            "To tell students how to repair a broken camera"
+          ],
+          "skill": "purpose",
+          "why": "Each point tells borrowers how to protect, clean, charge or return a loan camera. Students are told not to repair it themselves."
+        },
+        {
+          "q": "What should a student use to clean the lens?",
+          "opts": [
+            "The cloth that comes with the camera",
+            "A clean paper towel",
+            "Any soft cloth from home",
+            "A cloth from the lab staff"
+          ],
+          "skill": "detail",
+          "why": "The lens should be cleaned 'only with the soft cloth in the bag'. Paper towels must never be used."
+        },
+        {
+          "q": "A student drops the camera, and now it makes a strange noise. What should the student do?",
+          "opts": [
+            "Stop using it and report the problem",
+            "Charge the battery and try it again",
+            "Return it in its padded bag next week",
+            "Open it carefully to look for damage"
+          ],
+          "skill": "inference",
+          "why": "If the camera is dropped, borrowers must 'stop using it and tell lab staff right away' and must not try to repair it themselves."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "education",
+      "text": "Distance learning is far older than the internet. In the nineteenth [century], correspondence courses allowed students to [receive] lessons by post and [return] their written work for [grading]. Later, universities [experimented] with radio and television [broadcasts], which could reach [learners] in remote areas. Each new [technology] widened access to education, yet critics [repeatedly] questioned whether students [studying] alone could stay motivated.",
+      "why": [
+        "Noun after 'the nineteenth'; a period of a hundred years, as in 'the nineteenth century'.",
+        "Infinitive after 'allowed students to'; students got lessons by post.",
+        "Second infinitive joined by 'and'; students sent their work back.",
+        "Noun after 'for'; written work is sent back to be marked, or for grading.",
+        "Past-tense verb followed by 'with'; to 'experiment with' something is to try it out.",
+        "Plural noun after 'radio and television'; programs sent out over the air are broadcasts.",
+        "Plural noun for the people being reached; it echoes 'students' and 'distance learning'.",
+        "Singular noun after 'each new'; radio, television and the post are all forms of technology.",
+        "Adverb before 'questioned'; critics raised the same doubt again and again with each new medium.",
+        "Present participle after 'students' forming a reduced relative clause: students who study alone."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "business and marketing",
+      "title": "From Announcements to Brands",
+      "text": "In the eighteenth and early nineteenth centuries, most advertisements were little more than announcements. A newspaper notice might state that a merchant had received a shipment of cloth and give its price and the address of the shop. The aim was to inform buyers who already wanted a product, not to create a desire for it.\n\nThis began to change as factories turned out large quantities of identical goods. Soap, biscuits and other everyday items had previously been sold loose from barrels and boxes, so customers rarely knew or cared who had made them. Manufacturers, however, needed shoppers to ask for their particular product by name. They responded by packaging goods in distinctive wrappers, inventing memorable brand names and repeating those names in magazines and on posters. Gradually, advertising shifted from describing what a product was to suggesting what owning it would say about the buyer.\n\nBy the early twentieth century, advertising agencies had become established businesses, and some began to draw on the young science of psychology. Their writers found that an emotional appeal, such as a promise of comfort or social approval, often persuaded people more effectively than a list of features. Critics complained that such methods manipulated consumers, but the approach proved so profitable that it shaped marketing for the rest of the century.",
+      "questions": [
+        {
+          "q": "According to the passage, what was the main purpose of early newspaper advertisements?",
+          "opts": [
+            "To tell interested buyers where and at what price goods could be found",
+            "To persuade readers that they needed products they had never considered",
+            "To help factory owners compete with merchants who sold goods loose",
+            "To describe the people who had made the goods sold in a shop"
+          ],
+          "skill": "detail",
+          "why": "Early notices gave the price and address, and their aim was 'to inform buyers who already wanted a product, not to create a desire for it'. Creating desire came later."
+        },
+        {
+          "q": "Why did manufacturers begin to promote brand names?",
+          "opts": [
+            "Mass-produced goods looked alike, so buyers had no reason to prefer one maker.",
+            "Shops refused to sell goods that arrived without a printed wrapper.",
+            "Newspapers charged less for advertisements that included a name.",
+            "Customers complained that loose goods from barrels were often unclean."
+          ],
+          "skill": "relationship",
+          "why": "Factories produced 'identical goods' that had been sold loose, so customers 'rarely knew or cared who had made them'. Brand names gave shoppers a way to ask for one maker's product."
+        },
+        {
+          "q": "The word \"distinctive\" in the passage is closest in meaning to",
+          "opts": [
+            "easy to recognize",
+            "costly to produce",
+            "simple to open",
+            "safe to store"
+          ],
+          "skill": "vocabulary",
+          "why": "Manufacturers wanted shoppers to pick out their product, so they used distinctive wrappers, ones that stand out and are easy to recognize."
+        },
+        {
+          "q": "What can be inferred about early twentieth-century advertisements that only listed a product's features?",
+          "opts": [
+            "They often persuaded fewer people than ads that appealed to feelings.",
+            "They were preferred by critics because they described products fairly.",
+            "They were mainly used by agencies that had just opened.",
+            "They became popular after psychologists recommended them."
+          ],
+          "skill": "inference",
+          "why": "Writers found that emotional appeals 'often persuaded people more effectively than a list of features', so feature lists were usually less persuasive. The passage does not say what critics preferred."
+        },
+        {
+          "q": "Why does the author mention the critics' complaint in the last paragraph?",
+          "opts": [
+            "To note an objection before stating that the method still won out",
+            "To argue that emotional advertising should have been banned",
+            "To show that psychologists disagreed with advertising agencies",
+            "To explain why agencies stopped using emotional appeals"
+          ],
+          "skill": "function",
+          "why": "The author mentions the complaint of manipulation and then says, with 'but', that the approach was so profitable it shaped marketing for the rest of the century. The author does not argue for a ban."
+        }
+      ]
+    }
+  ]
+}

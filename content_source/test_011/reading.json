@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "economics",
+      "text": "The gig economy describes a labor market built on short-term tasks rather than permanent jobs. Workers are [paid] for each task they [complete], such as a delivery [or] a ride, and are usually [treated] as independent contractors [rather] than employees. This arrangement [gives] them flexibility over their [working] hours, but it often [means] they receive no sick [leave], pension or guaranteed [income]. Economists therefore debate whether such work expands opportunity or merely shifts risk from companies onto individuals.",
+      "why": [
+        "Passive after 'are': workers receive money, so they 'are paid for' each task.",
+        "Verb for the subject 'they'; you 'complete a task' (collocation).",
+        "Conjunction joining two examples of a task: a delivery or a ride.",
+        "Passive participle in the pattern 'be treated as' something.",
+        "Fixed expression 'rather than', contrasting contractors with employees.",
+        "Third-person singular verb for 'this arrangement'; 'give someone flexibility'.",
+        "Collocation 'working hours'; an adjective is needed before 'hours'.",
+        "Verb for the subject 'it', followed by a clause stating the consequence.",
+        "Collocation 'sick leave', a benefit that employees normally receive.",
+        "Collocation 'guaranteed income'; a noun completing the list of missing benefits."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "philosophy",
+      "text": "Philosophers have long disagreed about where knowledge comes from. Empiricists [argue] that the mind begins [as] a blank page and that [every] idea is ultimately [drawn] from experience [through] the senses. Rationalists [reply] that certain truths, such as those of [mathematics], can be reached [by] reason alone, [without] any observation of the [world]. Later thinkers, notably Immanuel Kant, tried to combine the two views, holding that experience supplies the content of knowledge while the mind supplies its structure.",
+      "why": [
+        "Plural reporting verb for 'empiricists', followed by a 'that' clause stating their position.",
+        "'Begin as' something: the mind starts in the form of a blank page.",
+        "Determiner before the singular noun 'idea' with the singular verb 'is'.",
+        "Past participle in the passive: an idea 'is drawn from' a source.",
+        "Preposition showing the channel: experience comes 'through the senses'.",
+        "Reporting verb for the opposing side; rationalists answer the empiricists' claim.",
+        "A field whose truths seem independent of observation; fits 'those of'.",
+        "Preposition of means: truths are reached 'by reason'.",
+        "'Reason alone' implies the absence of observation, so 'without' is required.",
+        "What is observed through the senses: the world around us."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "campus facilities",
+      "title": "Notice posted at the entrance to a campus bike garage",
+      "body": "# Underground Bike Garage Closed 3–14 March\nThe bike garage beneath Dunmore Hall will be closed from Monday 3 March to Friday 14 March while the floor drains are replaced.\n- All bikes must be removed by 6 p.m. on Sunday 2 March. Any bike left inside will be taken to the Campus Security yard, where it can be claimed on presentation of student ID.\n- Temporary racks have been set up beside the north entrance of the Sports Hall. These are not covered, so we recommend a waterproof seat cover.\n- Garage access cards do not need to be renewed; they will work as usual when the garage reopens.\nIf the work finishes ahead of schedule, an update will be posted on the Facilities webpage.",
+      "questions": [
+        {
+          "q": "What can be inferred about a bike that is still in the garage on 3 March?",
+          "opts": [
+            "Its owner will need to fetch it from Campus Security.",
+            "It will stay locked inside until the garage reopens on 14 March.",
+            "Its owner will be charged a fee before it is handed back.",
+            "It will be moved to the temporary racks beside the Sports Hall."
+          ],
+          "skill": "inference",
+          "why": "Bikes left after the Sunday deadline 'will be taken to the Campus Security yard', where they can be claimed with student ID. No fee is mentioned, and the temporary racks are for owners to use themselves."
+        },
+        {
+          "q": "Why does the notice recommend a waterproof seat cover?",
+          "opts": [
+            "The temporary racks are exposed to the weather.",
+            "Water from the drain repairs may drip onto parked bikes.",
+            "Seat covers are being given out free at the north entrance.",
+            "Bikes held in the Campus Security yard are stored outdoors."
+          ],
+          "skill": "function",
+          "why": "The recommendation follows directly from 'These are not covered': bikes on the temporary racks will get wet if it rains. The drain work is inside the closed garage, where no bikes will be parked."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "equipment loans",
+      "title": "Webpage: Media Lab Equipment Loans",
+      "body": "# Media Lab Equipment Loans\nStudents enrolled in any course may borrow cameras, tripods and audio recorders from the Media Lab desk (Hollis Building, Room 118).\n**How it works**\n- Reserve online at least 24 hours ahead. Walk-up loans depend on what is left on the shelf.\n- Standard loans run for three days. Video cameras are limited to 48 hours unless your instructor emails us to approve a longer loan.\n- Return items to the desk in person. Equipment left in the after-hours drop box is treated as not returned.\n- Late returns cost $10 per item per day, and borrowing is suspended until the balance is cleared.\n**Before you leave the desk**, check the kit with a staff member. Damage you report then will not be charged to you.",
+      "questions": [
+        {
+          "q": "A student needs a video camera for four days. What has to happen first?",
+          "opts": [
+            "An instructor has to write to the Media Lab.",
+            "The student has to make two separate 48-hour reservations.",
+            "The student has to pay $10 for each additional day.",
+            "The student has to ask at the desk instead of reserving online."
+          ],
+          "skill": "detail",
+          "why": "Video cameras are limited to 48 hours 'unless your instructor emails us to approve a longer loan'. The $10 charge is a penalty for late returns, not a way to buy extra days."
+        },
+        {
+          "q": "A student leaves a tripod in the drop box on the evening it is due. What will most likely happen?",
+          "opts": [
+            "The tripod will still be counted as overdue.",
+            "Staff will check the tripod in when the desk next opens.",
+            "The loan will be extended automatically by one day.",
+            "The student will be barred from borrowing for the rest of the term."
+          ],
+          "skill": "inference",
+          "why": "Items must be returned in person, and equipment left in the drop box 'is treated as not returned', so the loan remains open and becomes late. Suspension lasts only until the balance is cleared, not for the whole term."
+        },
+        {
+          "q": "According to the webpage, why should borrowers check the kit with a staff member?",
+          "opts": [
+            "To avoid being billed for damage that was already there",
+            "To learn how each piece of equipment should be operated",
+            "To confirm the date and time by which the loan must end",
+            "To have any missing parts replaced before they leave"
+          ],
+          "skill": "purpose",
+          "why": "The page says, 'Damage you report then will not be charged to you' — the check protects the borrower from paying for earlier damage. Training, dates and replacement parts are not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "physics",
+      "title": "The Hidden Nature of Friction",
+      "text": "Friction, the force that resists one surface sliding over another, is so familiar that it is easy to overlook how strange it is. Early investigators, among them Leonardo da Vinci, noticed that the friction on a sliding block depends on its weight but hardly at all on the area of the face resting on the table. A brick is therefore just as hard to drag on its narrow edge as on its broad side.\n\nThe explanation lies in the microscopic texture of surfaces. Even polished metal is, at a small enough scale, a landscape of peaks and valleys. Two objects that appear to be in full contact actually touch only where their highest peaks meet, and this real area of contact is a tiny fraction of the apparent one. Pressing the objects together more firmly flattens the peaks and enlarges the real contact, which is why heavier loads produce more friction. Simply turning the brick, by contrast, spreads the same load over more points, each pressed more lightly.\n\nFriction is often regarded as a nuisance, since it wastes energy as heat and wears machines out. Yet without it, wheels would spin uselessly, knots would slip undone, and walking would be impossible.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what did early investigators notice about a sliding block?",
+          "opts": [
+            "Turning it onto a different face barely changes the friction.",
+            "Its friction increases in step with the area touching the table.",
+            "Its narrow edge produces noticeably less friction than its broad side.",
+            "A heavy block begins to slide more easily than a light one."
+          ],
+          "skill": "detail",
+          "why": "They found that friction depends on weight 'but hardly at all on the area of the face resting on the table', so a brick is equally hard to drag on its edge or its side. The other statements contradict this."
+        },
+        {
+          "q": "According to the passage, why does a heavier load produce more friction?",
+          "opts": [
+            "It flattens surface peaks, so more of the material truly touches.",
+            "It pushes the peaks of one surface deep into the valleys of the other.",
+            "It enlarges the apparent area over which the two objects meet.",
+            "It produces heat that makes the two surfaces cling together."
+          ],
+          "skill": "relationship",
+          "why": "Paragraph 2: pressing objects together 'flattens the peaks and enlarges the real contact, which is why heavier loads produce more friction'. It is the real, not the apparent, area that grows; interlocking and heat are not given as causes."
+        },
+        {
+          "q": "What can be inferred about two metal surfaces that look perfectly smooth?",
+          "opts": [
+            "Only a small part of their facing area is really in contact.",
+            "They generate almost no friction when one slides over the other.",
+            "They touch each other across the whole of their facing area.",
+            "They wear out sooner than surfaces that are visibly rough."
+          ],
+          "skill": "inference",
+          "why": "Even polished metal is 'a landscape of peaks and valleys', and objects touch 'only where their highest peaks meet' — a 'tiny fraction' of the apparent area. The passage does not say that smooth surfaces are friction-free."
+        },
+        {
+          "q": "The word \"nuisance\" in the passage is closest in meaning to",
+          "opts": [
+            "annoyance",
+            "curiosity",
+            "mystery",
+            "danger"
+          ],
+          "skill": "vocabulary",
+          "why": "Friction is called a nuisance because it wastes energy and wears machines out — it is troublesome and unwelcome, an annoyance, rather than something dangerous or puzzling."
+        },
+        {
+          "q": "Why does the author mention wheels, knots and walking?",
+          "opts": [
+            "To show that friction is necessary as well as troublesome",
+            "To list the situations in which friction wastes the most energy",
+            "To identify tasks that engineers have managed to make friction-free",
+            "To explain why friction depends on weight rather than on area"
+          ],
+          "skill": "function",
+          "why": "After describing friction as a nuisance, the author adds 'Yet without it...' and gives three everyday things that would fail. The examples balance the negative view by showing that we depend on friction."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "environmental science",
+      "title": "When Night Is No Longer Dark",
+      "text": "For most of evolutionary history, the only light at night came from the moon and stars. Many animals came to rely on that dependable darkness, using faint natural light as a compass or as a signal for when to feed, migrate or breed. Artificial lighting, which now brightens the night sky over much of the inhabited world, disrupts these ancient cues.\n\nSea turtles offer a well-known example. Hatchlings emerge from nests on the beach at night and instinctively crawl toward the brightest horizon, which on an undeveloped coast is the sea, shimmering under the open sky. Where hotels and streetlights line the shore, the young turtles frequently head inland instead and die of exhaustion or are taken by predators. Migrating songbirds, most of which travel after dark, are similarly drawn off course by illuminated towers, circling them until they collapse or collide with the structure.\n\nUnlike many forms of pollution, however, this one leaves no residue: the moment a lamp is switched off, the pollution is gone. Shielding lamps so that light falls only downward, choosing amber bulbs to which many species are less sensitive, and dimming lights during migration seasons have all proved effective, and such measures typically save money as well.",
+      "questions": [
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Artificial light misleads animals adapted to dark nights, though remedies exist.",
+            "Sea turtles and songbirds are declining faster than other animals on developed coasts.",
+            "Many animals are gradually learning to navigate by artificial light instead.",
+            "Light pollution is more difficult to control than other kinds of pollution."
+          ],
+          "skill": "main_idea",
+          "why": "The passage explains that animals rely on natural darkness, shows with turtles and songbirds how artificial light leads them astray, and ends with effective solutions. It says light pollution is easy, not hard, to remove, and it makes no comparison of rates of decline."
+        },
+        {
+          "q": "The word \"cues\" in the passage is closest in meaning to",
+          "opts": [
+            "signals",
+            "habits",
+            "dangers",
+            "journeys"
+          ],
+          "skill": "vocabulary",
+          "why": "The 'cues' are the faint natural light that animals use 'as a compass or as a signal' for feeding, migrating or breeding — in other words, signals that tell them what to do."
+        },
+        {
+          "q": "According to the passage, why do hatchlings on an undeveloped beach end up in the water?",
+          "opts": [
+            "The horizon over the water is brighter than the land.",
+            "They follow the sound of waves breaking on the shore.",
+            "Adult turtles wait in the shallows to guide them down.",
+            "The sand slopes steadily downward from the nest to the sea."
+          ],
+          "skill": "detail",
+          "why": "Hatchlings 'instinctively crawl toward the brightest horizon, which on an undeveloped coast is the sea'. Sound, adult turtles and the slope of the beach are not mentioned."
+        },
+        {
+          "q": "What does the author imply about many other forms of pollution?",
+          "opts": [
+            "Their effects persist after the source is removed.",
+            "They are cheaper to prevent than light pollution is.",
+            "They harm fewer species than artificial lighting does.",
+            "They result mainly from development along coastlines."
+          ],
+          "skill": "inference",
+          "why": "Light pollution is 'unlike many forms of pollution' because it 'leaves no residue' and is gone when the lamp is off. The contrast implies that other pollutants do leave something behind that continues to cause harm."
+        },
+        {
+          "q": "Why does the author point out that the measures typically save money?",
+          "opts": [
+            "To suggest there is little reason not to adopt them",
+            "To explain why amber bulbs are replacing white ones",
+            "To show that seaside hotels profit from protecting turtles",
+            "To argue that governments should pay for new street lighting"
+          ],
+          "skill": "function",
+          "why": "Having said the measures are effective, the author adds that they 'save money as well', removing cost as an objection. Nothing is said about hotels' profits or about who should pay."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "geography",
+      "text": "A river basin is the whole area of land that drains into a single river. Rain that [falls] anywhere inside the basin [flows] downhill into small [streams], and these join [together] to form larger ones. The high [ground] that separates one basin [from] another is called a drainage divide. Pollution that enters [near] the source can affect towns [far] downstream, [because] everything in a basin is connected [by] water. For this reason, rivers are often managed as complete systems.",
+      "why": [
+        "Verb for the singular subject 'rain'; rain falls.",
+        "Second verb for 'rain': water flows downhill.",
+        "Small channels of running water that join to make larger ones; plural noun after 'small'.",
+        "'Join together' — the streams combine.",
+        "'High ground' is the collocation for raised land between two basins.",
+        "Pattern 'separate one thing from another'.",
+        "Preposition of place: pollution enters close to the source of the river.",
+        "'Far downstream' contrasts with 'near the source'.",
+        "Conjunction giving the reason why distant towns are affected.",
+        "Passive 'is connected by' names what links everything in the basin."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "transport",
+      "title": "Ferry timetable posted at City Pier",
+      "body": "# Pelican Point Ferry: Autumn Timetable\nLeaves City Pier | Arrives Pelican Point | Days\n7:15 a.m. | 7:40 a.m. | Mon–Fri\n9:00 a.m. | 9:25 a.m. | Daily\n12:30 p.m. | 12:55 p.m. | Daily\n5:45 p.m. | 6:10 p.m. | Mon–Sat\n- The last boat back to City Pier leaves Pelican Point at 6:30 p.m.\n- Bicycles travel free, but only on the 9:00 a.m. and 12:30 p.m. boats.\n- Tickets are sold at the pier kiosk. You cannot pay on board.",
+      "questions": [
+        {
+          "q": "Kenji wants to take his bicycle to Pelican Point on a Sunday. Which is the earliest ferry he can take?",
+          "opts": [
+            "The 9:00 a.m. ferry",
+            "The 7:15 a.m. ferry",
+            "The 12:30 p.m. ferry",
+            "The 5:45 p.m. ferry"
+          ],
+          "skill": "detail",
+          "why": "The 7:15 ferry runs only Monday to Friday, so on Sunday the first boat is at 9:00, and bicycles are allowed on that boat."
+        },
+        {
+          "q": "What should a visitor who takes the 5:45 p.m. ferry to Pelican Point know?",
+          "opts": [
+            "There will be very little time before the last boat back.",
+            "A ticket for that boat can only be bought from the crew.",
+            "Bicycles are carried without charge on that boat.",
+            "That boat does not run from Monday to Friday."
+          ],
+          "skill": "inference",
+          "why": "The 5:45 ferry arrives at 6:10, and the last boat back leaves at 6:30, only twenty minutes later. Tickets are never sold on board, and bicycles are allowed only on the 9:00 and 12:30 boats."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "shopping",
+      "title": "Receipt from a campus shop",
+      "body": "# Campus Tech Corner\nItem | Quantity | Price\nWireless mouse | 1 | $24.00\nPhone cable | 2 | $18.00\nLaptop sleeve (SALE) | 1 | $15.00\nTotal | | $57.00\nPaid by debit card on 12 September at 3:42 p.m.\n**Returns:** Unopened items may be returned within 14 days for a full refund. Opened items can be exchanged only. Sale items cannot be returned or exchanged. Please keep this receipt.",
+      "questions": [
+        {
+          "q": "How much did the customer pay for each phone cable?",
+          "opts": [
+            "$9.00",
+            "$18.00",
+            "$15.00",
+            "$24.00"
+          ],
+          "skill": "detail",
+          "why": "Two cables cost $18.00 altogether (the three lines add up to the $57.00 total), so each cable cost $9.00."
+        },
+        {
+          "q": "The customer opens the mouse at home and decides she does not like it. What can she do?",
+          "opts": [
+            "Swap it for another product",
+            "Get her $24.00 back",
+            "Return it within 30 days",
+            "Sell it back at the sale price"
+          ],
+          "skill": "inference",
+          "why": "The mouse is no longer unopened, and 'Opened items can be exchanged only', so she can exchange it but cannot get a refund."
+        },
+        {
+          "q": "What is true about the laptop sleeve?",
+          "opts": [
+            "The shop will not take it back.",
+            "It can be returned if it is unopened.",
+            "It was the most expensive item.",
+            "It was paid for in cash."
+          ],
+          "skill": "detail",
+          "why": "The sleeve is marked SALE, and 'Sale items cannot be returned or exchanged'. It was the cheapest line on the receipt, and the customer paid by debit card."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "literature",
+      "text": "The Gothic novel emerged in England in the second half of the eighteenth century. Its stories typically [unfold] in remote castles or ruined abbeys, [where] an innocent character is [threatened] by a tyrant and by events that [seem] to defy rational [explanation]. Writers of the genre [sought] to arouse a pleasurable kind of [terror] in readers who were [themselves] perfectly safe. Although critics once [dismissed] such fiction as sensational, its [influence] can be traced in later horror and detective writing.",
+      "alt": { "2": ["while"] },
+      "why": [
+        "Plural verb for 'stories'; a story 'unfolds' in a setting.",
+        "Relative adverb referring to the places just named and introducing what happens there.",
+        "Passive participle after 'is', followed by 'by a tyrant'; the innocent character is in danger.",
+        "Plural verb for 'events', followed by an infinitive: they 'seem to defy' reason.",
+        "Collocation 'rational explanation'; 'defy explanation' is a fixed phrase.",
+        "Past tense of 'seek' followed by an infinitive: writers tried to arouse a feeling.",
+        "The emotion Gothic fiction aims at; 'a pleasurable kind of terror' contrasts fear with safety.",
+        "Emphatic reflexive pronoun referring to 'readers', contrasting them with the characters.",
+        "Pattern 'dismiss something as' + adjective; critics rejected the fiction.",
+        "Noun after the possessive 'its'; an influence 'can be traced' in later writing."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "linguistics",
+      "title": "Dividing the Rainbow",
+      "text": "The spectrum of visible light is continuous, yet every language cuts it into a handful of named categories, and languages do not all cut in the same places. Russian speakers must choose between two basic words where English has only blue, one for lighter and one for darker shades, while many languages use a single term covering both green and blue.\n\nSuch variation once seemed to show that color naming is arbitrary. In 1969, however, Brent Berlin and Paul Kay compared many languages and argued that it follows a pattern. A language with only two basic color terms distinguishes, roughly, dark from light; if it has a third, that term is red; green and yellow come next, and blue only afterwards. On this account, human vision, which all peoples share, constrains the options from which languages may select.\n\nWhether vocabulary in turn shapes perception remains contested. In laboratory tasks, Russian speakers are slightly quicker to tell apart two blues that fall on opposite sides of their linguistic boundary than two on the same side. The advantage is measured in fractions of a second, though, and it diminishes when participants must silently rehearse a string of numbers, which suggests that language assists the judgment rather than altering what the eye sees.",
+      "questions": [
+        {
+          "q": "Why does the author mention Russian in paragraph 1?",
+          "opts": [
+            "To illustrate that languages divide colors at different points",
+            "To show that Russian has more color words than any other language",
+            "To introduce the language on which Berlin and Kay based their claim",
+            "To suggest that English speakers cannot see different shades of blue"
+          ],
+          "skill": "function",
+          "why": "Russian, with two basic words where English has one, is an example supporting the claim that 'languages do not all cut in the same places'. Nothing is said about Russian having the most color words or about English speakers' vision."
+        },
+        {
+          "q": "The word \"arbitrary\" in the passage is closest in meaning to",
+          "opts": [
+            "random",
+            "universal",
+            "complicated",
+            "inherited"
+          ],
+          "skill": "vocabulary",
+          "why": "Variation 'seemed to show that color naming is arbitrary', a view then contrasted with the claim that it 'follows a pattern'. Arbitrary therefore means following no rule: random."
+        },
+        {
+          "q": "According to the pattern described in paragraph 2, what can be inferred about a language that has a basic term for blue?",
+          "opts": [
+            "It also has basic terms for green and yellow.",
+            "It has not yet developed a separate term for red.",
+            "It splits blue into a lighter and a darker term.",
+            "It has more basic color terms than English does."
+          ],
+          "skill": "inference",
+          "why": "In the sequence, red comes third, 'green and yellow come next, and blue only afterwards'. A language that has reached blue must already have the earlier terms, including red, green and yellow."
+        },
+        {
+          "q": "According to paragraph 2, what limits the ways in which languages can name colors?",
+          "opts": [
+            "The visual system common to all humans",
+            "The range of colors found in a people's surroundings",
+            "The length of time a language has been spoken",
+            "The difficulty of translating color words precisely"
+          ],
+          "skill": "detail",
+          "why": "The passage states that 'human vision, which all peoples share, constrains the options from which languages may select'. Environment, the age of a language and translation are not discussed."
+        },
+        {
+          "q": "What does the author conclude from the fact that the Russian speakers' advantage shrinks when they rehearse numbers silently?",
+          "opts": [
+            "Words support the comparison but do not change vision itself.",
+            "The Russian speakers had no genuine advantage in the first place.",
+            "Color vocabulary permanently changes how the eye responds to light.",
+            "The laboratory task was too simple to reveal real differences."
+          ],
+          "skill": "inference",
+          "why": "Keeping the language system busy reduces the advantage, 'which suggests that language assists the judgment rather than altering what the eye sees'. The advantage is real but small, and it is not a permanent change in vision."
+        }
+      ]
+    }
+  ]
+}

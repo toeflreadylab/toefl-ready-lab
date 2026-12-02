@@ -1,0 +1,413 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "aquaculture",
+      "text": "Aquaculture is the farming of fish, shellfish and aquatic plants under controlled conditions. It now [supplies] about half of the [seafood] that people eat, [and] its share continues to [grow] as wild catches level off. Farmers [raise] animals in ponds, tanks [or] floating cages, feeding them [until] they reach market size. However, crowded pens [can] spread disease to wild [populations], and some farmed species are fed fish meal made from [smaller] wild fish. Researchers are therefore testing plant-based feeds.",
+      "why": [
+        "Third-person singular verb for 'it'; aquaculture provides part of what people eat.",
+        "Compound noun for fish and shellfish eaten as food; it is the object of 'eat'.",
+        "Conjunction joining two clauses: the current share and how it is changing.",
+        "Base verb after 'continues to'; a share grows as wild catches stop rising.",
+        "Plural verb for 'farmers'; you 'raise animals' (collocation).",
+        "Conjunction in a list of three places: ponds, tanks or floating cages.",
+        "Conjunction of time: the animals are fed up to the moment they reach market size.",
+        "Modal verb expressing possibility before the base verb 'spread'.",
+        "Collocation 'wild populations': groups of the same species living in nature.",
+        "Comparative adjective: fish meal is made from fish that are smaller than the farmed ones."
+      ],
+      "alt": { "2": ["seaweed"] }
+    },
+    {
+      "type": "ctw",
+      "topic": "ecology",
+      "text": "Freshwater mussels are among the most effective natural cleaners of rivers and lakes. Each mussel [draws] water in through [one] opening, traps algae, bacteria [and] fine sediment on its gills, [then] pumps the filtered water [back] out. A single adult [can] process [dozens] of liters [in] a day. Where mussel beds [are] dense, the water becomes noticeably [clearer]. Unfortunately, many species are now endangered, partly because their larvae must attach to particular host fish in order to develop.",
+      "why": [
+        "Verb for 'each mussel'; to 'draw water in' means to pull it inside.",
+        "Number word before the singular noun 'opening'; the water goes in through a single opening.",
+        "Conjunction completing the list 'algae, bacteria and fine sediment'.",
+        "Adverb of sequence: after trapping particles, the mussel pumps the water out.",
+        "'Pump something back out' — the water returns to the river.",
+        "Modal verb expressing ability before the base verb 'process'.",
+        "Plural quantity word before 'of liters'; 'dozens of' means many tens.",
+        "Preposition of time: an amount 'in a day'.",
+        "Plural verb for 'mussel beds', followed by the adjective 'dense'.",
+        "Comparative adjective after 'becomes noticeably'; filtering makes water easier to see through."
+      ],
+      "alt": { "10": ["cleaner"] }
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "lost and found",
+      "title": "Post in the Harbourview Residences community group",
+      "body": "**Tomasz Wójcik** · 2 hours ago\nFOUND: a set of keys on a green lanyard, left on the bench outside the side entrance of Fernley Library yesterday at around 5 p.m. There's a bike-lock key, two door keys and a small ceramic owl keyring.\nI didn't hand them in at the library because the desk is closed at weekends, so they're with me in Block C for now.\nIf they're yours, send me a message and tell me what's printed on the lanyard (I've covered it in the photo). I'm away from Monday morning, so anything still unclaimed on Sunday night goes to Campus Security.\nComments (3)",
+      "questions": [
+        {
+          "q": "Why does Tomasz ask the owner to say what is printed on the lanyard?",
+          "opts": [
+            "To check that he returns the keys to the right person",
+            "Because the writing is too small to read in the photo",
+            "To find out which library building the owner works in",
+            "Because Campus Security needs it to record the keys"
+          ],
+          "skill": "purpose",
+          "why": "He has deliberately covered the printing in the photo, so only the real owner will know what it says; this lets him confirm ownership. The photo is not described as unclear."
+        },
+        {
+          "q": "What can be inferred about the keys if nobody claims them by Sunday night?",
+          "opts": [
+            "Their owner will have to collect them from Campus Security.",
+            "Tomasz will keep them safe in Block C until he gets back.",
+            "They will be left at the library desk when it reopens.",
+            "Tomasz will post a second message about them on Monday."
+          ],
+          "skill": "inference",
+          "why": "Because he is going away on Monday morning, anything 'still unclaimed on Sunday night goes to Campus Security', so a late owner would have to go there. He keeps them in Block C only for now."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "shared housing",
+      "title": "Group chat: Flat 4B",
+      "body": "Priya: Okay, chore chart time. Bins, bathroom, kitchen floor and the recycling run. Four jobs, four of us.\nJonah: I'll take bins. They only go out on Tuesday nights.\nMei: Nice try. Bins take five minutes a week. Whoever has bins should do the recycling run as well.\nJonah: Fair enough. Bins plus recycling, then.\nPriya: I'll do the bathroom, but only if we swap jobs every month. I'm not scrubbing that shower forever.\nKwame: Agreed on swapping. I'll take the kitchen floor. Mei?\nMei: So that leaves me with... nothing?\nPriya: You get the shopping list and the shared kitty. We ran out of dish soap three times last month.\nMei: Ha, fair. I'll start a shared note tonight so everyone can add things.\nKwame: First rotation from Monday?\nPriya: Monday. I'll stick the chart on the fridge.",
+      "questions": [
+        {
+          "q": "Why does Mei object to Jonah's first choice?",
+          "opts": [
+            "The job he picked needs very little effort.",
+            "Bins have to go out on more than one night.",
+            "She had already planned to take that job herself.",
+            "He took the same job during the previous month."
+          ],
+          "skill": "inference",
+          "why": "Mei answers 'Nice try' and points out that bins 'take five minutes a week', meaning Jonah chose the lightest job. She does not want the job herself; she asks that recycling be added to it."
+        },
+        {
+          "q": "What do the roommates agree to do with the jobs?",
+          "opts": [
+            "Change who does each one every month",
+            "Let each person pick a job each Monday",
+            "Pay into a shared kitty to hire a cleaner",
+            "Keep the same jobs for the whole year"
+          ],
+          "skill": "detail",
+          "why": "Priya will clean the bathroom only 'if we swap jobs every month', and Kwame replies 'Agreed on swapping'; the first rotation begins on Monday. The kitty is for shopping, not for a cleaner."
+        },
+        {
+          "q": "What problem is Mei's new responsibility mainly meant to solve?",
+          "opts": [
+            "Household supplies running out unexpectedly",
+            "Arguments over whose turn it is to clean",
+            "Recycling being collected on the wrong night",
+            "Nobody knowing where the chore chart is kept"
+          ],
+          "skill": "inference",
+          "why": "Priya gives Mei the shopping list and the shared money, explaining that the flat 'ran out of dish soap three times last month'. Mei's shared note is a way to keep track of what needs buying."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "architecture",
+      "title": "Designing for Sound",
+      "text": "When an orchestra plays in a concert hall, listeners hear far more than the sound that travels straight from the stage. Most of what reaches them has first bounced off the walls, ceiling and balconies, arriving a fraction of a second later. These reflections give music its fullness, but if there are too many and they last too long, rapid passages blur into a muddy roar.\n\nThe first person to study this balance scientifically was Wallace Sabine, a young Harvard physicist who was asked in the 1890s to improve a lecture hall in which speech was almost impossible to follow. By timing how long a sound took to die away, and by bringing in seat cushions to see how much they shortened that time, he showed that the length of reverberation depends on the volume of a room and on how much sound its surfaces absorb. His findings guided the design of Boston's Symphony Hall, which opened in 1900 and is still widely admired.\n\nDesigners today usually aim for about two seconds of reverberation for orchestral music, far longer than a lecture room could tolerate. Shape matters as well. Tall, narrow halls, often called shoeboxes, send early reflections toward listeners from the sides, which tends to make the music feel as though it surrounds them.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what happens when a hall produces too many long-lasting reflections?",
+          "opts": [
+            "Fast sections of the music lose their clarity.",
+            "The direct sound from the stage cannot be heard at all.",
+            "Listeners in the balconies receive only the direct sound.",
+            "The orchestra has to play louder to fill the space."
+          ],
+          "skill": "detail",
+          "why": "The paragraph says that with too many reflections lasting too long, 'rapid passages blur into a muddy roar' — fast music becomes unclear. The direct sound is still heard; it is simply not all that listeners hear."
+        },
+        {
+          "q": "Why does the author mention seat cushions?",
+          "opts": [
+            "To show how Sabine tested the effect of absorbent material",
+            "To explain why the lecture hall was uncomfortable for audiences",
+            "To suggest that Sabine had little equipment for his research",
+            "To describe the main change he made to the lecture hall"
+          ],
+          "skill": "function",
+          "why": "Sabine brought in cushions 'to see how much they shortened' the time a sound took to die away, which helped him show that absorbent surfaces affect reverberation. The passage does not say the cushions were his final repair."
+        },
+        {
+          "q": "What can be inferred about Boston's Symphony Hall?",
+          "opts": [
+            "Its design was based partly on measurements of reverberation.",
+            "It was the lecture hall that Sabine was first asked to improve.",
+            "Its reverberation is much shorter than that of a lecture room.",
+            "It was built in a wide shape rather than a narrow one."
+          ],
+          "skill": "inference",
+          "why": "Sabine's findings about reverberation 'guided the design' of the hall, so its design drew on his measurements. The lecture hall was an earlier, separate project, and the passage says nothing about the hall's shape."
+        },
+        {
+          "q": "The word \"tolerate\" in the passage is closest in meaning to",
+          "opts": [
+            "accept",
+            "produce",
+            "measure",
+            "prevent"
+          ],
+          "skill": "vocabulary",
+          "why": "Two seconds of reverberation would be too much for a lecture room: the room could not accept it without speech becoming hard to follow. 'Tolerate' here means accept or put up with."
+        },
+        {
+          "q": "According to paragraph 3, what is one advantage of a tall, narrow hall?",
+          "opts": [
+            "Side reflections give listeners a sense of being surrounded.",
+            "Its shorter reverberation makes it suitable for speech as well.",
+            "Its shape places most of the audience close to the stage.",
+            "It requires fewer absorbent surfaces than other designs."
+          ],
+          "skill": "detail",
+          "why": "Shoebox halls 'send early reflections toward listeners from the sides', which makes the music 'feel as though it surrounds them'. Distance from the stage and the amount of absorbent material are not discussed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "education",
+      "title": "Two Languages in One Classroom",
+      "text": "In many countries, large numbers of children start school speaking a language different from the one used for teaching. Schools have responded in different ways. In a transitional bilingual program, pupils are taught partly in their home language for the first few years, but the aim is to move them into classes taught only in the majority language as soon as possible. Dual-language programs take another view: they place speakers of both languages in the same classroom and continue teaching in both for many years, so that every child becomes fluent and literate in two languages.\n\nSupporters of the second approach often point to an idea associated with the education researcher Jim Cummins. He argued that much of what children learn through one language is not locked inside it. A child who already understands how a story is organized, or what a fraction is, does not need to learn these concepts again after switching languages; only the new labels are required.\n\nCritics reply that every hour spent in the home language is an hour taken away from the language of exams and employment. Long-term studies have generally not confirmed this fear, although outcomes depend heavily on how well a program is staffed and run.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, how does a transitional program differ from a dual-language program?",
+          "opts": [
+            "It uses the home language only as a temporary bridge.",
+            "It places speakers of both languages in one classroom.",
+            "It aims to make every child literate in two languages.",
+            "It continues teaching in the home language for many years."
+          ],
+          "skill": "detail",
+          "why": "In a transitional program, the home language is used 'for the first few years' and the aim is to move pupils into majority-language classes 'as soon as possible'. The other three options describe dual-language programs."
+        },
+        {
+          "q": "The word \"associated\" in the passage is closest in meaning to",
+          "opts": [
+            "connected",
+            "opposed",
+            "rejected",
+            "tested"
+          ],
+          "skill": "vocabulary",
+          "why": "An idea 'associated with' Jim Cummins is one connected or linked to him, because he argued for it, as the next sentence shows."
+        },
+        {
+          "q": "According to the view described in paragraph 2, what would a pupil who learned fractions in her home language mainly need in a new language?",
+          "opts": [
+            "The new words for an idea she already understands",
+            "A complete repetition of the topic from the start",
+            "Extra lessons on fractions in her home language",
+            "Time to forget the terms she learned at first"
+          ],
+          "skill": "inference",
+          "why": "Cummins argued that concepts are not 'locked inside' one language, so a child who understands fractions does not have to learn them again: 'only the new labels are required'."
+        },
+        {
+          "q": "Why does the author mention a story and a fraction?",
+          "opts": [
+            "To give examples of knowledge that carries over between languages",
+            "To show which subjects dual-language programs usually teach first",
+            "To contrast a skill that is easy to translate with one that is hard",
+            "To explain why children learn mathematics faster than reading"
+          ],
+          "skill": "function",
+          "why": "Both are examples of understanding that a child 'does not need to learn again after switching languages', which illustrates Cummins's idea. They are not presented as contrasting or as a teaching order."
+        },
+        {
+          "q": "What does the author suggest about the critics' concern?",
+          "opts": [
+            "Research has largely failed to support it, though quality matters.",
+            "Most long-term studies have shown that it is well founded.",
+            "It applies to transitional programs but not to dual-language ones.",
+            "Supporters of dual-language programs share it as well."
+          ],
+          "skill": "inference",
+          "why": "Long-term studies 'have generally not confirmed this fear', but outcomes 'depend heavily on how well a program is staffed and run'. The author therefore treats the concern as mostly unsupported while adding a condition."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "business and marketing",
+      "text": "Until the early twentieth century, most shoppers asked a clerk behind a counter for each item they wanted. In 1916, a grocery store in Memphis, Tennessee, [changed] this by letting customers [walk] along the shelves [and] choose goods [for] themselves. Self-service [reduced] staff costs, [so] prices could fall. Later, cars and home refrigerators [allowed] families to buy food [for] a whole week [in] a single trip, and stores [grew] much larger.",
+      "why": [
+        "Past-tense verb with the object 'this': the store made the old system different.",
+        "Base verb after 'letting customers'; shoppers moved along the shelves on foot.",
+        "Conjunction joining two actions: walking and choosing.",
+        "'For themselves' means without help from a clerk.",
+        "Past-tense verb: self-service made staff costs smaller.",
+        "Conjunction introducing a result: lower costs, therefore lower prices.",
+        "Pattern 'allow someone to do something'; past tense to match the story.",
+        "'Food for a whole week' expresses the period the food is meant to last.",
+        "'In a single trip' — the preposition used with a number of trips.",
+        "Past-tense verb before 'much larger'; stores became bigger."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "campus services",
+      "title": "Sign above the laminator in the Student Union print room",
+      "body": "# How to Use the Laminator\n1. Switch on and wait for the green light (about 5 minutes).\n2. Put your page inside a pouch. Pouches cost $0.50 each at the front desk.\n3. Feed the pouch in with the closed edge first.\n4. Laminate paper, card and photos only. No fabric, no metal clips.\n5. Switch off when you finish. The machine can overheat if it is left on.",
+      "questions": [
+        {
+          "q": "How should the pouch go into the machine?",
+          "opts": [
+            "With its closed side going in first",
+            "With the green light facing upward",
+            "With a metal clip holding it shut",
+            "With the open edge going in first"
+          ],
+          "skill": "detail",
+          "why": "Step 3 says, 'Feed the pouch in with the closed edge first.' Metal clips are not allowed, and the green light is on the machine, not the pouch."
+        },
+        {
+          "q": "Why are users asked to switch the machine off?",
+          "opts": [
+            "It may get too hot if it keeps running.",
+            "It takes about five minutes to cool down.",
+            "The front desk closes at the end of the day.",
+            "Each pouch must be paid for separately."
+          ],
+          "skill": "detail",
+          "why": "Step 5 explains, 'The machine can overheat if it is left on.' Five minutes is how long it takes to warm up, not to cool down."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "campus events",
+      "title": "Post on the Eastgate University student forum",
+      "body": "**Ana Lucía Ortega** · Saturday\nJust got back from the Clothing Swap in the Student Union ballroom, and honestly, you should go next time! You bring up to five clean items and get one token for each, then trade your tokens for anything on the racks. I took four old T-shirts and came home with a winter coat and a pair of boots.\nTip: get there in the first hour. By noon most of the coats and shoes were gone.\nThe queue for the changing rooms was huge, so I just tried things on over my clothes.\nThe next swap is this Friday, 10 a.m.–2 p.m. Anything left over goes to a local charity shop.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the post?",
+          "opts": [
+            "To encourage other students to attend an event",
+            "To ask students to give clothes to a charity shop",
+            "To complain about the queue for the changing rooms",
+            "To announce a change in the swap's opening hours"
+          ],
+          "skill": "purpose",
+          "why": "Ana says 'you should go next time', describes what she got and gives the date and time of the next swap. The queue is a small detail, and the charity shop only receives leftover items."
+        },
+        {
+          "q": "What does Ana advise people to do?",
+          "opts": [
+            "Arrive soon after the swap opens",
+            "Bring more than five items each",
+            "Wait for a free changing room",
+            "Collect their tokens before noon"
+          ],
+          "skill": "detail",
+          "why": "Her tip is 'get there in the first hour', because by noon most of the coats and shoes were gone. Up to five items are accepted, and she avoided the changing rooms."
+        },
+        {
+          "q": "Why did Ana try clothes on over what she was wearing?",
+          "opts": [
+            "To avoid waiting in a long line",
+            "Because the changing rooms were closed",
+            "Because the rules did not allow changing",
+            "To save time for a second visit to the racks"
+          ],
+          "skill": "inference",
+          "why": "She writes that the queue for the changing rooms 'was huge, so I just tried things on over my clothes'. The word 'so' shows the queue was the reason."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "anthropology",
+      "text": "Every society has rules about which foods must not be eaten, even when those foods are nutritious and easy to obtain. Some taboos [apply] to an entire community, [while] others concern only certain [people], such as young children [or] expectant mothers. Anthropologists have [proposed] several explanations. Some [argue] that a ban protects a scarce [resource] or prevents illness; others [stress] that shared avoidances mark the [boundaries] of a group, distinguishing [insiders] from outsiders.",
+      "why": [
+        "Plural verb for 'some taboos'; a rule 'applies to' a group of people.",
+        "Conjunction of contrast linking the two kinds of taboo.",
+        "Noun after 'certain', explained by 'young children or expectant mothers'.",
+        "Conjunction joining the two examples.",
+        "Past participle after 'have'; researchers put forward explanations.",
+        "Reporting verb for 'some', followed by a 'that' clause.",
+        "Collocation 'a scarce resource': something valuable that could run out.",
+        "Reporting verb meaning 'emphasize', contrasting with the first group's view.",
+        "'Mark the boundaries of a group': show where the group begins and ends.",
+        "Noun contrasting with 'outsiders' in the pattern 'distinguish A from B'."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "psychology",
+      "title": "When Words Get in the Way",
+      "text": "Ask people to name aloud the ink color of a list of words, and the task seems trivial. But if the words are themselves color names printed in a conflicting ink, such as the word RED printed in green, people slow down noticeably and make more errors. This interference is known as the Stroop effect, after the American psychologist John Ridley Stroop, who described it in 1935.\n\nThe standard explanation rests on the idea of automaticity. For a practiced adult, reading is so overlearned that it happens whether or not one intends it; the meaning of a familiar word registers almost before the reader is aware of having looked. Naming a color, by contrast, requires deliberate effort and is comparatively slow. When the two processes deliver competing answers, the quicker one must be actively suppressed, and that takes time.\n\nEvidence from development fits this account. Children who have not yet learned to read show little interference; the effect appears once reading becomes automatic and then gradually diminishes through adolescence, as the ability to control attention matures. Because the task is brief and needs no special equipment, it has become a standard way of measuring how well people can override habitual responses, a capacity that researchers call inhibitory control.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what causes people to slow down in the Stroop task?",
+          "opts": [
+            "A word naming one color appears in another color.",
+            "The ink colors are too similar to tell apart easily.",
+            "They must read the words instead of naming the inks.",
+            "The list contains more words than they can read at once."
+          ],
+          "skill": "detail",
+          "why": "People slow down when 'the words are themselves color names printed in a conflicting ink', such as RED in green. In the task they name the ink, not read the word."
+        },
+        {
+          "q": "According to paragraph 2, why is it difficult for practiced readers to ignore the words?",
+          "opts": [
+            "Reading takes place without their having to intend it.",
+            "Naming a color is a skill most adults have never learned.",
+            "The words are printed more clearly than the colors are.",
+            "Reading aloud is slower than recognizing a color."
+          ],
+          "skill": "inference",
+          "why": "For a practiced adult, reading 'happens whether or not one intends it', so the word's meaning arrives unasked and competes with the color name. Color naming is described as slower and deliberate, not unlearned."
+        },
+        {
+          "q": "The word \"suppressed\" in the passage is closest in meaning to",
+          "opts": [
+            "held back",
+            "sped up",
+            "repeated",
+            "examined"
+          ],
+          "skill": "vocabulary",
+          "why": "The faster answer, the word's meaning, must be stopped so that the color can be named. To suppress a response is to hold it back."
+        },
+        {
+          "q": "What can be inferred about a child who cannot yet read?",
+          "opts": [
+            "She would name the ink colors without much trouble from the words.",
+            "She would show a stronger Stroop effect than most teenagers.",
+            "She would read the color words faster than she named the inks.",
+            "She would be unable to name colors printed in any kind of ink."
+          ],
+          "skill": "inference",
+          "why": "Children 'who have not yet learned to read show little interference', because for them the words do not deliver a competing answer. The effect only appears once reading is automatic."
+        },
+        {
+          "q": "Why does the author mention that the task is brief and needs no special equipment?",
+          "opts": [
+            "To explain why researchers have adopted it so widely",
+            "To suggest that its results are less reliable than they seem",
+            "To show why children find it easier than adults do",
+            "To argue that inhibitory control is simple to improve"
+          ],
+          "skill": "function",
+          "why": "The sentence links these practical features ('Because the task is brief...') to its becoming 'a standard way of measuring' inhibitory control. Nothing is said about weak results or improving control."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking part in a bicycle repair workshop. Listen to the mechanic and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Start by flipping the bike over.",
+      "Then let all the air out completely.",
+      "Hook the tire lever under the edge and pry it loose.",
+      "Run your fingers around the inside to check for anything sharp.",
+      "Once you've found the hole, roughen the rubber around it so the patch sticks.",
+      "Don't pump it up fully until you're sure the tube isn't pinched under the tire.",
+      "If the wheel rubs against the brake pads after you've tightened everything, bring it over and I'll take a look."
+    ]
+  },
+  "interview": {
+    "topic": "Scientific research",
+    "voice": "uk_f1",
+    "intro": "Thanks for agreeing to take part in our survey on public attitudes to science. I'd like to ask you a few questions about scientific research. Nothing you say will be marked as right or wrong, so please answer as openly as you like.",
+    "questions": [
+      {
+        "q": "To begin with, how do you usually find out about new scientific discoveries, and is there any area of science you follow more closely than others?",
+        "function": "personal experience",
+        "model": "I mostly find out about science through short videos and news apps on my phone. I follow a couple of channels that explain new studies in simple language, and sometimes a headline catches my eye while I'm scrolling. If a story seems interesting, I look for a longer article about it. The area I follow most closely is space research. I've been fascinated by it since I was a child, and I still get excited when a new telescope image is released. I'm not an expert at all, but I like knowing what is happening beyond our planet.",
+        "stronger": "To be honest, most of it reaches me second-hand. I subscribe to a weekly science podcast, and I follow a few researchers online who are good at explaining their own fields, so a lot of what I learn comes from them rather than from the news. When something really grabs me, I'll try to track down the original study, although I usually only manage the summary. The area I keep coming back to is neuroscience, particularly research on sleep and memory. Part of that's self-interest, since I'm a student and I'd love to remember more with less effort. But I also find it remarkable how much about the brain is still an open question.",
+        "tips": [
+          "The question has two parts, so deal with both: your sources first, then the field you follow.",
+          "Name something specific, such as a podcast, a channel or a topic like sleep research, instead of saying only 'the internet'.",
+          "Give a reason for your interest in that field; one sentence of 'why' makes the answer sound personal."
+        ]
+      },
+      {
+        "q": "Imagine you could spend a year working on a research project in any field. Which field would you choose, and what draws you to it?",
+        "function": "preference",
+        "model": "I would choose marine biology. The main reason is that I grew up near the coast, so I have always been curious about what lives under the water. I've read that large parts of the deep ocean have never been explored, and I find that amazing. I would love to spend a year on a research ship, collecting samples and maybe even discovering a new species. Another reason is that the work feels useful. If we understand the oceans better, we can protect them better. So for me, it combines adventure with a real purpose.",
+        "stronger": "Without much hesitation, I'd pick archaeology, ideally on an excavation somewhere around the Mediterranean. What draws me to it is that it's detective work with real evidence. You start with fragments, a few broken pots or the outline of a wall, and gradually piece together how people actually lived. I visited a dig as a teenager, and I remember watching a student brush the soil off a coin nobody had touched for two thousand years. That moment has stayed with me. I also like the fact that it mixes physical work outdoors with careful analysis in the lab, so I doubt I'd get bored. A year would probably be just enough to get me hooked.",
+        "tips": [
+          "Choose quickly; any field works as long as you can explain the attraction.",
+          "Because the situation is imaginary, use 'I would' or 'I'd' consistently.",
+          "A short memory or image, like a research ship or a dig, is more convincing than a list of general benefits."
+        ]
+      },
+      {
+        "q": "Governments have limited money for research. Do you think it should go mainly to projects with clear practical benefits, or also to research driven purely by curiosity?",
+        "function": "opinion",
+        "model": "In my opinion, the money should go to both kinds of research, but practical projects should get the larger share. People pay taxes, and they want to see results, like better medicines or cleaner energy. That is reasonable. However, I don't think we should stop funding curiosity-driven research. Many important inventions started with scientists who simply wanted to understand something. For example, basic research on light and atoms later led to lasers, which are now used everywhere. Nobody planned that at the beginning. So I would give most of the budget to practical work and keep a smaller part for basic science.",
+        "stronger": "I'd resist the idea that it has to be one or the other. Of course there's pressure to fund work with an obvious payoff, and when budgets are tight that's understandable. The trouble is that we're notoriously bad at predicting which research will turn out to be useful. The physicists who worked out the strange rules of quantum mechanics a century ago weren't trying to build anything, yet every phone and computer depends on what they found. If governments only back the safe bets, they end up polishing existing technology instead of discovering the next one. So I'd protect a fixed share of the budget for curiosity-driven work and accept that some of it will lead nowhere. That's the price of the breakthroughs.",
+        "tips": [
+          "Take a position on how the money should be divided; 'both are important' alone is not an answer.",
+          "Support it with one example of basic research that later proved useful.",
+          "Acknowledge the other side in a sentence ('when budgets are tight, that's understandable') before giving your own view."
+        ]
+      },
+      {
+        "q": "Some people say the public has lost trust in scientists because experts so often change their advice. Do you think that criticism is fair, and how should scientists respond to it?",
+        "function": "evaluation",
+        "model": "I think the criticism is only partly fair. It is true that advice sometimes changes, and that can be confusing for ordinary people. But changing your mind when there is new evidence is how science is supposed to work. It would be worse if experts refused to update their advice. The real problem, in my view, is communication. Scientists sometimes sound too certain at the beginning. They should explain clearly what they know, what they don't know yet, and why their advice might change later. If they are honest about uncertainty from the start, I believe people will trust them more.",
+        "stronger": "I can see why people feel that way, but I think the criticism misses what science actually is. Revising advice in the light of better evidence isn't a weakness. It's the method working as intended, and I'd be far more worried about an expert who never changed position. That said, scientists aren't blameless. Early findings are often presented with more confidence than they deserve, and the caveats get lost by the time they reach a headline. So when the advice shifts, it looks like a reversal rather than a refinement. The best response, I think, is to be upfront about uncertainty from the outset and to say plainly what might change the picture. People cope with honesty better than we assume.",
+        "tips": [
+          "Answer both halves: first judge the criticism (fair, unfair or partly fair), then say what scientists should do.",
+          "Show that you can see both sides with phrases such as 'I can see why...' and 'That said...'.",
+          "Finish with a clear recommendation instead of trailing off."
+        ]
+      }
+    ]
+  }
+}

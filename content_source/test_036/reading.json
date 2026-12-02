@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "education",
+      "alt": { "10": ["program"] },
+      "text": "In project-based learning, students acquire knowledge by working for an extended period on a complex question or challenge. Instead [of] listening to a teacher present [facts] in a fixed order, a class [might] design a school garden or investigate [local] water quality. Supporters argue [that] such work makes learning more [meaningful] because students see [why] the content matters. Critics, [however], warn that without careful [guidance] some learners may complete the [project] while missing key concepts entirely.",
+      "why": [
+        "Fixed expression 'instead of' followed by an -ing form.",
+        "Plural noun after 'present': what a teacher presents in a fixed order is information, that is, facts.",
+        "Modal before the base verb 'design', giving a possible example of what a class does.",
+        "Adjective before 'water quality': a class investigates the water in its own area.",
+        "Conjunction introducing what supporters argue.",
+        "Adjective after 'more': learning becomes more significant to the students when they see its purpose.",
+        "Question word introducing an embedded clause: students see the reason the content matters.",
+        "Connector between commas marking the contrast between supporters and critics.",
+        "Noun after 'careful': without the teacher's direction, learners may miss key ideas.",
+        "Noun after 'complete the', referring back to the extended piece of work described in the paragraph."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "business and marketing",
+      "text": "Corporate social responsibility refers to the idea that businesses have obligations beyond making a profit for their owners. A [company] that adopts this approach [may] reduce its pollution, support [community] projects, or [improve] conditions for workers in [its] supply chain. Some economists [argue] that such efforts [ultimately] benefit shareholders, since customers [often] reward firms with a good reputation. Others suspect that many [programs] are little more than marketing, designed to [distract] attention from harmful practices.",
+      "why": [
+        "Singular noun after 'A' meaning a business, the subject of 'adopts'.",
+        "Modal before the base verb 'reduce', introducing possible actions.",
+        "Noun used like an adjective before 'projects': projects that serve local people.",
+        "Base verb parallel with 'reduce' and 'support'; conditions for workers are made better.",
+        "Possessive referring back to 'a company'.",
+        "Plural verb followed by a that-clause, reporting a position.",
+        "Adverb meaning 'in the end': the efforts pay off for shareholders over time.",
+        "Adverb of frequency placed before the verb 'reward'.",
+        "Plural noun after 'many': the social responsibility initiatives that companies run.",
+        "Verb in the collocation 'distract attention from' something."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "catering",
+      "title": "Order form from a campus catering service",
+      "body": "# Greenleaf Catering: Meeting Platters (campus delivery)\nItem | Serves | Price\nSandwich platter, mixed fillings | 8–10 | $48\nVegetable and dip tray | 10–12 | $32\nFruit skewers | 12 | $36\nCoffee and tea service | 10 cups | $25\n**Conditions**\n- Orders must be placed by noon two working days before delivery.\n- Orders under $60 are for collection only, from the Hale Building kitchen.\n- Any platter can be made vegetarian at no extra charge. Gluten-free sandwiches cost $10 more per platter and must be ordered one working day earlier than other items.\n- Cancellations made less than 24 hours before delivery are charged in full.",
+      "questions": [
+        {
+          "q": "An office wants a gluten-free sandwich platter and a fruit skewer platter delivered on a Friday morning. By when must it place the order?",
+          "opts": [
+            "By noon on Tuesday",
+            "By noon on Wednesday",
+            "By noon on Thursday",
+            "By noon on the previous Friday"
+          ],
+          "skill": "inference",
+          "why": "Ordinary orders need two working days' notice, which for Friday means Wednesday noon. Gluten-free sandwiches must be ordered one working day earlier still, which moves the deadline back to Tuesday."
+        },
+        {
+          "q": "A student club orders only the vegetable tray and the coffee service. What does the form imply about this order?",
+          "opts": [
+            "Someone from the club will need to fetch it from the kitchen.",
+            "The club will have to pay an additional fee to have it delivered.",
+            "The tray will cost more because it must be made vegetarian.",
+            "The order has to be placed three working days in advance."
+          ],
+          "skill": "inference",
+          "why": "The two items together cost fifty-seven dollars, and orders under sixty dollars are 'for collection only', so the club must pick the order up. No delivery fee is mentioned, and the vegetarian option costs nothing extra."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "volunteering",
+      "title": "Flyer on a campus notice board",
+      "body": "# Volunteers Wanted: Read Aloud for the Audio Library\nThe Accessibility Office turns course readings into audio recordings for students who find printed text difficult to use. This term we need about thirty volunteers.\n- **Readers (2 hours a week):** record chapters in our studio in Mercer Hall. All new readers must first pass a short voice test. Tests are held on Tuesdays only.\n- **Checkers (flexible hours, from home):** listen to finished recordings and note any errors.\n- **File assistants (Fridays, 1:00–4:00):** label recordings and upload them to the library website.\nVolunteers who complete 20 hours receive a certificate, and a reference letter on request.\nSign up at the Mercer Hall front desk or by email (audio@mercer.edu) by Thursday, September 18. Recording begins on Monday, September 22.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the flyer?",
+          "opts": [
+            "To recruit helpers for an audio recording project",
+            "To advertise a new recording studio that students may rent",
+            "To invite students with reading difficulties to use a service",
+            "To announce that the library website has been redesigned"
+          ],
+          "skill": "purpose",
+          "why": "The flyer is headed 'Volunteers Wanted' and describes three volunteer roles. The service for students is the background, but the flyer is addressed to potential volunteers."
+        },
+        {
+          "q": "What can be inferred about a new volunteer who signs up as a reader on September 18?",
+          "opts": [
+            "They will not be able to record on the day recording begins.",
+            "They will be asked to work as a checker from home instead.",
+            "They can take the voice test at the front desk when they sign up.",
+            "They will have to complete twenty hours before the end of September."
+          ],
+          "skill": "inference",
+          "why": "New readers must pass a voice test, held on Tuesdays only. After signing up on Thursday the 18th, the first possible test is Tuesday the 23rd, the day after recording begins."
+        },
+        {
+          "q": "What do volunteers receive after twenty hours of work?",
+          "opts": [
+            "A certificate, and a reference if they ask for one",
+            "Payment for each hour that they have recorded",
+            "Free access to the studio for their own projects",
+            "A reference letter sent automatically to employers"
+          ],
+          "skill": "detail",
+          "why": "Volunteers who complete twenty hours 'receive a certificate, and a reference letter on request'. The letter is not automatic, and no payment is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "anthropology",
+      "title": "Dressing the Part",
+      "text": "Clothing protects the body, but in almost every society it does far more than that. Anthropologists often treat dress as a kind of language: a system of signs through which people announce who they are, or who they wish to be taken for. A uniform declares an occupation, a ring may declare a marriage, and the cut of a jacket can quietly indicate wealth.\n\nLike spoken language, however, this system depends on shared conventions. A garment has no fixed meaning of its own; it acquires one only among people who know how to read it. The same embroidered scarf may identify the wearer's home district in one valley and be pure ornament in the next. Outsiders therefore routinely misread dress, seeing uniformity where insiders perceive fine distinctions of age, rank or origin.\n\nDress also allows individuals to manage several identities at once. Fieldworkers have described migrants who wear one style of clothing at work in the city and another on visits home, not because they are confused about who they are but because each setting rewards a different way of presenting oneself. Seen in this light, clothing does not simply reflect an identity that already exists. It is one of the means by which identity is performed and, over time, shaped.",
+      "questions": [
+        {
+          "q": "Why does the author compare dress to a language in the first paragraph?",
+          "opts": [
+            "To present clothing as a way of conveying information about oneself",
+            "To suggest that people choose their clothes as carelessly as they choose their words",
+            "To argue that clothing and spoken language developed at about the same time",
+            "To explain why anthropologists usually study clothing and speech together"
+          ],
+          "skill": "function",
+          "why": "The comparison introduces dress as 'a system of signs through which people announce who they are', and the examples of the uniform, ring and jacket show clothing carrying messages. The passage makes no claim about when language and clothing developed."
+        },
+        {
+          "q": "According to the second paragraph, why do outsiders often misinterpret what people are wearing?",
+          "opts": [
+            "They lack the local knowledge that gives garments their meaning.",
+            "Insiders deliberately hide the meanings of their clothing from visitors.",
+            "The garments in question are too similar to tell apart without close study.",
+            "Decorative items such as scarves rarely carry any meaning at all."
+          ],
+          "skill": "relationship",
+          "why": "A garment 'acquires' meaning 'only among people who know how to read it', so outsiders, who do not share the conventions, see 'uniformity where insiders perceive fine distinctions'. The scarf example shows that ornaments can carry meaning in one place, not that they never do."
+        },
+        {
+          "q": "The word \"acquires\" in the passage is closest in meaning to",
+          "opts": [
+            "gains",
+            "loses",
+            "requires",
+            "conceals"
+          ],
+          "skill": "vocabulary",
+          "why": "A garment has no meaning of its own but comes to have one among people who can read it; it gains a meaning. 'Requires' looks similar but does not fit the sense."
+        },
+        {
+          "q": "What can be inferred about the migrants described in the third paragraph?",
+          "opts": [
+            "They adjust their appearance to what each setting expects.",
+            "They are uncertain which of their two communities they belong to.",
+            "They prefer city clothing but are pressured to give it up at home.",
+            "They wear their work clothes at home as a sign of their success."
+          ],
+          "skill": "inference",
+          "why": "They change style between city and home 'because each setting rewards a different way of presenting oneself', so they are responding to the expectations of each place. The author explicitly says they are not confused about who they are."
+        },
+        {
+          "q": "Which statement best reflects the view expressed at the end of the passage?",
+          "opts": [
+            "Dress helps to form identity rather than merely displaying it.",
+            "Identity is fixed early in life and is only expressed through dress.",
+            "People who often change their style tend to have weaker identities.",
+            "Clothing matters less to a person's identity than speech does."
+          ],
+          "skill": "inference",
+          "why": "Clothing 'does not simply reflect an identity that already exists'; it is a means by which identity is 'performed and, over time, shaped'. The passage rejects the idea of a fixed identity that dress merely reveals."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "psychology",
+      "title": "The Pull of the First Number",
+      "text": "When people estimate an unknown quantity, they rarely begin from nothing. They seize on whatever figure happens to be at hand and adjust from it, and the adjustment is usually too small. This tendency, known as the anchoring effect, was described by the psychologists Amos Tversky and Daniel Kahneman in the 1970s.\n\nWhat makes anchoring remarkable is that the starting figure need not be relevant. In one of their demonstrations, participants watched a wheel of fortune that had been rigged to stop at either a low or a high number, and were then asked to estimate the percentage of African countries in the United Nations. Those who had seen the higher number gave noticeably higher estimates, even though a spinning wheel plainly carries no information about international membership.\n\nTwo explanations are commonly offered. One holds that people start at the anchor and move away from it only until they reach a value that seems plausible, stopping at the near edge of the range of reasonable answers. The other proposes that merely considering the anchor brings information consistent with it more readily to mind. The accounts are not mutually exclusive, and both help to explain a sobering finding: expertise reduces the effect without eliminating it. Experienced professionals asked to value property or to recommend legal penalties have also been shown to drift toward figures presented to them beforehand.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what typically goes wrong when people adjust from an initial figure?",
+          "opts": [
+            "They stop before moving far enough away from it.",
+            "They move away from it in the wrong direction.",
+            "They abandon it and begin again from nothing.",
+            "They overcorrect and end up much too far from it."
+          ],
+          "skill": "detail",
+          "why": "People 'adjust from it, and the adjustment is usually too small', so their final answer stays too close to the starting figure. Overcorrecting is the opposite of what is described."
+        },
+        {
+          "q": "Why does the author point out that a spinning wheel \"plainly carries no information\"?",
+          "opts": [
+            "To stress that even a meaningless number can sway a judgment",
+            "To suggest that the participants misunderstood the instructions they had been given",
+            "To criticize the experiment for relying on an unrealistic method",
+            "To explain why the two groups produced identical estimates"
+          ],
+          "skill": "function",
+          "why": "The paragraph's point is that 'the starting figure need not be relevant'. Noting that the wheel says nothing about the question underlines how striking it is that it still changed people's estimates. The groups' estimates differed, so they were not identical."
+        },
+        {
+          "q": "The word \"sobering\" in the passage is closest in meaning to",
+          "opts": [
+            "troubling",
+            "reassuring",
+            "temporary",
+            "technical"
+          ],
+          "skill": "vocabulary",
+          "why": "The finding that even experts are not protected is a serious and somewhat worrying one; 'sobering' means it makes people think seriously. 'Reassuring' is the opposite."
+        },
+        {
+          "q": "What does the passage suggest about the two explanations of anchoring?",
+          "opts": [
+            "Both mechanisms could be operating at once.",
+            "Only the second one can account for the influence of irrelevant numbers.",
+            "Researchers have recently abandoned the first of them.",
+            "They were developed to explain why experts are unaffected."
+          ],
+          "skill": "inference",
+          "why": "The author says the accounts 'are not mutually exclusive', meaning that accepting one does not rule out the other. Experts are said to be affected, not unaffected, and neither explanation is reported as abandoned."
+        },
+        {
+          "q": "What can be inferred about the experienced professionals mentioned in the final sentence?",
+          "opts": [
+            "Their experience lessens but does not remove the pull of an earlier figure.",
+            "They are more strongly influenced by anchors than people without training.",
+            "They deliberately use anchors when they negotiate with their clients.",
+            "They are influenced only by figures that are relevant to their work."
+          ],
+          "skill": "inference",
+          "why": "The final sentence illustrates the claim that 'expertise reduces the effect without eliminating it': professionals still drift toward figures they have been shown. Nothing says they are more affected than others or that they use anchors on purpose."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "music",
+      "text": "Work songs are songs that people sing while they do hard physical work together. They were [common] among sailors, farm workers and [people] who built roads [and] railways. A song [helped] a group keep the [same] rhythm, so that everyone [pulled] or lifted at exactly the [right] moment. Many work songs [use] a pattern called call and response, in [which] a leader sings a line and the others [answer] with a short reply.",
+      "why": [
+        "Adjective after 'were': work songs were widespread among these groups.",
+        "Plural noun before the relative clause 'who built roads'.",
+        "Conjunction joining 'roads' and 'railways'.",
+        "Past tense verb for 'a song'; the song made it easier for the group.",
+        "Adjective after 'the': everyone kept one shared rhythm.",
+        "Past tense verb paired with 'lifted', describing physical work done together.",
+        "Adjective before 'moment': everyone acted at the correct time.",
+        "Present tense verb for 'many work songs', followed by an object.",
+        "Relative pronoun after the preposition 'in', referring to the pattern.",
+        "Verb after 'the others': a reply comes back to the leader's line."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "online shopping",
+      "title": "Order confirmation from a campus shop",
+      "body": "# Campus Tech Shop: Order Confirmation 48213\nItem | Qty | Price\nDesk lamp, white | 1 | $24.00\nCharging cable, 2 m | 2 | $15.00\nDelivery to residence mailroom | 1 | $0.00\nTotal | | $39.00\n**Delivery:** Thursday, between 1 p.m. and 5 p.m., to the Kendall Hall mailroom. You will get a text message when your parcel arrives. Bring your student ID card to collect it. Parcels not collected within five days are returned to the shop.",
+      "questions": [
+        {
+          "q": "Where will the customer get the order?",
+          "opts": [
+            "At the mailroom of their residence hall",
+            "At the counter of the Campus Tech Shop",
+            "At the door of their own room",
+            "At the office that issues student ID cards"
+          ],
+          "skill": "detail",
+          "why": "The parcel is delivered 'to the Kendall Hall mailroom', and the customer must bring an ID card to collect it there. It is not brought to the room."
+        },
+        {
+          "q": "The parcel arrives on Thursday. What will happen if the customer has not collected it by the following Wednesday?",
+          "opts": [
+            "It will have been sent back to the shop.",
+            "The customer will be charged for delivery.",
+            "The customer will get a second text message.",
+            "It will be taken to the customer's room."
+          ],
+          "skill": "inference",
+          "why": "Parcels not collected within five days go back to the shop. The following Wednesday is six days after Thursday, so the parcel will already have been returned. Delivery is free, and no second message is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "group study",
+      "title": "Group chat between three classmates",
+      "body": "Nadia: Hi both, are we still meeting at the café at 4 to plan our presentation?\nTomás: Sorry, I can't make 4 anymore. My shift at the gym got moved. Could we do 6?\nHye-jin: 6 is fine for me, but the café closes at 6:30.\nNadia: Let's use a study room on the second floor of the library, then. It's open till 10.\nTomás: Perfect. I'll book one online now.\nHye-jin: Great. I'll bring my laptop so we can work on the slides.\nNadia: And I'll print the notes from last week.",
+      "questions": [
+        {
+          "q": "Why does the group change its plan?",
+          "opts": [
+            "A member's work hours have been changed.",
+            "The café is closed for the whole day.",
+            "The library study rooms were already full.",
+            "Hye-jin has not finished the slides yet."
+          ],
+          "skill": "detail",
+          "why": "Tomás cannot come at 4 because 'My shift at the gym got moved'. The café is open, but only until 6:30."
+        },
+        {
+          "q": "Why does Nadia suggest meeting at the library?",
+          "opts": [
+            "The café would close soon after they arrived.",
+            "The library is closer to the gym than the café.",
+            "Tomás has already booked a room there.",
+            "The café does not have space for a laptop."
+          ],
+          "skill": "inference",
+          "why": "Hye-jin points out that the café closes at 6:30, only half an hour after a 6 o'clock start, and Nadia then proposes the library, which is open until 10. Tomás books the room only after her suggestion."
+        },
+        {
+          "q": "What will Tomás most likely do next?",
+          "opts": [
+            "Reserve a room online",
+            "Print last week's notes",
+            "Bring his laptop to the café",
+            "Ask his manager to change his shift"
+          ],
+          "skill": "prediction",
+          "why": "Tomás writes, 'I'll book one online now.' Printing the notes is Nadia's job, and the laptop is Hye-jin's."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "economics",
+      "text": "Retail prices often end in ninety-nine cents rather than in a round number. One explanation rests on the way people read [numbers]: because attention is [drawn] to the leftmost digit, a [price] of $4.99 tends to be [perceived] as closer to four dollars [than] to five. Another holds that such endings [signal] a bargain, so stores that [wish] to project an image of [quality] sometimes deliberately [avoid] them. The [evidence] for both effects is real but modest.",
+      "why": [
+        "Plural noun after 'read': the explanation concerns how people process figures.",
+        "Past participle in the passive 'attention is drawn to', a fixed collocation.",
+        "Noun before 'of $4.99': the amount something costs.",
+        "Past participle in the passive 'tends to be perceived as', meaning 'seen as'.",
+        "Comparative 'closer to four dollars than to five'.",
+        "Verb followed by an object: the ending sends a message that the item is cheap.",
+        "Verb followed by a to-infinitive, meaning 'want'.",
+        "Noun contrasted with 'a bargain': upmarket stores want to seem high-class, not cheap.",
+        "Verb with 'them' (the endings) as object; such stores keep away from ninety-nine endings.",
+        "Noun before 'for both effects': research findings that support the explanations."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "philosophy",
+      "title": "Experiments Without Laboratories",
+      "text": "A thought experiment is an imagined scenario designed to test an idea by reasoning alone. It requires no apparatus and gathers no new data, which raises an obvious puzzle: how can merely thinking about a situation teach us anything we did not already know?\n\nA celebrated example suggests an answer. Aristotle's physics held that heavier bodies fall faster than lighter ones. Galileo invited his readers to imagine a heavy stone tied to a light one. On the old view, the slower light stone should act as a drag, so the pair should fall more slowly than the heavy stone alone; yet the pair is heavier than either stone, so it should fall faster. Since the theory predicts both outcomes, it cannot be right. No new observation was involved. What the scenario did was expose a contradiction already latent in a familiar belief.\n\nNot every thought experiment works so cleanly. Many, particularly in ethics, rely on intuitions about how we would judge an invented case, and those intuitions can shift with apparently trivial details of wording. Critics therefore warn that a vivid scenario may persuade through its framing rather than its logic. Defenders reply that real experiments face a similar risk, since their design also shapes their results, and that the remedy is to vary the details of a case and see whether the verdict survives.",
+      "questions": [
+        {
+          "q": "Why does the author raise an \"obvious puzzle\" at the end of the first paragraph?",
+          "opts": [
+            "To pose a question that the following example helps to resolve",
+            "To suggest that thought experiments are of little practical value to science",
+            "To contrast philosophy with sciences that depend on apparatus",
+            "To show that thought experiments are a recent development"
+          ],
+          "skill": "function",
+          "why": "The puzzle asks how thinking alone can teach anything new, and the next paragraph opens, 'A celebrated example suggests an answer.' The author does not conclude that thought experiments lack value."
+        },
+        {
+          "q": "According to the passage, why does Galileo's scenario count against Aristotle's view?",
+          "opts": [
+            "The view yields two incompatible predictions about the same object.",
+            "Galileo dropped the tied stones and timed their fall from a tower.",
+            "The lighter stone turned out to fall faster than the heavier one.",
+            "Aristotle had never considered bodies made of more than one part."
+          ],
+          "skill": "relationship",
+          "why": "The old theory implies that the tied pair should fall both more slowly and faster than the heavy stone, and 'Since the theory predicts both outcomes, it cannot be right.' The passage stresses that 'No new observation was involved', so no stones were actually dropped."
+        },
+        {
+          "q": "The word \"latent\" in the passage is closest in meaning to",
+          "opts": [
+            "hidden",
+            "obvious",
+            "recent",
+            "harmless"
+          ],
+          "skill": "vocabulary",
+          "why": "The contradiction was already present in the familiar belief but had gone unnoticed until the scenario exposed it; it was hidden. 'Obvious' is the opposite."
+        },
+        {
+          "q": "What does the passage imply about thought experiments in ethics?",
+          "opts": [
+            "Their conclusions may depend on how a case happens to be described.",
+            "They are generally more rigorous than thought experiments in physics.",
+            "They avoid relying on intuitions about invented situations.",
+            "Most philosophers have now stopped using them."
+          ],
+          "skill": "inference",
+          "why": "Ethical thought experiments rely on intuitions that 'can shift with apparently trivial details of wording', so the verdict may reflect the description rather than the substance. They are said to work less cleanly than Galileo's, not more rigorously."
+        },
+        {
+          "q": "What would defenders of thought experiments most likely recommend to someone who doubts the verdict of a particular ethical case?",
+          "opts": [
+            "Retelling the case with altered details to test whether the judgment holds",
+            "Replacing the case with a laboratory study of the same moral question",
+            "Accepting the verdict, since intuitions about invented cases are reliable",
+            "Giving up the use of imagined cases in ethics altogether"
+          ],
+          "skill": "inference",
+          "why": "Defenders say 'the remedy is to vary the details of a case and see whether the verdict survives'. They do not claim intuitions are always reliable, and they defend rather than abandon the method."
+        }
+      ]
+    }
+  ]
+}

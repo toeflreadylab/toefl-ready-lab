@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "writing systems",
+      "text": "Writing systems differ in the size of the unit that each symbol represents. In an alphabet, a [single] letter usually stands [for] one sound, [while] a syllabary uses one sign for [each] syllable. Chinese characters, by [contrast], typically stand for units of [meaning] as well as sound. Because [of] this, a reader of Chinese must [learn] several thousand characters, [whereas] a reader of Spanish needs [fewer] than thirty letters.",
+      "why": [
+        "Adjective before 'letter': in an alphabet one letter, by itself, matches one sound.",
+        "Fixed expression 'stand for', meaning represent.",
+        "Conjunction joining two contrasting clauses about alphabets and syllabaries.",
+        "Determiner before a singular noun: one sign for every syllable.",
+        "Fixed expression 'by contrast', marking a difference from the systems already described.",
+        "Noun paired with 'sound': characters represent what words mean as well as how they sound.",
+        "Fixed expression 'because of this'.",
+        "Base verb after 'must'; a reader has to learn the characters.",
+        "Conjunction contrasting Chinese readers with Spanish readers in the same sentence.",
+        "Comparative used with a countable noun before 'than thirty letters'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "mineral crystals",
+      "text": "Many minerals grow as crystals with flat faces and sharp edges. This regular [shape] reflects the orderly [arrangement] of atoms inside, [which] repeats in the same pattern [throughout] the solid. Crystals [usually] grow largest when molten rock or a [solution] cools slowly, [giving] the atoms time to settle [into] place. When cooling is rapid, the [result] is a mass of tiny grains, or [even] natural glass.",
+      "why": [
+        "Noun after 'this regular': flat faces and sharp edges describe the crystal's outward form.",
+        "Noun after 'the orderly ... of atoms': the way the atoms are placed.",
+        "Relative pronoun after a comma, referring back to the arrangement.",
+        "Preposition meaning 'in every part of' the solid.",
+        "Adverb of frequency between the subject and the verb, hedging a general rule.",
+        "Noun paired with 'molten rock': a liquid containing dissolved minerals can also cool and form crystals.",
+        "Present participle introducing the result of slow cooling.",
+        "Fixed expression 'settle into place'.",
+        "Noun after 'the': what rapid cooling produces.",
+        "Adverb adding an extreme case: so fast that no grains form at all."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "student clubs",
+      "title": "Timetable posted on the door of a university pottery studio",
+      "body": "# Kiln & Clay Society: Weekly Studio Timetable (Spring Term)\nDay | Time | Session | Who can attend\nMon | 6:00–9:00 p.m. | Open studio | Members with a studio pass\nTue | 5:00–7:00 p.m. | Wheel basics (Studio 2) | Anyone; no booking needed\nThu | 7:00–9:00 p.m. | Glazing night | Members with a studio pass\nSat | 10:00 a.m.–1:00 p.m. | Kiln loading | Committee only\n- **Studio pass:** issued once you have attended one Wheel basics session.\n- Pieces for firing must be on the \"Ready\" shelf by 9 p.m. Thursday. Anything placed there later waits for the following Saturday.\n- **Week of March 10:** no Wheel basics, as Studio 2 is being repainted. That week only, newcomers may join Monday open studio if a committee member is present.",
+      "questions": [
+        {
+          "q": "A student who has never been to the studio wants to take part in Glazing night. What does she need to do first?",
+          "opts": [
+            "Attend a Tuesday session for beginners",
+            "Ask a committee member to sign her in on Thursday",
+            "Leave one of her pieces on the Ready shelf",
+            "Help with the kiln loading on a Saturday morning"
+          ],
+          "skill": "detail",
+          "why": "Glazing night is for members with a studio pass, and the pass is 'issued once you have attended one Wheel basics session', which runs on Tuesdays. Committee supervision applies only to Monday open studio in the week of March 10."
+        },
+        {
+          "q": "What can be inferred about the week of March 10?",
+          "opts": [
+            "Some people without a pass will be able to use the studio.",
+            "Glazing night will be held in Studio 2 instead of Studio 1.",
+            "Ordinary members may help with the kiln loading that Saturday.",
+            "Members who already have a pass cannot come on Monday."
+          ],
+          "skill": "inference",
+          "why": "Because the beginners' class is cancelled, newcomers, who have no pass yet, may join Monday open studio that week with a committee member present. Studio 2 is being repainted, so nothing moves there, and kiln loading stays limited to the committee."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "social plans",
+      "title": "Group chat between three friends",
+      "body": "Ines: Bad news. My train back from Lyon has been cancelled, so I won't get in until about 5 on Saturday. Can we push the cooking back?\nTomasz: Dinner's at 8 though, and Kenji still thinks he's just coming over to watch a film.\nPriya: What if we cook on Friday night instead? Curry always tastes better the next day anyway.\nTomasz: I'm working until 9 on Friday. I could come straight after, if nobody minds a late one.\nInes: I'd miss Friday completely. Sorry!\nPriya: OK, Tomasz and I will do the curry at mine, Friday at 9:30. Ines, you're on dessert. Could you pick something up on your way from the station?\nInes: Deal. I'll get a cake from the bakery opposite the station. It closes at 6, so I should just make it.\nTomasz: Nothing with nuts in it, please. Remember last year.\nInes: How could I forget?",
+      "questions": [
+        {
+          "q": "Why do the friends need to change their plans?",
+          "opts": [
+            "One of them will be back later than she had expected.",
+            "Tomasz has been asked to work an extra shift on Saturday.",
+            "Kenji has decided to come over earlier in the evening.",
+            "Priya's kitchen will not be free on Saturday afternoon."
+          ],
+          "skill": "purpose",
+          "why": "Ines's train has been cancelled, so she will not arrive until about five on Saturday, too late to help cook as planned. Tomasz works on Friday, not Saturday, and nothing changes on Kenji's side."
+        },
+        {
+          "q": "What can be inferred about Kenji?",
+          "opts": [
+            "He is unaware that a dinner is being prepared for him.",
+            "He has offered to help cook the curry on Friday night.",
+            "He is planning to collect Ines from the station on Saturday.",
+            "He would rather watch a film than have a big meal."
+          ],
+          "skill": "inference",
+          "why": "Kenji 'still thinks he's just coming over to watch a film', so the dinner is being kept from him as a surprise. He takes no part in the cooking or the travel arrangements."
+        },
+        {
+          "q": "What does Tomasz suggest with his last message?",
+          "opts": [
+            "Food with nuts caused trouble at an earlier celebration.",
+            "The bakery opposite the station had no cakes left last year.",
+            "Ines forgot to bring a dessert to last year's dinner.",
+            "He would prefer to make the dessert himself this time."
+          ],
+          "skill": "inference",
+          "why": "He asks for nothing with nuts and adds 'Remember last year', and Ines replies that she could hardly forget, so something involving nuts clearly went wrong at a similar occasion. Nothing suggests that she forgot the dessert or that the bakery ran out."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "simulations in science",
+      "title": "Experiments Inside the Machine",
+      "text": "For centuries, science advanced along two paths: theory, which expresses regularities in mathematical form, and experiment, which tests them against the world. Computer simulation is often described as a third path. When the equations governing a system are known but too entangled to solve with pen and paper, a computer can approximate their behavior step by step, tracking how vast numbers of interacting parts change over time.\n\nThis makes it possible to study what cannot be examined directly. No one can rerun the formation of a galaxy or watch two planets collide, but a simulation can model both, and it can be repeated with altered starting conditions as often as the researcher wishes.\n\nThe power comes with a characteristic weakness. Every simulation divides space and time into finite pieces, and processes smaller than those pieces, such as individual clouds in a climate model, must be represented by simplified rules rather than calculated outright. Choices about these rules can shape the outcome. Researchers therefore distinguish between checking that a program solves its equations correctly and checking that the equations describe reality; a simulation can pass the first test and still fail the second. A striking result on the screen is, in this sense, a hypothesis to be examined, not yet a discovery.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, in what situation is a computer simulation especially useful?",
+          "opts": [
+            "When the rules of a system are understood but are too complex to work out by hand",
+            "When experiments have produced results that no existing theory can account for",
+            "When scientists need to express a regularity in mathematical form for the first time",
+            "When the parts of a system are too few to be measured in a laboratory"
+          ],
+          "skill": "detail",
+          "why": "Simulation is used 'when the equations governing a system are known but too entangled to solve with pen and paper'. The equations are already known, so simulation does not create the mathematical theory, and the passage stresses vast numbers of parts, not few."
+        },
+        {
+          "q": "Why does the author mention the formation of a galaxy?",
+          "opts": [
+            "To illustrate an event that cannot be reproduced as an experiment",
+            "To show that simulations are most reliable when they deal with very large objects",
+            "To suggest that astronomy was the first science to make use of simulation",
+            "To illustrate a process that is too small to be calculated outright"
+          ],
+          "skill": "function",
+          "why": "The galaxy and the colliding planets illustrate 'what cannot be examined directly': nobody can rerun such events, but a simulation can. The passage makes no claim about reliability or about which science used simulation first."
+        },
+        {
+          "q": "The word \"characteristic\" in the passage is closest in meaning to",
+          "opts": [
+            "typical",
+            "serious",
+            "hidden",
+            "temporary"
+          ],
+          "skill": "vocabulary",
+          "why": "A 'characteristic weakness' is one that is typical of simulations in general; the paragraph explains that every simulation divides space and time into finite pieces. The text does not say the weakness is hidden or short-lived."
+        },
+        {
+          "q": "What can be inferred about the simplified rules used for small-scale processes?",
+          "opts": [
+            "Two simulations of the same system could disagree because their rules differ.",
+            "They are needed only in climate models and not in other kinds of simulation.",
+            "They make a simulation more accurate than one that calculated every process.",
+            "They are chosen once and then remain the same in every later simulation."
+          ],
+          "skill": "inference",
+          "why": "The author says that 'choices about these rules can shape the outcome', so simulations built on different rules may reach different results. Clouds in a climate model are only an example, and the rules are a necessary approximation, not an improvement in accuracy."
+        },
+        {
+          "q": "What does the final sentence imply about the results of simulations?",
+          "opts": [
+            "They must be tested against reality before being accepted.",
+            "They should be shared only after a program has been corrected.",
+            "They are less trustworthy than the results of a theory.",
+            "They are useful mainly for producing striking images."
+          ],
+          "skill": "inference",
+          "why": "Calling a striking result 'a hypothesis to be examined, not yet a discovery' means that it still has to be tested against reality. The author does not rank simulation below theory or reduce its value to images."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "satellite archaeology",
+      "title": "Archaeology from Orbit",
+      "text": "Archaeologists have used aerial photographs for about a century, but satellite imagery has changed the scale of the search. A single image can cover hundreds of square kilometers, allowing researchers to survey regions that would take a field team years to walk, or that are difficult to enter at all.\n\nBuried features are often revealed indirectly. A filled-in ditch holds moisture longer than the ground around it, so crops growing above it may stand taller and stay green later into the season; a buried wall has the opposite effect, stunting the plants over it. Seen from above, these differences can trace the outline of structures that leave no visible mark at ground level. Sensors that record infrared light, which the human eye cannot detect, sharpen such contrasts, because healthy and stressed vegetation reflect it differently.\n\nYet an image is not an excavation. A faint line may be an ancient road or a modern drainage channel, and only work on the ground can tell the two apart. The most productive projects therefore treat satellite data as a way of deciding where to dig rather than as a substitute for digging. The same images have also been used to monitor the looting of sites, since freshly dug pits show up when pictures taken months apart are compared.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what is one advantage of satellite imagery over a survey on foot?",
+          "opts": [
+            "It can survey areas too large or remote for a field team.",
+            "It shows sites in greater detail than photographs taken from aircraft.",
+            "It allows archaeologists to date a site without having to visit it.",
+            "It has replaced aerial photography, which proved to be unreliable."
+          ],
+          "skill": "detail",
+          "why": "One image covers 'hundreds of square kilometers', including regions that would take years to walk or are 'difficult to enter at all'. The passage does not compare detail with aerial photographs or mention dating."
+        },
+        {
+          "q": "According to the passage, why may crops above a filled-in ditch look different from the crops around them?",
+          "opts": [
+            "The soil there stays damp longer, which helps the plants grow.",
+            "The ditch blocks the roots, so the plants there are shorter.",
+            "The plants there reflect less infrared light than healthy plants.",
+            "Farmers usually plant a different crop along the old ditch."
+          ],
+          "skill": "relationship",
+          "why": "The ditch 'holds moisture longer than the ground around it', so the crops above it grow taller and stay green longer. Stunted growth is the effect of a buried wall, the opposite case."
+        },
+        {
+          "q": "The word \"stunting\" in the passage is closest in meaning to",
+          "opts": [
+            "holding back the growth of",
+            "changing the color of",
+            "hiding the outline of",
+            "protecting the roots of"
+          ],
+          "skill": "vocabulary",
+          "why": "A buried wall has 'the opposite effect' to a ditch, whose crops grow taller, so the plants over a wall grow less: their growth is held back."
+        },
+        {
+          "q": "What can be inferred about the structures mentioned in the second paragraph that leave no visible mark at ground level?",
+          "opts": [
+            "They may be easier to detect from above than by walking over them.",
+            "They are usually younger than the features visible on the surface.",
+            "They can be found only with sensors that record infrared light.",
+            "They are rarely worth excavating once they have been located."
+          ],
+          "skill": "inference",
+          "why": "Differences in the crops can trace the outline of these structures when 'seen from above', even though nothing shows on the ground, so a view from above reveals what a walker would miss. Infrared sharpens the contrast but is not said to be the only way."
+        },
+        {
+          "q": "Why does the author mention a modern drainage channel?",
+          "opts": [
+            "To show that a pattern in an image can be read in more than one way",
+            "To explain how water is used to reveal buried walls in farmland",
+            "To give an example of a site damaged by looters in recent years",
+            "To suggest that ancient roads were built in the same way as channels"
+          ],
+          "skill": "function",
+          "why": "A faint line 'may be an ancient road or a modern drainage channel', and only fieldwork can decide which. The example supports the point that 'an image is not an excavation'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "digital photography",
+      "text": "A digital camera records images with a sensor instead of film. The sensor is [covered] with millions of tiny [cells] that react to light. [Each] cell measures how [much] light falls on it, and the camera [turns] these measurements into [numbers]. Together, the numbers [form] a picture made of small [dots] called pixels. A [larger] sensor can usually collect more light, [which] helps when taking photos in dark places.",
+      "why": [
+        "Past participle in the passive 'is covered with'.",
+        "Plural noun after 'tiny'; the next sentence repeats the word 'cell'.",
+        "Determiner before a singular noun: every single cell does this.",
+        "'How much' is used with an uncountable noun such as 'light'.",
+        "Third-person plural verb for 'the camera ... turns ... into': it changes one thing into another.",
+        "Plural noun: the measurements become numbers, which the next sentence mentions.",
+        "Plural verb after 'the numbers': together they make up a picture.",
+        "Plural noun after 'small': pixels are tiny points of color.",
+        "Comparative adjective: a bigger sensor collects more light.",
+        "Relative pronoun after a comma, referring to the whole previous clause."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "volunteering",
+      "title": "Flyer on a public library notice board",
+      "body": "# Help Us Sort 10,000 Seeds!\nThe Marlow Community Seed Library needs volunteers on **Saturday, April 12, 10 a.m.–2 p.m.** in the Eastgate Library meeting room.\n- Tasks: counting seeds into packets, writing labels, and checking donated seeds for damp or mold.\n- No gardening experience needed. Volunteers must be 16 or older.\n- Lunch is provided. Please tell us about any food allergies when you sign up.\n- Sign up at the front desk of any Marlow library by April 8.\nBusy on the 12th? We also need people to label packets at home. Ask at the desk.",
+      "questions": [
+        {
+          "q": "What kind of work will the volunteers do?",
+          "opts": [
+            "Prepare seeds so that they can be given out",
+            "Plant the donated seeds in the library garden",
+            "Teach visitors how to grow vegetables",
+            "Clean the library meeting room"
+          ],
+          "skill": "detail",
+          "why": "The tasks are counting seeds into packets, writing labels and checking donated seeds, all ways of getting the seeds ready to share. No planting or teaching is mentioned, and 'no gardening experience' is needed."
+        },
+        {
+          "q": "What can a person who is busy on April 12 do to help?",
+          "opts": [
+            "Write labels for packets at home",
+            "Sign up for a later sorting day",
+            "Bring seeds to the library on April 8",
+            "Help with lunch on the day before"
+          ],
+          "skill": "detail",
+          "why": "The flyer says, 'Busy on the 12th? We also need people to label packets at home.' April 8 is the sign-up deadline, and no other sorting day is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "workplace procedures",
+      "title": "Memo to staff at a university sports center",
+      "body": "MEMO\nTo: Front desk staff, Kelvin Sports Centre\nFrom: Amara Nwosu, Facilities Manager\nDate: February 3\nRe: New lost property procedure\n\nFrom Monday, please record every item that is handed in on the online log, not in the paper book. Enter the date, the item, and where it was found.\n\nPhones, wallets and keys go in the locked drawer behind the desk. Everything else goes in the blue bins in the storeroom.\n\nItems not collected after 30 days will be given to charity. The only exceptions are phones, wallets and keys, which will be sent to Campus Security.\n\nIf you are unsure about anything, ask your shift supervisor.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the memo?",
+          "opts": [
+            "To explain a change in how found items are handled",
+            "To ask staff to look for an item a visitor has lost",
+            "To announce that the storeroom is being reorganized",
+            "To tell staff that the paper book has gone missing"
+          ],
+          "skill": "purpose",
+          "why": "The memo introduces a 'new lost property procedure': an online log and new rules for storing and disposing of items. It does not ask staff to search for anything, and the paper book is replaced, not lost."
+        },
+        {
+          "q": "Where should a member of staff put a water bottle that someone has handed in?",
+          "opts": [
+            "In a blue bin in the storeroom",
+            "In the locked drawer behind the desk",
+            "In the Campus Security office",
+            "In the charity box by the entrance"
+          ],
+          "skill": "detail",
+          "why": "Only phones, wallets and keys go in the locked drawer; 'everything else goes in the blue bins in the storeroom'. A water bottle belongs to the second group."
+        },
+        {
+          "q": "What will happen to a wallet that nobody collects within 30 days?",
+          "opts": [
+            "It will be passed on to Campus Security.",
+            "It will be given to a charity.",
+            "It will stay in the locked drawer.",
+            "It will be returned to the person who found it."
+          ],
+          "skill": "detail",
+          "why": "Uncollected items go to charity, but wallets are among the exceptions that 'will be sent to Campus Security'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "the history of time zones",
+      "text": "Before the late nineteenth century, most towns kept their own local time, set by the position of the sun. Noon in one city [might] fall several minutes [earlier] than noon in a city [farther] west. This [hardly] mattered while travel was slow, [but] railways turned the [variation] into a serious nuisance, [since] timetables had to cope with [dozens] of local times. Railway companies [therefore] adopted standard zones, and in 1884 an international [conference] chose Greenwich as the prime meridian.",
+      "why": [
+        "Modal verb expressing possibility before the base verb 'fall'.",
+        "Comparative adverb before 'than': the sun reaches its highest point sooner in the east.",
+        "Comparative of 'far' for physical distance, before 'west'.",
+        "Negative adverb: the differences caused almost no trouble when journeys took a long time.",
+        "Conjunction introducing a contrast with the previous clause.",
+        "Noun after 'the': the difference in local times mentioned earlier.",
+        "Conjunction introducing a reason.",
+        "Plural noun used with 'of' for a large, indefinite number.",
+        "Linking adverb placed after the subject, showing that the action followed from the problem.",
+        "Noun after 'an international': a formal meeting of delegates from many countries."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "public murals",
+      "title": "Walls That Answer Back",
+      "text": "A painting in a museum is seen by people who have chosen to look at it; a mural on the side of a building is not. That difference, more than any question of technique, shapes how public murals are made and judged. Because a wall belongs to a street as much as to an artist, a mural enters an ongoing argument about whom a place is for.\n\nThe Mexican muralists of the 1920s and 1930s, among them Diego Rivera, grasped this well. Commissioned to decorate public buildings after the revolution, they set out to address citizens who might never enter a gallery, depicting national history on a monumental scale. Their example traveled, and many murals painted in the United States in the 1930s drew openly on their methods.\n\nYet the visibility that gives murals their reach also leaves them exposed. A work that pleases one generation may strike the next as dated or unwelcome, and since a wall cannot be stored in an archive, the usual remedy for disfavor is erasure. Some recent projects have responded by building revision into the process, consulting residents before a design is fixed and accepting that the image may be repainted within years. Critics object that such consultation can dilute an artist's vision into something nobody dislikes and nobody remembers.",
+      "questions": [
+        {
+          "q": "Why does the author begin by contrasting a museum painting with a mural?",
+          "opts": [
+            "To identify what most shapes how murals are created and judged",
+            "To argue that murals require more technical skill than paintings shown in museums",
+            "To suggest that museums should collect murals as well as conventional paintings",
+            "To explain why mural painters rarely have their work displayed in museums"
+          ],
+          "skill": "function",
+          "why": "The contrast shows that a mural's audience has not chosen to see it, and the author says this difference, 'more than any question of technique', shapes how murals are made and judged. Technical skill is explicitly set aside."
+        },
+        {
+          "q": "According to the second paragraph, what were the Mexican muralists trying to do?",
+          "opts": [
+            "Reach ordinary people who were unlikely to visit art galleries",
+            "Persuade the government to build more public galleries",
+            "Train younger painters from other countries in their methods",
+            "Record the history of the buildings they were decorating"
+          ],
+          "skill": "detail",
+          "why": "They 'set out to address citizens who might never enter a gallery'. Their influence abroad is mentioned, but not as something they set out to achieve, and the history they painted was national, not that of the buildings."
+        },
+        {
+          "q": "The word \"dilute\" in the passage is closest in meaning to",
+          "opts": [
+            "weaken",
+            "reveal",
+            "delay",
+            "divide"
+          ],
+          "skill": "vocabulary",
+          "why": "The critics fear that consultation turns a strong vision into 'something nobody dislikes and nobody remembers', that is, it makes the vision weaker."
+        },
+        {
+          "q": "What does the passage suggest about a mural that falls out of favor, compared with an unpopular museum painting?",
+          "opts": [
+            "It is more likely to be destroyed than simply put out of sight.",
+            "It is more likely to be repainted by the artist who made it.",
+            "It usually regains its popularity with the following generation.",
+            "It is usually moved to an archive until opinions change."
+          ],
+          "skill": "inference",
+          "why": "A painting can be taken off display and kept, but 'a wall cannot be stored in an archive', so 'the usual remedy for disfavor is erasure'. Repainting is mentioned only as part of planned revision in some recent projects."
+        },
+        {
+          "q": "What can be inferred about the critics mentioned in the last sentence?",
+          "opts": [
+            "They believe that a mural should be answerable mainly to the person who paints it.",
+            "They believe that residents have too little say in the design of public murals.",
+            "They doubt that murals painted after consultation will last as long as older ones.",
+            "They think that unpopular murals should be stored instead of being painted over."
+          ],
+          "skill": "inference",
+          "why": "They object that consulting residents can water down 'an artist's vision', which implies that they put the artist's vision first. They want less public influence on the design, not more, and say nothing about storage or durability."
+        }
+      ]
+    }
+  ]
+}

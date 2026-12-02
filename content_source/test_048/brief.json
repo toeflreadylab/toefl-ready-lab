@@ -1,0 +1,172 @@
+{
+ "number": 48,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "medicine and health",
+     "topic": "handwashing and hospitals"
+    },
+    {
+     "discipline": "astronomy",
+     "topic": "comets and their tails"
+    }
+   ],
+   "daily": [
+    {
+     "format": "text_messages",
+     "subject": "roommates dividing chores"
+    },
+    {
+     "format": "flyer",
+     "subject": "a sale or fundraising event"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "chemistry",
+     "topic": "fermentation"
+    },
+    {
+     "discipline": "biology",
+     "topic": "seed dispersal by animals"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "sociology",
+     "topic": "generational labels"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "an invitation with a request to reply"
+    },
+    {
+     "format": "memo",
+     "subject": "a new procedure for staff or volunteers"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "salt in history"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "ecology",
+     "topic": "wolves and trophic cascades"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "customer and pharmacist",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "student and museum guide",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a voicemail from a department office",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "architecture",
+     "topic": "passive solar design"
+    },
+    {
+     "discipline": "education",
+     "topic": "the testing effect"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two students at a bus stop",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "student and registrar's assistant",
+     "situation": "a choice between two options with different advantages"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an airport gate announcement",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "an opportunity with limited places"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a choice between two options with different advantages"
+    },
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "a disagreement about how to divide work"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "business and marketing",
+     "topic": "the assembly line"
+    },
+    {
+     "discipline": "anthropology",
+     "topic": "body language across cultures"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a teaching assistant for extra help before a midterm",
+  "discussion": {
+   "course": "Astronomy and Society",
+   "question": "whether space exploration is worth its cost"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a participant in a sailing lesson listening to the instructor",
+  "interview_topic": "Risk-taking"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

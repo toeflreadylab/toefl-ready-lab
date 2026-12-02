@@ -1,0 +1,794 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus facilities",
+      "text": "Is it just me, or has the heating in this lecture hall given up completely?",
+      "opts": ["It's not just you. I've kept my coat on all morning.", "I gave it up last year, actually.", "The lecture hall is right next to the old gym building.", "Just me and two others signed up."],
+      "skill": "inference",
+      "why": "'Is it just me, or...' invites agreement about a shared complaint: the room is cold. The reply confirms that the listener feels it too. The others pick up 'given up', 'lecture hall' and 'just me' in unrelated senses."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "registration",
+      "text": "If I were you, I'd steer clear of Professor Grant's Friday morning section.",
+      "opts": ["Is the professor that bad, or is it just the early start?", "Thanks, I'll take the wheel on the way back.", "I was there at eight, but nobody came in.", "Yes, the section on the left side of the page is much clearer."],
+      "skill": "purpose",
+      "why": "'Steer clear of' means avoid, and 'if I were you' marks advice. Asking for the reason behind the warning is a natural response. 'Take the wheel' and 'clearer' play on the literal sense of the words."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "technology",
+      "text": "You wouldn't happen to have a spare laptop charger on you, would you?",
+      "opts": ["Only a phone one, I'm afraid.", "They charged me full price for it.", "Spare me the details, please.", "It happened on the way to class."],
+      "skill": "inference",
+      "why": "The negative question with a tag is a polite request to borrow a charger. The reply explains that the speaker has only the wrong kind. The other replies react to 'charger', 'spare' and 'happen'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "printing",
+      "text": "Talk about bad timing. The printer jams on the one morning I'm running late.",
+      "opts": ["Use mine. My room's just down the hall.", "Yes, the talk started a little late today.", "I'd rather have the strawberry jam, thanks.", "The timing of the seminar has changed."],
+      "skill": "inference",
+      "why": "'Talk about bad timing' expresses frustration, not a request to talk. Offering another printer solves the problem. The distractors take 'talk', 'jams' and 'timing' in other senses."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "careers",
+      "text": "I've been meaning to ask. Did you ever hear back about that internship?",
+      "opts": ["Not yet. They said it could take a few weeks.", "I meant to, but my hearing's perfectly fine.", "It's at the back, just behind the stairs.", "The internship office closes early on Fridays."],
+      "skill": "inference",
+      "why": "'Hear back' means receive a reply to an application. The reply says no answer has come yet and when to expect one. The other replies misuse 'hear' and 'back' or mention the internship without answering."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "group work",
+      "text": "Remind me never to sign up for a group project with Theo again.",
+      "opts": ["Did he leave all the work to you again?", "Okay, I'll put your name down for his group.", "I'll remind him about the meeting tonight.", "The group meets every second Tuesday."],
+      "skill": "inference",
+      "why": "The speaker is complaining about Theo, not really asking to be reminded. A sympathetic question about what Theo did fits. Signing up or reminding Theo takes the words literally."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "food",
+      "text": "I'm not sure the food truck takes cards, so you might want to grab some cash.",
+      "opts": ["Good point. There's a machine by the library.", "I'm not a fan of their cards either.", "The cash register is right by the door on the left.", "Grab whatever you like from the menu."],
+      "skill": "inference",
+      "why": "The speaker is warning the listener to bring cash. The reply accepts the advice and names where to get money. The others echo 'cards', 'cash' and 'grab' without responding to the warning."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "coursework",
+      "text": "Correct me if I'm wrong, but isn't the essay due on Thursday, not Friday?",
+      "opts": ["You're right. I must have misread the syllabus.", "No need, I already corrected the essay with my tutor.", "Friday's fine, I'm free all day.", "It's been due for repairs for a while."],
+      "skill": "inference",
+      "why": "'Correct me if I'm wrong' politely introduces a correction. The reply accepts it and explains the mistake. The other replies misunderstand 'correct' and 'due' or ignore the date."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "job applications",
+      "text": "I could use a fresh pair of eyes on my scholarship essay before I send it off.",
+      "opts": ["Send it over and I'll take a look tonight.", "My eyes are fine, but thanks for asking.", "The fresh ones are in the fridge, I think.", "I sent mine off by post on Monday."],
+      "skill": "purpose",
+      "why": "'I could use a fresh pair of eyes' is an indirect request for someone to read and check the essay. Offering to read it answers the request. The others take 'eyes', 'fresh' and 'send it off' too literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "workshops",
+      "text": "Well, that was a wasted trip. The workshop was cancelled at the last minute.",
+      "opts": ["Did they at least say when it'll be rescheduled?", "I'd rather waste my afternoon on something more useful.", "Yes, the trip back was very pleasant.", "The minute hand on that clock is broken."],
+      "skill": "inference",
+      "why": "The speaker is disappointed that the event did not take place. Asking about a new date is the natural follow-up. The others echo 'wasted', 'trip' and 'minute'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus trips",
+      "text": "Don't get your hopes up, but there might be one seat left on the bus trip.",
+      "opts": ["I'll go and ask right away, just in case.", "I hope the bus has comfortable seats.", "Yes, I got up early to catch it.", "The trip back took longer than expected."],
+      "skill": "inference",
+      "why": "'Don't get your hopes up' means the chance is small but real. Acting quickly on that chance is the sensible reply. The others respond to 'hopes', 'up', 'seat' and 'trip' without addressing the news."
+    },
+    {
+      "type": "conversation", "topic": "computer support",
+      "context": "Listen to a conversation between a student and a worker at a university IT help desk.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, I'm with the robotics club. We've got twelve laptops that need the new design software before Friday's competition. Could your team install it on all of them?" },
+        { "voice": "au_m1", "text": "We can sort out the licenses, but installing it twelve times would take hours we just don't have this week." },
+        { "voice": "us_f2", "text": "Honestly, isn't that what the help desk is for? None of us has ever done it." },
+        { "voice": "au_m1", "text": "Fair enough, but it's mostly clicking next. Here's a thought. I set up the first one with you watching, and your club does the other eleven." },
+        { "voice": "us_f2", "text": "And if something goes wrong halfway through?" },
+        { "voice": "au_m1", "text": "Then you bring that laptop straight back, and it jumps the queue. Deal?" },
+        { "voice": "us_f2", "text": "I'd still rather you did them all, but okay, that's reasonable. Tomorrow at noon for the first one?" },
+        { "voice": "au_m1", "text": "Noon's fine. Bring the license list your advisor sent you." }
+      ],
+      "questions": [
+        {
+          "q": "What do the speakers disagree about?",
+          "opts": [
+            "How much of the installation the help desk should handle",
+            "Whether the club may use the software at the competition",
+            "Who should pay for the licenses the club needs",
+            "When the laptops have to be ready for the competition"
+          ],
+          "skill": "main_idea",
+          "why": "The student wants the help desk to install the software on all twelve laptops, and the worker argues that the club should do most of them. The licenses and the deadline are not in dispute."
+        },
+        {
+          "q": "What does the worker promise if a laptop causes problems?",
+          "opts": [
+            "It will be dealt with before other requests.",
+            "He will install the software on every laptop.",
+            "The club will receive a replacement machine.",
+            "The club's advisor will be asked to repair it."
+          ],
+          "skill": "detail",
+          "why": "He says the student can bring that laptop back 'and it jumps the queue', meaning it will be handled ahead of other jobs. He does not agree to install everything himself."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "career advice",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "uk_f1", "text": "So, Javier, I've booked you a mock interview for Thursday. We'll record it so you can watch it back afterwards." },
+        { "voice": "us_m1", "text": "Recorded? Um, I'd really rather not. I can't stand seeing myself on video." },
+        { "voice": "uk_f1", "text": "Almost nobody can. But you told me you keep reaching the final round and then hearing nothing." },
+        { "voice": "us_m1", "text": "Yeah. Three times this semester." },
+        { "voice": "uk_f1", "text": "That usually points to something in how you come across, not what's in your application. And that's very hard to spot from the inside." },
+        { "voice": "us_m1", "text": "I guess. Couldn't you just tell me what I'm doing wrong?" },
+        { "voice": "uk_f1", "text": "I will. But people tend to believe the video more than they believe me. And you can delete it the moment we're done." },
+        { "voice": "us_m1", "text": "Okay, fine. If I can delete it straight after, I'll give it a go." }
+      ],
+      "questions": [
+        {
+          "q": "What does the counselor suggest is the likely cause of the student's difficulty?",
+          "opts": [
+            "Something about the way he presents himself",
+            "Weaknesses in the documents he submits",
+            "Applying for positions that are too senior",
+            "Arriving late for his final interviews"
+          ],
+          "skill": "inference",
+          "why": "Failing at the final round 'usually points to something in how you come across, not what's in your application'. Seniority and lateness are never mentioned."
+        },
+        {
+          "q": "What finally persuades the student to agree to the recording?",
+          "opts": [
+            "Learning that the video can be erased right afterwards",
+            "Hearing that most students enjoy watching their recordings",
+            "Being told that his application needs to be rewritten",
+            "Being promised an interview with a real employer"
+          ],
+          "skill": "detail",
+          "why": "He agrees only after the counselor says he can delete the video 'the moment we're done', and he repeats that condition. She says almost nobody likes watching themselves."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "financial aid",
+      "context": "Listen to a conversation between a student and a financial aid officer.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. My rent's going up in January, and I wanted to ask whether I should take out a small loan to cover the difference." },
+        { "voice": "us_m2", "text": "You could. But before you borrow anything, do you live in residence or off campus?" },
+        { "voice": "us_f1", "text": "Off campus, with two roommates. Why?" },
+        { "voice": "us_m2", "text": "Have you ever thought about becoming a residence assistant? Applications for next year close on the fifteenth." },
+        { "voice": "us_f1", "text": "Me? Honestly, it never crossed my mind. Isn't that a lot of work?" },
+        { "voice": "us_m2", "text": "About ten hours a week. But the room's free, and so is the meal plan. For a lot of students it works out far better than any loan." },
+        { "voice": "us_f1", "text": "But that's next year. What about January?" },
+        { "voice": "us_m2", "text": "For January, a short-term bridging grant should cover you, and unlike a loan, you don't pay it back. I'll print the form." },
+        { "voice": "us_f1", "text": "Wow, okay. I'll fill it in now and look at the assistant application tonight." }
+      ],
+      "questions": [
+        {
+          "q": "What is unexpected about the officer's advice?",
+          "opts": [
+            "He proposes a job that would remove her housing costs.",
+            "He advises her to move into residence in January.",
+            "He tells her that loans are not offered mid-year.",
+            "He recommends that she find cheaper roommates."
+          ],
+          "skill": "inference",
+          "why": "She came to ask about a loan, and he suggests becoming a residence assistant, which includes a free room; she says it 'never crossed my mind'. The position is for next year, not January."
+        },
+        {
+          "q": "According to the officer, what makes the bridging grant better than a loan?",
+          "opts": [
+            "It does not have to be repaid.",
+            "It covers a full year of rent.",
+            "It includes a free meal plan.",
+            "It requires no application form."
+          ],
+          "skill": "detail",
+          "why": "He says that 'unlike a loan, you don't pay it back'. The free meal plan belongs to the assistant job, and he prints a form for the grant."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "theater",
+      "context": "Listen to an announcement made by a theater's house manager before a performance.",
+      "voice": "uk_m1",
+      "text": "Good evening, and welcome to the Larkspur Theatre. A quick word before tonight's performance. Our ground-floor bar is closed this evening because of a plumbing problem, so drinks and snacks will be served only from the upstairs bar in the circle lobby. That will be busy, so if you'd like something at the interval, you can order in advance at the circle lobby until the curtain goes up, and your order will be waiting on a numbered shelf. Please remember that drinks can't be taken into the auditorium. Tonight's interval will last twenty minutes, five longer than printed in your programme. Enjoy the show.",
+      "questions": [
+        {
+          "q": "What should audience members who want a drink at the interval do?",
+          "opts": [
+            "Place an order upstairs before the performance begins",
+            "Go to the bar on the ground floor during the interval",
+            "Take their drinks with them into the auditorium",
+            "Collect a numbered ticket from the box office"
+          ],
+          "skill": "detail",
+          "why": "They can 'order in advance at the circle lobby until the curtain goes up'. The ground-floor bar is closed, drinks are not allowed in the auditorium, and the numbered shelves hold orders, not tickets."
+        },
+        {
+          "q": "Why has the interval most likely been made longer?",
+          "opts": [
+            "Only one bar is serving the whole audience.",
+            "The plumbing repairs will take place then.",
+            "The performance itself is shorter than usual.",
+            "The audience must wait for the auditorium to be cleaned."
+          ],
+          "skill": "inference",
+          "why": "With the ground-floor bar closed, everyone must use the upstairs bar, which 'will be busy', so the extra five minutes allow time to be served. Nothing is said about repairs during the interval."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student events",
+      "context": "Listen to an announcement made by the host of a student union event.",
+      "voice": "us_f1",
+      "text": "Hi everyone, and welcome to tonight's lantern walk around Mirror Lake. Before we set off, one safety requirement. Every walker must wear one of the reflective armbands from the welcome table. No armband, no walk, I'm afraid, because about half the path runs right beside the service road, and drivers need to see you. Also, our lanterns use battery lights only, so please don't light any real candles. Marshals in yellow jackets are standing at every bend. If you lose your group, wait with the nearest marshal rather than walking back on your own. We'll start in ten minutes.",
+      "questions": [
+        {
+          "q": "What must every participant do before the walk?",
+          "opts": [
+            "Put on a band that reflects light",
+            "Collect a lantern with a real candle",
+            "Sign in with one of the marshals",
+            "Buy a yellow jacket at the welcome table"
+          ],
+          "skill": "detail",
+          "why": "'Every walker must wear one of the reflective armbands from the welcome table.' Real candles are not allowed, and the yellow jackets are worn by the marshals."
+        },
+        {
+          "q": "Why are the armbands required?",
+          "opts": [
+            "Part of the route is close to traffic.",
+            "The marshals use them to count walkers.",
+            "The lanterns do not give enough light.",
+            "They show who has paid to take part."
+          ],
+          "skill": "inference",
+          "why": "The host explains that half the path 'runs right beside the service road, and drivers need to see you'. Counting, payment and the brightness of the lanterns are not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "museum tour",
+      "context": "Listen to an announcement made by a tour guide before a museum visit.",
+      "voice": "au_f1",
+      "text": "Okay, everyone, just before we go in. You've got free time in the museum until three forty-five. The coach leaves from the north entrance at four o'clock sharp. The driver is legally limited in how many hours he can drive today, and we've still got three hours to the hotel, so we simply can't wait. Anyone who isn't on board at four will have to take the train back at their own expense. Oh, and the special exhibition on the top floor needs a timed ticket. If you want to see it, book a slot at the information desk straight away, because the afternoon slots usually sell out by one.",
+      "questions": [
+        {
+          "q": "Why will the coach be unable to wait for late passengers?",
+          "opts": [
+            "The driver's working hours are restricted by law.",
+            "The museum closes its north entrance at four.",
+            "The hotel requires the group to arrive before dinner.",
+            "The train timetable leaves no room for delay."
+          ],
+          "skill": "detail",
+          "why": "The guide says the driver 'is legally limited in how many hours he can drive today' and the journey still takes three hours. The train is the option for people who miss the coach."
+        },
+        {
+          "q": "What should people who want to see the special exhibition do?",
+          "opts": [
+            "Reserve a time as soon as they enter",
+            "Go to the top floor before one o'clock",
+            "Buy a ticket at the hotel this evening",
+            "Ask the guide to book them a slot"
+          ],
+          "skill": "inference",
+          "why": "They need a timed ticket and should 'book a slot at the information desk straight away', since afternoon slots sell out early. Visiting before one is not the requirement; booking is."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "anthropology", "title": "Remembering an Epic",
+      "context": "Listen to part of a talk in an anthropology class.",
+      "voice": "uk_f1",
+      "text": "Okay, so let's pick up where we left off with oral traditions. A question I get every year is this. How on earth did storytellers remember epics thousands of lines long, without writing anything down? The intuitive answer is that they memorized them word for word, the way you might learn a poem for school. But that turns out to be mostly wrong. In the nineteen thirties, a classics scholar named Milman Parry, and later his student Albert Lord, recorded singers in the Balkans who could perform for hours. When they recorded the same singer telling the same story on different occasions, the versions weren't identical. Lines were added, scenes were stretched or shortened. And yet the singers insisted they'd told it exactly the same way each time. So what was going on? Parry argued that these performers were composing as they went, drawing on a stock of ready-made phrases that fit the rhythm of the verse. Think of the repeated descriptions in Homer, like swift-footed Achilles. Those phrases aren't padding. They're building blocks. A singer who has mastered thousands of them can rebuild a story on the spot, a bit like a jazz musician improvising over familiar chords. Now, I should be careful here. That doesn't mean anything goes. The plot, the characters, the key episodes stayed stable. What varied was the surface. And for the audience, that flexibility was part of the appeal.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How very long epics could be performed without exact memorization",
+            "Why the Homeric epics were eventually written down by scholars",
+            "How Parry and Lord trained a new generation of Balkan singers",
+            "Why audiences in oral cultures preferred short stories to epics"
+          ],
+          "skill": "main_idea",
+          "why": "The professor rejects the idea of word-for-word memory and explains that singers recomposed stories from ready-made phrases. Writing down Homer and training singers are not discussed."
+        },
+        {
+          "q": "What did the researchers find when the same singer performed a story twice?",
+          "opts": [
+            "The two performances differed in their details.",
+            "The second performance was always much shorter.",
+            "The singer admitted to having changed the plot.",
+            "The singer relied on notes written in advance."
+          ],
+          "skill": "detail",
+          "why": "The versions 'weren't identical': lines were added and scenes stretched or shortened. The singers insisted the versions were the same, and the plot itself stayed stable."
+        },
+        {
+          "q": "Why does the professor mention a jazz musician?",
+          "opts": [
+            "To compare the singers' use of familiar units to improvisation",
+            "To show that the epics were normally accompanied by music",
+            "To suggest that jazz grew out of Balkan singing traditions",
+            "To illustrate how performers learned their material exactly"
+          ],
+          "skill": "function",
+          "why": "Like a musician improvising over familiar chords, the singer rebuilds the story on the spot from known phrases. The comparison concerns method, not any historical link between the traditions."
+        },
+        {
+          "q": "What does the professor mean when she says \"that doesn't mean anything goes\"?",
+          "opts": [
+            "The core of each story stayed fixed while the wording changed.",
+            "Singers who made mistakes were criticized by their audiences.",
+            "Audiences disliked hearing a story told in a different way.",
+            "Parry's theory has since been rejected by most scholars."
+          ],
+          "skill": "inference",
+          "why": "She immediately adds that the plot, characters and key episodes 'stayed stable' and only 'the surface' varied. She also says audiences valued the flexibility."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "psychology", "title": "The Bystander Effect",
+      "context": "Listen to part of a talk in a psychology class.",
+      "voice": "au_m1",
+      "text": "Right, so today's topic is the bystander effect. The basic finding is a bit counterintuitive. You'd assume that the more people see someone who needs help, the more likely it is that somebody helps. In many situations, it's the reverse. Each individual becomes less likely to step in when others are around. Why? Psychologists usually point to two processes. The first is diffusion of responsibility. If I'm the only one who notices a problem, it's clearly on me. If there are twenty of us, the responsibility gets spread thin, and everyone assumes someone else will deal with it. The second is a little subtler. Picture this. In a classic experiment from the late nineteen sixties, students sat in a room filling out questionnaires while smoke started seeping in through a vent. On their own, most of them got up and reported it fairly quickly. But when they were sitting with two other people who'd been told to stay calm and keep writing, very few reported it at all. They glanced around, saw nobody reacting, and concluded it must be fine. Everyone is reading everyone else's calm face as information. Now, before you get too gloomy, more recent research using real public incidents suggests that people often do intervene, especially in groups. So the effect is real, but it's not a law of nature. And here's a practical takeaway. If you ever need help in a crowd, pick out one specific person and ask them directly.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why the presence of other people can discourage individuals from helping",
+            "How psychologists design experiments that involve fake emergencies",
+            "Why people in large groups tend to panic during real emergencies",
+            "How filling out questionnaires affects people's attention"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines the bystander effect, explains two processes behind it, and qualifies it with newer research. The smoke experiment is one illustration, not the topic."
+        },
+        {
+          "q": "According to the professor, why did students sitting with the two calm people rarely report the smoke?",
+          "opts": [
+            "They took the others' lack of reaction as a sign that nothing was wrong.",
+            "They had been instructed to finish their questionnaires before leaving.",
+            "They assumed that one of the other two had already reported it.",
+            "They were seated too far from the vent to notice the smoke."
+          ],
+          "skill": "detail",
+          "why": "They 'saw nobody reacting, and concluded it must be fine'. The instruction to stay calm was given to the other two people, and the professor presents this case as reading others' faces, not as assuming someone else had acted."
+        },
+        {
+          "q": "What is the professor's attitude toward the bystander effect after mentioning the recent research?",
+          "opts": [
+            "He thinks it is genuine but should not be treated as inevitable.",
+            "He believes the original experiment was badly designed.",
+            "He considers it a rule that applies in every situation.",
+            "He doubts that it was ever observed outside the laboratory."
+          ],
+          "skill": "attitude",
+          "why": "He says, 'the effect is real, but it's not a law of nature'. He does not criticize the original study or deny the effect."
+        },
+        {
+          "q": "Why does the professor recommend asking one specific person for help?",
+          "opts": [
+            "It leaves no doubt about who is responsible for acting.",
+            "It makes the whole crowd react at the same moment.",
+            "It lets the crowd decide together how to respond.",
+            "It prevents other people from becoming too anxious."
+          ],
+          "skill": "inference",
+          "why": "Diffusion of responsibility happens because everyone assumes someone else will act. Naming one person makes the responsibility 'clearly on' that person, which counters the effect."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "campus facilities",
+      "text": "Could you tell me where the nearest photocopier is on this floor?",
+      "opts": ["There's one next to the vending machines.", "It costs ten cents a page, I think.", "I'll copy your notes tomorrow, then.", "Yes, I can tell it's quite near."],
+      "skill": "purpose",
+      "why": "The speaker is asking for a location. Only the reply that says where a photocopier is answers the question. The others give a price, mention copying notes, or misuse 'tell'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "Would you mind closing the door on your way out?",
+      "opts": ["Not at all. Shall I turn off the light too?", "I'm on my way to the station to meet my sister.", "Yes, the shop is closing soon.", "I don't mind the cold at all."],
+      "skill": "purpose",
+      "why": "'Would you mind...?' is a polite request, and 'Not at all' agrees to it. The other replies pick up 'way', 'closing' and 'mind' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "free time",
+      "text": "How was the jazz concert you went to on Saturday night?",
+      "opts": ["Great, though it went on a bit long.", "It starts at eight on Saturday.", "I bought the tickets online.", "I'll meet you at the concert hall."],
+      "skill": "inference",
+      "why": "The speaker asks for an opinion of a past event. The reply gives an opinion. The others talk about times, tickets or plans."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "lost property",
+      "text": "Oh no, I think I left my umbrella in the seminar room.",
+      "opts": ["I'll wait here while you go back for it.", "It's been raining all week, hasn't it?", "The seminar was really useful today.", "Yes, I left a little early too."],
+      "skill": "inference",
+      "why": "The speaker has realized they forgot something and will need to fetch it. Offering to wait is helpful. The others mention rain, the seminar or leaving without responding to the problem."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "careers",
+      "text": "Are you going to the career fair tomorrow afternoon?",
+      "opts": ["Only if I finish my lab report in time.", "It was fair, I suppose.", "The career center is downstairs, next to the bookstore.", "I went there yesterday morning."],
+      "skill": "inference",
+      "why": "The reply answers the yes-or-no question with a condition. The others misuse 'fair', give a location, or talk about the past."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "food",
+      "text": "This soup is much too salty for my taste.",
+      "opts": ["Do you want to swap with my salad?", "I'll have the soup as well.", "Yes, the salt is on the table.", "It's my first time eating here."],
+      "skill": "inference",
+      "why": "The speaker is complaining about the soup. Offering to swap dishes responds to the problem. Pointing to the salt would make the soup saltier."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "office supplies",
+      "text": "Have you finished with the stapler yet?",
+      "opts": ["Almost. Just give me a second.", "I finished the reading last night.", "I'll staple it for you later.", "Yes, I bought it at the bookstore."],
+      "skill": "purpose",
+      "why": "The speaker wants to use the stapler. The reply says it will be free very soon. The others talk about reading, offer something different, or answer a question about where it was bought."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "library",
+      "text": "Excuse me, is this seat by the window taken?",
+      "opts": ["Sorry, my friend's just gone to get coffee.", "Yes, the window opens quite easily.", "I took it to the library last week.", "It's a lovely view, isn't it?"],
+      "skill": "inference",
+      "why": "The speaker wants to sit down. The reply indirectly says the seat is being kept for someone. The others react to 'window' and 'taken' in other senses."
+    },
+    {
+      "type": "conversation", "topic": "scholarship application",
+      "context": "Listen to a conversation between a student and a department secretary.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I'd like to pick up the form for the Hartley travel scholarship. It's due at the end of the month, right?" },
+        { "voice": "au_f1", "text": "It was last year. This year the committee meets earlier, so it's due this Friday." },
+        { "voice": "us_m1", "text": "This Friday? Oh no. I still need a reference letter from my professor." },
+        { "voice": "au_f1", "text": "Don't panic. Only the form has to be in by Friday. The letter can come straight from your professor until next Wednesday." },
+        { "voice": "us_m1", "text": "Oh, what a relief. Can she just email it?" },
+        { "voice": "au_f1", "text": "Yes, to the department address. Ask her to put your name in the subject line." },
+        { "voice": "us_m1", "text": "Great. I'll talk to her after class today." },
+        { "voice": "au_f1", "text": "Here's the form. And don't forget to sign the back page." }
+      ],
+      "questions": [
+        {
+          "q": "What was the student wrong about?",
+          "opts": [
+            "When the application form must be handed in",
+            "Which professor should write his reference",
+            "Where the reference letter should be sent",
+            "How many pages the application form has"
+          ],
+          "skill": "detail",
+          "why": "He thought the form was due at the end of the month, but this year it is due on Friday. The other points are never in question."
+        },
+        {
+          "q": "What does the secretary tell the student about the reference letter?",
+          "opts": [
+            "It can arrive a few days after the form.",
+            "It must be attached to the form on Friday.",
+            "He must deliver it to the office himself.",
+            "It is no longer required this year."
+          ],
+          "skill": "detail",
+          "why": "Only the form is due Friday; the letter 'can come straight from your professor until next Wednesday', by email."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "library loans",
+      "context": "Listen to a conversation between a student and a librarian.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Hi, could I check out this atlas until tomorrow? I need it for a map assignment." },
+        { "voice": "us_f2", "text": "Sorry, that's from the reference section, so it can't leave the library." },
+        { "voice": "uk_m1", "text": "Not even overnight? I'd bring it back first thing in the morning." },
+        { "voice": "us_f2", "text": "I'm afraid not. But you could book a study room and keep it with you there all evening." },
+        { "voice": "uk_m1", "text": "Hmm. The thing is, I need to trace a few of the maps at home." },
+        { "voice": "us_f2", "text": "Then try the large scanner on the second floor. It takes big pages, and you could trace from printouts at home." },
+        { "voice": "uk_m1", "text": "Oh, that's even better. Does it cost anything?" },
+        { "voice": "us_f2", "text": "Scanning is free. Printing is ten cents a page." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the student borrow the atlas?",
+          "opts": [
+            "It belongs to a collection that must stay in the library.",
+            "Another student has already reserved it for the evening.",
+            "It is too large to be carried out of the building.",
+            "He has too many library books checked out already."
+          ],
+          "skill": "detail",
+          "why": "The librarian says it is 'from the reference section, so it can't leave the library'. No reservation or borrowing limit is mentioned."
+        },
+        {
+          "q": "What will the student probably do next?",
+          "opts": [
+            "Scan the maps he needs and print them",
+            "Book a study room for the evening",
+            "Trace the maps in the library tonight",
+            "Return to borrow the atlas tomorrow"
+          ],
+          "skill": "prediction",
+          "why": "He wants to trace the maps at home, and he calls the scanner 'even better' and asks about the cost, so he will most likely scan and print the pages."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "career center",
+      "context": "Listen to an announcement made by the leader of a career center workshop.",
+      "voice": "us_m1",
+      "text": "Before we finish today, a quick reminder. Tomorrow's site visit to the Northgate packaging plant is still on, and we'll meet at the bus stop outside this building at nine. The plant has one firm rule for visitors. You must wear closed shoes that cover your toes. If you turn up in sandals or open shoes, staff won't let you onto the factory floor, and you'll have to wait in reception for the whole tour. Hard hats and safety glasses will be provided at the entrance, so you don't need to bring those. If you have questions, email me tonight.",
+      "questions": [
+        {
+          "q": "What must students do for tomorrow's visit?",
+          "opts": [
+            "Wear shoes that fully cover their feet",
+            "Bring their own hard hats and glasses",
+            "Meet the group at the plant's entrance",
+            "Email the leader before nine o'clock"
+          ],
+          "skill": "detail",
+          "why": "Visitors 'must wear closed shoes that cover your toes'. Hard hats and glasses are provided, and the group meets at the bus stop outside the building."
+        },
+        {
+          "q": "What will happen to a student who arrives in sandals?",
+          "opts": [
+            "The student will miss the tour of the factory.",
+            "The student will be sent home on the bus.",
+            "The student will be given different shoes.",
+            "The student will have to tour the plant alone."
+          ],
+          "skill": "detail",
+          "why": "Such students 'won't be let onto the factory floor' and must 'wait in reception for the whole tour'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "cafeteria",
+      "context": "Listen to an announcement in a campus cafeteria.",
+      "voice": "uk_f1",
+      "text": "Attention, please. The floor near the drinks station has just been mopped, so please walk around the yellow signs. Also, a reminder about our new rule for hot drinks. Any hot drink taken out of the cafeteria must have a lid on it. Lids are next to the cash register, and they're free. Staff won't let anyone leave with an open cup, so please pick one up before you pay. And if you spill something, tell a member of staff straight away instead of trying to clean it up yourself. Thank you.",
+      "questions": [
+        {
+          "q": "What is required for hot drinks taken out of the cafeteria?",
+          "opts": [
+            "They must be covered with a lid.",
+            "They must be paid for in advance.",
+            "They must be bought at the drinks station.",
+            "They must be carried on a tray."
+          ],
+          "skill": "detail",
+          "why": "'Any hot drink taken out of the cafeteria must have a lid on it.' Paying and trays are not part of the rule."
+        },
+        {
+          "q": "What should customers do if they spill a drink?",
+          "opts": [
+            "Inform an employee immediately",
+            "Wipe it up with napkins",
+            "Put up a yellow sign",
+            "Ask for a replacement drink"
+          ],
+          "skill": "detail",
+          "why": "The speaker says to 'tell a member of staff straight away instead of trying to clean it up yourself'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "administration",
+      "text": "Well, I wouldn't hold your breath waiting for the committee to make up its mind.",
+      "opts": ["So I should have a backup plan, then?", "I wasn't planning to go swimming today.", "The committee meets on the third floor.", "Holding it is easier than you'd think."],
+      "skill": "inference",
+      "why": "'I wouldn't hold your breath' means the decision is unlikely to come soon. Asking whether to prepare an alternative shows the listener understood. The others take 'hold your breath' literally or mention the committee irrelevantly."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "presentations",
+      "text": "I'm surprised you didn't jump at the chance to go first in the debate.",
+      "opts": ["I would have, if my notes had been ready.", "I jumped at the noise from the hallway, to be honest.", "First, I'd have to look up the rules.", "The chance of rain is low tomorrow."],
+      "skill": "inference",
+      "why": "The speaker is surprised that the listener did not eagerly volunteer. The reply explains the hesitation. 'Jump at the chance' means accept eagerly, not jump physically."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "deadlines",
+      "text": "You're cutting it a bit fine with that deadline, aren't you?",
+      "opts": ["I know, but the draft's nearly there.", "It's fine, I cut it myself.", "The deadline was moved to Monday last year.", "Yes, the line is shorter today."],
+      "skill": "inference",
+      "why": "'Cutting it fine' means leaving very little time. The reply admits this and reassures the speaker. The others misread 'cutting', 'fine' and 'line'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "scheduling",
+      "text": "Between you and me, I'm not convinced the new shift schedule will last the month.",
+      "opts": ["Same. It's already causing chaos in the mornings.", "The month ends on a Tuesday this time, doesn't it?", "I sat between you and Mia last week.", "Convince me to come to the meeting, then."],
+      "skill": "inference",
+      "why": "The speaker privately doubts that the new schedule will survive. Agreeing and giving evidence of problems is a natural reply. The others echo 'between', 'month' and 'convinced'."
+    },
+    {
+      "type": "conversation", "topic": "course planning",
+      "context": "Listen to a conversation between a student and a department secretary.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi. Is there any trick to getting off the waitlist for the urban history seminar? I'm number nine." },
+        { "voice": "uk_f1", "text": "Honestly? At number nine, I wouldn't count on it. It's capped at fifteen, and hardly anyone drops it." },
+        { "voice": "au_m1", "text": "That's what I was afraid of. I need it for my concentration, and it's only offered every other year." },
+        { "voice": "uk_f1", "text": "Well, here's something people rarely think of. Professor Mensah is on a research term, so she isn't teaching, but she does supervise independent studies. They count toward the same requirement." },
+        { "voice": "au_m1", "text": "An independent study with her? Wouldn't she be too busy for that?" },
+        { "voice": "uk_f1", "text": "Her research is on more or less the same topic, so she tends to welcome it. You'd need a one-page proposal and her signature by the end of next week." },
+        { "voice": "au_m1", "text": "Huh. That actually sounds more appealing than the seminar." },
+        { "voice": "uk_f1", "text": "Then I'd email her today, before anyone else on that waitlist has the same idea." }
+      ],
+      "questions": [
+        {
+          "q": "What does the secretary imply about the student's place on the waitlist?",
+          "opts": [
+            "It gives him little realistic chance of joining the seminar.",
+            "It will improve once the add and drop period begins.",
+            "It is high enough to guarantee him a seat eventually.",
+            "It was assigned to him by mistake and will be corrected."
+          ],
+          "skill": "inference",
+          "why": "She says 'I wouldn't count on it', since the class is capped and 'hardly anyone drops it'. Nothing suggests his position will improve."
+        },
+        {
+          "q": "Why does the secretary advise the student to contact the professor today?",
+          "opts": [
+            "Other students might think of the same option.",
+            "The professor will leave for her research term soon.",
+            "The proposal is due at the end of the day.",
+            "The professor's office hours end this week."
+          ],
+          "skill": "inference",
+          "why": "She suggests emailing 'before anyone else on that waitlist has the same idea', implying the opportunity could be taken by others. The professor is already on her research term, and the proposal is due next week."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "campus dining",
+      "context": "Listen to a conversation between a student and the manager of a campus cafeteria.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi, I wanted to make a suggestion. International food week only has two West African dishes, and, um, neither is very close to the real thing." },
+        { "voice": "uk_m1", "text": "Ha, I've heard that before. Go on, what would you change?" },
+        { "voice": "us_f1", "text": "Well, jollof rice needs a proper base of tomatoes and peppers, cooked down for a long time. Yours tastes like plain rice with sauce poured over it." },
+        { "voice": "uk_m1", "text": "You clearly know what you're talking about. Look, we're short of ideas for next term's menu. Would you come in and cook a couple of dishes with our chefs? We'd pay you as a consultant for the day." },
+        { "voice": "us_f1", "text": "Seriously? I was expecting a polite thank you for the feedback." },
+        { "voice": "uk_m1", "text": "If the chefs like what you make, it could go on the regular menu, with your name on the card." },
+        { "voice": "us_f1", "text": "Wow. My grandmother's recipe would finally get an audience." },
+        { "voice": "uk_m1", "text": "Email me a few dates that suit you, and bring a shopping list." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the student go to see the manager?",
+          "opts": [
+            "To point out that some dishes were not authentic",
+            "To apply for a paid job in the cafeteria kitchen",
+            "To ask for more vegetarian options on the menu",
+            "To complain that international food week was too short"
+          ],
+          "skill": "purpose",
+          "why": "She says the West African dishes are not 'very close to the real thing' and describes what is wrong with the jollof rice. The paid work is the manager's idea."
+        },
+        {
+          "q": "What does the student's remark about expecting \"a polite thank you\" suggest?",
+          "opts": [
+            "She is surprised that her feedback led to a real offer.",
+            "She thinks the manager is not taking her seriously.",
+            "She believes other students' complaints were ignored.",
+            "She would prefer not to be paid for her help."
+          ],
+          "skill": "attitude",
+          "why": "She says 'Seriously?' and admits she expected only thanks, so the invitation to cook as a paid consultant exceeds what she imagined. She goes on to accept enthusiastically."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "music", "title": "Where Jazz Came From",
+      "context": "Listen to part of a talk in a music history class.",
+      "voice": "us_m2",
+      "text": "So, the origins of jazz. Here's the awkward thing for historians. The music was already well established before anyone thought to record it. The first jazz record is usually credited to a group called the Original Dixieland Jass Band, and it came out in nineteen seventeen. But musicians in New Orleans had been playing something like jazz for at least a decade before that. The cornet player Buddy Bolden is often named as one of the founding figures, and yet no recording of him is known to survive. So we're reconstructing a sound partly from memories, interviews made decades later, and descriptions in newspapers. Now, what went into it? New Orleans was an unusually mixed city, and you can hear that in the ingredients. There's the blues, with its bent notes and call-and-response patterns, rooted in African American song. There's ragtime, a written piano style built on a strongly syncopated rhythm. And there were brass bands everywhere, playing at parades, picnics and funerals, which gave a lot of young musicians their training, and often their instruments. Jazz drew on all of these. What made it new, though, was collective improvisation, several instruments weaving separate lines around the melody at the same time. I'd caution you against the tidy story, though, that jazz was born in one city and simply spread outward. Similar experiments were going on elsewhere, and a recording industry based largely in the north shaped which versions got heard and which were forgotten.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the talk?",
+          "opts": [
+            "To outline what fed into early jazz and why its beginnings are hard to trace",
+            "To explain how the first jazz record was produced and sold in the north",
+            "To compare the careers of the leading New Orleans cornet players",
+            "To argue that ragtime was more influential than the blues"
+          ],
+          "skill": "main_idea",
+          "why": "The professor discusses the lack of early recordings, the musical sources of jazz, and the limits of the simple origin story. The first record and Bolden are details within that discussion."
+        },
+        {
+          "q": "Why does the professor mention Buddy Bolden?",
+          "opts": [
+            "To illustrate how little direct evidence remains of the earliest jazz",
+            "To identify the musician who made the first jazz recording",
+            "To show that jazz began outside the city of New Orleans",
+            "To explain why brass bands needed cornet players"
+          ],
+          "skill": "function",
+          "why": "Bolden is a founding figure, 'and yet no recording of him is known to survive', so historians must rely on memories and newspapers. The first record is credited to a different group."
+        },
+        {
+          "q": "According to the professor, what was new about jazz compared with the styles it drew on?",
+          "opts": [
+            "Several musicians improvised separate lines at the same time.",
+            "It was written down in full for the piano.",
+            "It was performed mainly at funerals and parades.",
+            "It introduced bent notes into American music."
+          ],
+          "skill": "detail",
+          "why": "'What made it new' was 'collective improvisation'. Written piano music describes ragtime, bent notes belong to the blues, and parades were where brass bands played."
+        },
+        {
+          "q": "What is the professor's view of the idea that jazz started in one city and then spread?",
+          "opts": [
+            "It is too neat to match the evidence.",
+            "It is supported by the earliest records.",
+            "It was invented by the recording industry.",
+            "It has been proven by newspaper reports."
+          ],
+          "skill": "attitude",
+          "why": "He cautions against 'the tidy story', noting that similar experiments happened elsewhere and recording companies shaped what was remembered. He does not say the industry invented the story."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "economics", "title": "Rivals and Repeated Games",
+      "context": "Listen to part of a talk in an economics class.",
+      "voice": "au_f1",
+      "text": "Let's get into game theory, which is really the study of decisions where your best move depends on what someone else does. Take two bakeries on the same street. Each can keep its prices high or cut them. If both stay high, both do nicely. If one cuts while the other doesn't, the one that cuts steals most of the customers. If both cut, they share the market but earn very little. Now, put yourself in one owner's shoes. Whatever your rival does, cutting is better for you. If she stays high, cutting lets you grab her customers. If she cuts, you'd better cut too, or you lose everyone. She reasons in exactly the same way. So both cut, and both end up worse off than if they'd cooperated. That outcome, where neither side can do better by changing only its own choice, is called a Nash equilibrium. And notice, it's stable without being good. That's the uncomfortable lesson. But, and it's a big but, the bakeries don't play just once. They face each other every single day. In the early nineteen eighties, the political scientist Robert Axelrod ran computer tournaments to see which strategies did best when a game like this is repeated many times. The winner was remarkably simple. Cooperate first, then copy whatever your opponent did last time. It rewards cooperation, punishes cheating, and forgives quickly. Which may explain why rival shops so often settle on prices that look suspiciously similar.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why sensible rivals may fail to cooperate, and how repetition changes this",
+            "How bakeries in the same street decide what products to sell",
+            "Why price cutting is usually the most profitable long-term plan",
+            "How computer tournaments replaced traditional economic models"
+          ],
+          "skill": "main_idea",
+          "why": "The professor shows how individual reasoning leads both bakeries to a poor outcome and then explains that repeated play can reward cooperation. Price cutting is shown to leave both worse off."
+        },
+        {
+          "q": "According to the professor, why does each owner decide to cut prices?",
+          "opts": [
+            "Cutting works out better whatever the rival chooses to do.",
+            "Cutting is the only way to keep loyal customers happy.",
+            "The rival has already announced that she will cut prices.",
+            "Both owners have agreed to share the market equally."
+          ],
+          "skill": "detail",
+          "why": "'Whatever your rival does, cutting is better for you': it either wins her customers or avoids losing everyone. No announcement or agreement is described."
+        },
+        {
+          "q": "What does the professor mean when she says the equilibrium is \"stable without being good\"?",
+          "opts": [
+            "Neither side wants to change alone, though both would prefer another outcome.",
+            "The outcome lasts only a short time before the bakeries change prices.",
+            "The bakeries earn steady profits, but their customers are dissatisfied.",
+            "The situation can be improved only if one bakery closes down."
+          ],
+          "skill": "inference",
+          "why": "In equilibrium 'neither side can do better by changing only its own choice', yet both 'end up worse off than if they'd cooperated'. Customers and closure are not discussed."
+        },
+        {
+          "q": "What does the professor imply about rival shops whose prices are very similar?",
+          "opts": [
+            "They may have learned to cooperate through repeated dealings.",
+            "They must have made a secret agreement to fix their prices.",
+            "They are about to enter a damaging price war with each other.",
+            "They are following a strategy that wastes their resources."
+          ],
+          "skill": "inference",
+          "why": "She links the winning strategy in repeated games, which rewards cooperation, to shops that 'settle on' similar prices. She only says this 'may explain' the pattern, so a secret agreement is too strong."
+        }
+      ]
+    }
+  ]
+}

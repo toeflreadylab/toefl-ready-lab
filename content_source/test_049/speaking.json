@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just joined a hiking club. Listen to the trip leader before the hike and repeat what he says.",
+    "voice": "uk_m1",
+    "sentences": [
+      "Right, everyone, gather round, please.",
+      "Make sure your water bottles are full.",
+      "We'll stop for lunch by the lake about halfway up.",
+      "Please keep the person in front of you in sight.",
+      "If you're not sure which way to go, wait at the fork for the group.",
+      "The rocks by the waterfall, which stay wet all day, can be really slippery.",
+      "Should the weather turn before we reach the top, we'll head straight back down rather than risk the ridge."
+    ]
+  },
+  "interview": {
+    "topic": "Public speaking and persuasion",
+    "voice": "au_m1",
+    "intro": "Thanks for taking part in our study on communication skills. I'm going to ask you a few questions about speaking in public and persuading other people. Just answer naturally.",
+    "questions": [
+      {
+        "q": "Let's start with something simple. How often do you have to speak in front of a group, and how do you usually feel when you do?",
+        "function": "personal experience",
+        "model": "I have to speak in front of a group maybe two or three times a month, mostly in seminars or when my group presents a project. I usually feel nervous at the beginning. My heart beats fast, and sometimes I speak too quickly. But after the first minute or so, I start to relax, especially if I know the topic well. I've noticed that preparation makes a big difference. When I practice at home the night before, I feel much more confident. So I wouldn't say I enjoy it yet, but it's definitely getting easier.",
+        "stronger": "Fairly often, actually. Almost every course in my program includes a presentation, so I'm in front of a room at least once a week, and I also give short updates at my part-time job. I'd describe my feelings as mixed. For the first thirty seconds my mind races and I'm very aware of my own voice, but once I've delivered my opening line, the nerves usually give way to something closer to concentration. What helps most is knowing my first sentence by heart, so I never have to improvise at the most stressful moment. I wouldn't call myself a natural, but I've reached the point where I'd rather present than sit through someone else's slides.",
+        "tips": [
+          "Answer both parts: how often, then how you feel.",
+          "Describe a physical or mental reaction, such as speaking too fast, to make the answer vivid.",
+          "Mention one thing that helps you; it gives the answer a natural ending."
+        ]
+      },
+      {
+        "q": "When you're trying to convince someone of something, do you rely more on facts and figures or on personal stories? Why does that approach work for you?",
+        "function": "preference",
+        "model": "I usually rely more on personal stories. In my experience, people remember a story much better than a number. For example, when I wanted my friends to join a volunteer program, I didn't talk about statistics. I told them about a child I had helped with reading and how proud she was at the end. Two of them signed up the next week. Of course, facts are important too, especially if someone is skeptical. But I think a good story makes people care first, and then they're more willing to listen to the facts.",
+        "stronger": "I'd say I start with a story and back it up with facts. Numbers on their own tend to wash over people. Tell someone that thousands of meals are wasted on campus every week and they nod, but tell them you watched a staff member throw out three full trays of untouched pasta and suddenly they're paying attention. That's roughly how I persuaded my residence council to set up a leftover-food scheme last year. The story got them interested, and the figures from the cafeteria gave them a reason to trust that the problem was real, not just one bad evening. So for me, the story opens the door, and the evidence keeps it open.",
+        "tips": [
+          "Choose one approach clearly, even if you add that the other also matters.",
+          "Give a real example of a time you persuaded someone.",
+          "Explain why the approach works, for instance that stories are easier to remember."
+        ]
+      },
+      {
+        "q": "Some universities now require every student to take a course in public speaking. Do you think that's a good idea, or should it remain optional?",
+        "function": "opinion",
+        "model": "I think it's a good idea to make it required. Almost every job involves some kind of speaking, like meetings, interviews or presentations. Many students avoid public speaking because they're afraid, so if the course is optional, the people who need it most won't take it. A required course would give everyone a safe place to practice and get feedback. However, I think the course should be practical and supportive, not stressful. If it's taught well, students will thank the university later.",
+        "stronger": "On balance, I'd make it compulsory, though I'd be careful about how it's designed. The strongest argument is that an optional course mostly attracts confident students, while the anxious ones, who'd benefit most, quietly avoid it. That just widens the gap. And speaking clearly to a group isn't a niche skill anymore; it comes up in job interviews, lab meetings, even group projects in engineering. That said, a badly run course could make things worse, especially if students are graded harshly on their first nervous attempt. So I'd want small groups, plenty of low-stakes practice, and assessment that rewards improvement rather than polish. Done that way, it could be one of the most useful courses a student takes.",
+        "tips": [
+          "State your position in the first sentence.",
+          "Give a reason connected to who benefits, such as students who are anxious.",
+          "Add a condition or reservation to show balanced thinking."
+        ]
+      },
+      {
+        "q": "It's often said that the most persuasive speakers aren't necessarily the most honest ones. Is that a danger, in your view, and how can listeners avoid being misled by a skilled speaker?",
+        "function": "evaluation",
+        "model": "Yes, I think it can be a real danger. A confident, charming speaker can make a weak argument sound strong, and people often trust the way something is said more than what is actually said. I think listeners can protect themselves in a few ways. First, they should ask where the information comes from. Second, it helps to wait before deciding, because strong emotions fade and you can think more clearly. Finally, listening to people who disagree is useful. If an idea is good, it should survive some criticism.",
+        "stronger": "I do think it's a danger, mainly because persuasion and truth use different muscles. A skilled speaker knows how to pace a story, when to pause, how to make an audience feel included, and none of that has anything to do with whether the claims are accurate. We tend to read confidence as competence, which is exactly what a dishonest speaker relies on. As for protecting ourselves, I'd suggest separating the performance from the content, perhaps by reading a transcript afterwards, when the charm has worn off. It's also worth asking what the speaker would gain if we believed them. None of this means we should distrust every good speaker. It just means that being moved and being convinced aren't the same thing.",
+        "tips": [
+          "Give a clear judgment first: is it a danger or not?",
+          "Explain why skill and honesty can be separate, for example that confidence is mistaken for knowledge.",
+          "Offer two or three practical strategies for listeners rather than just one general warning."
+        ]
+      }
+    ]
+  }
+}

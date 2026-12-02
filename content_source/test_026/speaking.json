@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a new volunteer at a community garden. Listen to the organizer and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Gloves are in the green shed.",
+      "Please water the seedlings before noon.",
+      "The tomato beds need weeding at least twice a week.",
+      "If the compost smells bad, mix in some dry leaves.",
+      "Anything that's ripe can go in the baskets we leave by the gate.",
+      "Make sure the hose is switched off properly, because the tap's been leaking lately.",
+      "Before you head home, could you rinse the tools you've used and hang them back where you found them?"
+    ]
+  },
+  "interview": {
+    "topic": "Environmental habits",
+    "voice": "us_m1",
+    "intro": "Thanks for agreeing to take part in our survey on everyday environmental habits. I'm going to ask you four questions. There are no right or wrong answers, so just tell me what you think.",
+    "questions": [
+      {
+        "q": "To begin with, what's one thing you do regularly in your daily life to reduce waste or save energy?",
+        "function": "personal experience",
+        "model": "One thing I do every day is carry my own water bottle and coffee cup. I started about two years ago, when I noticed how many paper cups I was throwing away each week. Now I fill my bottle at home and at the fountains on campus, so I almost never buy drinks in plastic bottles. It also saves me money, because the cafe near my department gives a small discount if you bring your own cup. It's a simple habit, but I think it has reduced my waste quite a lot.",
+        "stronger": "The habit I'm most consistent about is avoiding disposable cups and bottles. I carry a steel bottle and a reusable coffee cup pretty much everywhere. It started when I worked out that I was getting through around ten paper cups a week, which seemed ridiculous for something I used for fifteen minutes each. These days I refill at home or at the fountains on campus, and the cafe by my department even knocks a little off the price if you bring your own cup. I wouldn't claim it's saving the planet, but it's noticeably cut down what goes in my trash, and it's become so automatic that I feel slightly guilty on the rare day I forget.",
+        "tips": [
+          "Choose ONE habit and develop it; a list of five habits leaves no time for detail.",
+          "Say when or why you started, and what difference it makes.",
+          "A small honest comment ('It's a simple habit, but...') sounds more natural than a big claim."
+        ]
+      },
+      {
+        "q": "Thinking about how you get around, do you prefer walking, cycling or public transport to driving? What's the main reason for your choice?",
+        "function": "preference",
+        "model": "I prefer public transport, especially the bus. The main reason is practical. I live about eight kilometers from campus, so walking is too far, and I don't feel safe cycling on the main road. On the bus I can read or listen to something, and I don't have to pay for parking. Of course, it's also better for the environment than driving alone, because one bus replaces a lot of cars. The only disadvantage is that the bus is sometimes late. Even so, I'd choose it over driving on most days.",
+        "stronger": "For me it's public transport, mainly because of where I live. Campus is about eight kilometers away, which rules out walking, and the one direct road has no bike lane, so cycling feels a bit too risky. The bus isn't glamorous, but it gives me forty minutes to read or just switch off, and I'm not circling a parking lot when I get there. I'd like to say I do it purely for environmental reasons, and it's certainly a bonus that one bus takes dozens of cars off the road. But if I'm honest, convenience and cost come first. If the city built a proper cycle path, I'd probably switch.",
+        "tips": [
+          "Name your preference immediately, then give the MAIN reason, as the question asks.",
+          "Briefly explain why the other options do not suit you; this shows range without losing focus.",
+          "A conditional ending ('If the city built..., I'd...') is an easy way to show more advanced grammar."
+        ]
+      },
+      {
+        "q": "Some cities now charge for plastic bags, or ban single-use plastics altogether. Do you think rules like these are an effective way to change people's behavior?",
+        "function": "opinion",
+        "model": "Yes, I think these rules are quite effective. When my city started charging for plastic bags, most people began bringing their own bags within a few weeks, including my parents, who had never done it before. The charge was small, but it made people stop and think. Without a rule, many people agree that plastic is a problem but don't change anything. However, I think a rule works best when there is an easy alternative, like cheap reusable bags at the checkout. If there is no alternative, people just get annoyed and look for ways around it.",
+        "stronger": "On the whole, yes. What's striking about bag charges is how small the amount is compared with the effect. When my city brought one in, people who'd ignored years of awareness campaigns started carrying their own bags almost overnight, my parents included. I think that's because a charge turns a vague good intention into a decision you have to make at the checkout. That said, I don't think a ban works by itself. It needs a convenient substitute. Otherwise people feel punished and simply switch to something just as wasteful, like thick so-called reusable bags that they throw away anyway. So I'd say such rules are effective at changing habits, provided they're designed with real behavior in mind.",
+        "tips": [
+          "Answer the question asked: it is about whether rules are EFFECTIVE, not whether plastic is bad.",
+          "Support your view with something you have actually seen, such as a change in your own city or family.",
+          "Add one condition or limit ('provided...', 'as long as...') to show balanced thinking."
+        ]
+      },
+      {
+        "q": "Some people argue that individual habits make almost no difference compared with what governments and large companies do. To what extent do you agree with that view?",
+        "function": "evaluation",
+        "model": "I partly agree. It's true that one person's actions are very small compared with a large company or a national policy. If a factory pollutes a river, my recycling can't balance that. But I don't think individual habits are useless. First, when millions of people make the same choice, companies notice and change what they sell. Second, people who care in their daily lives are more likely to support stronger environmental laws. So, in my opinion, personal habits don't solve the problem directly, but they help to create the pressure that makes bigger changes possible.",
+        "stronger": "I agree up to a point. In terms of sheer numbers, it's hard to argue. Whatever I save by cycling for a year is probably cancelled out by a single industrial plant in an afternoon. So if individual action is presented as the solution, I think that's misleading, and it can even let the bigger players off the hook. Where I disagree is with the idea that habits therefore don't matter. Companies and politicians respond to what people visibly care about. When enough ordinary shoppers start asking for products with less packaging, for example, supermarkets change what they stock. So I see personal habits less as a direct fix and more as a signal that makes large-scale change worthwhile.",
+        "tips": [
+          "'To what extent' invites a measured answer: 'I partly agree' or 'up to a point', followed by both sides.",
+          "Concede what is true in the view first, then say exactly where you disagree.",
+          "Finish with a one-sentence summary of your position so the answer does not trail off."
+        ]
+      }
+    ]
+  }
+}

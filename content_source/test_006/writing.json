@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "How was the hiking trip?",
+      "pre": "It was", "chunks": ["a lot", "more tiring", "than", "the last one"], "post": ".",
+      "sentence": "It was a lot more tiring than the last one.",
+      "focus": "comparative with 'a lot'",
+      "why": "'A lot' comes before a comparative to make it stronger, and 'than' introduces the thing being compared ('the last one')."
+    },
+    {
+      "prompt": "Are you coming to the club meeting this evening?",
+      "pre": "I can't,", "chunks": ["because", "I", "have to", "work", "late"], "post": "tonight.",
+      "extra": ["working"],
+      "sentence": "I can't, because I have to work late tonight.",
+      "focus": "reason clause with 'have to'",
+      "why": "'Because' introduces the reason, followed by subject + 'have to' + base verb. 'Working' cannot follow 'have to'."
+    },
+    {
+      "prompt": "What do you usually do on Saturdays and Sundays?",
+      "pre": "I", "chunks": ["usually", "go", "swimming", "on", "weekends"], "post": ".",
+      "extra": ["swim"],
+      "sentence": "I usually go swimming on weekends.",
+      "focus": "adverb of frequency + go + -ing",
+      "why": "The frequency adverb 'usually' comes before the main verb, and activities like swimming follow the pattern 'go + -ing'. 'Go swim' is not used here."
+    },
+    {
+      "prompt": "Do you know where the book fair is this year?",
+      "pre": "Sorry, I have no idea", "chunks": ["where", "it's", "being", "held", "this year"], "post": ".",
+      "sentence": "Sorry, I have no idea where it's being held this year.",
+      "focus": "embedded question with present continuous passive",
+      "why": "An embedded question uses statement word order (where + subject + verb). 'Is being held' is the present continuous passive, used for an arrangement."
+    },
+    {
+      "prompt": "Why did you join the photography club?",
+      "pre": "I", "chunks": ["wanted", "to meet", "people who", "enjoy", "taking pictures"], "post": ".",
+      "sentence": "I wanted to meet people who enjoy taking pictures.",
+      "focus": "infinitive of purpose and relative clause",
+      "why": "'Want' is followed by an infinitive ('to meet'). The relative clause 'who enjoy taking pictures' describes 'people', and 'enjoy' is followed by a gerund."
+    },
+    {
+      "prompt": "Have you ever tried rock climbing?",
+      "pre": "Yes, but", "chunks": ["I", "haven't", "done", "it", "since", "high school"], "post": ".",
+      "extra": ["did"],
+      "alt": [["since", "high school", "I", "haven't", "done", "it"]],
+      "sentence": "Yes, but I haven't done it since high school.",
+      "focus": "present perfect negative with 'since'",
+      "why": "The present perfect 'haven't' + past participle is used with 'since' + a point in the past. The past simple form 'did' cannot follow 'haven't'."
+    },
+    {
+      "prompt": "What would you do if you had a free weekend?",
+      "pre": "If I had a free weekend,", "chunks": ["I'd", "probably", "visit", "my cousins", "in the country"], "post": ".",
+      "sentence": "If I had a free weekend, I'd probably visit my cousins in the country.",
+      "focus": "second conditional with adverb placement",
+      "why": "The result clause of a second conditional uses 'would' ('I'd') + base verb. 'Probably' sits between the auxiliary and the main verb."
+    },
+    {
+      "prompt": "Who painted the picture in the hallway?",
+      "pre": "It", "chunks": ["was", "painted", "by", "a student", "who sits", "next to me"], "post": ".",
+      "sentence": "It was painted by a student who sits next to me.",
+      "focus": "past simple passive with relative clause",
+      "why": "The passive is 'was' + past participle, with the doer after 'by'. The relative clause 'who sits next to me' follows the noun it describes."
+    },
+    {
+      "prompt": "What did the coach say after the game?",
+      "pre": "She", "chunks": ["told", "me", "to stop", "worrying", "about", "small mistakes"], "post": ".",
+      "sentence": "She told me to stop worrying about small mistakes.",
+      "focus": "reported command + 'stop' + gerund",
+      "why": "A reported command uses 'tell + person + to-infinitive'. 'Stop' followed by a gerund means to end an activity, and 'worry' takes 'about'."
+    },
+    {
+      "prompt": "What do you find most relaxing?",
+      "pre": "", "chunks": ["Spending", "time", "outdoors", "is what", "helps me", "relax"], "post": "the most.",
+      "sentence": "Spending time outdoors is what helps me relax the most.",
+      "focus": "gerund subject + 'what' clause",
+      "why": "A gerund phrase ('Spending time outdoors') can be the subject of a sentence. 'Is what helps me relax' emphasizes it, and 'help' is followed by a base verb."
+    }
+  ],
+  "email": {
+    "scenario": "You are a second-year environmental science student. On the department website, you saw that Professor Nakamura is looking for an undergraduate assistant for her summer research project, which studies the insects that visit flowers in city gardens. Write an email to Professor Nakamura.",
+    "to": "Professor Nakamura",
+    "subject_hint": "Research assistant position",
+    "bullets": [
+      "Introduce yourself and explain why the project interests you",
+      "Describe a skill or experience that would help you in the role",
+      "Ask about the position and what you should do next"
+    ],
+    "keywords": [
+      ["my name is", "student", "interested", "project", "insects", "gardens", "course", "fascinating"],
+      ["experience", "volunteered", "skills", "data", "field", "worked", "careful", "lab"],
+      ["could you", "how many hours", "apply", "next step", "résumé", "meet", "office hours", "position"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Research assistant position for your summer project\n\nDear Professor Nakamura,\n\nMy name is Leila Haddad, and I am a second-year environmental science student. I saw on the department website that you are looking for a research assistant, and I am very interested in your project on insects in city gardens. I took your ecology course last year, and the unit on pollination was my favorite part.\n\nI believe I could be useful in the field. Last summer I volunteered at the botanical garden, where I recorded plant data every morning, so I am used to careful, repetitive work outdoors.\n\nCould you tell me how many hours a week the position involves and how I should apply? I would be happy to send my résumé or to meet during your office hours.\n\nThank you for your time.\n\nBest regards,\nLeila Haddad",
+    "why_effective": [
+      "The opening paragraph says who the writer is and why she is writing, and links her interest to a course the professor taught.",
+      "The experience she describes is specific and directly relevant to field research, rather than a general claim such as 'I am hard-working'.",
+      "The questions are polite and practical, and she offers two easy next steps (sending a résumé or meeting).",
+      "Each bullet point has its own short paragraph, so the email is easy to read quickly.",
+      "The tone is formal but natural, with a proper greeting, thanks and closing."
+    ],
+    "phrases": [
+      "I saw on the department website that ...",
+      "I am very interested in your project on ...",
+      "I believe I could be useful ...",
+      "I am used to ...",
+      "Could you tell me how ...?",
+      "I would be happy to ...",
+      "Thank you for your time."
+    ],
+    "pitfalls": [
+      "Writing only about your interest and forgetting to describe a relevant skill or experience",
+      "Asking 'Can I join?' without asking about the details of the position or how to apply",
+      "Using an informal tone ('Hi Prof!') or not signing the email with your full name"
+    ]
+  },
+  "discussion": {
+    "course": "History of Science",
+    "professor": "Doctor Lindqvist",
+    "prof_post": "When we tell the history of science, we often focus on a few famous names, such as Newton, Darwin or Marie Curie. However, many historians point out that discoveries also depend on assistants, collaborators and earlier researchers whose names are now forgotten. Today, some important scientific papers have hundreds of authors. In your view, are scientific discoveries mainly the achievement of individuals or of teams? Why?",
+    "students": [
+      {
+        "name": "Hiroshi",
+        "post": "I think individuals matter most. A team can collect data, but a truly new idea usually starts in one person's mind. Astronomers had watched the planets for centuries, yet it took someone like Newton to see that one simple law could explain their movement. Without that kind of insight, data is just data."
+      },
+      {
+        "name": "Lucía",
+        "post": "I see it differently. Modern science is far too complex for one person. Projects like mapping the human genome needed thousands of researchers in many countries, each solving one small piece. Even when one scientist receives the prize, the discovery would be impossible without the technicians, programmers and students around them."
+      }
+    ],
+    "keywords": ["individual", "team", "collaboration", "discovery", "credit", "network", "evidence", "genius", "researchers"],
+    "sample": "I mostly agree with Lucía, but I would go further: even the discoveries we connect with a single genius were usually team efforts. Hiroshi is right that a new idea often appears in one person's mind, yet that person rarely works alone. Take Charles Darwin. We picture him thinking quietly at home, but he exchanged letters with hundreds of people around the world, including pigeon breeders and gardeners, and he used their observations as evidence for his theory. Without that network, many of his ideas would have remained guesses. I think we remember individuals mainly because stories with one hero are easier to tell, not because science really works that way. For this reason, I believe textbooks should give more credit to the many people behind each discovery.",
+    "why_effective": [
+      "The first sentence takes a clear position and shows how it relates to a classmate's view.",
+      "It responds fairly to Hiroshi by accepting part of his point before explaining its limits.",
+      "It adds a new idea that neither student mentioned: famous individuals depended on networks of helpers, illustrated with a concrete historical example.",
+      "It offers an explanation for why we remember single heroes, which deepens the argument.",
+      "It ends with a practical conclusion that follows from the reasoning."
+    ],
+    "vocab": [
+      { "term": "a team effort", "meaning": "something achieved by a group working together" },
+      { "term": "go further", "meaning": "make a stronger or more complete claim than someone else" },
+      { "term": "exchange letters with", "meaning": "write to someone regularly and receive replies" },
+      { "term": "a network", "meaning": "a group of people who are connected and help each other" },
+      { "term": "give credit to", "meaning": "publicly recognize someone's contribution" },
+      { "term": "insight", "meaning": "a clear, deep understanding of something" },
+      { "term": "a collaborator", "meaning": "a person who works with others on a project" }
+    ],
+    "structure_tip": "Take a position and link it to a classmate → accept part of the other classmate's view → add a new argument with one concrete example → explain why the opposite view is common → conclude with a recommendation.",
+    "pitfalls": [
+      "Only repeating Lucía's genome example instead of giving a new one",
+      "Naming famous scientists without explaining how the example supports your point",
+      "Sitting on the fence ('both are important') without saying which matters more"
+    ]
+  }
+}

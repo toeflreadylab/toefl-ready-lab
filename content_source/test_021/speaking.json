@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are volunteering at the campus food bank. Listen to the coordinator and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Welcome to the campus food bank.",
+      "Please wash your hands first.",
+      "Canned goods go on the shelves by the window.",
+      "Check the date on every package before you shelve it.",
+      "If you find anything that's past its date, put it in the gray box.",
+      "Students who come in for groceries don't need to show a student card.",
+      "When the fresh vegetables arrive on Thursday afternoons, we'll need two volunteers to unload the van."
+    ]
+  },
+  "interview": {
+    "topic": "Teamwork",
+    "voice": "uk_f1",
+    "intro": "Thank you for taking part in our study on how students work together. I'm going to ask you four questions about teamwork. Please answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To begin with, could you tell me about a group or team you're part of at the moment, and what your role in it is?",
+        "function": "personal experience",
+        "model": "At the moment, I'm part of a group of four students in my marketing class. We're working on a project about a local coffee shop, and we have to create a social media plan for them. My role is mainly to organize the research. I made a list of questions for customers, and I'm collecting the answers in a shared document. I also send reminders to the group before our meetings, because people are often busy. I enjoy this role because I like planning, and it helps the group stay on track.",
+        "stronger": "Right now I'm in a four-person group for my marketing course. We're putting together a social media strategy for a small coffee shop near campus, which is fun because it's a real business. I've ended up as the person who keeps things organized. I designed a short customer survey, I'm pulling the results together in a shared spreadsheet, and I tend to be the one who sends a message the night before each meeting saying what we need to bring. Nobody officially gave me that job, to be honest. It just happened because I'm the planner type. But it suits me, and I think it stops the project from drifting.",
+        "tips": [
+          "Name the group and the task in your first sentence so the listener has context.",
+          "Describe two or three specific things you actually do, not just a job title.",
+          "Add one short comment on why the role suits you to round off the answer."
+        ]
+      },
+      {
+        "q": "Some people prefer to work on projects alone, while others like working in a team. Which way of working suits you better, and what makes you say that?",
+        "function": "preference",
+        "model": "I generally prefer working in a team. The main reason is that other people have ideas I would never think of. For example, last year in a design project, one classmate suggested a completely different color scheme, and it made our poster much better. Working with others also keeps me motivated, because I don't want to let my group down. Of course, teamwork can be slower, and sometimes people don't do their share. But overall, I think the final result is usually better when several people contribute.",
+        "stronger": "On balance, I'd choose a team, though it depends a bit on the task. What I value most is hearing ideas I'd never have come up with myself. In a design course last year, I was convinced our poster was finished, and then a classmate suggested a completely different layout. It was annoying for about ten minutes, and then it was obviously better. Teams also keep me accountable. If I'm working alone, it's very easy to put things off, but I really don't like letting other people down. That said, for something like writing a personal essay, I'd much rather be on my own, because the voice has to be mine.",
+        "tips": [
+          "State your preference clearly in the first sentence.",
+          "Support it with a short, real example from your own studies or work.",
+          "Mention one disadvantage or exception, then return to your main preference."
+        ]
+      },
+      {
+        "q": "Many universities now require students to complete group projects. Do you think this is a good way to prepare them for the workplace? Why or why not?",
+        "function": "opinion",
+        "model": "I think it's a good idea, but only if the projects are well designed. In most jobs, people have to work with colleagues they didn't choose, so learning to cooperate is useful. Group projects teach skills like communication, planning and solving disagreements. However, a common problem is that one or two students do most of the work while others get the same grade. In my opinion, universities should ask each member to explain their own contribution. That would make group projects much fairer and closer to real working life.",
+        "stronger": "Broadly, yes, because almost every job involves working with people you didn't pick, and university is a relatively safe place to practise that. You learn to divide tasks, negotiate deadlines and handle disagreements without someone's salary being at stake. The weakness, though, is assessment. In a real company, if someone doesn't pull their weight, a manager eventually notices. In a student group, the hardest worker and the person who disappeared often get exactly the same mark, which teaches the wrong lesson. So I'd keep group projects, but I'd add some individual element, like a short report on what each person contributed. That would make them a much more realistic preparation for work.",
+        "tips": [
+          "Give a clear position, even if it is 'yes, but...'.",
+          "Connect the university situation directly to the workplace, as the question asks.",
+          "Suggest a specific improvement to show that your opinion is carefully considered."
+        ]
+      },
+      {
+        "q": "Some people say the best teams are made up of people who are very different from each other, while others think similar people work together more smoothly. Which of those two views do you agree with more, and why?",
+        "function": "evaluation",
+        "model": "I find the first view more convincing, although both have some truth. When team members are similar, they agree quickly and there is less conflict, which feels comfortable. But they may also share the same blind spots. People with different backgrounds or skills notice different problems and suggest different solutions. For example, a team with an engineer and a designer will probably create a better product than a team of only engineers. The difficulty is communication, so diverse teams need clear goals and good leadership to work well.",
+        "stronger": "I'd lean toward the first view, but with an important condition. Similar people certainly work together more smoothly. Meetings are shorter, and there's less friction. The problem is that smooth isn't the same as good. If everyone thinks alike, they tend to miss the same things, and nobody challenges a weak idea. A team that mixes, say, engineers with designers and someone who actually talks to customers is far more likely to spot problems early. The condition is that differences only help if people feel able to disagree openly. Without clear goals and a bit of trust, a diverse team can simply turn into a frustrating one. So diversity is an advantage, but it has to be managed.",
+        "tips": [
+          "Say which view you find more convincing, but show that you understand the other side.",
+          "Use a simple example of different roles or skills to make the abstract idea concrete.",
+          "Add a condition ('only if...', 'as long as...') to give a more thoughtful evaluation."
+        ]
+      }
+    ]
+  }
+}

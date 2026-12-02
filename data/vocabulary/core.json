@@ -1,0 +1,6004 @@
+[
+  {
+    "word": "analyze",
+    "pos": "verb",
+    "ipa": "/ˈænəlaɪz/",
+    "def": "to examine something carefully in order to understand it",
+    "example": "Students must analyze the data before writing the discussion section of their report.",
+    "syn": [
+      "examine",
+      "evaluate"
+    ],
+    "colloc": [
+      "analyze data",
+      "analyze the results",
+      "carefully analyze"
+    ],
+    "fa": "تحلیل کردن؛ تجزیه و تحلیل کردن",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "hypothesis",
+    "pos": "noun",
+    "ipa": "/haɪˈpɑθəsɪs/",
+    "def": "an idea that is suggested as an explanation and can be tested",
+    "example": "The researchers designed an experiment to test their hypothesis about sleep and memory.",
+    "syn": [
+      "theory",
+      "proposition"
+    ],
+    "colloc": [
+      "test a hypothesis",
+      "support the hypothesis",
+      "propose a hypothesis"
+    ],
+    "fa": "فرضیه",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "substantial",
+    "pos": "adjective",
+    "ipa": "/səbˈstænʃəl/",
+    "def": "large in amount, size, or importance",
+    "example": "The new scholarship program led to a substantial increase in student enrollment.",
+    "syn": [
+      "considerable",
+      "significant"
+    ],
+    "colloc": [
+      "substantial increase",
+      "substantial amount",
+      "substantial evidence"
+    ],
+    "fa": "قابل‌توجه؛ چشمگیر",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "inherent",
+    "pos": "adjective",
+    "ipa": "/ɪnˈhɪrənt/",
+    "def": "existing as a natural and permanent part of something",
+    "example": "There are inherent risks in relying on a single source of information.",
+    "syn": [
+      "intrinsic",
+      "built-in"
+    ],
+    "colloc": [
+      "inherent risk",
+      "inherent in",
+      "inherent limitation"
+    ],
+    "fa": "ذاتی؛ جدایی‌ناپذیر",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "consequently",
+    "pos": "adverb",
+    "ipa": "/ˈkɑnsəkwɛntli/",
+    "def": "as a result of something that has happened",
+    "example": "The lab equipment failed, and consequently the experiment had to be repeated.",
+    "syn": [
+      "therefore",
+      "thus"
+    ],
+    "colloc": [
+      "and consequently",
+      "consequently increased",
+      "were consequently excluded"
+    ],
+    "fa": "در نتیجه؛ بنابراین",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "mitigate",
+    "pos": "verb",
+    "ipa": "/ˈmɪtɪɡeɪt/",
+    "def": "to make something less harmful or serious",
+    "example": "Planting trees can mitigate the effects of urban heat.",
+    "syn": [
+      "reduce",
+      "lessen"
+    ],
+    "colloc": [
+      "mitigate the risk",
+      "mitigate the impact",
+      "mitigate the effects"
+    ],
+    "fa": "کاهش دادن؛ تخفیف دادن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "significant",
+    "pos": "adjective",
+    "ipa": "/sɪɡˈnɪfɪkənt/",
+    "def": "large or important enough to have an effect or be noticed",
+    "example": "The study found a significant difference between the two groups of students.",
+    "syn": [
+      "important",
+      "considerable"
+    ],
+    "colloc": [
+      "significant difference",
+      "significant impact",
+      "statistically significant"
+    ],
+    "fa": "مهم؛ قابل‌توجه",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "evidence",
+    "pos": "noun",
+    "ipa": "/ˈɛvɪdəns/",
+    "def": "facts or information that show whether something is true",
+    "example": "The professor asked us to support every claim with evidence from the reading.",
+    "syn": [
+      "proof",
+      "support"
+    ],
+    "colloc": [
+      "provide evidence",
+      "strong evidence",
+      "evidence suggests"
+    ],
+    "fa": "شواهد؛ مدرک",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "interpret",
+    "pos": "verb",
+    "ipa": "/ɪnˈtɝprɪt/",
+    "def": "to explain or decide the meaning of something",
+    "example": "Scientists interpret the fossil record in different ways depending on their methods.",
+    "syn": [
+      "explain",
+      "understand"
+    ],
+    "colloc": [
+      "interpret data",
+      "interpret the results",
+      "interpret differently"
+    ],
+    "fa": "تفسیر کردن؛ برداشت کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "assess",
+    "pos": "verb",
+    "ipa": "/əˈsɛs/",
+    "def": "to judge the quality, size, or value of something",
+    "example": "The final project will assess your ability to apply concepts from the course.",
+    "syn": [
+      "evaluate",
+      "judge"
+    ],
+    "colloc": [
+      "assess the impact",
+      "assess the situation",
+      "accurately assess"
+    ],
+    "fa": "سنجیدن؛ برآورد کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "concept",
+    "pos": "noun",
+    "ipa": "/ˈkɑnsɛpt/",
+    "def": "a general idea or principle",
+    "example": "The concept of supply and demand is central to introductory economics.",
+    "syn": [
+      "idea",
+      "notion"
+    ],
+    "colloc": [
+      "basic concept",
+      "key concept",
+      "grasp a concept"
+    ],
+    "fa": "مفهوم",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "derive",
+    "pos": "verb",
+    "ipa": "/dɪˈraɪv/",
+    "def": "to get something from a particular source",
+    "example": "Many English words are derived from Latin and Greek roots.",
+    "syn": [
+      "obtain",
+      "originate"
+    ],
+    "colloc": [
+      "derive from",
+      "derive benefit",
+      "derive pleasure from"
+    ],
+    "fa": "گرفتن؛ مشتق شدن از",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "empirical",
+    "pos": "adjective",
+    "ipa": "/ɪmˈpɪrɪkəl/",
+    "def": "based on observation or experiment rather than theory",
+    "example": "The author provides little empirical evidence to support her claims about language learning.",
+    "syn": [
+      "experimental",
+      "observational"
+    ],
+    "colloc": [
+      "empirical evidence",
+      "empirical study",
+      "empirical data"
+    ],
+    "fa": "تجربی؛ مبتنی بر مشاهده",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "framework",
+    "pos": "noun",
+    "ipa": "/ˈfreɪmwɝk/",
+    "def": "a system of ideas used to understand or plan something",
+    "example": "The lecture introduced a theoretical framework for studying urban migration.",
+    "syn": [
+      "structure",
+      "model"
+    ],
+    "colloc": [
+      "theoretical framework",
+      "conceptual framework",
+      "provide a framework"
+    ],
+    "fa": "چارچوب",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "implication",
+    "pos": "noun",
+    "ipa": "/ˌɪmplɪˈkeɪʃən/",
+    "def": "a possible effect or result of an action or decision",
+    "example": "The article discusses the implications of rising sea levels for coastal cities.",
+    "syn": [
+      "consequence",
+      "effect"
+    ],
+    "colloc": [
+      "important implications",
+      "implications for",
+      "have implications"
+    ],
+    "fa": "پیامد؛ دلالت",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "phenomenon",
+    "pos": "noun",
+    "ipa": "/fəˈnɑmənɑn/",
+    "def": "something that happens or exists, especially something unusual",
+    "example": "Bird migration is a phenomenon that scientists have studied for centuries.",
+    "syn": [
+      "occurrence",
+      "event"
+    ],
+    "colloc": [
+      "natural phenomenon",
+      "social phenomenon",
+      "explain a phenomenon"
+    ],
+    "fa": "پدیده",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "crucial",
+    "pos": "adjective",
+    "ipa": "/ˈkruʃəl/",
+    "def": "extremely important because it affects other things",
+    "example": "Regular feedback is crucial for improving your academic writing.",
+    "syn": [
+      "vital",
+      "essential"
+    ],
+    "colloc": [
+      "crucial role",
+      "crucial factor",
+      "absolutely crucial"
+    ],
+    "fa": "حیاتی؛ بسیار مهم",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "diverse",
+    "pos": "adjective",
+    "ipa": "/daɪˈvɝs/",
+    "def": "including many different types of people or things",
+    "example": "The university has a diverse student population from over ninety countries.",
+    "syn": [
+      "varied",
+      "various"
+    ],
+    "colloc": [
+      "diverse range",
+      "culturally diverse",
+      "diverse population"
+    ],
+    "fa": "متنوع؛ گوناگون",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "enhance",
+    "pos": "verb",
+    "ipa": "/ɪnˈhæns/",
+    "def": "to improve the quality or value of something",
+    "example": "Study groups can enhance students' understanding of difficult course material.",
+    "syn": [
+      "improve",
+      "boost"
+    ],
+    "colloc": [
+      "enhance performance",
+      "enhance understanding",
+      "greatly enhance"
+    ],
+    "fa": "بهبود بخشیدن؛ ارتقا دادن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "fluctuate",
+    "pos": "verb",
+    "ipa": "/ˈflʌktʃueɪt/",
+    "def": "to change often in amount or level",
+    "example": "Water temperatures in the lake fluctuate widely between summer and winter.",
+    "syn": [
+      "vary",
+      "shift"
+    ],
+    "colloc": [
+      "fluctuate widely",
+      "prices fluctuate",
+      "fluctuate between"
+    ],
+    "fa": "نوسان داشتن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "inevitable",
+    "pos": "adjective",
+    "ipa": "/ɪnˈɛvɪtəbəl/",
+    "def": "certain to happen and impossible to avoid",
+    "example": "Some disagreement is inevitable when a group works on a long project.",
+    "syn": [
+      "unavoidable",
+      "certain"
+    ],
+    "colloc": [
+      "inevitable result",
+      "almost inevitable",
+      "inevitable consequence"
+    ],
+    "fa": "اجتناب‌ناپذیر؛ ناگزیر",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "justify",
+    "pos": "verb",
+    "ipa": "/ˈdʒʌstɪfaɪ/",
+    "def": "to give a good reason for a decision or action",
+    "example": "You need to justify your choice of research method in the proposal.",
+    "syn": [
+      "defend",
+      "support"
+    ],
+    "colloc": [
+      "justify a decision",
+      "fully justify",
+      "difficult to justify"
+    ],
+    "fa": "توجیه کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "notion",
+    "pos": "noun",
+    "ipa": "/ˈnoʊʃən/",
+    "def": "an idea or belief about something",
+    "example": "The study challenges the notion that intelligence is fixed at birth.",
+    "syn": [
+      "idea",
+      "concept"
+    ],
+    "colloc": [
+      "the notion that",
+      "reject the notion",
+      "challenge the notion"
+    ],
+    "fa": "تصور؛ برداشت",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "predominant",
+    "pos": "adjective",
+    "ipa": "/prɪˈdɑmɪnənt/",
+    "def": "most common, noticeable, or powerful",
+    "example": "Grassland is the predominant type of vegetation in this region.",
+    "syn": [
+      "main",
+      "prevailing"
+    ],
+    "colloc": [
+      "predominant role",
+      "predominant view",
+      "predominant factor"
+    ],
+    "fa": "غالب؛ عمده",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "subsequent",
+    "pos": "adjective",
+    "ipa": "/ˈsʌbsɪkwənt/",
+    "def": "happening or coming after something else",
+    "example": "Subsequent studies confirmed the results of the original experiment.",
+    "syn": [
+      "later",
+      "following"
+    ],
+    "colloc": [
+      "subsequent studies",
+      "subsequent years",
+      "subsequent to"
+    ],
+    "fa": "بعدی؛ متعاقب",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "undermine",
+    "pos": "verb",
+    "ipa": "/ˌʌndɚˈmaɪn/",
+    "def": "to gradually make something weaker or less effective",
+    "example": "Poor sleep can undermine a student's ability to concentrate in class.",
+    "syn": [
+      "weaken",
+      "erode"
+    ],
+    "colloc": [
+      "undermine confidence",
+      "undermine efforts",
+      "seriously undermine"
+    ],
+    "fa": "تضعیف کردن؛ سست کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "valid",
+    "pos": "adjective",
+    "ipa": "/ˈvælɪd/",
+    "def": "based on good reasoning or evidence; acceptable",
+    "example": "The reviewer raised a valid point about the small sample size.",
+    "syn": [
+      "sound",
+      "legitimate"
+    ],
+    "colloc": [
+      "valid point",
+      "valid argument",
+      "valid reason"
+    ],
+    "fa": "معتبر؛ موجه",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "widespread",
+    "pos": "adjective",
+    "ipa": "/ˈwaɪdsprɛd/",
+    "def": "existing or happening in many places or among many people",
+    "example": "The use of online learning platforms has become widespread in higher education.",
+    "syn": [
+      "common",
+      "prevalent"
+    ],
+    "colloc": [
+      "widespread use",
+      "widespread support",
+      "widespread belief"
+    ],
+    "fa": "گسترده؛ رایج",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "abundant",
+    "pos": "adjective",
+    "ipa": "/əˈbʌndənt/",
+    "def": "existing in large quantities; more than enough",
+    "example": "Fish were abundant in the river before the dam was built.",
+    "syn": [
+      "plentiful",
+      "ample"
+    ],
+    "colloc": [
+      "abundant supply",
+      "abundant resources",
+      "abundant evidence"
+    ],
+    "fa": "فراوان",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "accumulate",
+    "pos": "verb",
+    "ipa": "/əˈkjumjəleɪt/",
+    "def": "to gradually increase in amount over time",
+    "example": "Sediment accumulates at the bottom of the lake over thousands of years.",
+    "syn": [
+      "gather",
+      "build up"
+    ],
+    "colloc": [
+      "accumulate wealth",
+      "accumulate data",
+      "gradually accumulate"
+    ],
+    "fa": "انباشته شدن؛ جمع شدن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "adapt",
+    "pos": "verb",
+    "ipa": "/əˈdæpt/",
+    "def": "to change in order to suit a new situation",
+    "example": "International students often need time to adapt to a new academic culture.",
+    "syn": [
+      "adjust",
+      "modify"
+    ],
+    "colloc": [
+      "adapt to",
+      "adapt quickly",
+      "adapt to change"
+    ],
+    "fa": "سازگار شدن؛ تطبیق دادن",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "advocate",
+    "pos": "verb",
+    "ipa": "/ˈædvəkeɪt/",
+    "def": "to publicly support a particular idea or policy",
+    "example": "Many economists advocate investing more in early childhood education.",
+    "syn": [
+      "support",
+      "promote"
+    ],
+    "colloc": [
+      "strongly advocate",
+      "advocate for",
+      "advocate reform"
+    ],
+    "fa": "حمایت کردن؛ طرفداری کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "allocate",
+    "pos": "verb",
+    "ipa": "/ˈæləkeɪt/",
+    "def": "to give something officially to a person or purpose",
+    "example": "The department will allocate additional funding to undergraduate research projects.",
+    "syn": [
+      "assign",
+      "distribute"
+    ],
+    "colloc": [
+      "allocate resources",
+      "allocate funds",
+      "allocate time"
+    ],
+    "fa": "اختصاص دادن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "ambiguous",
+    "pos": "adjective",
+    "ipa": "/æmˈbɪɡjuəs/",
+    "def": "having more than one possible meaning",
+    "example": "The essay question was ambiguous, so several students asked the professor for clarification.",
+    "syn": [
+      "unclear",
+      "vague"
+    ],
+    "colloc": [
+      "ambiguous statement",
+      "highly ambiguous",
+      "ambiguous results"
+    ],
+    "fa": "مبهم؛ دوپهلو",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "anticipate",
+    "pos": "verb",
+    "ipa": "/ænˈtɪsɪpeɪt/",
+    "def": "to expect something and sometimes prepare for it",
+    "example": "Researchers did not anticipate such a strong reaction from participants.",
+    "syn": [
+      "expect",
+      "foresee"
+    ],
+    "colloc": [
+      "anticipate problems",
+      "anticipate demand",
+      "fully anticipate"
+    ],
+    "fa": "پیش‌بینی کردن؛ انتظار داشتن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "approach",
+    "pos": "noun",
+    "ipa": "/əˈproʊtʃ/",
+    "def": "a way of dealing with a problem or situation",
+    "example": "The instructor used a hands-on approach to teaching basic chemistry.",
+    "syn": [
+      "method",
+      "strategy"
+    ],
+    "colloc": [
+      "new approach",
+      "take an approach",
+      "approach to"
+    ],
+    "fa": "رویکرد؛ روش",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "attribute",
+    "pos": "verb",
+    "ipa": "/əˈtrɪbjut/",
+    "def": "to say that something is caused by a particular thing",
+    "example": "Scientists attribute the decline in bee populations to pesticides and habitat loss.",
+    "syn": [
+      "ascribe",
+      "credit"
+    ],
+    "colloc": [
+      "attribute to",
+      "largely attributed",
+      "attribute success to"
+    ],
+    "fa": "نسبت دادن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "coherent",
+    "pos": "adjective",
+    "ipa": "/koʊˈhɪrənt/",
+    "def": "logical and well organized, so it is easy to understand",
+    "example": "A coherent essay connects each paragraph clearly to the main argument.",
+    "syn": [
+      "logical",
+      "consistent"
+    ],
+    "colloc": [
+      "coherent argument",
+      "coherent strategy",
+      "clear and coherent"
+    ],
+    "fa": "منسجم؛ منطقی",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "compensate",
+    "pos": "verb",
+    "ipa": "/ˈkɑmpənseɪt/",
+    "def": "to reduce the bad effect of something; to pay for loss",
+    "example": "Some plants compensate for poor soil by developing very long roots.",
+    "syn": [
+      "offset",
+      "make up for"
+    ],
+    "colloc": [
+      "compensate for",
+      "fully compensate",
+      "compensate for losses"
+    ],
+    "fa": "جبران کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "comprehensive",
+    "pos": "adjective",
+    "ipa": "/ˌkɑmprɪˈhɛnsɪv/",
+    "def": "including all or almost all the necessary details",
+    "example": "The final exam is comprehensive and covers material from the whole semester.",
+    "syn": [
+      "thorough",
+      "complete"
+    ],
+    "colloc": [
+      "comprehensive review",
+      "comprehensive study",
+      "comprehensive exam"
+    ],
+    "fa": "جامع؛ فراگیر",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "comprise",
+    "pos": "verb",
+    "ipa": "/kəmˈpraɪz/",
+    "def": "to consist of or be made up of particular parts",
+    "example": "The committee comprises five faculty members and two graduate students.",
+    "syn": [
+      "consist of",
+      "include"
+    ],
+    "colloc": [
+      "comprise the majority",
+      "be comprised of",
+      "comprise several parts"
+    ],
+    "fa": "تشکیل شدن از؛ شامل بودن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "constrain",
+    "pos": "verb",
+    "ipa": "/kənˈstreɪn/",
+    "def": "to limit or restrict what someone or something can do",
+    "example": "Limited funding constrained the scope of the research project.",
+    "syn": [
+      "limit",
+      "restrict"
+    ],
+    "colloc": [
+      "constrained by",
+      "severely constrain",
+      "constrain growth"
+    ],
+    "fa": "محدود کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "contradict",
+    "pos": "verb",
+    "ipa": "/ˌkɑntrəˈdɪkt/",
+    "def": "to be the opposite of something or show it is wrong",
+    "example": "The new findings contradict earlier assumptions about how the virus spreads.",
+    "syn": [
+      "refute",
+      "oppose"
+    ],
+    "colloc": [
+      "contradict the evidence",
+      "directly contradict",
+      "contradict each other"
+    ],
+    "fa": "نقض کردن؛ در تناقض بودن با",
+    "cat": "academic",
+    "level": "C1",
+    "register": "neutral"
+  },
+  {
+    "word": "controversial",
+    "pos": "adjective",
+    "ipa": "/ˌkɑntrəˈvɝʃəl/",
+    "def": "causing a lot of public disagreement",
+    "example": "Genetic modification of crops remains a controversial topic among scientists.",
+    "syn": [
+      "debatable",
+      "disputed"
+    ],
+    "colloc": [
+      "controversial issue",
+      "highly controversial",
+      "controversial decision"
+    ],
+    "fa": "بحث‌برانگیز؛ جنجالی",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "correlate",
+    "pos": "verb",
+    "ipa": "/ˈkɔrəleɪt/",
+    "def": "to have a close connection in which one thing changes with another",
+    "example": "The study found that hours of sleep correlate with exam performance.",
+    "syn": [
+      "correspond",
+      "relate"
+    ],
+    "colloc": [
+      "correlate with",
+      "strongly correlate",
+      "positively correlated"
+    ],
+    "fa": "همبستگی داشتن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "criteria",
+    "pos": "noun",
+    "ipa": "/kraɪˈtɪriə/",
+    "def": "standards used for judging or deciding something",
+    "example": "The scholarship committee uses strict criteria to select successful applicants.",
+    "syn": [
+      "standards",
+      "measures"
+    ],
+    "colloc": [
+      "meet the criteria",
+      "selection criteria",
+      "set criteria"
+    ],
+    "fa": "معیارها؛ ملاک‌ها",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "deteriorate",
+    "pos": "verb",
+    "ipa": "/dɪˈtɪriəreɪt/",
+    "def": "to become worse in quality or condition",
+    "example": "Ancient manuscripts deteriorate quickly when exposed to light and humidity.",
+    "syn": [
+      "worsen",
+      "decline"
+    ],
+    "colloc": [
+      "deteriorate rapidly",
+      "health deteriorates",
+      "continue to deteriorate"
+    ],
+    "fa": "بدتر شدن؛ رو به زوال رفتن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "diminish",
+    "pos": "verb",
+    "ipa": "/dɪˈmɪnɪʃ/",
+    "def": "to become or make something smaller or less important",
+    "example": "The effect of the medication diminished after several weeks of treatment.",
+    "syn": [
+      "decrease",
+      "lessen"
+    ],
+    "colloc": [
+      "diminish the importance",
+      "greatly diminish",
+      "diminishing returns"
+    ],
+    "fa": "کاهش یافتن؛ کم کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "distinct",
+    "pos": "adjective",
+    "ipa": "/dɪˈstɪŋkt/",
+    "def": "clearly different or separate from something else",
+    "example": "The region has two distinct seasons: a long dry season and a short wet one.",
+    "syn": [
+      "separate",
+      "different"
+    ],
+    "colloc": [
+      "distinct from",
+      "distinct advantage",
+      "clearly distinct"
+    ],
+    "fa": "متمایز؛ مشخص",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "dominant",
+    "pos": "adjective",
+    "ipa": "/ˈdɑmɪnənt/",
+    "def": "more powerful, important, or noticeable than others",
+    "example": "English became the dominant language of international scientific publishing.",
+    "syn": [
+      "leading",
+      "prevailing"
+    ],
+    "colloc": [
+      "dominant role",
+      "dominant species",
+      "dominant position"
+    ],
+    "fa": "غالب؛ مسلط",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "elaborate",
+    "pos": "verb",
+    "ipa": "/ɪˈlæbəreɪt/",
+    "def": "to give more details or information about something",
+    "example": "Could you elaborate on the second point in your presentation?",
+    "syn": [
+      "expand",
+      "explain"
+    ],
+    "colloc": [
+      "elaborate on",
+      "further elaborate",
+      "elaborate on an idea"
+    ],
+    "fa": "توضیح بیشتر دادن؛ شرح دادن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "emerge",
+    "pos": "verb",
+    "ipa": "/ɪˈmɝdʒ/",
+    "def": "to appear or become known",
+    "example": "A clear pattern emerged after the researchers analyzed all the survey responses.",
+    "syn": [
+      "appear",
+      "arise"
+    ],
+    "colloc": [
+      "emerge from",
+      "new evidence emerges",
+      "emerge as"
+    ],
+    "fa": "پدیدار شدن؛ ظهور کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "emphasize",
+    "pos": "verb",
+    "ipa": "/ˈɛmfəsaɪz/",
+    "def": "to show that something is especially important",
+    "example": "The professor emphasized the importance of citing sources correctly.",
+    "syn": [
+      "stress",
+      "highlight"
+    ],
+    "colloc": [
+      "emphasize the importance",
+      "strongly emphasize",
+      "emphasize the need"
+    ],
+    "fa": "تأکید کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "evaluate",
+    "pos": "verb",
+    "ipa": "/ɪˈvæljueɪt/",
+    "def": "to carefully judge the value or quality of something",
+    "example": "Students will evaluate the strengths and weaknesses of each theory in their essays.",
+    "syn": [
+      "assess",
+      "appraise"
+    ],
+    "colloc": [
+      "evaluate the effectiveness",
+      "critically evaluate",
+      "evaluate evidence"
+    ],
+    "fa": "ارزیابی کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "evolve",
+    "pos": "verb",
+    "ipa": "/ɪˈvɑlv/",
+    "def": "to develop gradually over time",
+    "example": "Whales evolved from land mammals over millions of years.",
+    "syn": [
+      "develop",
+      "progress"
+    ],
+    "colloc": [
+      "evolve from",
+      "evolve over time",
+      "continue to evolve"
+    ],
+    "fa": "تکامل یافتن؛ به‌تدریج رشد کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "exploit",
+    "pos": "verb",
+    "ipa": "/ɪkˈsplɔɪt/",
+    "def": "to use something fully, or to use someone unfairly",
+    "example": "Early settlers exploited the region's forests for timber and fuel.",
+    "syn": [
+      "utilize",
+      "take advantage of"
+    ],
+    "colloc": [
+      "exploit resources",
+      "exploit an opportunity",
+      "exploit workers"
+    ],
+    "fa": "بهره‌برداری کردن؛ استثمار کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "neutral"
+  },
+  {
+    "word": "facilitate",
+    "pos": "verb",
+    "ipa": "/fəˈsɪlɪteɪt/",
+    "def": "to make an action or process easier",
+    "example": "Online forums facilitate discussion among students outside of class.",
+    "syn": [
+      "ease",
+      "enable"
+    ],
+    "colloc": [
+      "facilitate learning",
+      "facilitate communication",
+      "facilitate discussion"
+    ],
+    "fa": "تسهیل کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "feasible",
+    "pos": "adjective",
+    "ipa": "/ˈfizəbəl/",
+    "def": "possible and practical to do",
+    "example": "It is not feasible to survey every student, so we used a random sample.",
+    "syn": [
+      "practical",
+      "viable"
+    ],
+    "colloc": [
+      "economically feasible",
+      "technically feasible",
+      "feasible option"
+    ],
+    "fa": "امکان‌پذیر؛ عملی",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "fundamental",
+    "pos": "adjective",
+    "ipa": "/ˌfʌndəˈmɛntəl/",
+    "def": "forming the most basic and important part of something",
+    "example": "Understanding cell structure is fundamental to the study of biology.",
+    "syn": [
+      "basic",
+      "essential"
+    ],
+    "colloc": [
+      "fundamental principle",
+      "fundamental change",
+      "fundamental to"
+    ],
+    "fa": "بنیادی؛ اساسی",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "generate",
+    "pos": "verb",
+    "ipa": "/ˈdʒɛnəreɪt/",
+    "def": "to produce or create something",
+    "example": "Wind turbines generate electricity without producing greenhouse gases.",
+    "syn": [
+      "produce",
+      "create"
+    ],
+    "colloc": [
+      "generate electricity",
+      "generate interest",
+      "generate revenue"
+    ],
+    "fa": "تولید کردن؛ ایجاد کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "hierarchy",
+    "pos": "noun",
+    "ipa": "/ˈhaɪərɑrki/",
+    "def": "a system in which people or things are ranked by importance",
+    "example": "Maslow's hierarchy of needs is often discussed in introductory psychology courses.",
+    "syn": [
+      "ranking",
+      "order"
+    ],
+    "colloc": [
+      "social hierarchy",
+      "hierarchy of needs",
+      "strict hierarchy"
+    ],
+    "fa": "سلسله‌مراتب",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "illustrate",
+    "pos": "verb",
+    "ipa": "/ˈɪləstreɪt/",
+    "def": "to explain or make something clear using examples or pictures",
+    "example": "The lecturer used a simple diagram to illustrate how the heart pumps blood.",
+    "syn": [
+      "demonstrate",
+      "show"
+    ],
+    "colloc": [
+      "illustrate a point",
+      "clearly illustrate",
+      "illustrate with examples"
+    ],
+    "fa": "نشان دادن؛ با مثال روشن کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "impose",
+    "pos": "verb",
+    "ipa": "/ɪmˈpoʊz/",
+    "def": "to officially force a rule, tax, or limit on someone",
+    "example": "The government imposed strict limits on fishing in the protected area.",
+    "syn": [
+      "enforce",
+      "introduce"
+    ],
+    "colloc": [
+      "impose restrictions",
+      "impose a tax",
+      "impose limits"
+    ],
+    "fa": "تحمیل کردن؛ وضع کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "incentive",
+    "pos": "noun",
+    "ipa": "/ɪnˈsɛntɪv/",
+    "def": "something that encourages a person to do something",
+    "example": "Extra credit gives students an incentive to attend the optional workshops.",
+    "syn": [
+      "motivation",
+      "encouragement"
+    ],
+    "colloc": [
+      "financial incentive",
+      "provide an incentive",
+      "strong incentive"
+    ],
+    "fa": "انگیزه؛ مشوق",
+    "cat": "academic",
+    "level": "C1",
+    "register": "neutral"
+  },
+  {
+    "word": "incorporate",
+    "pos": "verb",
+    "ipa": "/ɪnˈkɔrpəreɪt/",
+    "def": "to include something as part of a larger whole",
+    "example": "Try to incorporate feedback from your peers into the final draft.",
+    "syn": [
+      "include",
+      "integrate"
+    ],
+    "colloc": [
+      "incorporate into",
+      "incorporate feedback",
+      "fully incorporate"
+    ],
+    "fa": "گنجاندن؛ وارد کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "indicate",
+    "pos": "verb",
+    "ipa": "/ˈɪndɪkeɪt/",
+    "def": "to show or suggest that something is true",
+    "example": "Recent surveys indicate that most students prefer hybrid courses.",
+    "syn": [
+      "show",
+      "suggest"
+    ],
+    "colloc": [
+      "results indicate",
+      "clearly indicate",
+      "indicate that"
+    ],
+    "fa": "نشان دادن؛ حاکی بودن از",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "infer",
+    "pos": "verb",
+    "ipa": "/ɪnˈfɝ/",
+    "def": "to reach a conclusion from facts or evidence",
+    "example": "From the author's tone, we can infer that she disagrees with the policy.",
+    "syn": [
+      "deduce",
+      "conclude"
+    ],
+    "colloc": [
+      "infer from",
+      "reasonably infer",
+      "infer the meaning"
+    ],
+    "fa": "استنباط کردن؛ نتیجه گرفتن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "integrate",
+    "pos": "verb",
+    "ipa": "/ˈɪntəɡreɪt/",
+    "def": "to combine things so they work together as a whole",
+    "example": "The new curriculum integrates writing practice into every science course.",
+    "syn": [
+      "combine",
+      "merge"
+    ],
+    "colloc": [
+      "integrate into",
+      "fully integrate",
+      "integrate technology"
+    ],
+    "fa": "یکپارچه کردن؛ ادغام کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "interval",
+    "pos": "noun",
+    "ipa": "/ˈɪntɚvəl/",
+    "def": "a period of time between two events",
+    "example": "Participants recorded their heart rate at regular intervals during the exercise.",
+    "syn": [
+      "gap",
+      "period"
+    ],
+    "colloc": [
+      "regular intervals",
+      "time interval",
+      "at intervals"
+    ],
+    "fa": "فاصله؛ بازه",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "manipulate",
+    "pos": "verb",
+    "ipa": "/məˈnɪpjəleɪt/",
+    "def": "to control or change something, often skillfully or unfairly",
+    "example": "In this experiment, researchers manipulate the temperature to observe its effect on growth.",
+    "syn": [
+      "control",
+      "alter"
+    ],
+    "colloc": [
+      "manipulate data",
+      "manipulate variables",
+      "easily manipulated"
+    ],
+    "fa": "دست‌کاری کردن؛ کنترل کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "marginal",
+    "pos": "adjective",
+    "ipa": "/ˈmɑrdʒɪnəl/",
+    "def": "small and not very important",
+    "example": "The new teaching method produced only a marginal improvement in test scores.",
+    "syn": [
+      "slight",
+      "minor"
+    ],
+    "colloc": [
+      "marginal improvement",
+      "marginal effect",
+      "marginal increase"
+    ],
+    "fa": "جزئی؛ ناچیز",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "methodology",
+    "pos": "noun",
+    "ipa": "/ˌmɛθəˈdɑlədʒi/",
+    "def": "a set of methods used in a particular study or field",
+    "example": "The methodology section explains how the data were collected and analyzed.",
+    "syn": [
+      "method",
+      "procedure"
+    ],
+    "colloc": [
+      "research methodology",
+      "describe the methodology",
+      "sound methodology"
+    ],
+    "fa": "روش‌شناسی",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "migrate",
+    "pos": "verb",
+    "ipa": "/ˈmaɪɡreɪt/",
+    "def": "to move from one region to another, often seasonally",
+    "example": "Monarch butterflies migrate thousands of kilometers to Mexico every winter.",
+    "syn": [
+      "relocate",
+      "move"
+    ],
+    "colloc": [
+      "migrate south",
+      "migrate to",
+      "seasonally migrate"
+    ],
+    "fa": "مهاجرت کردن؛ کوچ کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "modify",
+    "pos": "verb",
+    "ipa": "/ˈmɑdɪfaɪ/",
+    "def": "to change something slightly to improve it",
+    "example": "The team modified the survey after the pilot study revealed confusing questions.",
+    "syn": [
+      "alter",
+      "adjust"
+    ],
+    "colloc": [
+      "modify behavior",
+      "slightly modify",
+      "genetically modified"
+    ],
+    "fa": "اصلاح کردن؛ تغییر دادن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "objective",
+    "pos": "noun",
+    "ipa": "/əbˈdʒɛktɪv/",
+    "def": "something you plan to achieve; an aim",
+    "example": "The main objective of this course is to develop critical reading skills.",
+    "syn": [
+      "goal",
+      "aim"
+    ],
+    "colloc": [
+      "main objective",
+      "achieve an objective",
+      "learning objectives"
+    ],
+    "fa": "هدف",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "paradigm",
+    "pos": "noun",
+    "ipa": "/ˈpærədaɪm/",
+    "def": "a typical model or pattern of ideas in a field",
+    "example": "Darwin's theory caused a paradigm shift in the biological sciences.",
+    "syn": [
+      "model",
+      "framework"
+    ],
+    "colloc": [
+      "paradigm shift",
+      "new paradigm",
+      "dominant paradigm"
+    ],
+    "fa": "الگو؛ پارادایم",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "perceive",
+    "pos": "verb",
+    "ipa": "/pɚˈsiv/",
+    "def": "to notice or understand something in a particular way",
+    "example": "Students perceive group projects differently depending on their previous experiences.",
+    "syn": [
+      "see",
+      "regard"
+    ],
+    "colloc": [
+      "perceive as",
+      "widely perceived",
+      "perceive a threat"
+    ],
+    "fa": "درک کردن؛ تلقی کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "persist",
+    "pos": "verb",
+    "ipa": "/pɚˈsɪst/",
+    "def": "to continue to exist or happen for a long time",
+    "example": "If the symptoms persist, students should visit the campus health center.",
+    "syn": [
+      "continue",
+      "endure"
+    ],
+    "colloc": [
+      "problems persist",
+      "persist in",
+      "persist despite"
+    ],
+    "fa": "ادامه یافتن؛ پافشاری کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "perspective",
+    "pos": "noun",
+    "ipa": "/pɚˈspɛktɪv/",
+    "def": "a particular way of thinking about something",
+    "example": "The article examines the issue from an economic perspective.",
+    "syn": [
+      "viewpoint",
+      "outlook"
+    ],
+    "colloc": [
+      "from a perspective",
+      "different perspective",
+      "historical perspective"
+    ],
+    "fa": "دیدگاه؛ چشم‌انداز",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "plausible",
+    "pos": "adjective",
+    "ipa": "/ˈplɔzəbəl/",
+    "def": "seeming likely to be true or reasonable",
+    "example": "Climate change offers a plausible explanation for the shift in migration patterns.",
+    "syn": [
+      "believable",
+      "credible"
+    ],
+    "colloc": [
+      "plausible explanation",
+      "highly plausible",
+      "plausible argument"
+    ],
+    "fa": "پذیرفتنی؛ محتمل",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "precede",
+    "pos": "verb",
+    "ipa": "/prɪˈsid/",
+    "def": "to happen or come before something else",
+    "example": "A short lecture will precede the laboratory session each week.",
+    "syn": [
+      "come before",
+      "predate"
+    ],
+    "colloc": [
+      "immediately precede",
+      "preceded by",
+      "the preceding year"
+    ],
+    "fa": "مقدم بودن بر؛ پیش از چیزی آمدن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "preliminary",
+    "pos": "adjective",
+    "ipa": "/prɪˈlɪmɪnɛri/",
+    "def": "coming before a more important action or event",
+    "example": "Preliminary results suggest that the new drug is effective.",
+    "syn": [
+      "initial",
+      "introductory"
+    ],
+    "colloc": [
+      "preliminary results",
+      "preliminary findings",
+      "preliminary study"
+    ],
+    "fa": "مقدماتی؛ اولیه",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "prevalent",
+    "pos": "adjective",
+    "ipa": "/ˈprɛvələnt/",
+    "def": "common or widespread in a particular place or time",
+    "example": "Vitamin D deficiency is prevalent in northern regions with long winters.",
+    "syn": [
+      "common",
+      "widespread"
+    ],
+    "colloc": [
+      "highly prevalent",
+      "prevalent among",
+      "prevalent in"
+    ],
+    "fa": "رایج؛ شایع",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "prior",
+    "pos": "adjective",
+    "ipa": "/ˈpraɪɚ/",
+    "def": "existing or happening before something else",
+    "example": "No prior knowledge of statistics is required for this introductory course.",
+    "syn": [
+      "previous",
+      "earlier"
+    ],
+    "colloc": [
+      "prior knowledge",
+      "prior experience",
+      "prior to"
+    ],
+    "fa": "قبلی؛ پیشین",
+    "cat": "academic",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "proportion",
+    "pos": "noun",
+    "ipa": "/prəˈpɔrʃən/",
+    "def": "a part or share of a whole",
+    "example": "A large proportion of first-year students live in campus housing.",
+    "syn": [
+      "share",
+      "percentage"
+    ],
+    "colloc": [
+      "large proportion",
+      "in proportion to",
+      "significant proportion"
+    ],
+    "fa": "نسبت؛ بخش",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "rationale",
+    "pos": "noun",
+    "ipa": "/ˌræʃəˈnæl/",
+    "def": "the reasons behind a decision or belief",
+    "example": "Your proposal should explain the rationale for choosing this research topic.",
+    "syn": [
+      "reasoning",
+      "justification"
+    ],
+    "colloc": [
+      "the rationale for",
+      "provide a rationale",
+      "underlying rationale"
+    ],
+    "fa": "دلیل منطقی؛ منطق",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "reinforce",
+    "pos": "verb",
+    "ipa": "/ˌriɪnˈfɔrs/",
+    "def": "to make an idea, feeling, or structure stronger",
+    "example": "Weekly quizzes reinforce the key concepts covered in lectures.",
+    "syn": [
+      "strengthen",
+      "support"
+    ],
+    "colloc": [
+      "reinforce learning",
+      "reinforce the idea",
+      "further reinforce"
+    ],
+    "fa": "تقویت کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "neutral"
+  },
+  {
+    "word": "reluctant",
+    "pos": "adjective",
+    "ipa": "/rɪˈlʌktənt/",
+    "def": "not willing to do something",
+    "example": "Some students are reluctant to ask questions in large lecture halls.",
+    "syn": [
+      "unwilling",
+      "hesitant"
+    ],
+    "colloc": [
+      "reluctant to",
+      "somewhat reluctant",
+      "reluctant participant"
+    ],
+    "fa": "بی‌میل؛ مردد",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "scrutinize",
+    "pos": "verb",
+    "ipa": "/ˈskrutənaɪz/",
+    "def": "to examine something very carefully and in detail",
+    "example": "Reviewers scrutinize every manuscript before it is accepted for publication.",
+    "syn": [
+      "examine",
+      "inspect"
+    ],
+    "colloc": [
+      "closely scrutinize",
+      "scrutinize the data",
+      "carefully scrutinized"
+    ],
+    "fa": "موشکافانه بررسی کردن",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "simulate",
+    "pos": "verb",
+    "ipa": "/ˈsɪmjəleɪt/",
+    "def": "to create conditions that copy a real situation",
+    "example": "The software simulates how earthquakes affect buildings of different heights.",
+    "syn": [
+      "imitate",
+      "model"
+    ],
+    "colloc": [
+      "simulate conditions",
+      "computer simulated",
+      "simulate a process"
+    ],
+    "fa": "شبیه‌سازی کردن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "speculate",
+    "pos": "verb",
+    "ipa": "/ˈspɛkjəleɪt/",
+    "def": "to guess possible answers without having enough information",
+    "example": "Historians speculate that the city was abandoned because of a long drought.",
+    "syn": [
+      "guess",
+      "hypothesize"
+    ],
+    "colloc": [
+      "speculate about",
+      "widely speculated",
+      "speculate on"
+    ],
+    "fa": "گمانه‌زنی کردن؛ حدس زدن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "sustain",
+    "pos": "verb",
+    "ipa": "/səˈsteɪn/",
+    "def": "to keep something going over a period of time",
+    "example": "Wetlands sustain a wide variety of plant and animal species.",
+    "syn": [
+      "maintain",
+      "support"
+    ],
+    "colloc": [
+      "sustain growth",
+      "sustain life",
+      "sustain interest"
+    ],
+    "fa": "حفظ کردن؛ تداوم بخشیدن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "trigger",
+    "pos": "verb",
+    "ipa": "/ˈtrɪɡɚ/",
+    "def": "to cause something to start or happen",
+    "example": "Heavy rainfall can trigger landslides in mountainous areas.",
+    "syn": [
+      "cause",
+      "spark"
+    ],
+    "colloc": [
+      "trigger a reaction",
+      "trigger a response",
+      "trigger change"
+    ],
+    "fa": "موجب شدن؛ به راه انداختن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "ubiquitous",
+    "pos": "adjective",
+    "ipa": "/juˈbɪkwɪtəs/",
+    "def": "seeming to be everywhere at the same time",
+    "example": "Smartphones have become ubiquitous on university campuses around the world.",
+    "syn": [
+      "omnipresent",
+      "pervasive"
+    ],
+    "colloc": [
+      "become ubiquitous",
+      "ubiquitous presence",
+      "almost ubiquitous"
+    ],
+    "fa": "همه‌جاحاضر؛ فراگیر",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "underlying",
+    "pos": "adjective",
+    "ipa": "/ˌʌndɚˈlaɪɪŋ/",
+    "def": "real but not immediately obvious; basic",
+    "example": "The researchers wanted to identify the underlying causes of student burnout.",
+    "syn": [
+      "fundamental",
+      "root"
+    ],
+    "colloc": [
+      "underlying cause",
+      "underlying problem",
+      "underlying assumption"
+    ],
+    "fa": "زیربنایی؛ اساسی",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "unprecedented",
+    "pos": "adjective",
+    "ipa": "/ʌnˈprɛsɪdɛntɪd/",
+    "def": "never having happened or existed before",
+    "example": "The region experienced an unprecedented heat wave last summer.",
+    "syn": [
+      "unparalleled",
+      "unheard of"
+    ],
+    "colloc": [
+      "unprecedented scale",
+      "unprecedented level",
+      "unprecedented growth"
+    ],
+    "fa": "بی‌سابقه",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "vary",
+    "pos": "verb",
+    "ipa": "/ˈvɛri/",
+    "def": "to be different in different situations; to change",
+    "example": "Tuition fees vary considerably from one university to another.",
+    "syn": [
+      "differ",
+      "change"
+    ],
+    "colloc": [
+      "vary widely",
+      "vary considerably",
+      "vary from"
+    ],
+    "fa": "متفاوت بودن؛ تغییر کردن",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "viable",
+    "pos": "adjective",
+    "ipa": "/ˈvaɪəbəl/",
+    "def": "able to work successfully; practical",
+    "example": "Solar power has become a viable alternative to fossil fuels in many regions.",
+    "syn": [
+      "feasible",
+      "workable"
+    ],
+    "colloc": [
+      "viable option",
+      "viable alternative",
+      "economically viable"
+    ],
+    "fa": "قابل اجرا؛ عملی",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "yield",
+    "pos": "verb",
+    "ipa": "/jild/",
+    "def": "to produce a result, answer, or profit",
+    "example": "The second experiment yielded results similar to those of the first.",
+    "syn": [
+      "produce",
+      "generate"
+    ],
+    "colloc": [
+      "yield results",
+      "yield a profit",
+      "yield insights"
+    ],
+    "fa": "به دست دادن؛ حاصل دادن",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "component",
+    "pos": "noun",
+    "ipa": "/kəmˈpoʊnənt/",
+    "def": "one of the parts that form something larger",
+    "example": "Class participation is an important component of your final grade.",
+    "syn": [
+      "element",
+      "part"
+    ],
+    "colloc": [
+      "key component",
+      "essential component",
+      "major component"
+    ],
+    "fa": "جزء؛ مؤلفه",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "contemporary",
+    "pos": "adjective",
+    "ipa": "/kənˈtɛmpərɛri/",
+    "def": "belonging to the present time; modern",
+    "example": "The seminar focuses on contemporary debates in environmental ethics.",
+    "syn": [
+      "modern",
+      "current"
+    ],
+    "colloc": [
+      "contemporary art",
+      "contemporary society",
+      "contemporary issues"
+    ],
+    "fa": "معاصر",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "decline",
+    "pos": "verb",
+    "ipa": "/dɪˈklaɪn/",
+    "def": "to become smaller, weaker, or fewer",
+    "example": "The number of bird species in the area declined sharply after the forest was cleared.",
+    "syn": [
+      "decrease",
+      "fall"
+    ],
+    "colloc": [
+      "decline sharply",
+      "decline steadily",
+      "continue to decline"
+    ],
+    "fa": "کاهش یافتن؛ افت کردن",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "dilemma",
+    "pos": "noun",
+    "ipa": "/dɪˈlɛmə/",
+    "def": "a situation in which a difficult choice must be made",
+    "example": "Researchers faced an ethical dilemma about sharing participants' personal data.",
+    "syn": [
+      "predicament",
+      "quandary"
+    ],
+    "colloc": [
+      "ethical dilemma",
+      "face a dilemma",
+      "moral dilemma"
+    ],
+    "fa": "دوراهی؛ معضل",
+    "cat": "academic",
+    "level": "C1",
+    "register": "neutral"
+  },
+  {
+    "word": "discrepancy",
+    "pos": "noun",
+    "ipa": "/dɪˈskrɛpənsi/",
+    "def": "a difference between things that should be the same",
+    "example": "There was a discrepancy between the two sets of measurements.",
+    "syn": [
+      "inconsistency",
+      "difference"
+    ],
+    "colloc": [
+      "discrepancy between",
+      "significant discrepancy",
+      "explain a discrepancy"
+    ],
+    "fa": "ناهمخوانی؛ مغایرت",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "enumerate",
+    "pos": "verb",
+    "ipa": "/ɪˈnuməreɪt/",
+    "def": "to name things one by one in a list",
+    "example": "The author enumerates three main reasons for the decline of the empire.",
+    "syn": [
+      "list",
+      "itemize"
+    ],
+    "colloc": [
+      "enumerate the reasons",
+      "enumerate the steps",
+      "clearly enumerate"
+    ],
+    "fa": "برشمردن؛ یک‌به‌یک ذکر کردن",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "exacerbate",
+    "pos": "verb",
+    "ipa": "/ɪɡˈzæsɚbeɪt/",
+    "def": "to make a bad situation or problem worse",
+    "example": "Deforestation can exacerbate flooding in nearby river valleys.",
+    "syn": [
+      "worsen",
+      "aggravate"
+    ],
+    "colloc": [
+      "exacerbate the problem",
+      "exacerbate tensions",
+      "further exacerbate"
+    ],
+    "fa": "تشدید کردن؛ وخیم‌تر کردن",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "explicit",
+    "pos": "adjective",
+    "ipa": "/ɪkˈsplɪsɪt/",
+    "def": "clear and exact, leaving nothing implied",
+    "example": "The syllabus gives explicit instructions about how to format your references.",
+    "syn": [
+      "clear",
+      "specific"
+    ],
+    "colloc": [
+      "explicit instructions",
+      "make explicit",
+      "explicit reference"
+    ],
+    "fa": "صریح؛ آشکار",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "implicit",
+    "pos": "adjective",
+    "ipa": "/ɪmˈplɪsɪt/",
+    "def": "suggested but not directly stated",
+    "example": "There is an implicit assumption in the article that all students have internet access.",
+    "syn": [
+      "implied",
+      "unstated"
+    ],
+    "colloc": [
+      "implicit assumption",
+      "implicit in",
+      "implicit criticism"
+    ],
+    "fa": "ضمنی؛ تلویحی",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "intrinsic",
+    "pos": "adjective",
+    "ipa": "/ɪnˈtrɪnzɪk/",
+    "def": "belonging to the basic nature of something",
+    "example": "Students with intrinsic motivation tend to study because they enjoy learning.",
+    "syn": [
+      "inherent",
+      "innate"
+    ],
+    "colloc": [
+      "intrinsic value",
+      "intrinsic motivation",
+      "intrinsic to"
+    ],
+    "fa": "ذاتی؛ درونی",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "corroborate",
+    "pos": "verb",
+    "ipa": "/kəˈrɑbəreɪt/",
+    "def": "to provide evidence that supports a statement or idea",
+    "example": "Satellite images corroborate the researchers' claims about glacier retreat.",
+    "syn": [
+      "confirm",
+      "support"
+    ],
+    "colloc": [
+      "corroborate a claim",
+      "corroborate evidence",
+      "independently corroborated"
+    ],
+    "fa": "تأیید کردن؛ تصدیق کردن",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "juxtapose",
+    "pos": "verb",
+    "ipa": "/ˈdʒʌkstəpoʊz/",
+    "def": "to place things side by side to compare or contrast them",
+    "example": "The artist juxtaposes images of nature and industry to provoke reflection.",
+    "syn": [
+      "contrast",
+      "place side by side"
+    ],
+    "colloc": [
+      "juxtapose with",
+      "juxtapose images",
+      "sharply juxtaposed"
+    ],
+    "fa": "کنار هم قرار دادن (برای مقایسه)",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "meticulous",
+    "pos": "adjective",
+    "ipa": "/məˈtɪkjələs/",
+    "def": "very careful and paying close attention to detail",
+    "example": "Good lab work requires meticulous record keeping at every stage.",
+    "syn": [
+      "thorough",
+      "precise"
+    ],
+    "colloc": [
+      "meticulous attention",
+      "meticulous research",
+      "meticulous records"
+    ],
+    "fa": "بسیار دقیق؛ موشکاف",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "proliferate",
+    "pos": "verb",
+    "ipa": "/prəˈlɪfəreɪt/",
+    "def": "to increase rapidly in number or amount",
+    "example": "Online courses proliferated after universities invested heavily in digital technology.",
+    "syn": [
+      "multiply",
+      "spread"
+    ],
+    "colloc": [
+      "rapidly proliferate",
+      "proliferate across",
+      "cells proliferate"
+    ],
+    "fa": "به‌سرعت زیاد شدن؛ تکثیر شدن",
+    "cat": "academic",
+    "level": "C2",
+    "register": "formal"
+  },
+  {
+    "word": "tentative",
+    "pos": "adjective",
+    "ipa": "/ˈtɛntətɪv/",
+    "def": "not yet certain or final",
+    "example": "The professor gave us a tentative schedule for the remaining lab sessions.",
+    "syn": [
+      "provisional",
+      "preliminary"
+    ],
+    "colloc": [
+      "tentative conclusion",
+      "tentative plan",
+      "tentative agreement"
+    ],
+    "fa": "موقت؛ آزمایشی",
+    "cat": "academic",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "adequate",
+    "pos": "adjective",
+    "ipa": "/ˈædɪkwət/",
+    "def": "good enough or large enough for a particular need",
+    "example": "Make sure you leave adequate time to proofread your essay.",
+    "syn": [
+      "sufficient",
+      "acceptable"
+    ],
+    "colloc": [
+      "adequate time",
+      "adequate resources",
+      "adequate explanation"
+    ],
+    "fa": "کافی؛ مناسب",
+    "cat": "academic",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "environment",
+    "pos": "noun",
+    "ipa": "/ɪnˈvaɪrənmənt/",
+    "def": "the natural world, or the conditions around a person",
+    "example": "Students learn best in a supportive and respectful classroom environment.",
+    "syn": [
+      "setting",
+      "surroundings"
+    ],
+    "colloc": [
+      "learning environment",
+      "natural environment",
+      "protect the environment"
+    ],
+    "fa": "محیط؛ محیط زیست",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "benefit",
+    "pos": "noun",
+    "ipa": "/ˈbɛnɪfɪt/",
+    "def": "an advantage or helpful effect of something",
+    "example": "One major benefit of studying abroad is improved language skills.",
+    "syn": [
+      "advantage",
+      "gain"
+    ],
+    "colloc": [
+      "major benefit",
+      "health benefits",
+      "benefit of"
+    ],
+    "fa": "فایده؛ مزیت",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "compare",
+    "pos": "verb",
+    "ipa": "/kəmˈpɛr/",
+    "def": "to examine how things are similar or different",
+    "example": "In this essay, compare the economic policies of the two countries.",
+    "syn": [
+      "contrast",
+      "weigh"
+    ],
+    "colloc": [
+      "compare with",
+      "compare results",
+      "compared to"
+    ],
+    "fa": "مقایسه کردن",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "data",
+    "pos": "noun",
+    "ipa": "/ˈdeɪtə/",
+    "def": "facts or numbers collected for analysis",
+    "example": "The researchers collected data from more than two thousand participants.",
+    "syn": [
+      "information",
+      "statistics"
+    ],
+    "colloc": [
+      "collect data",
+      "analyze data",
+      "data suggest"
+    ],
+    "fa": "داده‌ها؛ اطلاعات",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "factor",
+    "pos": "noun",
+    "ipa": "/ˈfæktɚ/",
+    "def": "one of several things that influence a result",
+    "example": "Income is an important factor in determining access to higher education.",
+    "syn": [
+      "element",
+      "influence"
+    ],
+    "colloc": [
+      "key factor",
+      "contributing factor",
+      "major factor"
+    ],
+    "fa": "عامل",
+    "cat": "academic",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "office hours",
+    "pos": "noun",
+    "ipa": "/ˈɔfɪs ˌaʊɚz/",
+    "def": "set times when a professor is available to meet students",
+    "example": "If you have questions about the assignment, come to my office hours on Thursday.",
+    "syn": [
+      "consultation hours",
+      "drop-in hours"
+    ],
+    "colloc": [
+      "hold office hours",
+      "attend office hours",
+      "during office hours"
+    ],
+    "fa": "ساعات حضور استاد؛ ساعت رفع اشکال",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "prerequisite",
+    "pos": "noun",
+    "ipa": "/priˈrɛkwəzɪt/",
+    "def": "a course you must complete before taking another course",
+    "example": "Introductory Statistics is a prerequisite for the advanced research methods course.",
+    "syn": [
+      "requirement",
+      "precondition"
+    ],
+    "colloc": [
+      "a prerequisite for",
+      "course prerequisite",
+      "meet the prerequisite"
+    ],
+    "fa": "پیش‌نیاز",
+    "cat": "campus",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "syllabus",
+    "pos": "noun",
+    "ipa": "/ˈsɪləbəs/",
+    "def": "a document listing a course's topics, readings, and requirements",
+    "example": "According to the syllabus, the midterm counts for thirty percent of the grade.",
+    "syn": [
+      "course outline",
+      "curriculum"
+    ],
+    "colloc": [
+      "check the syllabus",
+      "course syllabus",
+      "on the syllabus"
+    ],
+    "fa": "طرح درس؛ سرفصل درس",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "drop a course",
+    "pos": "phrase",
+    "ipa": "/ˌdrɑp ə ˈkɔrs/",
+    "def": "to officially stop taking a course during the term",
+    "example": "She decided to drop a course because her schedule was too heavy this semester.",
+    "syn": [
+      "withdraw from a course",
+      "drop a class"
+    ],
+    "colloc": [
+      "drop a course before the deadline",
+      "decide to drop a course",
+      "drop a course without penalty"
+    ],
+    "fa": "حذف کردن درس",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "extension",
+    "pos": "noun",
+    "ipa": "/ɪkˈstɛnʃən/",
+    "def": "extra time allowed to complete work after the deadline",
+    "example": "I emailed my professor to ask for an extension on the research paper.",
+    "syn": [
+      "more time",
+      "postponement"
+    ],
+    "colloc": [
+      "ask for an extension",
+      "grant an extension",
+      "get an extension"
+    ],
+    "fa": "تمدید مهلت",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "transcript",
+    "pos": "noun",
+    "ipa": "/ˈtrænskrɪpt/",
+    "def": "an official record of a student's courses and grades",
+    "example": "Graduate schools usually require an official transcript from every university you attended.",
+    "syn": [
+      "academic record",
+      "grade report"
+    ],
+    "colloc": [
+      "official transcript",
+      "request a transcript",
+      "unofficial transcript"
+    ],
+    "fa": "ریز نمرات؛ کارنامه رسمی",
+    "cat": "campus",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "teaching assistant",
+    "pos": "noun",
+    "ipa": "/ˈtitʃɪŋ əˌsɪstənt/",
+    "def": "a graduate student who helps teach a course (TA)",
+    "example": "The teaching assistant leads the weekly discussion sections and grades the lab reports.",
+    "syn": [
+      "TA",
+      "assistant instructor"
+    ],
+    "colloc": [
+      "ask the teaching assistant",
+      "graduate teaching assistant",
+      "work as a teaching assistant"
+    ],
+    "fa": "دستیار آموزشی؛ حل‌تمرین (TA)",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "registrar",
+    "pos": "noun",
+    "ipa": "/ˈrɛdʒɪstrɑr/",
+    "def": "the university office that manages enrollment and student records",
+    "example": "You need to go to the registrar's office to change your major officially.",
+    "syn": [
+      "records office",
+      "admissions office"
+    ],
+    "colloc": [
+      "registrar's office",
+      "contact the registrar",
+      "university registrar"
+    ],
+    "fa": "اداره ثبت‌نام و سوابق تحصیلی؛ مسئول ثبت‌نام",
+    "cat": "campus",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "add/drop deadline",
+    "pos": "noun",
+    "ipa": "/ˌæd ˈdrɑp ˌdɛdlaɪn/",
+    "def": "the last day to add or drop courses without penalty",
+    "example": "The add/drop deadline is Friday, so decide about the chemistry class soon.",
+    "syn": [
+      "drop deadline",
+      "registration deadline"
+    ],
+    "colloc": [
+      "miss the add/drop deadline",
+      "before the add/drop deadline"
+    ],
+    "fa": "مهلت حذف و اضافه",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "audit a class",
+    "pos": "phrase",
+    "ipa": "/ˌɔdɪt ə ˈklæs/",
+    "def": "to attend a class without receiving credit or a grade",
+    "example": "He decided to audit a class in philosophy just for personal interest.",
+    "syn": [
+      "sit in on a class",
+      "attend as an auditor"
+    ],
+    "colloc": [
+      "audit a class for free",
+      "permission to audit a class"
+    ],
+    "fa": "مستمع آزاد شدن در یک کلاس",
+    "cat": "campus",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "midterm",
+    "pos": "noun",
+    "ipa": "/ˈmɪdtɝm/",
+    "def": "an exam given in the middle of a semester",
+    "example": "The biology midterm will cover chapters one through six of the textbook.",
+    "syn": [
+      "midterm exam",
+      "mid-semester exam"
+    ],
+    "colloc": [
+      "study for a midterm",
+      "take a midterm",
+      "midterm grade"
+    ],
+    "fa": "امتحان میان‌ترم",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "GPA",
+    "pos": "noun",
+    "ipa": "/ˌdʒi pi ˈeɪ/",
+    "def": "grade point average; the average of a student's grades",
+    "example": "You need a GPA of at least 3.0 to keep the scholarship.",
+    "syn": [
+      "grade point average",
+      "average"
+    ],
+    "colloc": [
+      "maintain a GPA",
+      "cumulative GPA",
+      "raise your GPA"
+    ],
+    "fa": "معدل کل",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "major",
+    "pos": "noun",
+    "ipa": "/ˈmeɪdʒɚ/",
+    "def": "the main subject a student studies for a degree",
+    "example": "Her major is environmental science, but she also takes many economics courses.",
+    "syn": [
+      "field of study",
+      "concentration"
+    ],
+    "colloc": [
+      "declare a major",
+      "change your major",
+      "double major"
+    ],
+    "fa": "رشته اصلی",
+    "cat": "campus",
+    "level": "A2",
+    "register": "neutral"
+  },
+  {
+    "word": "elective",
+    "pos": "noun",
+    "ipa": "/ɪˈlɛktɪv/",
+    "def": "a course that a student chooses rather than is required to take",
+    "example": "I took an elective in film studies to balance my heavy engineering schedule.",
+    "syn": [
+      "optional course",
+      "option"
+    ],
+    "colloc": [
+      "take an elective",
+      "free elective",
+      "elective course"
+    ],
+    "fa": "درس اختیاری",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "tuition",
+    "pos": "noun",
+    "ipa": "/tuˈɪʃən/",
+    "def": "money paid to a university for teaching",
+    "example": "Tuition increased by five percent this year, so many students applied for loans.",
+    "syn": [
+      "fees",
+      "tuition fees"
+    ],
+    "colloc": [
+      "pay tuition",
+      "tuition increase",
+      "tuition fees"
+    ],
+    "fa": "شهریه",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "financial aid",
+    "pos": "noun",
+    "ipa": "/faɪˌnænʃəl ˈeɪd/",
+    "def": "money given or lent to students to help pay for university",
+    "example": "Most students at this college receive some form of financial aid.",
+    "syn": [
+      "funding",
+      "student aid"
+    ],
+    "colloc": [
+      "apply for financial aid",
+      "financial aid office",
+      "receive financial aid"
+    ],
+    "fa": "کمک‌هزینه تحصیلی؛ وام و کمک مالی دانشجویی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "dormitory",
+    "pos": "noun",
+    "ipa": "/ˈdɔrmɪtɔri/",
+    "def": "a university building where students live",
+    "example": "First-year students are required to live in a dormitory on campus.",
+    "syn": [
+      "dorm",
+      "residence hall"
+    ],
+    "colloc": [
+      "live in a dormitory",
+      "dormitory room",
+      "student dormitory"
+    ],
+    "fa": "خوابگاه",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "academic advisor",
+    "pos": "noun",
+    "ipa": "/ˌækəˌdɛmɪk ədˈvaɪzɚ/",
+    "def": "a staff member who helps students plan courses and degrees",
+    "example": "My academic advisor helped me plan which courses to take next year.",
+    "syn": [
+      "advisor",
+      "counselor"
+    ],
+    "colloc": [
+      "meet with your academic advisor",
+      "assigned academic advisor"
+    ],
+    "fa": "مشاور تحصیلی؛ استاد راهنمای آموزشی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "enroll",
+    "pos": "verb",
+    "ipa": "/ɪnˈroʊl/",
+    "def": "to officially register for a course or at a school",
+    "example": "More than three hundred students enrolled in the introductory psychology course.",
+    "syn": [
+      "register",
+      "sign up"
+    ],
+    "colloc": [
+      "enroll in",
+      "enroll at",
+      "fully enrolled"
+    ],
+    "fa": "ثبت‌نام کردن",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "plagiarism",
+    "pos": "noun",
+    "ipa": "/ˈpleɪdʒərɪzəm/",
+    "def": "using someone else's words or ideas without giving credit",
+    "example": "Plagiarism can lead to a failing grade or even suspension from the university.",
+    "syn": [
+      "copying",
+      "academic dishonesty"
+    ],
+    "colloc": [
+      "commit plagiarism",
+      "accused of plagiarism",
+      "avoid plagiarism"
+    ],
+    "fa": "سرقت علمی؛ سرقت ادبی",
+    "cat": "campus",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "lab report",
+    "pos": "noun",
+    "ipa": "/ˈlæb rɪˌpɔrt/",
+    "def": "a written account of an experiment and its results",
+    "example": "Each lab report must include a hypothesis, methods, results, and a conclusion.",
+    "syn": [
+      "laboratory report",
+      "experiment write-up"
+    ],
+    "colloc": [
+      "write a lab report",
+      "submit a lab report",
+      "lab report due"
+    ],
+    "fa": "گزارش آزمایشگاه",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "seminar",
+    "pos": "noun",
+    "ipa": "/ˈsɛmɪnɑr/",
+    "def": "a small class where students discuss a topic with a teacher",
+    "example": "In the graduate seminar, each student leads one discussion during the term.",
+    "syn": [
+      "discussion class",
+      "workshop"
+    ],
+    "colloc": [
+      "attend a seminar",
+      "graduate seminar",
+      "seminar discussion"
+    ],
+    "fa": "سمینار؛ کلاس بحث گروهی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "credit hour",
+    "pos": "noun",
+    "ipa": "/ˈkrɛdɪt ˌaʊɚ/",
+    "def": "a unit that measures the amount of academic work in a course",
+    "example": "Full-time students must take at least twelve credit hours per semester.",
+    "syn": [
+      "credit",
+      "unit"
+    ],
+    "colloc": [
+      "earn credit hours",
+      "three credit hours",
+      "credit hour requirement"
+    ],
+    "fa": "واحد درسی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "freshman",
+    "pos": "noun",
+    "ipa": "/ˈfrɛʃmən/",
+    "def": "a student in the first year of college or high school",
+    "example": "As a freshman, he found the large lecture halls a little overwhelming.",
+    "syn": [
+      "first-year student",
+      "first-year"
+    ],
+    "colloc": [
+      "freshman year",
+      "incoming freshman",
+      "freshman orientation"
+    ],
+    "fa": "دانشجوی سال اول",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "undergraduate",
+    "pos": "noun",
+    "ipa": "/ˌʌndɚˈɡrædʒuət/",
+    "def": "a university student studying for a first degree",
+    "example": "Undergraduates can apply to work as research assistants in the biology lab.",
+    "syn": [
+      "student",
+      "bachelor's student"
+    ],
+    "colloc": [
+      "undergraduate degree",
+      "undergraduate student",
+      "undergraduate program"
+    ],
+    "fa": "دانشجوی کارشناسی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "thesis",
+    "pos": "noun",
+    "ipa": "/ˈθisɪs/",
+    "def": "a long piece of research writing completed for a degree",
+    "example": "She spent two years writing her master's thesis on coastal erosion.",
+    "syn": [
+      "dissertation",
+      "research paper"
+    ],
+    "colloc": [
+      "write a thesis",
+      "master's thesis",
+      "thesis advisor"
+    ],
+    "fa": "پایان‌نامه",
+    "cat": "campus",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "dean",
+    "pos": "noun",
+    "ipa": "/din/",
+    "def": "the head of a faculty or college at a university",
+    "example": "The dean announced new funding for student research at the faculty meeting.",
+    "syn": [
+      "faculty head",
+      "head"
+    ],
+    "colloc": [
+      "dean of students",
+      "dean's list",
+      "dean's office"
+    ],
+    "fa": "رئیس دانشکده",
+    "cat": "campus",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "waitlist",
+    "pos": "noun",
+    "ipa": "/ˈweɪtlɪst/",
+    "def": "a list of students waiting for a place in a full course",
+    "example": "The class was full, so I put my name on the waitlist.",
+    "syn": [
+      "waiting list",
+      "standby list"
+    ],
+    "colloc": [
+      "on the waitlist",
+      "join the waitlist",
+      "waitlist position"
+    ],
+    "fa": "فهرست انتظار",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "study group",
+    "pos": "noun",
+    "ipa": "/ˈstʌdi ˌɡrup/",
+    "def": "a small group of students who meet to study together",
+    "example": "Our study group meets in the library every Tuesday before the quiz.",
+    "syn": [
+      "study session",
+      "review group"
+    ],
+    "colloc": [
+      "join a study group",
+      "form a study group",
+      "study group meeting"
+    ],
+    "fa": "گروه مطالعه؛ گروه درسی",
+    "cat": "campus",
+    "level": "A2",
+    "register": "neutral"
+  },
+  {
+    "word": "orientation",
+    "pos": "noun",
+    "ipa": "/ˌɔriənˈteɪʃən/",
+    "def": "an event that introduces new students to the university",
+    "example": "During orientation, new students tour the campus and meet their advisors.",
+    "syn": [
+      "induction",
+      "introduction"
+    ],
+    "colloc": [
+      "new student orientation",
+      "attend orientation",
+      "orientation week"
+    ],
+    "fa": "برنامه آشنایی؛ جلسه توجیهی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "transfer credits",
+    "pos": "noun",
+    "ipa": "/ˈtrænsfɚ ˌkrɛdɪts/",
+    "def": "credits earned at one school and accepted by another",
+    "example": "The university accepted most of my transfer credits from the community college.",
+    "syn": [
+      "credit transfer",
+      "transferred credits"
+    ],
+    "colloc": [
+      "accept transfer credits",
+      "evaluate transfer credits"
+    ],
+    "fa": "واحدهای انتقالی",
+    "cat": "campus",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "pass/fail",
+    "pos": "adjective",
+    "ipa": "/ˌpæs ˈfeɪl/",
+    "def": "graded only as passing or failing, without a letter grade",
+    "example": "Students may take one elective each semester on a pass/fail basis.",
+    "syn": [
+      "credit/no credit",
+      "ungraded"
+    ],
+    "colloc": [
+      "take a course pass/fail",
+      "pass/fail basis",
+      "pass/fail option"
+    ],
+    "fa": "قبول/مردود (بدون نمره)",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "tutor",
+    "pos": "noun",
+    "ipa": "/ˈtutɚ/",
+    "def": "a person who gives individual or small-group teaching",
+    "example": "The writing center has tutors who can help you revise your essays.",
+    "syn": [
+      "instructor",
+      "coach"
+    ],
+    "colloc": [
+      "writing tutor",
+      "private tutor",
+      "peer tutor"
+    ],
+    "fa": "معلم خصوصی؛ مربی آموزشی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "student union",
+    "pos": "noun",
+    "ipa": "/ˌstudənt ˈjunjən/",
+    "def": "a campus building with services and social spaces for students",
+    "example": "Let's meet at the café in the student union after the lecture.",
+    "syn": [
+      "student center",
+      "union building"
+    ],
+    "colloc": [
+      "student union building",
+      "student union café"
+    ],
+    "fa": "مرکز دانشجویی؛ ساختمان رفاه دانشجویی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "scholarship",
+    "pos": "noun",
+    "ipa": "/ˈskɑlɚʃɪp/",
+    "def": "money given to a student to help pay for education",
+    "example": "She received a scholarship that covers half of her tuition each year.",
+    "syn": [
+      "grant",
+      "bursary"
+    ],
+    "colloc": [
+      "apply for a scholarship",
+      "win a scholarship",
+      "full scholarship"
+    ],
+    "fa": "بورسیه تحصیلی",
+    "cat": "campus",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "conduct research",
+    "pos": "phrase",
+    "ipa": "/kənˌdʌkt ˈrisɝtʃ/",
+    "def": "to carry out a systematic study to discover new information",
+    "example": "The team will conduct research on how social media affects sleep habits.",
+    "syn": [
+      "do research",
+      "carry out research"
+    ],
+    "colloc": [
+      "conduct research on",
+      "conduct extensive research",
+      "conduct field research"
+    ],
+    "fa": "تحقیق انجام دادن؛ پژوهش کردن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "draw a conclusion",
+    "pos": "phrase",
+    "ipa": "/ˌdrɔ ə kənˈkluʒən/",
+    "def": "to decide something is true after considering the evidence",
+    "example": "It is too early to draw a conclusion from such a small sample.",
+    "syn": [
+      "conclude",
+      "infer"
+    ],
+    "colloc": [
+      "draw a conclusion from",
+      "draw the wrong conclusion",
+      "draw a firm conclusion"
+    ],
+    "fa": "نتیجه‌گیری کردن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "play a crucial role",
+    "pos": "phrase",
+    "ipa": "/ˌpleɪ ə ˈkruʃəl ˈroʊl/",
+    "def": "to be extremely important in making something happen",
+    "example": "Bees play a crucial role in pollinating many of the crops we eat.",
+    "syn": [
+      "be essential",
+      "be vital"
+    ],
+    "colloc": [
+      "play a crucial role in",
+      "continue to play a crucial role"
+    ],
+    "fa": "نقش حیاتی ایفا کردن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "raise awareness",
+    "pos": "phrase",
+    "ipa": "/ˌreɪz əˈwɛrnəs/",
+    "def": "to help people know more about a problem or issue",
+    "example": "The student club organized a campaign to raise awareness about food waste on campus.",
+    "syn": [
+      "inform",
+      "educate"
+    ],
+    "colloc": [
+      "raise awareness of",
+      "raise public awareness",
+      "help raise awareness"
+    ],
+    "fa": "آگاهی‌رسانی کردن؛ افزایش آگاهی",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "take into account",
+    "pos": "phrase",
+    "ipa": "/ˌteɪk ˌɪntu əˈkaʊnt/",
+    "def": "to consider something when making a decision or judgment",
+    "example": "Researchers must take into account differences in age and income among participants.",
+    "syn": [
+      "consider",
+      "allow for"
+    ],
+    "colloc": [
+      "take into account the fact",
+      "fail to take into account",
+      "take everything into account"
+    ],
+    "fa": "در نظر گرفتن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "make a distinction",
+    "pos": "phrase",
+    "ipa": "/ˌmeɪk ə dɪˈstɪŋkʃən/",
+    "def": "to recognize or show the difference between two things",
+    "example": "The author makes a distinction between weather and climate in the first chapter.",
+    "syn": [
+      "distinguish",
+      "differentiate"
+    ],
+    "colloc": [
+      "make a distinction between",
+      "make a clear distinction",
+      "important distinction"
+    ],
+    "fa": "تمایز قائل شدن",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "pose a threat",
+    "pos": "phrase",
+    "ipa": "/ˌpoʊz ə ˈθrɛt/",
+    "def": "to be a possible danger to something",
+    "example": "Invasive species pose a threat to native plants and animals in the region.",
+    "syn": [
+      "endanger",
+      "threaten"
+    ],
+    "colloc": [
+      "pose a threat to",
+      "pose a serious threat",
+      "pose a significant threat"
+    ],
+    "fa": "تهدید به شمار آمدن؛ خطر ایجاد کردن",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "reach a consensus",
+    "pos": "phrase",
+    "ipa": "/ˌritʃ ə kənˈsɛnsəs/",
+    "def": "to come to an agreement accepted by everyone in a group",
+    "example": "After a long discussion, the committee finally reached a consensus on the new policy.",
+    "syn": [
+      "agree",
+      "come to an agreement"
+    ],
+    "colloc": [
+      "reach a consensus on",
+      "fail to reach a consensus",
+      "reach a general consensus"
+    ],
+    "fa": "به اجماع رسیدن",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "carry out an experiment",
+    "pos": "phrase",
+    "ipa": "/ˌkæri ˌaʊt ən ɪkˈspɛrɪmənt/",
+    "def": "to perform a scientific test to discover or prove something",
+    "example": "The students carried out an experiment to measure the effect of light on plant growth.",
+    "syn": [
+      "conduct an experiment",
+      "perform an experiment"
+    ],
+    "colloc": [
+      "carry out an experiment on",
+      "carry out a series of experiments"
+    ],
+    "fa": "آزمایش انجام دادن",
+    "cat": "collocation",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "collect data",
+    "pos": "phrase",
+    "ipa": "/kəˌlɛkt ˈdeɪtə/",
+    "def": "to gather information for analysis",
+    "example": "We collected data through online questionnaires and face-to-face interviews.",
+    "syn": [
+      "gather data",
+      "compile data"
+    ],
+    "colloc": [
+      "collect data on",
+      "collect data from",
+      "systematically collect data"
+    ],
+    "fa": "داده جمع‌آوری کردن",
+    "cat": "collocation",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "shed light on",
+    "pos": "phrase",
+    "ipa": "/ˌʃɛd ˈlaɪt ɑn/",
+    "def": "to help explain something or make it clearer",
+    "example": "New fossil discoveries may shed light on how early humans migrated out of Africa.",
+    "syn": [
+      "clarify",
+      "illuminate"
+    ],
+    "colloc": [
+      "shed new light on",
+      "shed some light on",
+      "help shed light on"
+    ],
+    "fa": "روشن کردن؛ پرتو افکندن بر",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "have an impact on",
+    "pos": "phrase",
+    "ipa": "/ˌhæv ən ˈɪmpækt ɑn/",
+    "def": "to have a strong effect on something or someone",
+    "example": "Part-time jobs can have an impact on students' academic performance.",
+    "syn": [
+      "affect",
+      "influence"
+    ],
+    "colloc": [
+      "have a significant impact on",
+      "have a major impact on",
+      "have a negative impact on"
+    ],
+    "fa": "تأثیر گذاشتن بر",
+    "cat": "collocation",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "address an issue",
+    "pos": "phrase",
+    "ipa": "/əˌdrɛs ən ˈɪʃu/",
+    "def": "to start dealing with a problem",
+    "example": "The university created a task force to address the issue of student housing costs.",
+    "syn": [
+      "tackle",
+      "deal with"
+    ],
+    "colloc": [
+      "address the issue of",
+      "directly address an issue",
+      "fail to address an issue"
+    ],
+    "fa": "به مسئله‌ای پرداختن؛ رسیدگی کردن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "meet the requirements",
+    "pos": "phrase",
+    "ipa": "/ˌmit ðə rɪˈkwaɪɚmənts/",
+    "def": "to have or do what is officially needed",
+    "example": "Applicants who do not meet the requirements will not be considered for the program.",
+    "syn": [
+      "satisfy the requirements",
+      "fulfill the criteria"
+    ],
+    "colloc": [
+      "meet the minimum requirements",
+      "meet the requirements for",
+      "fail to meet the requirements"
+    ],
+    "fa": "شرایط لازم را داشتن؛ الزامات را برآورده کردن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "bear in mind",
+    "pos": "phrase",
+    "ipa": "/ˌbɛr ɪn ˈmaɪnd/",
+    "def": "to remember and consider something important",
+    "example": "Bear in mind that the library closes early during the holiday break.",
+    "syn": [
+      "remember",
+      "keep in mind"
+    ],
+    "colloc": [
+      "bear in mind that",
+      "always bear in mind",
+      "worth bearing in mind"
+    ],
+    "fa": "در نظر داشتن؛ به خاطر داشتن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "make progress",
+    "pos": "phrase",
+    "ipa": "/ˌmeɪk ˈprɑɡrɛs/",
+    "def": "to improve or move closer to achieving something",
+    "example": "She made steady progress in her academic writing over the semester.",
+    "syn": [
+      "advance",
+      "improve"
+    ],
+    "colloc": [
+      "make significant progress",
+      "make steady progress",
+      "make progress toward"
+    ],
+    "fa": "پیشرفت کردن",
+    "cat": "collocation",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "place emphasis on",
+    "pos": "phrase",
+    "ipa": "/ˌpleɪs ˈɛmfəsɪs ɑn/",
+    "def": "to treat something as especially important",
+    "example": "This program places emphasis on practical experience as well as theory.",
+    "syn": [
+      "emphasize",
+      "stress"
+    ],
+    "colloc": [
+      "place great emphasis on",
+      "place more emphasis on",
+      "place too much emphasis on"
+    ],
+    "fa": "تأکید کردن بر؛ اهمیت دادن به",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "take measures",
+    "pos": "phrase",
+    "ipa": "/ˌteɪk ˈmɛʒɚz/",
+    "def": "to take official action to deal with a problem",
+    "example": "The city took measures to reduce air pollution during the winter months.",
+    "syn": [
+      "take steps",
+      "take action"
+    ],
+    "colloc": [
+      "take measures to",
+      "take strict measures",
+      "take preventive measures"
+    ],
+    "fa": "اقدامات لازم را انجام دادن؛ تدابیری اتخاذ کردن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "provide evidence",
+    "pos": "phrase",
+    "ipa": "/prəˌvaɪd ˈɛvɪdəns/",
+    "def": "to give facts or information that support a claim",
+    "example": "The study provides evidence that regular exercise improves memory in older adults.",
+    "syn": [
+      "support",
+      "demonstrate"
+    ],
+    "colloc": [
+      "provide evidence for",
+      "provide strong evidence",
+      "provide further evidence"
+    ],
+    "fa": "شواهد ارائه کردن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "draw attention to",
+    "pos": "phrase",
+    "ipa": "/ˌdrɔ əˈtɛnʃən tu/",
+    "def": "to make people notice something",
+    "example": "The report draws attention to the lack of affordable housing near campus.",
+    "syn": [
+      "highlight",
+      "point out"
+    ],
+    "colloc": [
+      "draw attention to the fact",
+      "draw public attention to",
+      "draw attention away from"
+    ],
+    "fa": "توجه را جلب کردن به",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "widely accepted",
+    "pos": "phrase",
+    "ipa": "/ˌwaɪdli əkˈsɛptɪd/",
+    "def": "believed or agreed to by most people",
+    "example": "It is now widely accepted that human activity contributes to climate change.",
+    "syn": [
+      "generally accepted",
+      "commonly held"
+    ],
+    "colloc": [
+      "widely accepted theory",
+      "widely accepted view",
+      "become widely accepted"
+    ],
+    "fa": "به‌طور گسترده پذیرفته‌شده",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "closely related",
+    "pos": "phrase",
+    "ipa": "/ˌkloʊsli rɪˈleɪtɪd/",
+    "def": "strongly connected or very similar",
+    "example": "Wolves and domestic dogs are closely related species.",
+    "syn": [
+      "strongly linked",
+      "intimately connected"
+    ],
+    "colloc": [
+      "closely related to",
+      "closely related species",
+      "closely related issues"
+    ],
+    "fa": "ارتباط نزدیک داشتن؛ نزدیک به هم",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "key factor",
+    "pos": "phrase",
+    "ipa": "/ˌki ˈfæktɚ/",
+    "def": "a very important thing that influences a result",
+    "example": "Access to clean water is a key factor in public health.",
+    "syn": [
+      "main factor",
+      "major influence"
+    ],
+    "colloc": [
+      "a key factor in",
+      "one key factor",
+      "key factor behind"
+    ],
+    "fa": "عامل کلیدی",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "make a contribution",
+    "pos": "phrase",
+    "ipa": "/ˌmeɪk ə ˌkɑntrɪˈbjuʃən/",
+    "def": "to help achieve or provide something",
+    "example": "Every member is expected to make a contribution to the group presentation.",
+    "syn": [
+      "contribute",
+      "play a part"
+    ],
+    "colloc": [
+      "make a significant contribution",
+      "make a contribution to",
+      "make a valuable contribution"
+    ],
+    "fa": "سهم داشتن؛ کمک کردن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "draw a comparison",
+    "pos": "phrase",
+    "ipa": "/ˌdrɔ ə kəmˈpærɪsən/",
+    "def": "to show how two things are similar or different",
+    "example": "The lecturer drew a comparison between ancient Rome and modern democracies.",
+    "syn": [
+      "compare",
+      "contrast"
+    ],
+    "colloc": [
+      "draw a comparison between",
+      "draw a direct comparison",
+      "draw an interesting comparison"
+    ],
+    "fa": "مقایسه کردن؛ مقایسه‌ای انجام دادن",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "give rise to",
+    "pos": "phrase",
+    "ipa": "/ˌɡɪv ˈraɪz tu/",
+    "def": "to cause something to happen or exist",
+    "example": "The invention of the printing press gave rise to new forms of literature.",
+    "syn": [
+      "cause",
+      "lead to"
+    ],
+    "colloc": [
+      "give rise to concern",
+      "give rise to problems",
+      "give rise to questions"
+    ],
+    "fa": "موجب شدن؛ به وجود آوردن",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "take advantage of",
+    "pos": "phrase",
+    "ipa": "/ˌteɪk ədˈvæntɪdʒ əv/",
+    "def": "to use an opportunity or resource well",
+    "example": "Students should take advantage of the free tutoring services on campus.",
+    "syn": [
+      "make use of",
+      "exploit"
+    ],
+    "colloc": [
+      "take full advantage of",
+      "take advantage of the opportunity"
+    ],
+    "fa": "استفاده کردن از؛ بهره بردن از",
+    "cat": "collocation",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "pay attention to",
+    "pos": "phrase",
+    "ipa": "/ˌpeɪ əˈtɛnʃən tu/",
+    "def": "to watch, listen to, or think about something carefully",
+    "example": "Pay attention to the examples the professor gives during the lecture.",
+    "syn": [
+      "focus on",
+      "notice"
+    ],
+    "colloc": [
+      "pay close attention to",
+      "pay more attention to",
+      "pay careful attention to"
+    ],
+    "fa": "توجه کردن به",
+    "cat": "collocation",
+    "level": "A2",
+    "register": "neutral"
+  },
+  {
+    "word": "conduct a survey",
+    "pos": "phrase",
+    "ipa": "/kənˌdʌkt ə ˈsɝveɪ/",
+    "def": "to ask many people questions to collect information",
+    "example": "We conducted a survey of two hundred students about their study habits.",
+    "syn": [
+      "carry out a survey",
+      "poll"
+    ],
+    "colloc": [
+      "conduct a survey of",
+      "conduct an online survey",
+      "conduct a nationwide survey"
+    ],
+    "fa": "نظرسنجی انجام دادن؛ پیمایش انجام دادن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "the vast majority",
+    "pos": "phrase",
+    "ipa": "/ðə ˌvæst məˈdʒɔrəti/",
+    "def": "almost all of a group of people or things",
+    "example": "The vast majority of participants said they preferred online exams.",
+    "syn": [
+      "most",
+      "nearly all"
+    ],
+    "colloc": [
+      "the vast majority of",
+      "the vast majority of cases"
+    ],
+    "fa": "اکثریت قریب به اتفاق",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "fall short of",
+    "pos": "phrase",
+    "ipa": "/ˌfɔl ˈʃɔrt əv/",
+    "def": "to fail to reach a standard, goal, or expected amount",
+    "example": "The fundraising campaign fell short of its goal by about ten percent.",
+    "syn": [
+      "fail to meet",
+      "miss"
+    ],
+    "colloc": [
+      "fall short of expectations",
+      "fall short of the target",
+      "fall short of the goal"
+    ],
+    "fa": "کمتر از حد انتظار بودن؛ به هدف نرسیدن",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "neutral"
+  },
+  {
+    "word": "set a goal",
+    "pos": "phrase",
+    "ipa": "/ˌsɛt ə ˈɡoʊl/",
+    "def": "to decide on something you want to achieve",
+    "example": "Set a goal of reading two academic articles every week this semester.",
+    "syn": [
+      "set a target",
+      "aim"
+    ],
+    "colloc": [
+      "set a realistic goal",
+      "set a long-term goal",
+      "set clear goals"
+    ],
+    "fa": "هدف تعیین کردن",
+    "cat": "collocation",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "deliver a lecture",
+    "pos": "phrase",
+    "ipa": "/dɪˌlɪvɚ ə ˈlɛktʃɚ/",
+    "def": "to give a formal talk to an audience, especially students",
+    "example": "A visiting professor will deliver a lecture on renewable energy tomorrow evening.",
+    "syn": [
+      "give a lecture",
+      "give a talk"
+    ],
+    "colloc": [
+      "deliver a lecture on",
+      "deliver a guest lecture",
+      "deliver the opening lecture"
+    ],
+    "fa": "سخنرانی کردن؛ درس ارائه دادن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "critical thinking",
+    "pos": "phrase",
+    "ipa": "/ˌkrɪtɪkəl ˈθɪŋkɪŋ/",
+    "def": "the ability to analyze information carefully and judge it fairly",
+    "example": "This course aims to develop critical thinking through debates and case studies.",
+    "syn": [
+      "analytical thinking",
+      "reasoning"
+    ],
+    "colloc": [
+      "critical thinking skills",
+      "develop critical thinking",
+      "encourage critical thinking"
+    ],
+    "fa": "تفکر انتقادی",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "in-depth analysis",
+    "pos": "phrase",
+    "ipa": "/ˌɪn ˌdɛpθ əˈnæləsɪs/",
+    "def": "a very detailed and thorough examination of something",
+    "example": "The final paper requires an in-depth analysis of one historical event.",
+    "syn": [
+      "detailed analysis",
+      "thorough examination"
+    ],
+    "colloc": [
+      "provide an in-depth analysis",
+      "conduct an in-depth analysis"
+    ],
+    "fa": "تحلیل عمیق؛ تحلیل جامع",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "test a hypothesis",
+    "pos": "phrase",
+    "ipa": "/ˌtɛst ə haɪˈpɑθəsɪs/",
+    "def": "to check whether a proposed explanation is correct",
+    "example": "Scientists design controlled experiments to test a hypothesis.",
+    "syn": [
+      "verify a theory",
+      "examine a claim"
+    ],
+    "colloc": [
+      "test a hypothesis experimentally",
+      "test the hypothesis that"
+    ],
+    "fa": "فرضیه را آزمودن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "come into effect",
+    "pos": "phrase",
+    "ipa": "/ˌkʌm ˌɪntu ɪˈfɛkt/",
+    "def": "to start to apply officially, especially a law or rule",
+    "example": "The new attendance policy will come into effect at the start of the fall semester.",
+    "syn": [
+      "take effect",
+      "become valid"
+    ],
+    "colloc": [
+      "come into effect immediately",
+      "come into effect next year"
+    ],
+    "fa": "اجرایی شدن؛ لازم‌الاجرا شدن",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "make an assumption",
+    "pos": "phrase",
+    "ipa": "/ˌmeɪk ən əˈsʌmpʃən/",
+    "def": "to accept something as true without proof",
+    "example": "Economists often make an assumption that people act rationally.",
+    "syn": [
+      "assume",
+      "presume"
+    ],
+    "colloc": [
+      "make an assumption about",
+      "make a false assumption",
+      "make the assumption that"
+    ],
+    "fa": "فرض کردن؛ پیش‌فرض گرفتن",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "rapidly growing",
+    "pos": "phrase",
+    "ipa": "/ˌræpɪdli ˈɡroʊɪŋ/",
+    "def": "increasing in size or number very quickly",
+    "example": "Data science is a rapidly growing field with many job opportunities for graduates.",
+    "syn": [
+      "fast-growing",
+      "booming"
+    ],
+    "colloc": [
+      "rapidly growing population",
+      "rapidly growing field",
+      "rapidly growing demand"
+    ],
+    "fa": "در حال رشد سریع",
+    "cat": "collocation",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "a growing body of evidence",
+    "pos": "phrase",
+    "ipa": "/ə ˌɡroʊɪŋ ˌbɑdi əv ˈɛvɪdəns/",
+    "def": "an increasing amount of research supporting an idea",
+    "example": "A growing body of evidence suggests that bilingualism benefits cognitive development.",
+    "syn": [
+      "increasing evidence",
+      "mounting evidence"
+    ],
+    "colloc": [
+      "a growing body of evidence suggests",
+      "a growing body of evidence shows"
+    ],
+    "fa": "شواهد رو به افزایش",
+    "cat": "collocation",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "figure out",
+    "pos": "phrasal verb",
+    "ipa": "/ˌfɪɡjɚ ˈaʊt/",
+    "def": "to understand or solve something after thinking about it",
+    "example": "It took me an hour to figure out how to use the statistics software.",
+    "syn": [
+      "work out",
+      "solve"
+    ],
+    "colloc": [
+      "figure out how",
+      "figure out why",
+      "try to figure out"
+    ],
+    "fa": "فهمیدن؛ سر درآوردن از",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "come up with",
+    "pos": "phrasal verb",
+    "ipa": "/ˌkʌm ˈʌp wɪð/",
+    "def": "to think of an idea, plan, or solution",
+    "example": "Our group needs to come up with a topic for the final presentation.",
+    "syn": [
+      "think of",
+      "devise"
+    ],
+    "colloc": [
+      "come up with an idea",
+      "come up with a solution",
+      "come up with a plan"
+    ],
+    "fa": "به فکر رسیدن؛ ارائه دادن (ایده)",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "catch up on",
+    "pos": "phrasal verb",
+    "ipa": "/ˌkætʃ ˈʌp ɑn/",
+    "def": "to do something you did not have time to do earlier",
+    "example": "I spent the weekend catching up on the readings I missed while I was sick.",
+    "syn": [
+      "make up for",
+      "get through"
+    ],
+    "colloc": [
+      "catch up on reading",
+      "catch up on work",
+      "catch up on sleep"
+    ],
+    "fa": "عقب‌ماندگی را جبران کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "run out of",
+    "pos": "phrasal verb",
+    "ipa": "/ˌrʌn ˈaʊt əv/",
+    "def": "to use all of something so that none is left",
+    "example": "We ran out of time before we could discuss the last question.",
+    "syn": [
+      "use up",
+      "exhaust"
+    ],
+    "colloc": [
+      "run out of time",
+      "run out of money",
+      "run out of ideas"
+    ],
+    "fa": "تمام کردن؛ کم آوردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "put off",
+    "pos": "phrasal verb",
+    "ipa": "/ˌpʊt ˈɔf/",
+    "def": "to delay doing something until a later time",
+    "example": "Don't put off writing your essay until the night before it is due.",
+    "syn": [
+      "postpone",
+      "delay"
+    ],
+    "colloc": [
+      "put off a decision",
+      "put off studying",
+      "keep putting off"
+    ],
+    "fa": "به تعویق انداختن؛ عقب انداختن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "look into",
+    "pos": "phrasal verb",
+    "ipa": "/ˌlʊk ˈɪntu/",
+    "def": "to investigate or examine something",
+    "example": "The department promised to look into the students' complaints about the online portal.",
+    "syn": [
+      "investigate",
+      "examine"
+    ],
+    "colloc": [
+      "look into the matter",
+      "look into a problem",
+      "look into options"
+    ],
+    "fa": "بررسی کردن؛ پیگیری کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "point out",
+    "pos": "phrasal verb",
+    "ipa": "/ˌpɔɪnt ˈaʊt/",
+    "def": "to tell someone about a fact or mention something important",
+    "example": "The professor pointed out several errors in the way I cited my sources.",
+    "syn": [
+      "mention",
+      "indicate"
+    ],
+    "colloc": [
+      "point out that",
+      "point out a mistake",
+      "be quick to point out"
+    ],
+    "fa": "اشاره کردن؛ خاطرنشان کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "carry on",
+    "pos": "phrasal verb",
+    "ipa": "/ˌkæri ˈɑn/",
+    "def": "to continue doing something",
+    "example": "Please carry on with the experiment while I check the other groups.",
+    "syn": [
+      "continue",
+      "proceed"
+    ],
+    "colloc": [
+      "carry on with",
+      "carry on working",
+      "carry on as usual"
+    ],
+    "fa": "ادامه دادن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "drop out",
+    "pos": "phrasal verb",
+    "ipa": "/ˌdrɑp ˈaʊt/",
+    "def": "to leave school, a course, or an activity before finishing",
+    "example": "He dropped out of the program after his first year to start a business.",
+    "syn": [
+      "withdraw",
+      "quit"
+    ],
+    "colloc": [
+      "drop out of school",
+      "drop out of college",
+      "drop out of a course"
+    ],
+    "fa": "ترک تحصیل کردن؛ انصراف دادن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "turn in",
+    "pos": "phrasal verb",
+    "ipa": "/ˌtɝn ˈɪn/",
+    "def": "to give completed work to a teacher",
+    "example": "Please turn in your lab reports at the beginning of Friday's class.",
+    "syn": [
+      "submit",
+      "hand in"
+    ],
+    "colloc": [
+      "turn in an assignment",
+      "turn in homework",
+      "turn in on time"
+    ],
+    "fa": "تحویل دادن (تکلیف)",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "hand out",
+    "pos": "phrasal verb",
+    "ipa": "/ˌhænd ˈaʊt/",
+    "def": "to give something to each person in a group",
+    "example": "The teaching assistant handed out the exam papers at exactly nine o'clock.",
+    "syn": [
+      "distribute",
+      "give out"
+    ],
+    "colloc": [
+      "hand out worksheets",
+      "hand out copies",
+      "hand out flyers"
+    ],
+    "fa": "پخش کردن؛ توزیع کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "go over",
+    "pos": "phrasal verb",
+    "ipa": "/ˌɡoʊ ˈoʊvɚ/",
+    "def": "to examine or review something carefully",
+    "example": "Let's go over the main points from last week's lecture before the quiz.",
+    "syn": [
+      "review",
+      "check"
+    ],
+    "colloc": [
+      "go over notes",
+      "go over the material",
+      "go over the answers"
+    ],
+    "fa": "مرور کردن؛ بررسی کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "brush up on",
+    "pos": "phrasal verb",
+    "ipa": "/ˌbrʌʃ ˈʌp ɑn/",
+    "def": "to practice and improve a skill you have partly forgotten",
+    "example": "I need to brush up on my calculus before taking the physics course.",
+    "syn": [
+      "review",
+      "refresh"
+    ],
+    "colloc": [
+      "brush up on skills",
+      "brush up on grammar",
+      "brush up on your knowledge"
+    ],
+    "fa": "دوباره تمرین کردن؛ تقویت کردن (مهارت)",
+    "cat": "phrasal",
+    "level": "B2",
+    "register": "informal"
+  },
+  {
+    "word": "fall behind",
+    "pos": "phrasal verb",
+    "ipa": "/ˌfɔl bɪˈhaɪnd/",
+    "def": "to fail to keep up with work or with others",
+    "example": "If you miss several classes, you may fall behind in the course.",
+    "syn": [
+      "lag",
+      "trail"
+    ],
+    "colloc": [
+      "fall behind with",
+      "fall behind schedule",
+      "fall behind in class"
+    ],
+    "fa": "عقب افتادن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "sign up for",
+    "pos": "phrasal verb",
+    "ipa": "/ˌsaɪn ˈʌp fɔr/",
+    "def": "to agree to take part in something by adding your name",
+    "example": "I signed up for a workshop on academic writing next Tuesday.",
+    "syn": [
+      "register for",
+      "enroll in"
+    ],
+    "colloc": [
+      "sign up for a class",
+      "sign up for a workshop",
+      "sign up online"
+    ],
+    "fa": "ثبت‌نام کردن در",
+    "cat": "phrasal",
+    "level": "A2",
+    "register": "informal"
+  },
+  {
+    "word": "set up",
+    "pos": "phrasal verb",
+    "ipa": "/ˌsɛt ˈʌp/",
+    "def": "to arrange, establish, or prepare something",
+    "example": "Can we set up a meeting to discuss my research proposal?",
+    "syn": [
+      "arrange",
+      "establish"
+    ],
+    "colloc": [
+      "set up a meeting",
+      "set up an experiment",
+      "set up an account"
+    ],
+    "fa": "ترتیب دادن؛ راه‌اندازی کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "find out",
+    "pos": "phrasal verb",
+    "ipa": "/ˌfaɪnd ˈaʊt/",
+    "def": "to learn or discover information",
+    "example": "Check the department website to find out when registration opens.",
+    "syn": [
+      "discover",
+      "learn"
+    ],
+    "colloc": [
+      "find out about",
+      "find out more",
+      "find out the truth"
+    ],
+    "fa": "متوجه شدن؛ اطلاع پیدا کردن",
+    "cat": "phrasal",
+    "level": "A2",
+    "register": "neutral"
+  },
+  {
+    "word": "look up",
+    "pos": "phrasal verb",
+    "ipa": "/ˌlʊk ˈʌp/",
+    "def": "to search for information in a dictionary, book, or online",
+    "example": "Look up any unfamiliar terms in the glossary at the back of the textbook.",
+    "syn": [
+      "search for",
+      "check"
+    ],
+    "colloc": [
+      "look up a word",
+      "look up information",
+      "look it up online"
+    ],
+    "fa": "جستجو کردن؛ پیدا کردن (در فرهنگ لغت یا منبع)",
+    "cat": "phrasal",
+    "level": "A2",
+    "register": "neutral"
+  },
+  {
+    "word": "break down",
+    "pos": "phrasal verb",
+    "ipa": "/ˌbreɪk ˈdaʊn/",
+    "def": "to divide something into smaller parts to understand it",
+    "example": "The tutor broke down the complex problem into several simple steps.",
+    "syn": [
+      "divide",
+      "analyze"
+    ],
+    "colloc": [
+      "break down a problem",
+      "break down into",
+      "break down the process"
+    ],
+    "fa": "تجزیه کردن؛ به بخش‌های کوچک‌تر تقسیم کردن",
+    "cat": "phrasal",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "back up",
+    "pos": "phrasal verb",
+    "ipa": "/ˌbæk ˈʌp/",
+    "def": "to support a claim with evidence; to copy computer files",
+    "example": "Make sure you back up your arguments with data from reliable sources.",
+    "syn": [
+      "support",
+      "confirm"
+    ],
+    "colloc": [
+      "back up a claim",
+      "back up with evidence",
+      "back up your files"
+    ],
+    "fa": "پشتیبانی کردن؛ مستند کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "bring up",
+    "pos": "phrasal verb",
+    "ipa": "/ˌbrɪŋ ˈʌp/",
+    "def": "to mention a subject so that people discuss it",
+    "example": "She brought up an interesting question about ethics during the seminar.",
+    "syn": [
+      "raise",
+      "mention"
+    ],
+    "colloc": [
+      "bring up a topic",
+      "bring up an issue",
+      "bring up a point"
+    ],
+    "fa": "مطرح کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "cut down on",
+    "pos": "phrasal verb",
+    "ipa": "/ˌkʌt ˈdaʊn ɑn/",
+    "def": "to reduce the amount of something you do or use",
+    "example": "The campus is trying to cut down on paper by using digital forms.",
+    "syn": [
+      "reduce",
+      "decrease"
+    ],
+    "colloc": [
+      "cut down on costs",
+      "cut down on waste",
+      "cut down on caffeine"
+    ],
+    "fa": "کم کردن؛ کاهش دادن (مصرف)",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "deal with",
+    "pos": "phrasal verb",
+    "ipa": "/ˈdil wɪð/",
+    "def": "to take action to solve a problem or handle a situation",
+    "example": "The student services office deals with housing and financial questions.",
+    "syn": [
+      "handle",
+      "manage"
+    ],
+    "colloc": [
+      "deal with a problem",
+      "deal with stress",
+      "deal with an issue"
+    ],
+    "fa": "رسیدگی کردن به؛ کنار آمدن با",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "get along with",
+    "pos": "phrasal verb",
+    "ipa": "/ˌɡɛt əˈlɔŋ wɪð/",
+    "def": "to have a friendly relationship with someone",
+    "example": "It's easier to complete group projects when you get along with your teammates.",
+    "syn": [
+      "get on with",
+      "relate to"
+    ],
+    "colloc": [
+      "get along with roommates",
+      "get along well with",
+      "get along with classmates"
+    ],
+    "fa": "کنار آمدن با؛ رابطه خوب داشتن با",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "give up",
+    "pos": "phrasal verb",
+    "ipa": "/ˌɡɪv ˈʌp/",
+    "def": "to stop trying to do something",
+    "example": "Don't give up on the problem set just because the first question is difficult.",
+    "syn": [
+      "quit",
+      "abandon"
+    ],
+    "colloc": [
+      "give up on",
+      "never give up",
+      "give up easily"
+    ],
+    "fa": "دست کشیدن؛ تسلیم شدن",
+    "cat": "phrasal",
+    "level": "A2",
+    "register": "informal"
+  },
+  {
+    "word": "keep up with",
+    "pos": "phrasal verb",
+    "ipa": "/ˌkip ˈʌp wɪð/",
+    "def": "to stay at the same level or speed as others",
+    "example": "It's hard to keep up with the weekly readings in this literature course.",
+    "syn": [
+      "stay level with",
+      "match"
+    ],
+    "colloc": [
+      "keep up with the reading",
+      "keep up with classmates",
+      "keep up with developments"
+    ],
+    "fa": "همگام بودن با؛ عقب نماندن از",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "make up for",
+    "pos": "phrasal verb",
+    "ipa": "/ˌmeɪk ˈʌp fɔr/",
+    "def": "to do something to correct a past mistake or loss",
+    "example": "She studied extra hours to make up for the classes she missed.",
+    "syn": [
+      "compensate for",
+      "offset"
+    ],
+    "colloc": [
+      "make up for lost time",
+      "make up for a mistake",
+      "more than make up for"
+    ],
+    "fa": "جبران کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "pick up",
+    "pos": "phrasal verb",
+    "ipa": "/ˌpɪk ˈʌp/",
+    "def": "to learn something without formal study; to collect something",
+    "example": "Many students pick up useful vocabulary simply by listening to podcasts.",
+    "syn": [
+      "learn",
+      "acquire"
+    ],
+    "colloc": [
+      "pick up a language",
+      "pick up skills",
+      "pick up a package"
+    ],
+    "fa": "یاد گرفتن (به‌تدریج)؛ برداشتن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "show up",
+    "pos": "phrasal verb",
+    "ipa": "/ˌʃoʊ ˈʌp/",
+    "def": "to arrive or appear somewhere",
+    "example": "Only five students showed up for the early morning review session.",
+    "syn": [
+      "arrive",
+      "turn up"
+    ],
+    "colloc": [
+      "show up late",
+      "show up for class",
+      "fail to show up"
+    ],
+    "fa": "حاضر شدن؛ پیدا شدن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "sort out",
+    "pos": "phrasal verb",
+    "ipa": "/ˌsɔrt ˈaʊt/",
+    "def": "to solve a problem or organize something",
+    "example": "I need to sort out a problem with my registration before the semester starts.",
+    "syn": [
+      "resolve",
+      "organize"
+    ],
+    "colloc": [
+      "sort out a problem",
+      "sort out the details",
+      "get things sorted out"
+    ],
+    "fa": "حل‌وفصل کردن؛ مرتب کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "take on",
+    "pos": "phrasal verb",
+    "ipa": "/ˌteɪk ˈɑn/",
+    "def": "to accept a responsibility or a piece of work",
+    "example": "I can't take on another project while I'm finishing my thesis.",
+    "syn": [
+      "accept",
+      "undertake"
+    ],
+    "colloc": [
+      "take on responsibility",
+      "take on a role",
+      "take on extra work"
+    ],
+    "fa": "پذیرفتن (مسئولیت یا کار)",
+    "cat": "phrasal",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "think over",
+    "pos": "phrasal verb",
+    "ipa": "/ˌθɪŋk ˈoʊvɚ/",
+    "def": "to consider something carefully before deciding",
+    "example": "Think over the advisor's suggestions before you choose your major.",
+    "syn": [
+      "consider",
+      "reflect on"
+    ],
+    "colloc": [
+      "think it over",
+      "think over an offer",
+      "think things over"
+    ],
+    "fa": "درباره چیزی خوب فکر کردن؛ سبک‌سنگین کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "work out",
+    "pos": "phrasal verb",
+    "ipa": "/ˌwɝk ˈaʊt/",
+    "def": "to find a solution or answer by thinking",
+    "example": "We worked out a schedule so that everyone could contribute to the report.",
+    "syn": [
+      "solve",
+      "figure out"
+    ],
+    "colloc": [
+      "work out a solution",
+      "work out a plan",
+      "work out the answer"
+    ],
+    "fa": "حل کردن؛ به نتیجه رساندن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "end up",
+    "pos": "phrasal verb",
+    "ipa": "/ˌɛnd ˈʌp/",
+    "def": "to finally be in a particular place or situation",
+    "example": "He started in engineering but ended up majoring in philosophy.",
+    "syn": [
+      "finish up",
+      "wind up"
+    ],
+    "colloc": [
+      "end up doing",
+      "end up in",
+      "end up with"
+    ],
+    "fa": "در نهایت به جایی رسیدن؛ سر درآوردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "informal"
+  },
+  {
+    "word": "fill out",
+    "pos": "phrasal verb",
+    "ipa": "/ˌfɪl ˈaʊt/",
+    "def": "to complete a form by writing the required information",
+    "example": "You must fill out this form to request a transcript from the registrar.",
+    "syn": [
+      "complete",
+      "fill in"
+    ],
+    "colloc": [
+      "fill out a form",
+      "fill out an application",
+      "fill out a survey"
+    ],
+    "fa": "پر کردن (فرم)",
+    "cat": "phrasal",
+    "level": "A2",
+    "register": "neutral"
+  },
+  {
+    "word": "come across",
+    "pos": "phrasal verb",
+    "ipa": "/ˌkʌm əˈkrɔs/",
+    "def": "to find or meet something by chance",
+    "example": "I came across a useful article while searching the library database.",
+    "syn": [
+      "encounter",
+      "stumble upon"
+    ],
+    "colloc": [
+      "come across an article",
+      "come across a problem",
+      "happen to come across"
+    ],
+    "fa": "تصادفاً برخوردن به؛ پیدا کردن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "account for",
+    "pos": "phrasal verb",
+    "ipa": "/əˈkaʊnt fɔr/",
+    "def": "to explain the reason for something; to form a part of",
+    "example": "International students account for about twenty percent of the student body.",
+    "syn": [
+      "explain",
+      "make up"
+    ],
+    "colloc": [
+      "account for the difference",
+      "account for a percentage",
+      "help account for"
+    ],
+    "fa": "توضیح دادن؛ تشکیل دادن (سهمی از کل)",
+    "cat": "phrasal",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "go through",
+    "pos": "phrasal verb",
+    "ipa": "/ˌɡoʊ ˈθru/",
+    "def": "to examine something carefully; to experience something difficult",
+    "example": "The TA will go through the answers to the practice exam on Monday.",
+    "syn": [
+      "review",
+      "examine"
+    ],
+    "colloc": [
+      "go through the details",
+      "go through a process",
+      "go through a difficult time"
+    ],
+    "fa": "بررسی کردن؛ از سر گذراندن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "narrow down",
+    "pos": "phrasal verb",
+    "ipa": "/ˌnæroʊ ˈdaʊn/",
+    "def": "to reduce the number of possibilities or choices",
+    "example": "Try to narrow down your research topic to one specific question.",
+    "syn": [
+      "limit",
+      "reduce"
+    ],
+    "colloc": [
+      "narrow down the options",
+      "narrow down a topic",
+      "narrow down the search"
+    ],
+    "fa": "محدود کردن (گزینه‌ها)",
+    "cat": "phrasal",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "look forward to",
+    "pos": "phrasal verb",
+    "ipa": "/ˌlʊk ˈfɔrwɚd tu/",
+    "def": "to feel happy and excited about something that will happen",
+    "example": "I look forward to hearing your feedback on my first draft.",
+    "syn": [
+      "anticipate",
+      "await eagerly"
+    ],
+    "colloc": [
+      "look forward to hearing",
+      "look forward to meeting",
+      "really look forward to"
+    ],
+    "fa": "مشتاقانه منتظر بودن",
+    "cat": "phrasal",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "furthermore",
+    "pos": "adverb",
+    "ipa": "/ˈfɝðɚmɔr/",
+    "def": "used to add information that supports what was said before",
+    "example": "The method is inexpensive. Furthermore, it can be applied in almost any classroom.",
+    "syn": [
+      "moreover",
+      "in addition"
+    ],
+    "colloc": [
+      "furthermore, it",
+      "and furthermore"
+    ],
+    "fa": "علاوه بر این؛ به‌علاوه",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "nevertheless",
+    "pos": "adverb",
+    "ipa": "/ˌnɛvɚðəˈlɛs/",
+    "def": "in spite of what has just been said",
+    "example": "The sample was small; nevertheless, the results were statistically significant.",
+    "syn": [
+      "nonetheless",
+      "however"
+    ],
+    "colloc": [
+      "but nevertheless",
+      "nevertheless, it is",
+      "nevertheless important"
+    ],
+    "fa": "با این حال؛ با وجود این",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "on the other hand",
+    "pos": "expression",
+    "ipa": "/ɑn ði ˈʌðɚ ˌhænd/",
+    "def": "used to introduce a contrasting point or opinion",
+    "example": "Online classes are flexible; on the other hand, they offer less personal interaction.",
+    "syn": [
+      "however",
+      "by contrast"
+    ],
+    "colloc": [
+      "on the one hand ... on the other hand",
+      "but on the other hand"
+    ],
+    "fa": "از سوی دیگر؛ در مقابل",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "as a result",
+    "pos": "expression",
+    "ipa": "/æz ə rɪˈzʌlt/",
+    "def": "because of something mentioned before",
+    "example": "Many students skipped the review session and, as a result, struggled on the exam.",
+    "syn": [
+      "consequently",
+      "therefore"
+    ],
+    "colloc": [
+      "as a result of",
+      "and as a result",
+      "as a direct result"
+    ],
+    "fa": "در نتیجه",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "that said",
+    "pos": "expression",
+    "ipa": "/ˌðæt ˈsɛd/",
+    "def": "used to introduce a point that limits what was just said",
+    "example": "The textbook is expensive. That said, it is extremely useful for the whole program.",
+    "syn": [
+      "having said that",
+      "even so"
+    ],
+    "colloc": [
+      "that said, it",
+      "that said, many"
+    ],
+    "fa": "با این همه؛ با این حال",
+    "cat": "transition",
+    "level": "B2",
+    "register": "informal"
+  },
+  {
+    "word": "in other words",
+    "pos": "expression",
+    "ipa": "/ɪn ˈʌðɚ ˌwɝdz/",
+    "def": "used to explain something again in a different, simpler way",
+    "example": "The results were inconclusive; in other words, the study did not prove anything.",
+    "syn": [
+      "that is",
+      "to put it differently"
+    ],
+    "colloc": [
+      "in other words, the",
+      "or, in other words"
+    ],
+    "fa": "به عبارت دیگر",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "moreover",
+    "pos": "adverb",
+    "ipa": "/mɔrˈoʊvɚ/",
+    "def": "used to add more important information",
+    "example": "The plan reduces costs. Moreover, it improves the quality of student services.",
+    "syn": [
+      "furthermore",
+      "besides"
+    ],
+    "colloc": [
+      "moreover, it",
+      "and moreover"
+    ],
+    "fa": "افزون بر این؛ به‌علاوه",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "however",
+    "pos": "adverb",
+    "ipa": "/haʊˈɛvɚ/",
+    "def": "used to introduce a statement that contrasts with something",
+    "example": "The theory is popular. However, there is little evidence to support it.",
+    "syn": [
+      "but",
+      "nevertheless"
+    ],
+    "colloc": [
+      "however, it",
+      "however, many",
+      "however, this"
+    ],
+    "fa": "اما؛ با این حال",
+    "cat": "transition",
+    "level": "A2",
+    "register": "neutral"
+  },
+  {
+    "word": "therefore",
+    "pos": "adverb",
+    "ipa": "/ˈðɛrfɔr/",
+    "def": "for that reason; as a logical result",
+    "example": "The data were incomplete; therefore, the researchers repeated the survey.",
+    "syn": [
+      "thus",
+      "consequently"
+    ],
+    "colloc": [
+      "and therefore",
+      "therefore, it",
+      "it therefore follows"
+    ],
+    "fa": "بنابراین؛ از این رو",
+    "cat": "transition",
+    "level": "B1",
+    "register": "formal"
+  },
+  {
+    "word": "in addition",
+    "pos": "expression",
+    "ipa": "/ɪn əˈdɪʃən/",
+    "def": "used to add another fact or point",
+    "example": "In addition, students must complete thirty hours of community service to graduate.",
+    "syn": [
+      "furthermore",
+      "also"
+    ],
+    "colloc": [
+      "in addition to",
+      "in addition, the"
+    ],
+    "fa": "علاوه بر این؛ همچنین",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "for instance",
+    "pos": "expression",
+    "ipa": "/fɚ ˈɪnstəns/",
+    "def": "used to introduce an example",
+    "example": "Some animals, for instance bears and bats, hibernate during the cold winter months.",
+    "syn": [
+      "for example",
+      "such as"
+    ],
+    "colloc": [
+      "for instance, the",
+      "take, for instance"
+    ],
+    "fa": "برای نمونه؛ به عنوان مثال",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "in contrast",
+    "pos": "expression",
+    "ipa": "/ɪn ˈkɑntræst/",
+    "def": "used to show a clear difference between two things",
+    "example": "Urban areas grew rapidly. In contrast, rural populations declined steadily over the decade.",
+    "syn": [
+      "by contrast",
+      "conversely"
+    ],
+    "colloc": [
+      "in contrast to",
+      "in sharp contrast",
+      "in stark contrast"
+    ],
+    "fa": "در مقابل؛ برعکس",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "similarly",
+    "pos": "adverb",
+    "ipa": "/ˈsɪmələrli/",
+    "def": "in a similar way; used to show comparison",
+    "example": "Bees communicate through movement. Similarly, some birds use dances to attract mates.",
+    "syn": [
+      "likewise",
+      "in the same way"
+    ],
+    "colloc": [
+      "similarly, the",
+      "and similarly"
+    ],
+    "fa": "به همین ترتیب؛ به طور مشابه",
+    "cat": "transition",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "whereas",
+    "pos": "conjunction",
+    "ipa": "/wɛrˈæz/",
+    "def": "used to compare two facts and show how they differ",
+    "example": "Some students prefer lectures, whereas others learn better through group discussion.",
+    "syn": [
+      "while",
+      "although"
+    ],
+    "colloc": [
+      "whereas others",
+      "whereas in the past"
+    ],
+    "fa": "در حالی که",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "although",
+    "pos": "conjunction",
+    "ipa": "/ɔlˈðoʊ/",
+    "def": "despite the fact that",
+    "example": "Although the course was difficult, most students passed the final exam.",
+    "syn": [
+      "though",
+      "even though"
+    ],
+    "colloc": [
+      "although it is",
+      "although many",
+      "although true"
+    ],
+    "fa": "اگرچه؛ با اینکه",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "despite",
+    "pos": "preposition",
+    "ipa": "/dɪˈspaɪt/",
+    "def": "without being affected by something; in spite of",
+    "example": "Despite the heavy snow, the university did not cancel classes.",
+    "syn": [
+      "in spite of",
+      "notwithstanding"
+    ],
+    "colloc": [
+      "despite the fact that",
+      "despite efforts",
+      "despite this"
+    ],
+    "fa": "با وجود؛ علی‌رغم",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "in conclusion",
+    "pos": "expression",
+    "ipa": "/ɪn kənˈkluʒən/",
+    "def": "used to introduce the final summary of a speech or essay",
+    "example": "In conclusion, renewable energy offers both economic and environmental benefits.",
+    "syn": [
+      "to conclude",
+      "finally"
+    ],
+    "colloc": [
+      "in conclusion, it",
+      "in conclusion, the evidence"
+    ],
+    "fa": "در پایان؛ در نتیجه‌گیری",
+    "cat": "transition",
+    "level": "B1",
+    "register": "formal"
+  },
+  {
+    "word": "to sum up",
+    "pos": "expression",
+    "ipa": "/tə ˈsʌm ˌʌp/",
+    "def": "used to introduce a short summary of main points",
+    "example": "To sum up, regular practice is the key to improving your speaking score.",
+    "syn": [
+      "in summary",
+      "in short"
+    ],
+    "colloc": [
+      "to sum up, the",
+      "so, to sum up"
+    ],
+    "fa": "به طور خلاصه؛ در مجموع",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "first and foremost",
+    "pos": "expression",
+    "ipa": "/ˌfɝst ən ˈfɔrmoʊst/",
+    "def": "more than anything else; most importantly",
+    "example": "First and foremost, a good research question must be clear and focused.",
+    "syn": [
+      "above all",
+      "most importantly"
+    ],
+    "colloc": [
+      "first and foremost, we",
+      "is first and foremost"
+    ],
+    "fa": "پیش از هر چیز؛ مهم‌تر از همه",
+    "cat": "transition",
+    "level": "B2",
+    "register": "neutral"
+  },
+  {
+    "word": "on the contrary",
+    "pos": "expression",
+    "ipa": "/ɑn ðə ˈkɑntrɛri/",
+    "def": "used to say that the opposite of a statement is true",
+    "example": "The results were not disappointing; on the contrary, they exceeded our expectations.",
+    "syn": [
+      "conversely",
+      "quite the opposite"
+    ],
+    "colloc": [
+      "quite on the contrary",
+      "on the contrary, it"
+    ],
+    "fa": "برعکس؛ بلکه",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "hence",
+    "pos": "adverb",
+    "ipa": "/hɛns/",
+    "def": "for this reason; as a result",
+    "example": "The material is light and strong, hence its popularity in aircraft design.",
+    "syn": [
+      "therefore",
+      "thus"
+    ],
+    "colloc": [
+      "and hence",
+      "hence the need",
+      "hence the name"
+    ],
+    "fa": "از این رو؛ به همین دلیل",
+    "cat": "transition",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "thus",
+    "pos": "adverb",
+    "ipa": "/ðʌs/",
+    "def": "as a result of this; in this way",
+    "example": "The drug blocks the virus from entering cells, thus preventing infection.",
+    "syn": [
+      "therefore",
+      "hence"
+    ],
+    "colloc": [
+      "and thus",
+      "thus far",
+      "thus reducing"
+    ],
+    "fa": "بنابراین؛ بدین ترتیب",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "nonetheless",
+    "pos": "adverb",
+    "ipa": "/ˌnʌnðəˈlɛs/",
+    "def": "despite what has just been said",
+    "example": "The experiment had several flaws. Nonetheless, it produced some valuable insights.",
+    "syn": [
+      "nevertheless",
+      "even so"
+    ],
+    "colloc": [
+      "but nonetheless",
+      "nonetheless important",
+      "nonetheless true"
+    ],
+    "fa": "با این وجود؛ با این حال",
+    "cat": "transition",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "in particular",
+    "pos": "expression",
+    "ipa": "/ɪn pɚˈtɪkjəlɚ/",
+    "def": "especially; used to focus on one thing",
+    "example": "Several factors affect learning; sleep, in particular, plays an important role.",
+    "syn": [
+      "especially",
+      "particularly"
+    ],
+    "colloc": [
+      "in particular, the",
+      "one factor in particular"
+    ],
+    "fa": "به‌ویژه؛ به‌خصوص",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "in fact",
+    "pos": "expression",
+    "ipa": "/ɪn ˈfækt/",
+    "def": "used to give more detail or correct something said before",
+    "example": "The task looked simple. In fact, it took the whole class period to finish.",
+    "syn": [
+      "actually",
+      "indeed"
+    ],
+    "colloc": [
+      "in fact, it",
+      "and in fact",
+      "but in fact"
+    ],
+    "fa": "در واقع؛ در حقیقت",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "meanwhile",
+    "pos": "adverb",
+    "ipa": "/ˈminwaɪl/",
+    "def": "at the same time as something else is happening",
+    "example": "One group collected samples. Meanwhile, the other group prepared the lab equipment.",
+    "syn": [
+      "at the same time",
+      "simultaneously"
+    ],
+    "colloc": [
+      "meanwhile, the",
+      "in the meanwhile"
+    ],
+    "fa": "در همین حال؛ در این میان",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "otherwise",
+    "pos": "adverb",
+    "ipa": "/ˈʌðɚwaɪz/",
+    "def": "used to say what will happen if something is not done",
+    "example": "Submit your forms by Friday; otherwise, you will not be registered for classes.",
+    "syn": [
+      "or else",
+      "if not"
+    ],
+    "colloc": [
+      "or otherwise",
+      "unless otherwise stated",
+      "otherwise known as"
+    ],
+    "fa": "وگرنه؛ در غیر این صورت",
+    "cat": "transition",
+    "level": "B1",
+    "register": "neutral"
+  },
+  {
+    "word": "given that",
+    "pos": "expression",
+    "ipa": "/ˈɡɪvən ˌðæt/",
+    "def": "considering or taking into account the fact that",
+    "example": "Given that the deadline is tomorrow, we should finish the slides tonight.",
+    "syn": [
+      "considering that",
+      "since"
+    ],
+    "colloc": [
+      "given that the",
+      "especially given that"
+    ],
+    "fa": "با توجه به اینکه",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "admittedly",
+    "pos": "adverb",
+    "ipa": "/ədˈmɪtɪdli/",
+    "def": "used to accept that something is true, often before a contrast",
+    "example": "Admittedly, the study had a small sample, but its findings remain important.",
+    "syn": [
+      "granted",
+      "certainly"
+    ],
+    "colloc": [
+      "admittedly, the",
+      "although admittedly"
+    ],
+    "fa": "البته باید پذیرفت که؛ مسلماً",
+    "cat": "transition",
+    "level": "C1",
+    "register": "formal"
+  },
+  {
+    "word": "to illustrate",
+    "pos": "expression",
+    "ipa": "/tu ˈɪləstreɪt/",
+    "def": "used to introduce an example that makes a point clearer",
+    "example": "To illustrate, consider how smartphones have changed the way students take notes.",
+    "syn": [
+      "for example",
+      "for instance"
+    ],
+    "colloc": [
+      "to illustrate this point",
+      "to illustrate, consider"
+    ],
+    "fa": "برای روشن شدن مطلب؛ برای مثال",
+    "cat": "transition",
+    "level": "B2",
+    "register": "formal"
+  },
+  {
+    "word": "obtain",
+    "pos": "verb",
+    "ipa": "/əbˈteɪn/",
+    "def": "to get something, especially through effort",
+    "example": "Students must obtain permission from the instructor before enrolling in this seminar.",
+    "syn": [
+      "acquire",
+      "gain"
+    ],
+    "colloc": [
+      "obtain permission",
+      "obtain information",
+      "obtain a degree"
+    ],
+    "fa": "به دست آوردن؛ کسب کردن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "get"
+  },
+  {
+    "word": "assist",
+    "pos": "verb",
+    "ipa": "/əˈsɪst/",
+    "def": "to help someone do something",
+    "example": "Graduate students assist the professor with grading and lab supervision.",
+    "syn": [
+      "help",
+      "aid"
+    ],
+    "colloc": [
+      "assist with",
+      "assist in",
+      "kindly assist"
+    ],
+    "fa": "کمک کردن؛ یاری رساندن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "help"
+  },
+  {
+    "word": "commence",
+    "pos": "verb",
+    "ipa": "/kəˈmɛns/",
+    "def": "to begin or start",
+    "example": "The examination will commence at nine o'clock in the main hall.",
+    "syn": [
+      "begin",
+      "start"
+    ],
+    "colloc": [
+      "commence work",
+      "commence on",
+      "commence immediately"
+    ],
+    "fa": "آغاز شدن؛ شروع کردن",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "start"
+  },
+  {
+    "word": "purchase",
+    "pos": "verb",
+    "ipa": "/ˈpɝtʃəs/",
+    "def": "to buy something",
+    "example": "Students can purchase textbooks at the campus bookstore or online.",
+    "syn": [
+      "buy",
+      "acquire"
+    ],
+    "colloc": [
+      "purchase tickets",
+      "purchase online",
+      "purchase a license"
+    ],
+    "fa": "خریدن؛ خریداری کردن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "buy"
+  },
+  {
+    "word": "require",
+    "pos": "verb",
+    "ipa": "/rɪˈkwaɪɚ/",
+    "def": "to need something, or to make it necessary",
+    "example": "All first-year students are required to take an academic writing course.",
+    "syn": [
+      "need",
+      "demand"
+    ],
+    "colloc": [
+      "be required to",
+      "require attention",
+      "require approval"
+    ],
+    "fa": "نیاز داشتن؛ الزامی کردن",
+    "cat": "formal_informal",
+    "level": "B1",
+    "register": "formal",
+    "informal": "need"
+  },
+  {
+    "word": "inquire",
+    "pos": "verb",
+    "ipa": "/ɪnˈkwaɪɚ/",
+    "def": "to ask for information about something",
+    "example": "I am writing to inquire about the application deadline for the master's program.",
+    "syn": [
+      "ask",
+      "query"
+    ],
+    "colloc": [
+      "inquire about",
+      "inquire whether",
+      "inquire further"
+    ],
+    "fa": "پرس‌وجو کردن؛ جویا شدن",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "ask"
+  },
+  {
+    "word": "sufficient",
+    "pos": "adjective",
+    "ipa": "/səˈfɪʃənt/",
+    "def": "enough for a particular purpose",
+    "example": "The researchers did not have sufficient data to support their conclusion.",
+    "syn": [
+      "enough",
+      "adequate"
+    ],
+    "colloc": [
+      "sufficient evidence",
+      "sufficient time",
+      "sufficient funds"
+    ],
+    "fa": "کافی",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "enough"
+  },
+  {
+    "word": "numerous",
+    "pos": "adjective",
+    "ipa": "/ˈnumərəs/",
+    "def": "existing in large numbers; many",
+    "example": "The professor has published numerous articles on marine ecology.",
+    "syn": [
+      "many",
+      "countless"
+    ],
+    "colloc": [
+      "numerous studies",
+      "numerous occasions",
+      "numerous examples"
+    ],
+    "fa": "متعدد؛ بی‌شمار",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "lots of"
+  },
+  {
+    "word": "approximately",
+    "pos": "adverb",
+    "ipa": "/əˈprɑksɪmətli/",
+    "def": "close to an exact number, but not exactly",
+    "example": "Approximately forty percent of the students live off campus.",
+    "syn": [
+      "roughly",
+      "around"
+    ],
+    "colloc": [
+      "approximately half",
+      "approximately equal",
+      "approximately 20 percent"
+    ],
+    "fa": "تقریباً؛ حدوداً",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "about"
+  },
+  {
+    "word": "demonstrate",
+    "pos": "verb",
+    "ipa": "/ˈdɛmənstreɪt/",
+    "def": "to show clearly that something is true, or how it works",
+    "example": "The experiment demonstrates that plants grow faster with more sunlight.",
+    "syn": [
+      "show",
+      "prove"
+    ],
+    "colloc": [
+      "clearly demonstrate",
+      "demonstrate that",
+      "demonstrate the ability"
+    ],
+    "fa": "نشان دادن؛ اثبات کردن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "show"
+  },
+  {
+    "word": "I would appreciate it if",
+    "pos": "expression",
+    "ipa": "/aɪ wʊd əˈpriʃieɪt ɪt ɪf/",
+    "def": "a polite way to ask someone to do something",
+    "example": "I would appreciate it if you could review my draft before Friday.",
+    "syn": [
+      "could you please",
+      "would you kindly"
+    ],
+    "colloc": [
+      "I would appreciate it if you could",
+      "I would greatly appreciate it if"
+    ],
+    "fa": "ممنون می‌شوم اگر؛ سپاسگزار خواهم بود اگر",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "can you"
+  },
+  {
+    "word": "terminate",
+    "pos": "verb",
+    "ipa": "/ˈtɝmɪneɪt/",
+    "def": "to end something officially",
+    "example": "The university may terminate your housing contract if you break the rules.",
+    "syn": [
+      "end",
+      "discontinue"
+    ],
+    "colloc": [
+      "terminate a contract",
+      "terminate an agreement",
+      "terminate employment"
+    ],
+    "fa": "خاتمه دادن؛ فسخ کردن",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "end"
+  },
+  {
+    "word": "reside",
+    "pos": "verb",
+    "ipa": "/rɪˈzaɪd/",
+    "def": "to live in a particular place",
+    "example": "Students who reside on campus must follow the residence hall policies.",
+    "syn": [
+      "live",
+      "dwell"
+    ],
+    "colloc": [
+      "reside in",
+      "reside permanently",
+      "currently reside"
+    ],
+    "fa": "اقامت داشتن؛ ساکن بودن",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "live"
+  },
+  {
+    "word": "endeavor",
+    "pos": "verb",
+    "ipa": "/ɪnˈdɛvɚ/",
+    "def": "to try very hard to do something",
+    "example": "We will endeavor to respond to all applications within two weeks.",
+    "syn": [
+      "try",
+      "strive"
+    ],
+    "colloc": [
+      "endeavor to",
+      "endeavor to ensure",
+      "endeavor to provide"
+    ],
+    "fa": "تلاش کردن؛ کوشیدن",
+    "cat": "formal_informal",
+    "level": "C2",
+    "register": "formal",
+    "informal": "try"
+  },
+  {
+    "word": "ascertain",
+    "pos": "verb",
+    "ipa": "/ˌæsɚˈteɪn/",
+    "def": "to find out the truth or correct information",
+    "example": "The committee is trying to ascertain the cause of the data error.",
+    "syn": [
+      "determine",
+      "establish"
+    ],
+    "colloc": [
+      "ascertain whether",
+      "ascertain the cause",
+      "ascertain the facts"
+    ],
+    "fa": "مشخص کردن؛ اطمینان حاصل کردن",
+    "cat": "formal_informal",
+    "level": "C2",
+    "register": "formal",
+    "informal": "find out"
+  },
+  {
+    "word": "comprehend",
+    "pos": "verb",
+    "ipa": "/ˌkɑmprɪˈhɛnd/",
+    "def": "to understand something fully",
+    "example": "Some students found it hard to comprehend the lecture without reading the chapter first.",
+    "syn": [
+      "understand",
+      "grasp"
+    ],
+    "colloc": [
+      "fully comprehend",
+      "difficult to comprehend",
+      "fail to comprehend"
+    ],
+    "fa": "درک کردن؛ فهمیدن",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "understand"
+  },
+  {
+    "word": "constitute",
+    "pos": "verb",
+    "ipa": "/ˈkɑnstɪtut/",
+    "def": "to form or make up something",
+    "example": "Women constitute more than half of the students in the medical program.",
+    "syn": [
+      "make up",
+      "form"
+    ],
+    "colloc": [
+      "constitute a majority",
+      "constitute a threat",
+      "constitute evidence"
+    ],
+    "fa": "تشکیل دادن؛ به شمار آمدن",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "make up"
+  },
+  {
+    "word": "eliminate",
+    "pos": "verb",
+    "ipa": "/ɪˈlɪmɪneɪt/",
+    "def": "to remove something completely",
+    "example": "The new software helps eliminate errors in data entry.",
+    "syn": [
+      "remove",
+      "get rid of"
+    ],
+    "colloc": [
+      "eliminate errors",
+      "eliminate the need",
+      "completely eliminate"
+    ],
+    "fa": "حذف کردن؛ از بین بردن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "get rid of"
+  },
+  {
+    "word": "postpone",
+    "pos": "verb",
+    "ipa": "/poʊstˈpoʊn/",
+    "def": "to arrange for an event to happen at a later time",
+    "example": "The guest lecture has been postponed until next Wednesday because of the storm.",
+    "syn": [
+      "delay",
+      "defer"
+    ],
+    "colloc": [
+      "postpone a meeting",
+      "postpone indefinitely",
+      "postpone until"
+    ],
+    "fa": "به تعویق انداختن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "put off"
+  },
+  {
+    "word": "tolerate",
+    "pos": "verb",
+    "ipa": "/ˈtɑləreɪt/",
+    "def": "to accept something unpleasant without complaining",
+    "example": "The instructor will not tolerate late submissions without a valid excuse.",
+    "syn": [
+      "accept",
+      "endure"
+    ],
+    "colloc": [
+      "tolerate noise",
+      "refuse to tolerate",
+      "be tolerated"
+    ],
+    "fa": "تحمل کردن؛ مدارا کردن",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "put up with"
+  },
+  {
+    "word": "encounter",
+    "pos": "verb",
+    "ipa": "/ɪnˈkaʊntɚ/",
+    "def": "to experience or meet something, especially a difficulty",
+    "example": "Researchers encountered several problems when they tried to repeat the experiment.",
+    "syn": [
+      "meet",
+      "face"
+    ],
+    "colloc": [
+      "encounter problems",
+      "encounter difficulties",
+      "encounter resistance"
+    ],
+    "fa": "مواجه شدن با؛ برخوردن به",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "run into"
+  },
+  {
+    "word": "regarding",
+    "pos": "preposition",
+    "ipa": "/rɪˈɡɑrdɪŋ/",
+    "def": "about or concerning something",
+    "example": "I am writing regarding the scholarship application I submitted last month.",
+    "syn": [
+      "concerning",
+      "about"
+    ],
+    "colloc": [
+      "regarding your request",
+      "questions regarding",
+      "regarding the matter"
+    ],
+    "fa": "درباره؛ در خصوص",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "about"
+  },
+  {
+    "word": "prior to",
+    "pos": "preposition",
+    "ipa": "/ˈpraɪɚ tu/",
+    "def": "before a particular time or event",
+    "example": "Please read chapter three prior to Thursday's seminar.",
+    "syn": [
+      "before",
+      "ahead of"
+    ],
+    "colloc": [
+      "prior to the meeting",
+      "prior to arrival",
+      "immediately prior to"
+    ],
+    "fa": "قبل از؛ پیش از",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "before"
+  },
+  {
+    "word": "subsequently",
+    "pos": "adverb",
+    "ipa": "/ˈsʌbsɪkwəntli/",
+    "def": "after something else happened; later",
+    "example": "The paper was rejected at first but was subsequently published in a leading journal.",
+    "syn": [
+      "later",
+      "afterward"
+    ],
+    "colloc": [
+      "subsequently published",
+      "subsequently confirmed",
+      "was subsequently"
+    ],
+    "fa": "متعاقباً؛ بعداً",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "later"
+  },
+  {
+    "word": "additional",
+    "pos": "adjective",
+    "ipa": "/əˈdɪʃənəl/",
+    "def": "more than what was first mentioned or expected",
+    "example": "Additional information about the course is available on the department website.",
+    "syn": [
+      "extra",
+      "further"
+    ],
+    "colloc": [
+      "additional information",
+      "additional cost",
+      "additional time"
+    ],
+    "fa": "اضافی؛ بیشتر",
+    "cat": "formal_informal",
+    "level": "B1",
+    "register": "formal",
+    "informal": "extra"
+  },
+  {
+    "word": "initial",
+    "pos": "adjective",
+    "ipa": "/ɪˈnɪʃəl/",
+    "def": "happening at the beginning; first",
+    "example": "The initial results were promising, but further testing is required.",
+    "syn": [
+      "first",
+      "early"
+    ],
+    "colloc": [
+      "initial results",
+      "initial stage",
+      "initial reaction"
+    ],
+    "fa": "اولیه؛ نخستین",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "first"
+  },
+  {
+    "word": "inform",
+    "pos": "verb",
+    "ipa": "/ɪnˈfɔrm/",
+    "def": "to tell someone about something officially",
+    "example": "Please inform your instructor if you will miss the final exam.",
+    "syn": [
+      "tell",
+      "notify"
+    ],
+    "colloc": [
+      "inform someone of",
+      "inform in advance",
+      "keep informed"
+    ],
+    "fa": "اطلاع دادن؛ آگاه کردن",
+    "cat": "formal_informal",
+    "level": "B1",
+    "register": "formal",
+    "informal": "tell"
+  },
+  {
+    "word": "seek",
+    "pos": "verb",
+    "ipa": "/sik/",
+    "def": "to try to find or get something",
+    "example": "Students who feel overwhelmed should seek advice from the counseling center.",
+    "syn": [
+      "look for",
+      "search for"
+    ],
+    "colloc": [
+      "seek advice",
+      "seek help",
+      "seek approval"
+    ],
+    "fa": "در جستجوی ... بودن؛ درخواست کردن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "look for"
+  },
+  {
+    "word": "respond",
+    "pos": "verb",
+    "ipa": "/rɪˈspɑnd/",
+    "def": "to reply to a question, message, or request",
+    "example": "The admissions office usually responds to emails within three business days.",
+    "syn": [
+      "reply",
+      "answer"
+    ],
+    "colloc": [
+      "respond to",
+      "respond quickly",
+      "fail to respond"
+    ],
+    "fa": "پاسخ دادن",
+    "cat": "formal_informal",
+    "level": "B1",
+    "register": "formal",
+    "informal": "get back to"
+  },
+  {
+    "word": "investigate",
+    "pos": "verb",
+    "ipa": "/ɪnˈvɛstɪɡeɪt/",
+    "def": "to examine facts carefully to discover the truth",
+    "example": "This study investigates the link between diet and academic performance.",
+    "syn": [
+      "examine",
+      "explore"
+    ],
+    "colloc": [
+      "investigate the cause",
+      "investigate further",
+      "thoroughly investigate"
+    ],
+    "fa": "تحقیق کردن؛ بررسی کردن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "look into"
+  },
+  {
+    "word": "establish",
+    "pos": "verb",
+    "ipa": "/ɪˈstæblɪʃ/",
+    "def": "to start an organization or system; to prove something",
+    "example": "The university established a new center for renewable energy research in 2020.",
+    "syn": [
+      "found",
+      "set up"
+    ],
+    "colloc": [
+      "establish a link",
+      "establish a center",
+      "firmly established"
+    ],
+    "fa": "تأسیس کردن؛ برقرار کردن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "set up"
+  },
+  {
+    "word": "a great deal of",
+    "pos": "expression",
+    "ipa": "/ə ˌɡreɪt ˈdil əv/",
+    "def": "a large amount of something",
+    "example": "Writing a thesis requires a great deal of time and patience.",
+    "syn": [
+      "much",
+      "a large amount of"
+    ],
+    "colloc": [
+      "a great deal of time",
+      "a great deal of effort",
+      "a great deal of attention"
+    ],
+    "fa": "مقدار زیادی؛ بسیار",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "a lot of"
+  },
+  {
+    "word": "I regret to inform you that",
+    "pos": "expression",
+    "ipa": "/aɪ rɪˈɡrɛt tu ɪnˈfɔrm ju ðæt/",
+    "def": "a formal way to give someone bad news",
+    "example": "I regret to inform you that your application was not successful this year.",
+    "syn": [
+      "unfortunately",
+      "I am sorry to say"
+    ],
+    "colloc": [
+      "I regret to inform you that your application",
+      "I regret to inform you that the course"
+    ],
+    "fa": "متأسفانه به اطلاع می‌رسانم که",
+    "cat": "formal_informal",
+    "level": "C1",
+    "register": "formal",
+    "informal": "sorry, but"
+  },
+  {
+    "word": "examine",
+    "pos": "verb",
+    "ipa": "/ɪɡˈzæmɪn/",
+    "def": "to look at or consider something carefully",
+    "example": "The second chapter examines the causes of the industrial revolution.",
+    "syn": [
+      "inspect",
+      "study"
+    ],
+    "colloc": [
+      "examine closely",
+      "examine the evidence",
+      "examine the effects"
+    ],
+    "fa": "بررسی کردن؛ آزمودن",
+    "cat": "formal_informal",
+    "level": "B2",
+    "register": "formal",
+    "informal": "look at"
+  },
+  {
+    "word": "discuss",
+    "pos": "verb",
+    "ipa": "/dɪˈskʌs/",
+    "def": "to talk or write about a subject in detail",
+    "example": "In your essay, discuss the advantages and disadvantages of distance learning.",
+    "syn": [
+      "talk about",
+      "consider"
+    ],
+    "colloc": [
+      "discuss in detail",
+      "discuss the issue",
+      "discuss with"
+    ],
+    "fa": "بحث کردن درباره؛ گفت‌وگو کردن",
+    "cat": "formal_informal",
+    "level": "B1",
+    "register": "neutral",
+    "informal": "talk about"
+  }
+]

@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "archaeology",
+      "text": "The Terracotta Army is a collection of thousands of life-sized clay soldiers buried near the tomb of Qin Shi Huang, the first emperor of a unified China. The figures were [found] in 1974 by farmers [digging] a well. Although their bodies were [assembled] from a small [number] of standard parts, [each] face was finished by hand, so [that] no two look exactly alike. The soldiers were [originally] painted in [bright] colors, but most of the [paint] flaked away within minutes [of] being exposed to air.",
+      "why": [
+        "Passive 'were found': the figures were discovered by the farmers.",
+        "Reduced relative clause: farmers who were digging a well; 'dig' doubles its final consonant before -ing.",
+        "Passive with 'from ... parts': the bodies were put together, or assembled, from standard pieces.",
+        "'A small number of' is the fixed pattern before a plural countable noun ('parts').",
+        "Singular determiner before the singular noun 'face', stressing that every face was treated individually.",
+        "'So that' introduces the result: hand finishing meant no two faces are identical.",
+        "Adverb contrasting the soldiers' first appearance with their present state ('but most of the paint flaked away').",
+        "Adjective describing vivid colors; it contrasts with the bare clay seen today.",
+        "What flakes away from a painted surface is the 'paint', picking up 'painted' earlier in the sentence.",
+        "'Within minutes of' + -ing: the time that passed after the figures were exposed."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "technology",
+      "text": "A QR code is a two-dimensional barcode made up of black and white squares arranged in a grid. It [was] developed in Japan in 1994 to [track] automotive parts [during] manufacturing. Three large squares in the [corners] allow a scanner to [locate] the code and work out its orientation, [so] it can be read from almost [any] angle. Because the data is [stored] with built-in error correction, a code can often be scanned [even] when part of it is [damaged].",
+      "why": [
+        "Past passive 'was developed' for an event in 1994.",
+        "Infinitive of purpose: the codes were made to follow, or track, parts through a factory.",
+        "Preposition of time before the noun 'manufacturing'.",
+        "Plural noun after 'in the': three squares sit in three of the code's corners.",
+        "'Allow someone to' + base verb; the scanner must first find, or locate, the code.",
+        "Conjunction introducing a result: because orientation can be worked out, the angle does not matter.",
+        "'Almost any' + singular noun: virtually every possible angle.",
+        "Passive after 'the data is': information is kept, or stored, in the pattern.",
+        "'Even when' stresses a surprising condition under which scanning still works.",
+        "Past participle after 'is': error correction helps when part of the code is spoiled, or damaged."
+      ],
+      "alt": { "2": ["trace"] }
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "fundraising",
+      "title": "Flyer at a campus bicycle rack",
+      "body": "# Unclaimed Bicycle Auction\n**Organized by Campus Safety and the Pedal Co-op**\n**Viewing and bidding: Thursday, October 9, 11 a.m.–3 p.m., Lot C covered shelter**\nOver sixty bicycles abandoned on campus racks for more than a semester will be sold by silent auction.\n- Write your bid on the sheet attached to each bike. Bidding closes at 3 p.m. sharp.\n- Minimum bid: $15. Bikes with a red tag have been fully serviced by Co-op volunteers and start at $60.\n- Winners will be listed online by 6 p.m. and must pay (card only) and collect by Saturday at noon. Bikes not collected go to the next-highest bidder.\n- Locks and lights are not included.\nAll proceeds fund free repair clinics for students next term.",
+      "questions": [
+        {
+          "q": "What can be inferred about the bikes that do not have a red tag?",
+          "opts": [
+            "They may need some work before they are ready to ride.",
+            "They can be bought for less than the stated minimum.",
+            "They come with a lock and lights fitted by volunteers.",
+            "They will be given to the repair clinic if nobody bids."
+          ],
+          "skill": "inference",
+          "why": "Only red-tagged bikes 'have been fully serviced', which implies the others have not been checked or repaired. Every bike has a minimum bid of at least $15, and locks and lights are not included at all."
+        },
+        {
+          "q": "A student wins a bike on Thursday but cannot come to campus until Monday. What will most likely happen?",
+          "opts": [
+            "The bike will be offered to someone who bid less than she did.",
+            "She will be able to collect it on Monday after paying a late fee.",
+            "The bike will be kept for her until the next term's repair clinic.",
+            "She can pay for it in cash when she arrives on Monday morning."
+          ],
+          "skill": "inference",
+          "why": "Winners must pay and collect by Saturday at noon, and uncollected bikes 'go to the next-highest bidder'. No late fee is mentioned, and payment is by card only."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "campus cafe",
+      "title": "Menu board at a campus café",
+      "body": "# The Lantern Room Café: Weekday Menu\nItem | Regular | Before 10 a.m.\nFilter coffee | $2.50 | $1.75\nOat-milk latte | $4.20 | $4.20\nCardamom bun | $3.00 | $2.50\nLentil soup with flatbread | $7.50 | not served\nHalloumi wrap | $8.00 | not served\n**Offers**\n- Bring your own cup: 30¢ off any hot drink (cannot be combined with before-10 prices)\n- Soup + any pastry: $9.00, served from 11:30\n- Loyalty card: every tenth hot drink is free. Stamps are not given on discounted drinks.\nWraps are made to order; allow 10 minutes at lunchtime. Kitchen closes at 2:30; drinks are served until 5.",
+      "questions": [
+        {
+          "q": "A customer arrives at 8:45 with her own cup and orders a filter coffee. How much will she pay?",
+          "opts": [
+            "$1.75",
+            "$1.45",
+            "$2.20",
+            "$2.50"
+          ],
+          "skill": "detail",
+          "why": "Before 10 a.m. filter coffee costs $1.75, and the own-cup discount 'cannot be combined with before-10 prices', so the 30¢ is not taken off. $2.20 would apply only after 10 a.m. with her own cup."
+        },
+        {
+          "q": "Which of the following purchases would earn a stamp on the loyalty card?",
+          "opts": [
+            "An oat-milk latte bought at 9 a.m. in one of the café's cups",
+            "A filter coffee bought at 9:30 a.m. at the early-morning price",
+            "A latte bought at noon by someone who brought a reusable cup",
+            "A cardamom bun bought together with soup as part of the offer"
+          ],
+          "skill": "inference",
+          "why": "Stamps are not given on discounted drinks. The latte costs the same before and after 10, so buying it at 9 in a café cup involves no discount. The early coffee and the own-cup latte are both reduced, and a bun is not a hot drink."
+        },
+        {
+          "q": "A customer orders the lentil soup with a cardamom bun at 12:15. How much does she save compared with buying them separately?",
+          "opts": [
+            "$1.50",
+            "$1.00",
+            "$2.00",
+            "Nothing, because the offer starts later"
+          ],
+          "skill": "detail",
+          "why": "Separately the soup ($7.50) and the bun ($3.00) cost $10.50; the combined offer is $9.00 and runs from 11:30, so 12:15 qualifies and she saves $1.50."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "history",
+      "title": "Universities Without Walls",
+      "text": "The word university did not originally denote a place of learning. In medieval Latin, universitas meant any corporate body, a guild of craftsmen as readily as a group of scholars, and the first universities were precisely that: associations formed to protect their members' interests in towns that often regarded them with suspicion.\n\nWho belonged to the association varied. At Bologna, where many students were mature men studying law far from home, the corporation was formed by the students themselves, who hired their teachers and could fine them for starting late or skipping difficult passages of a text. At Paris, by contrast, the guild was one of masters, and students were protected chiefly as their dependents.\n\nWhat gave these bodies leverage was, paradoxically, how little they owned. Lacking halls, libraries or endowments, a university could threaten to leave, and occasionally did. Scholars who withdrew from Oxford after a clash with townspeople in 1209 helped establish a rival community at Cambridge, and a dispute in Paris in 1229 emptied its schools for two years. A town that lost its scholars lost their rents and custom, a prospect that tended to make civic authorities conciliatory. Only as universities acquired permanent buildings did this weapon gradually lose its force.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, why were the first universities formed?",
+          "opts": [
+            "To safeguard their members in places that were wary of them",
+            "To give guilds of craftsmen access to scholarly learning",
+            "To persuade town authorities to provide proper teaching buildings",
+            "To spread knowledge of Latin beyond the circle of scholars"
+          ],
+          "skill": "detail",
+          "why": "The first universities were 'associations formed to protect their members' interests in towns that often regarded them with suspicion'. Craft guilds are mentioned only to show what universitas could mean."
+        },
+        {
+          "q": "What can be inferred about the fines mentioned in paragraph 2?",
+          "opts": [
+            "They reflected an arrangement in which teachers worked for their students.",
+            "They were imposed by the town on students who neglected their studies.",
+            "They were copied by the masters' guild that governed the schools of Paris.",
+            "They provided the main income from which the corporation hired teachers."
+          ],
+          "skill": "inference",
+          "why": "At Bologna the students 'hired their teachers', so they were in effect the employers and could penalize lateness or skipped passages. Paris had a masters' guild instead, and nothing is said about the fines as income."
+        },
+        {
+          "q": "Why does the author describe the source of the universities' leverage as paradoxical?",
+          "opts": [
+            "What looks like a weakness turned out to give them bargaining power.",
+            "Their wealth was matched by their reluctance to use it against towns.",
+            "They claimed to be places of learning while acting like trade guilds.",
+            "Towns that distrusted scholars nevertheless competed to attract them."
+          ],
+          "skill": "function",
+          "why": "Owning nothing seems a disadvantage, yet because they had no halls or endowments, universities could credibly threaten to move. That contradiction between appearance and effect is what makes it paradoxical."
+        },
+        {
+          "q": "The word \"conciliatory\" in the passage is closest in meaning to",
+          "opts": [
+            "accommodating",
+            "suspicious",
+            "prosperous",
+            "indifferent"
+          ],
+          "skill": "vocabulary",
+          "why": "Facing the loss of scholars' rents and custom, civic authorities tended to become willing to make concessions, that is, accommodating."
+        },
+        {
+          "q": "What does the final sentence suggest about universities once they owned permanent buildings?",
+          "opts": [
+            "Moving elsewhere became a less credible threat for them to make.",
+            "They no longer needed to protect the interests of their members.",
+            "Towns began to charge them higher rents for the use of their halls.",
+            "Disputes with townspeople became rarer than they had been before."
+          ],
+          "skill": "inference",
+          "why": "The threat to leave worked because universities owned little; 'only as universities acquired permanent buildings did this weapon gradually lose its force', since property is hard to abandon. Nothing is said about rents charged to universities or the frequency of disputes."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "art history",
+      "title": "Paint in a Tube",
+      "text": "Few artistic movements owe as much to a mundane invention as Impressionism. Until the 1840s, painters often stored oil paint in pig bladders, which were awkward to seal and prone to burst, so preparing colors was largely confined to the studio. The collapsible metal tube, patented by the American portrait painter John Goffe Rand in 1841, made prepared paint portable, and the colormen who sold it were soon offering brilliant new synthetic pigments as well.\n\nThe Impressionists exploited both developments. Working outdoors, Monet, Pissarro and their associates sought to record the fleeting effects of light before they changed, and the haste this demanded shaped their technique: colors were often laid down wet into wet, in short, separate strokes, rather than built up in the smooth, carefully blended layers that the official Salon prized. To critics accustomed to a polished finish, such canvases looked like sketches passed off as completed works.\n\nYet the image of the Impressionist completing a picture in a single sitting in a sunlit field is partly a myth that the painters themselves cultivated. Close technical study has shown that many canvases begun outdoors were reworked, sometimes extensively, in the studio. The tube made open-air painting possible; it did not make the studio obsolete.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what was a drawback of storing paint in bladders?",
+          "opts": [
+            "It made carrying ready-to-use paint outside impractical.",
+            "It dulled the brilliance of the pigments kept inside them.",
+            "It was too costly for painters who were not yet established.",
+            "It was unsuitable for the new synthetic pigments on sale."
+          ],
+          "skill": "detail",
+          "why": "Bladders were 'awkward to seal and prone to burst', so preparing colors was 'largely confined to the studio'; the tube is what made prepared paint portable. Cost and dullness are not mentioned."
+        },
+        {
+          "q": "The word \"fleeting\" in the passage is closest in meaning to",
+          "opts": [
+            "transient",
+            "striking",
+            "subtle",
+            "familiar"
+          ],
+          "skill": "vocabulary",
+          "why": "The painters had to record the effects of light 'before they changed', so the effects were short-lived, or transient."
+        },
+        {
+          "q": "How does the author connect outdoor work with the Impressionists' brushwork?",
+          "opts": [
+            "The need for speed encouraged loose strokes that were left unblended.",
+            "The bright daylight made it hard to judge how smooth the layers were.",
+            "Synthetic pigments could only be applied in short, separate touches.",
+            "Critics' complaints persuaded the painters to adopt a rougher finish."
+          ],
+          "skill": "relationship",
+          "why": "The 'haste this demanded shaped their technique': colors were laid down wet into wet in short, separate strokes instead of blended layers. The critics reacted to this style; they did not cause it."
+        },
+        {
+          "q": "What can be inferred about the standards of the official Salon?",
+          "opts": [
+            "They rewarded a degree of finish that rapid outdoor work rarely achieved.",
+            "They required that a painting be started and completed in the studio.",
+            "They excluded pictures that had been painted largely with synthetic pigments.",
+            "They favored landscapes over the portraits that Rand himself painted."
+          ],
+          "skill": "inference",
+          "why": "The Salon 'prized' smooth, carefully blended layers, and critics used to 'a polished finish' saw the hurried canvases as mere sketches. Nothing suggests a rule about where pictures were painted or which pigments were used."
+        },
+        {
+          "q": "What does the author suggest about the popular image of Impressionists finishing pictures outdoors in one sitting?",
+          "opts": [
+            "The painters helped spread a version of their methods that was not wholly true.",
+            "Critics invented it in order to mock the unfinished look of the paintings on show.",
+            "It is accurate for Monet and Pissarro but not for their associates.",
+            "It was disproved as soon as the painters began working in studios again."
+          ],
+          "skill": "inference",
+          "why": "The author calls it 'partly a myth that the painters themselves cultivated', and notes that many canvases were reworked in the studio. Critics are not said to have created the image, and no distinction is drawn between individual painters."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "climate and weather",
+      "text": "Hurricanes are powerful storms that form over warm tropical oceans. Warm, moist air [rises] from the sea surface, and as it [cools], the water vapor [turns] into clouds and rain. This process [releases] heat, which makes the air rise [even] faster. More air [rushes] in to replace it, and because the Earth [spins], the winds begin to [circle] around a calm center [called] the eye. Once a storm moves [over] land, it loses its supply of warm water and slowly weakens.",
+      "why": [
+        "Singular verb for 'air'; warm air goes upward, or rises.",
+        "Singular verb for 'it' (the air); rising air becomes cooler.",
+        "'Turn into' means change into; vapor becomes clouds and rain.",
+        "Singular verb for 'this process'; the process gives out, or releases, heat.",
+        "'Even' strengthens the comparative 'faster'.",
+        "'Rush in' describes air moving in quickly to fill a space.",
+        "Singular verb for 'the Earth'; the planet's rotation makes winds turn.",
+        "'Begin to' + base verb; the winds move in a circle around the center.",
+        "Past participle in a reduced clause: a center (that is) called the eye.",
+        "Preposition: a storm moves over land, away from the warm sea."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "buying secondhand",
+      "title": "Messages between a buyer and a seller",
+      "body": "Farida: Hi! Is the keyboard still for sale? I can pay the $80 you listed.\nTomás: Yes, it is. Can you pick it up today? I'm home until 4.\nFarida: I finish work at 5. Could tomorrow morning work?\nTomás: I leave at 8:30 tomorrow. My neighbor Inés can give it to you after that, but she only takes cash.\nFarida: No problem. I'll come around 10. Does the stand come with it?\nTomás: The stand, yes. The headphones in the photo are mine, sorry!",
+      "questions": [
+        {
+          "q": "Who will most likely hand the keyboard to Farida?",
+          "opts": [
+            "Tomás's neighbor",
+            "Tomás himself",
+            "A friend from work",
+            "A delivery driver"
+          ],
+          "skill": "inference",
+          "why": "Farida will come around 10, but Tomás leaves at 8:30, so his neighbor Inés will give her the keyboard."
+        },
+        {
+          "q": "What does Tomás say about the items shown in his photo?",
+          "opts": [
+            "He is keeping the headphones.",
+            "The stand costs extra.",
+            "Inés is selling the headphones.",
+            "The keyboard needs a new stand."
+          ],
+          "skill": "detail",
+          "why": "Tomás says the stand comes with the keyboard, but 'the headphones in the photo are mine', so they are not part of the sale. Inés only hands over the keyboard."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "community",
+      "title": "Posts in a neighborhood online group",
+      "body": "# Maple Grove Neighbors\n**Anjali R.:** Does anyone know if the library's tool-lending shelf has a pressure washer? I want to clean my porch this weekend.\n**Dev K.:** They had one, but it broke last month. You can still borrow ladders and drills there with a library card.\n**Grace L.:** The hardware store on Elm Street rents them for $25 a day. Ask for the weekend deal: pick it up Saturday afternoon, bring it back Monday morning, and pay for one day only.\n**Anjali R.:** Thanks, both of you! Grace's idea sounds perfect.",
+      "questions": [
+        {
+          "q": "Why did Anjali write her first post?",
+          "opts": [
+            "To find out where she could get a cleaning machine",
+            "To offer her pressure washer to her neighbors for the weekend",
+            "To complain about a broken tool at the library",
+            "To ask someone to help her clean her porch"
+          ],
+          "skill": "purpose",
+          "why": "She asks whether the library has a pressure washer because she wants to clean her porch. She does not own one or ask for help with the work."
+        },
+        {
+          "q": "What does Dev say about the library?",
+          "opts": [
+            "Its pressure washer can no longer be borrowed.",
+            "It rents out its tools for a small daily fee to residents.",
+            "It is closed on Saturday afternoons.",
+            "It needs volunteers to repair its tools."
+          ],
+          "skill": "detail",
+          "why": "Dev says the library 'had one, but it broke last month'. Ladders and drills are still lent free with a library card."
+        },
+        {
+          "q": "How much will Anjali probably pay?",
+          "opts": [
+            "$25",
+            "$50",
+            "$75",
+            "Nothing"
+          ],
+          "skill": "inference",
+          "why": "She likes Grace's idea, the weekend deal, which means keeping the machine from Saturday to Monday but paying for only one day at $25."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "zoology",
+      "text": "Emperor penguins endure the Antarctic winter by packing into dense huddles. Within a huddle the temperature can [climb] above that of a human body, so [tightly] are the birds pressed together. The [arrangement] is not static, [however]. Birds on the exposed windward edge [gradually] work their way along the flanks [toward] the sheltered side, so the [group] slowly drifts downwind and no [individual] remains on the outside for [long]. These movements are [coordinated] through tiny steps that ripple through the huddle like a wave.",
+      "why": [
+        "'Can' + base verb; with 'above' the temperature rises, or climbs.",
+        "Inversion after 'so' + adverb: 'so tightly are the birds pressed' gives the reason for the heat.",
+        "Noun after 'the', referring to how the birds are positioned in the huddle.",
+        "Contrast marker set off by commas: the huddle is warm, but it is not fixed.",
+        "Adverb of manner: the birds move slowly and step by step along the flanks.",
+        "Preposition of direction, opposite to the exposed edge they leave.",
+        "Collective noun for the huddle as a whole, which drifts downwind.",
+        "'No individual' means no single bird.",
+        "'For long' means for a long time; the rotation shares out exposure.",
+        "Passive 'are coordinated': the movements are organized so that birds move together."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "medicine and health",
+      "title": "Listening to the Chest",
+      "text": "In 1816 the French physician René Laennec, consulting a young woman with symptoms of heart disease, found himself unable to use the customary method. Listening to the chest meant pressing an ear directly against it, a practice that propriety made awkward in her case and that her build would in any event have made uninformative. Recalling that sound travels well through solid bodies, he rolled a sheaf of paper into a tight cylinder, placed one end over her heart and was surprised by how distinctly the beats came through.\n\nThe wooden instrument he went on to develop is often remembered as a mere convenience, but its significance lay less in the device than in the method Laennec built around it. Over the next three years he catalogued the sounds produced by diseased lungs and hearts, coining terms some of which are still used, and checked each against what autopsy later revealed. Sounds heard in the living could thereby be read as signs of damage otherwise visible only after death.\n\nHistorians have pointed to a less obvious consequence. A diagnosis grounded in what the physician heard was, to a degree, independent of what the patient said, and the patient's own account of illness gradually lost some of its standing as evidence.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, why could Laennec not examine the patient in the usual way?",
+          "opts": [
+            "Placing his ear on her chest was both improper and unlikely to help.",
+            "Her heartbeat was too faint to be heard without some amplification.",
+            "Hospital rules prevented physicians from touching female patients.",
+            "He had not yet been trained in the technique of listening to the chest."
+          ],
+          "skill": "detail",
+          "why": "Pressing an ear to the chest was awkward because of propriety, and her build 'would in any event have made' it uninformative: two separate objections. No hospital rule or lack of training is mentioned."
+        },
+        {
+          "q": "Why does the author mention that sound travels well through solid bodies?",
+          "opts": [
+            "To explain the idea that prompted Laennec's improvised experiment",
+            "To show that Laennec had already designed a wooden instrument",
+            "To suggest that the patient's build made her heart easier to hear",
+            "To point out why paper was a poor substitute for listening directly"
+          ],
+          "skill": "function",
+          "why": "Laennec 'recalled' this principle and then rolled paper into a cylinder to test it. The wooden instrument came later, and the paper worked surprisingly well."
+        },
+        {
+          "q": "The word \"catalogued\" in the passage is closest in meaning to",
+          "opts": [
+            "systematically recorded",
+            "carefully simplified",
+            "greatly amplified",
+            "briefly summarized"
+          ],
+          "skill": "vocabulary",
+          "why": "Laennec listed and described the sounds in an organized way over three years, giving them names, so he recorded them systematically."
+        },
+        {
+          "q": "According to the author, what was most significant about Laennec's work?",
+          "opts": [
+            "He linked what he heard to evidence found after the patient's death.",
+            "He replaced his paper cylinder with a more durable wooden device.",
+            "He invented a medical vocabulary that physicians have used unchanged since.",
+            "He showed that heart disease could be treated by careful listening."
+          ],
+          "skill": "inference",
+          "why": "Its significance lay 'less in the device than in the method': matching sounds to what autopsy revealed, so sounds became signs of hidden damage. Only some of his terms survive, and treatment is not discussed."
+        },
+        {
+          "q": "What does the final paragraph imply about medical practice after the stethoscope?",
+          "opts": [
+            "Physicians came to rely somewhat less on how patients described their illness.",
+            "Patients began to distrust those physicians who examined them with instruments.",
+            "Physicians stopped asking patients about their symptoms altogether.",
+            "Autopsies were no longer necessary to confirm a physician's diagnosis."
+          ],
+          "skill": "inference",
+          "why": "Diagnosis became 'to a degree' independent of what the patient said, and the patient's account 'gradually lost some of its standing as evidence'. Saying physicians stopped asking altogether is too extreme."
+        }
+      ]
+    }
+  ]
+}

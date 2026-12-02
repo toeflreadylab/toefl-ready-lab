@@ -1,0 +1,802 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "library",
+      "text": "Would you mind if I opened the window a little? It's really stuffy in here.",
+      "opts": ["Go ahead. I was about to ask the same.", "Yes, the window looks out on the river.", "I'd mind the gap if I were you.", "It's a little too small for me."],
+      "skill": "purpose",
+      "why": "'Would you mind if I...?' asks for permission. 'Go ahead' gives it, and the listener adds that they feel the same. A reply starting with 'Yes' would refuse, and the others play on 'mind' and 'little'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "coursework",
+      "text": "I can't believe how long the reading list for this module is.",
+      "opts": ["Same here. I've barely made a start on it.", "It's on the module website, I think.", "Yes, I believe in it too.", "The list is in alphabetical order."],
+      "skill": "inference",
+      "why": "The speaker is complaining that there is too much to read. Sharing the feeling and admitting slow progress fits. The other replies give its location, misuse 'believe' or describe its order."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus facilities",
+      "text": "Is it just me, or is the wifi painfully slow this afternoon?",
+      "opts": ["It's not just you. My video call keeps freezing.", "It's just me in the office this afternoon.", "The afternoon has gone by slowly, hasn't it?", "Yes, I walk slowly because of my knee."],
+      "skill": "inference",
+      "why": "'Is it just me, or...?' invites agreement about a problem. The fitting reply confirms that the connection is slow for the listener too. The others take 'just me' literally or apply 'slow' to time or walking."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "textbooks",
+      "text": "Why don't we split the cost of the textbook and share it?",
+      "opts": ["Sounds fair, as long as we agree on who has it when.", "Because the cost went up again this year.", "I split it into two chapters last night.", "I shared it with you on Monday."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a real question about reasons. Accepting it with a sensible condition fits; 'Because...' treats it as a request for a reason."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "advising",
+      "text": "Just so you know, the advisor's office hours have moved to Thursday afternoon.",
+      "opts": ["Good thing you told me. I was going tomorrow morning.", "Yes, it moved very quickly.", "She's advising three students this year.", "In the afternoon I usually have lunch."],
+      "skill": "inference",
+      "why": "'Just so you know' introduces useful news. Thanking the speaker and showing that the change affects one's plans is the natural reaction. The other replies do not respond to the news."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "course selection",
+      "text": "They've offered me a spot on the debate team, but it meets three nights a week. What do you reckon?",
+      "opts": ["That's a lot. Could you fit it around your job?", "I reckon I'd lose that debate.", "I was offered a spot by the window.", "The team won three times last year."],
+      "skill": "inference",
+      "why": "'What do you reckon?' asks for an opinion. A useful reply points out the time commitment and asks whether the speaker can manage it. The others misuse 'reckon', 'debate' and 'spot' or give unrelated facts about the team."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "social plans",
+      "text": "You're coming to Priya's farewell dinner on Saturday, aren't you?",
+      "opts": ["Wouldn't miss it. Where is it again?", "Yes, I came on Saturday.", "She's leaving for Toronto, I heard.", "I'll fare much better next time."],
+      "skill": "inference",
+      "why": "The tag question checks that the listener will attend. 'Wouldn't miss it' is an emphatic yes. A comment on where Priya is going does not answer, and 'came' refers to the past."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "coursework",
+      "text": "Can you remind me what the professor said about the optional essay?",
+      "opts": ["Only that it's due before the final exam.", "Sure, I'll remind you to write it.", "Yes, there's an optional field trip too.", "She said it twice, I think."],
+      "skill": "purpose",
+      "why": "The speaker wants to know what was said about the essay. Only the reply reporting the deadline gives that information. 'She said it twice' answers how often, not what."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "shopping",
+      "text": "I've been meaning to ask you, where did you get that backpack?",
+      "opts": ["At a little shop near the station.", "I've been carrying it all day.", "Yes, I meant to ask you too.", "I got back on Tuesday."],
+      "skill": "purpose",
+      "why": "'I've been meaning to ask' introduces a question the speaker has wanted to ask. The fitting reply names where the backpack was bought; the others echo 'meaning', 'get' and 'back'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "events",
+      "text": "We'd better get going if we want decent seats.",
+      "opts": ["Right, let me just grab my jacket.", "The seats are decent, I suppose.", "I'm getting better, thanks.", "We got there at eight."],
+      "skill": "inference",
+      "why": "'We'd better get going' urges the listener to leave now. Agreeing and getting ready fits. The other replies comment on the seats or misuse 'better' and 'get'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "printing",
+      "text": "I don't think the library prints in color anymore.",
+      "opts": ["Then I'll try the copy shop across the street.", "The library's open until ten tonight.", "I printed it out yesterday.", "I don't like those colors either."],
+      "skill": "inference",
+      "why": "The speaker is giving bad news about color printing. A sensible reply makes another plan. Opening hours and a past printing job do not respond to the problem."
+    },
+    {
+      "type": "conversation", "topic": "career services",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, I'm booked for a mock interview with you on Thursday at two, but my chemistry lab's just been moved to that afternoon." },
+        { "voice": "au_m1", "text": "Ah. Thursday's my only free afternoon this week, and next week I'm away." },
+        { "voice": "us_f2", "text": "And my real interview's the Monday after that, so next week would've been cutting it close anyway." },
+        { "voice": "au_m1", "text": "Right. How about this? I've got half an hour at twelve thirty on Thursday. It's not the full hour, but we could cover the core questions." },
+        { "voice": "us_f2", "text": "That works, actually. My lab doesn't start until one thirty." },
+        { "voice": "au_m1", "text": "Great. Just email me your resume and the job ad by Wednesday, so we don't spend the session reading." },
+        { "voice": "us_f2", "text": "Will do. Should I dress up for it?" },
+        { "voice": "au_m1", "text": "Please do. It puts you in the right frame of mind." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the student keep her original appointment?",
+          "opts": [
+            "A class of hers now takes place at the same time.",
+            "The counselor will be away for the whole week.",
+            "Her real interview has been moved to Thursday.",
+            "The counselor is free only on Thursday mornings."
+          ],
+          "skill": "detail",
+          "why": "Her appointment is on Thursday at two, but her 'chemistry lab's just been moved to that afternoon'. The counselor is away next week, not this week, and her real interview is the following Monday."
+        },
+        {
+          "q": "Why does the counselor ask her to send documents by Wednesday?",
+          "opts": [
+            "So the shorter session can be used for practice",
+            "So he can decide whether a session is needed",
+            "So he can forward them to the employer",
+            "So she can prepare answers in advance"
+          ],
+          "skill": "purpose",
+          "why": "They have only half an hour, and he wants the papers early 'so we don't spend the session reading'. Reading them beforehand saves the limited time for the interview questions."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "laboratory work",
+      "context": "Listen to a conversation between two students who are lab partners.",
+      "turns": [
+        { "voice": "us_m1", "text": "Bad news. The fluorescence microscope is booked solid until after our report's due." },
+        { "voice": "uk_f1", "text": "You're joking. Every slot? Even the evenings?" },
+        { "voice": "us_m1", "text": "Every one. There's a waiting list, though, and we're third on it." },
+        { "voice": "uk_f1", "text": "Third's not bad. People cancel all the time, especially on Fridays." },
+        { "voice": "us_m1", "text": "Maybe, but if something opens up, we'll only get about an hour's notice." },
+        { "voice": "uk_f1", "text": "Then our samples need to be stained and ready, so we can drop everything and run over." },
+        { "voice": "us_m1", "text": "Staining takes all morning, though. Tomorrow?" },
+        { "voice": "uk_f1", "text": "I've got a seminar until eleven, but I can start after that if you prep the slides first." },
+        { "voice": "us_m1", "text": "Fine. And if nothing opens up?" },
+        { "voice": "uk_f1", "text": "Then we ask Doctor Osei whether we can use last year's images instead." }
+      ],
+      "questions": [
+        {
+          "q": "What problem do the students have?",
+          "opts": [
+            "They cannot get time on a piece of equipment before their deadline.",
+            "Their samples were stained incorrectly and must be prepared again.",
+            "Their professor has refused to let them join the waiting list.",
+            "They have lost the images they collected for their report."
+          ],
+          "skill": "main_idea",
+          "why": "The microscope 'is booked solid until after our report's due'. The rest of the conversation is about how to deal with that. Last year's images are only a backup plan."
+        },
+        {
+          "q": "Why does the woman want the samples prepared tomorrow?",
+          "opts": [
+            "A free slot might come up with very little warning.",
+            "The microscope has been reserved for tomorrow afternoon.",
+            "Staining has to be finished before her seminar begins.",
+            "Doctor Osei wants to check the samples before Friday."
+          ],
+          "skill": "inference",
+          "why": "The man says they would get only 'about an hour's notice', and the woman replies that the samples must be ready 'so we can drop everything and run over'. She will start after her seminar, not before it."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "bicycle repair",
+      "context": "Listen to a conversation between a customer and a bicycle mechanic.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi, I dropped my bike off yesterday. Have you had a chance to look at it?" },
+        { "voice": "us_m2", "text": "I have. The rear wheel's cracked, so it needs replacing, not repairing." },
+        { "voice": "us_f1", "text": "Can you do that today? I ride it to work." },
+        { "voice": "us_m2", "text": "That's the trouble. That size is out of stock everywhere right now. I can put you on the list for our next delivery, but you'd be fifth, and they come in small batches." },
+        { "voice": "us_f1", "text": "So how long are we talking?" },
+        { "voice": "us_m2", "text": "Honestly? Could be a month." },
+        { "voice": "us_f1", "text": "A month? I can't manage without a bike that long." },
+        { "voice": "us_m2", "text": "Well, I've got a secondhand wheel in the back that fits. It's not pretty, but it's solid. I could put it on today for twenty dollars and swap it later." },
+        { "voice": "us_f1", "text": "And I'd keep my place on the list?" },
+        { "voice": "us_m2", "text": "Absolutely." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the mechanic fix the bike properly today?",
+          "opts": [
+            "The part it needs is not available.",
+            "The crack in the wheel is still being examined.",
+            "Five other bikes must be repaired before hers.",
+            "The shop's delivery arrived in a small batch."
+          ],
+          "skill": "detail",
+          "why": "The wheel must be replaced, but 'that size is out of stock everywhere right now'. Fifth is her place on the waiting list for new wheels, not a queue of bikes to repair."
+        },
+        {
+          "q": "What will the woman probably do?",
+          "opts": [
+            "Ride with a used wheel until a new one comes in",
+            "Leave her bike at the shop for about a month",
+            "Look for the right wheel at a different shop",
+            "Take the bus to work while the wheel is repaired"
+          ],
+          "skill": "prediction",
+          "why": "She cannot be without a bike for a month, and once she hears she would keep her place on the list, the secondhand wheel offer clearly suits her. The mechanic says the size is out of stock everywhere."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus transport",
+      "context": "Listen to an announcement on a campus shuttle bus.",
+      "voice": "uk_m1",
+      "text": "Morning, everyone. This is your driver. Just a heads-up before we leave. Because of a burst water pipe on College Avenue, we won't be stopping at the library this morning. Instead, I'll let you off at the corner of Pine Street, which is about a five-minute walk from the library's side entrance. If you're going to the Science Complex, nothing changes for you. The detour adds roughly ten minutes to the trip, so if you've got a nine o'clock class, you might want to let your professor know you could be a bit late. The city expects the road to reopen tomorrow afternoon. Thanks for bearing with us.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To explain a temporary change to one stop on the route",
+            "To tell passengers that the library is closed this morning",
+            "To announce that the Science Complex stop has moved",
+            "To apologize for the bus leaving ten minutes late"
+          ],
+          "skill": "purpose",
+          "why": "The driver explains that the bus 'won't be stopping at the library this morning' and will stop at Pine Street instead. The library is not closed, and the Science Complex stop is unchanged."
+        },
+        {
+          "q": "What does the driver suggest some passengers do?",
+          "opts": [
+            "Let an instructor know they may arrive late",
+            "Walk to the library from College Avenue",
+            "Take a different bus to the Science Complex",
+            "Wait until tomorrow afternoon to travel"
+          ],
+          "skill": "detail",
+          "why": "Because of the ten-minute detour, passengers with a nine o'clock class 'might want to let your professor know you could be a bit late'. College Avenue is the closed road."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trip",
+      "context": "Listen to a professor at the start of a lecture.",
+      "voice": "au_f1",
+      "text": "Before we start, I need to correct something I told you on Monday. I said the field trip to the wetland reserve would be on the twelfth. That was my mistake. It's actually on the nineteenth, a week later, because the reserve is closed to visitors on the twelfth for its annual bird count. Everything else stays the same. The bus leaves from outside this building at eight, and you'll need waterproof boots. There's one knock-on effect, though. Your trip report was due a week after the trip, so I'm moving that deadline back a week as well. Okay? Right, let's get going.",
+      "questions": [
+        {
+          "q": "What did the professor get wrong on Monday?",
+          "opts": [
+            "The date of a class trip",
+            "The place where the bus leaves",
+            "The equipment students need",
+            "The location of the reserve"
+          ],
+          "skill": "detail",
+          "why": "She had said the trip was on the twelfth, but 'it's actually on the nineteenth'. She confirms that the departure point and the need for boots stay the same."
+        },
+        {
+          "q": "Why is the report deadline changing?",
+          "opts": [
+            "The trip it is based on now happens later.",
+            "Students need extra time to count the birds.",
+            "The professor will be away the week it was due.",
+            "The reserve has asked to see the reports first."
+          ],
+          "skill": "relationship",
+          "why": "The report was due 'a week after the trip', so when the trip moves a week later, the deadline moves too. She calls this a 'knock-on effect' of the date change."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "online quiz",
+      "context": "Listen to a professor at the start of a class.",
+      "voice": "us_m1",
+      "text": "Okay, everyone, today's quiz is online, and I want to walk you through how to submit it, because last term a few people lost their answers. First, open the course page and click the quiz link, but don't start yet. Second, make sure you're on the campus network, not the guest network, which keeps dropping out. Third, once you've answered everything, press save before you press submit. If you skip that step and your connection fails, nothing is kept. Finally, after you submit, you'll see a confirmation number. Write it down. If there's ever a problem, that number is your proof that you handed the quiz in.",
+      "questions": [
+        {
+          "q": "Why does the professor explain the procedure in detail?",
+          "opts": [
+            "Some students lost their work on a previous quiz.",
+            "The quiz will be given on paper for the first time.",
+            "Many students have forgotten how to log in.",
+            "The campus network will be closed during class."
+          ],
+          "skill": "purpose",
+          "why": "He says he will walk them through it 'because last term a few people lost their answers'. The quiz is online, and the campus network is the one they should use."
+        },
+        {
+          "q": "According to the professor, why should students avoid the guest network?",
+          "opts": [
+            "Its connection is unreliable.",
+            "It cannot open the course page.",
+            "It does not issue confirmation numbers.",
+            "It is reserved for visitors only."
+          ],
+          "skill": "detail",
+          "why": "He describes the guest network as one 'which keeps dropping out', meaning the connection is frequently lost."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "philosophy", "title": "The Greatest Happiness",
+      "context": "Listen to part of a talk in a philosophy class.",
+      "voice": "uk_f1",
+      "text": "Today we're looking at utilitarianism, a theory linked above all with two English thinkers, Jeremy Bentham and, a generation later, John Stuart Mill. The central idea is surprisingly simple. An action is right if it produces the greatest overall happiness, with everyone affected counting equally. Notice what that means. It's not my happiness that matters most, or yours. Everyone's counts the same. So what makes the theory attractive? Well, it gives us a method. Faced with a hard choice, say, a town deciding whether to spend its budget on a new clinic or a new sports ground, we can ask which option will do the most good for the most people. That sounds like plain common sense, doesn't it? But here's where it gets uncomfortable. Suppose you've promised to help a friend move house on Saturday. Then you learn that if you volunteered at a food bank instead, you'd do slightly more good overall. A strict utilitarian seems to say you should break your promise. Most of us feel that's wrong. Promises seem to matter in themselves, not just for what they produce. Defenders of the theory reply that a world where people keep their promises is a happier world, so we should generally keep them. Whether that reply fully works, well, that's what we'll argue about next week.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The basic idea of utilitarianism and a difficulty it faces",
+            "The disagreements between Bentham and Mill about happiness",
+            "How towns should decide what to spend their budgets on",
+            "Why promises are the most important part of morality"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the theory's central principle and its appeal, then raises a problem with promise-keeping. The town budget is only an example, and no disagreement between Bentham and Mill is described."
+        },
+        {
+          "q": "According to the professor, what makes utilitarianism attractive?",
+          "opts": [
+            "It offers a way of working through difficult decisions.",
+            "It gives greater weight to the needs of the person choosing.",
+            "It explains why keeping promises is always the right thing.",
+            "It allows people to ignore the effects of their actions."
+          ],
+          "skill": "detail",
+          "why": "She says, 'it gives us a method': in a hard choice we can ask which option does the most good. She stresses that everyone counts equally, so the chooser gets no extra weight."
+        },
+        {
+          "q": "Why does the professor mention helping a friend move house?",
+          "opts": [
+            "To show that the theory can clash with common moral feelings",
+            "To show that volunteering is better than helping friends",
+            "To explain how Mill applied the theory to daily life",
+            "To give an example of an action that produces no happiness"
+          ],
+          "skill": "function",
+          "why": "The example leads to the conclusion that a strict utilitarian 'seems to say you should break your promise', which 'most of us feel' is wrong. It illustrates where the theory 'gets uncomfortable'."
+        },
+        {
+          "q": "What is the professor's attitude toward the defenders' reply?",
+          "opts": [
+            "She is not yet sure that it solves the problem.",
+            "She thinks it clearly answers the objection.",
+            "She regards it as a misunderstanding of the theory.",
+            "She believes it makes promises completely unimportant."
+          ],
+          "skill": "attitude",
+          "why": "She ends with 'Whether that reply fully works, well, that's what we'll argue about next week', which leaves the question open instead of accepting or rejecting the reply."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "physics", "title": "Nothing for Free",
+      "context": "Listen to part of a talk in a physics class.",
+      "voice": "us_m2",
+      "text": "Okay, simple machines. The classic list has six: the lever, the pulley, the wheel and axle, the inclined plane, the wedge and the screw. Actually, some textbooks say there are really only two basic ones, the lever and the inclined plane, since a screw is basically a ramp wrapped around a rod. But let's not get stuck on the list. The big idea is this. None of these machines gives you energy for free. What they do is let you trade force for distance. Take a ramp. Say you need to get a heavy box onto a truck. Lifting it straight up takes a lot of force over a short distance. Pushing it up a ramp takes less force, but you push it much farther. The work, which is force times distance, comes out about the same. Levers work the same way. With a long crowbar, you push your end down a long way with a small force, and the other end lifts a heavy rock a tiny distance. That's why Archimedes is supposed to have said that with a long enough lever and a place to stand, he could move the Earth. Oh, and one more thing. In real life, friction means you always put in a bit more work than you get out. So machines make jobs easier, never cheaper.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "Simple machines reduce the force needed, not the work done.",
+            "Simple machines are all forms of the lever and the ramp.",
+            "Friction is the main reason simple machines are useful.",
+            "Ramps are more efficient than levers for heavy loads."
+          ],
+          "skill": "main_idea",
+          "why": "The professor says the big idea is that machines let you 'trade force for distance' and give no energy for free; the work stays about the same. The number of basic machines is a side issue he chooses not to dwell on."
+        },
+        {
+          "q": "According to the professor, what is the effect of pushing a box up a ramp instead of lifting it?",
+          "opts": [
+            "Less force is needed, but over a longer distance.",
+            "Less force is needed, and less work is done in total.",
+            "More force is needed, but only over a short distance.",
+            "The same force is needed, but the box moves more slowly."
+          ],
+          "skill": "detail",
+          "why": "Pushing up a ramp 'takes less force, but you push it much farther', and the total work 'comes out about the same'. The total work does not fall."
+        },
+        {
+          "q": "Why does the professor mention Archimedes?",
+          "opts": [
+            "To illustrate how greatly a long lever can multiply force",
+            "To show that ancient scientists misunderstood levers",
+            "To explain where the list of six machines came from",
+            "To suggest that levers can create energy from nothing"
+          ],
+          "skill": "function",
+          "why": "The famous boast follows the crowbar example and dramatizes the point that a long lever lets a small force move a very heavy load. The professor has just said machines never create energy."
+        },
+        {
+          "q": "What can be inferred from the professor's comment about friction?",
+          "opts": [
+            "A real ramp needs slightly more total work than lifting directly.",
+            "A ramp without friction would need no force to push a box up.",
+            "Friction makes levers more useful than inclined planes.",
+            "Friction is too small to matter in practical situations."
+          ],
+          "skill": "inference",
+          "why": "Without friction the work is about the same either way, and with friction 'you always put in a bit more work than you get out'. So in reality the ramp costs a little more work, which is why machines make jobs 'easier, never cheaper'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "library",
+      "text": "Excuse me, could I borrow your pencil for a minute?",
+      "opts": ["Sure, here you are.", "It's a yellow pencil.", "I'll be there in a minute.", "I borrowed it last week."],
+      "skill": "purpose",
+      "why": "The speaker is asking to borrow something. 'Sure, here you are' agrees and hands it over. The others describe the pencil or repeat 'minute' and 'borrow'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "sports center",
+      "text": "How much does a pool pass cost for students?",
+      "opts": ["Twenty dollars a month, I think.", "It's next to the gym.", "I swim about twice a week.", "Yes, I'm a student."],
+      "skill": "purpose",
+      "why": "'How much' asks for a price. Only 'Twenty dollars a month' gives one; the other replies answer where, how often or yes/no."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday problems",
+      "text": "I don't understand question five on the homework.",
+      "opts": ["I can explain it after class.", "I finished it at five.", "There are ten questions.", "Yes, it's for homework."],
+      "skill": "inference",
+      "why": "The speaker has a problem. A helpful reply offers to explain the question. The others repeat 'five', 'question' and 'homework' without helping."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "small talk",
+      "text": "How was your weekend? Did you do anything fun?",
+      "opts": ["Quiet. I mostly caught up on sleep.", "It's at the weekend.", "For two days.", "I'm fine, thanks."],
+      "skill": "purpose",
+      "why": "The question asks what the weekend was like. 'Quiet' describes it. 'I'm fine, thanks' answers 'How are you?', and 'For two days' answers 'How long?'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "moving",
+      "text": "Could you help me move this table over to the window?",
+      "opts": ["Sure. You take that end.", "It's a wooden table.", "I moved here last year.", "The window is open."],
+      "skill": "purpose",
+      "why": "This is a request for help. 'Sure' agrees and says how they will lift it together. The other replies describe the table or the window, or misuse 'move'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "making plans",
+      "text": "Would you like to come to my birthday party on Saturday?",
+      "opts": ["I'd love to. What time does it start?", "My birthday is in May.", "I went to a party last week.", "Yes, it was on Saturday."],
+      "skill": "purpose",
+      "why": "This is an invitation. 'I'd love to' accepts it, and the question about the time shows the listener plans to go. The others talk about a different birthday or party, or use the past tense."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "transport",
+      "text": "The elevator is broken again.",
+      "opts": ["Let's take the stairs, then.", "I'll take the elevator again.", "Yes, it's a big elevator.", "It was new last year."],
+      "skill": "inference",
+      "why": "The speaker is complaining that the elevator does not work. Suggesting the stairs responds to the problem. The other replies do not."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "studying",
+      "text": "Are you done with the articles for Monday's seminar?",
+      "opts": ["Nearly. I've got one more to go.", "Monday works for me.", "The seminar is done at five.", "I'll write an article on Monday."],
+      "skill": "purpose",
+      "why": "The question asks whether the reading is complete. 'Nearly' answers it and adds how much is left. 'The seminar is done at five' misunderstands 'done'."
+    },
+    {
+      "type": "conversation", "topic": "bicycle shop",
+      "context": "Listen to a conversation between a customer and a bicycle mechanic.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I ride to campus every day, and I'm worried about the winter. Do I need special tires?" },
+        { "voice": "uk_f1", "text": "It depends. Are the roads you use usually cleared?" },
+        { "voice": "us_m2", "text": "Yeah, mostly. They put salt down pretty quickly." },
+        { "voice": "uk_f1", "text": "Then I wouldn't bother with studded tires. They're expensive, and they're noisy on dry roads." },
+        { "voice": "us_m2", "text": "Oh. My friend told me I definitely need them." },
+        { "voice": "uk_f1", "text": "They're great on ice. But for your roads, I'd recommend these wider tires. They grip better in the wet, and they're about half the price." },
+        { "voice": "us_m2", "text": "Okay. How much are they?" },
+        { "voice": "uk_f1", "text": "Forty dollars each, and we fit them for free." },
+        { "voice": "us_m2", "text": "Great. I'll take two, then." },
+        { "voice": "uk_f1", "text": "Good choice. And think about some lights, too. It gets dark early." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the mechanic advise against studded tires?",
+          "opts": [
+            "The roads the man uses are usually cleared.",
+            "Studded tires are not sold in her shop.",
+            "Studded tires are unsafe in wet weather.",
+            "The man's bike is too narrow for them."
+          ],
+          "skill": "detail",
+          "why": "When she hears that his roads are cleared and salted, she says she 'wouldn't bother with studded tires', which are expensive and noisy. She says they are great on ice, not unsafe."
+        },
+        {
+          "q": "What will the man probably buy?",
+          "opts": [
+            "Two wider tires",
+            "Two studded tires",
+            "A set of lights only",
+            "One wider tire"
+          ],
+          "skill": "prediction",
+          "why": "After hearing the price of the wider tires, he says, 'I'll take two, then.' Lights are only suggested at the end."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "gym",
+      "context": "Listen to a conversation between a student and a gym receptionist.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hi. Sorry to complain, but the showers in the women's changing room have been cold all week." },
+        { "voice": "us_m1", "text": "I'm really sorry about that. We know about it. A part in the water heater broke on Monday." },
+        { "voice": "au_f1", "text": "When will it be fixed? I come here straight after my morning run, and then I've got classes." },
+        { "voice": "us_m1", "text": "The repair company says the new part should arrive on Thursday." },
+        { "voice": "au_f1", "text": "That's two more days." },
+        { "voice": "us_m1", "text": "I know. In the meantime, the showers next to the swimming pool are working fine. You're welcome to use those." },
+        { "voice": "au_f1", "text": "Oh, I didn't know there were showers there." },
+        { "voice": "us_m1", "text": "They're just past the pool entrance. And because of the trouble, we're adding a free week to everyone's membership." },
+        { "voice": "au_f1", "text": "That's kind of you. Thanks." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's complaint?",
+          "opts": [
+            "There has been no hot water in the showers.",
+            "The changing room is closed in the morning.",
+            "The swimming pool has been too cold all week.",
+            "Her membership was not renewed on Monday."
+          ],
+          "skill": "main_idea",
+          "why": "She says the showers 'have been cold all week', and the receptionist explains that a part in the water heater broke. The pool showers are offered as a solution."
+        },
+        {
+          "q": "What does the receptionist suggest that the woman do?",
+          "opts": [
+            "Use a different set of showers",
+            "Come back to the gym on Thursday",
+            "Ask the repair company for a date",
+            "Shower before her morning run"
+          ],
+          "skill": "detail",
+          "why": "He says, 'the showers next to the swimming pool are working fine. You're welcome to use those.' Thursday is when the part should arrive."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "conference",
+      "context": "Listen to an announcement at the opening session of a conference.",
+      "voice": "us_f2",
+      "text": "Good morning, everyone, and welcome to the conference. Before we begin, a quick note. The elevators in this building are not working this morning, and an engineer is on the way. All of today's talks are on the first and second floors, so please use the stairs next to the main entrance. If you need help getting upstairs, please speak to a volunteer at the front desk. They can take you to a service elevator at the back of the building, which is still working. We're sorry for the trouble. Coffee will be served at ten thirty in the main hall. Thank you.",
+      "questions": [
+        {
+          "q": "What problem does the speaker mention?",
+          "opts": [
+            "The elevators are out of order.",
+            "The talks have been moved upstairs.",
+            "The main entrance is closed.",
+            "The coffee will be served late."
+          ],
+          "skill": "detail",
+          "why": "She says, 'The elevators in this building are not working this morning.' The talks were always on the first and second floors."
+        },
+        {
+          "q": "What should people who cannot use the stairs do?",
+          "opts": [
+            "Ask a volunteer at the front desk",
+            "Wait for the engineer in the main hall",
+            "Watch the talks on the first floor only",
+            "Use the elevator next to the main entrance"
+          ],
+          "skill": "detail",
+          "why": "People who need help getting upstairs should 'speak to a volunteer at the front desk', who can take them to a service elevator at the back."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "career center",
+      "context": "Listen to an announcement at a career center workshop.",
+      "voice": "au_m1",
+      "text": "Hi, everyone. Welcome to this afternoon's session on writing a strong resume. Before we start, I have some news. Next month, the career center is running practice job interviews with real managers from local companies. It's free, but there are only twenty places. To sign up, send an email to the career center by Friday with your name and the kind of job you're interested in. We'll give out places in the order the emails arrive. If you don't get a place this time, don't worry. We're planning another session in the spring. Okay, let's get started.",
+      "questions": [
+        {
+          "q": "What is the speaker mainly talking about?",
+          "opts": [
+            "A chance to practice job interviews",
+            "A workshop on writing a resume",
+            "A list of jobs at local companies",
+            "A change in the career center's hours"
+          ],
+          "skill": "main_idea",
+          "why": "The 'news' is that the career center is running practice job interviews with real managers. The resume workshop is the event where the announcement is made."
+        },
+        {
+          "q": "How will the career center decide who gets a place?",
+          "opts": [
+            "By how early people send their emails",
+            "By the kind of job people want",
+            "By interviews with local managers",
+            "By attendance at today's workshop"
+          ],
+          "skill": "detail",
+          "why": "He says, 'We'll give out places in the order the emails arrive.' The type of job is information people include, not the way places are chosen."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "textbooks",
+      "text": "If I were you, I'd hold off on ordering the lab kit till we've met the instructor.",
+      "opts": ["Fair enough. They might supply some of it.", "I'll hold it for you until we meet.", "I ordered mine off a friend last term.", "We met her in the main hall."],
+      "skill": "inference",
+      "why": "'Hold off on' means 'delay', so this is advice to wait. Accepting it with a reason fits. The other replies misread 'hold' or give unrelated details."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "campus facilities",
+      "text": "Please don't say the photocopier is stuck again.",
+      "opts": ["Afraid so. I've been at it for ten minutes.", "I'll keep it a secret, don't worry.", "It's the newest printer we've got.", "No, I printed it again."],
+      "skill": "inference",
+      "why": "'Please don't say...' expresses annoyed disbelief rather than a real request. 'Afraid so' confirms the bad news. The reply about keeping a secret takes the words literally."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "jobs",
+      "text": "I keep pinching myself. I still can't believe they offered me the job.",
+      "opts": ["You earned it. When do you start?", "Stop it, or you'll leave a bruise.", "I'd offer it to someone else, then.", "When does the job offer close?"],
+      "skill": "inference",
+      "why": "'Pinching myself' means the speaker can hardly believe something good is real. The fitting reply congratulates her and asks about the new job. The others take 'pinching' literally, misread her delight, or ignore that the offer has already been made."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "group work",
+      "text": "I'm not convinced we're going to pull this off by Friday.",
+      "opts": ["Then let's ask for an extension now, not on Thursday.", "Pull it a bit harder and it'll come off.", "Friday's when the group usually meets.", "I was convinced it was off on Friday."],
+      "skill": "inference",
+      "why": "To 'pull something off' is to succeed in doing something difficult, so the speaker doubts they will finish in time. Proposing an early extension request responds to that worry."
+    },
+    {
+      "type": "conversation", "topic": "internship",
+      "context": "Listen to a conversation between a student intern and her supervisor.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Amira, have you got a minute? It's about the survey that went out to our members this morning." },
+        { "voice": "us_f2", "text": "Sure. Is something wrong with it?" },
+        { "voice": "uk_m1", "text": "The link takes people to the test version we were using last week. Nothing they submit is being saved." },
+        { "voice": "us_f2", "text": "Oh no. I must've copied the old link. Should I email everyone an apology with the right one?" },
+        { "voice": "uk_m1", "text": "Hold on. If the whole list gets a second email today, people will just tune out. First, redirect the old link to the live survey, so anyone who clicks from now on lands in the right place." },
+        { "voice": "us_f2", "text": "Okay. And the people who've already answered?" },
+        { "voice": "uk_m1", "text": "About sixty, judging by the log. Send them a short personal note tomorrow." },
+        { "voice": "us_f2", "text": "I'm really sorry about this." },
+        { "voice": "uk_m1", "text": "It's fixable. Just test every link from an outside account before anything goes out." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the supervisor reject the intern's first idea?",
+          "opts": [
+            "Another message to every member might make people stop paying attention.",
+            "An apology would admit to members that their answers were lost.",
+            "The survey list contains only the sixty people who answered.",
+            "The live survey will not be ready to use until tomorrow."
+          ],
+          "skill": "inference",
+          "why": "He warns that if 'the whole list gets a second email today, people will just tune out', meaning they will ignore it. He does plan a note to those who answered, so admitting the problem is not his concern."
+        },
+        {
+          "q": "What will the intern most likely do first?",
+          "opts": [
+            "Make the old link lead to the correct survey",
+            "Write personal notes to the people who answered",
+            "Send the whole membership a corrected link",
+            "Test the live survey from an outside account"
+          ],
+          "skill": "prediction",
+          "why": "The supervisor says 'First, redirect the old link to the live survey'. The personal notes are for tomorrow, and testing from an outside account is advice for the future."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank clerk.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. I'm off to Chile for a semester abroad, and I was thinking of upgrading to your premium account. It comes with travel insurance, right?" },
+        { "voice": "us_f1", "text": "It does. Can I ask which account you have now?" },
+        { "voice": "us_m2", "text": "Just the basic student one." },
+        { "voice": "us_f1", "text": "Honestly, I'm not sure the upgrade's worth it for you. It's fifteen dollars a month, and most universities make exchange students buy a specific health plan anyway." },
+        { "voice": "us_m2", "text": "Oh. I hadn't thought of that. Mine probably does." },
+        { "voice": "us_f1", "text": "Check with your exchange office first. What you might really want is our travel card. It doesn't charge anything for purchases abroad, and there's no monthly fee." },
+        { "voice": "us_m2", "text": "So I'd keep my current account and just add the card?" },
+        { "voice": "us_f1", "text": "Exactly. I can order it today. It'd take about a week to arrive." },
+        { "voice": "us_m2", "text": "That's plenty of time. Let's do that." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the clerk doubt that the premium account is a good idea for the man?",
+          "opts": [
+            "He may have to buy insurance from his university's plan anyway.",
+            "Premium accounts are not available to students studying abroad.",
+            "The premium account charges fees for purchases made overseas.",
+            "He will not be abroad long enough for insurance to be useful."
+          ],
+          "skill": "detail",
+          "why": "She points out the monthly cost and that 'most universities make exchange students buy a specific health plan anyway', so the insurance might be wasted. The fee-free purchases belong to the travel card."
+        },
+        {
+          "q": "What is surprising about the clerk's advice?",
+          "opts": [
+            "She talks him out of a product that would cost him more.",
+            "She tells him to close his account before he leaves.",
+            "She suggests that he use a bank in Chile instead.",
+            "She refuses to order anything until he has spoken to his university."
+          ],
+          "skill": "attitude",
+          "why": "He came in wanting a paid upgrade, but she says it may not be 'worth it for you' and recommends a card with 'no monthly fee'. She offers to order the card today, so she does not make him wait."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "environmental science", "title": "Closing the Loop",
+      "context": "Listen to part of a talk in an environmental science class.",
+      "voice": "us_m1",
+      "text": "So far we've been describing what's often called the linear economy: take materials out of the ground, make a product, use it, throw it away. The alternative we're looking at today is the circular economy, where the goal is to keep materials in use for as long as possible. Now, when I say that, most people immediately think of recycling. And recycling matters, but in a circular system it's actually the last resort, not the first choice. Why? Because recycling usually breaks a product down and loses a lot of the value that went into making it. Plastic bottles, for instance, are often turned into fibers for clothing or carpets, and those generally can't be recycled again. That's sometimes called downcycling. So the better options come earlier: design things to last, repair them, reuse them, rebuild them. Here's where it gets interesting for business. Some manufacturers now lease their products instead of selling them. A company might rent out lighting or washing machines and stay responsible for them. Think about what that does to the incentives. If you own the machine and you're paying for repairs, you suddenly want it to be durable and easy to fix. That said, I don't want to oversell this. Circular models don't automatically cut consumption, and if cheaper reuse just encourages people to buy more, some of the benefit disappears.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The aims of a circular economy and the options it ranks first",
+            "Why the linear economy has become cheaper than recycling",
+            "How plastic bottles are turned into clothing and carpets",
+            "Why manufacturers have stopped selling their own products"
+          ],
+          "skill": "main_idea",
+          "why": "The professor contrasts the circular with the linear economy, explains why recycling is a last resort and why design, repair and reuse come first, and describes leasing. The bottles are only an example."
+        },
+        {
+          "q": "According to the professor, why is recycling considered a last resort?",
+          "opts": [
+            "Much of the product's original value is usually lost.",
+            "Recycled materials can be sold only to clothing makers.",
+            "Recycling needs more energy than making a new product.",
+            "Products that are recycled cannot be designed to last."
+          ],
+          "skill": "detail",
+          "why": "Recycling 'usually breaks a product down and loses a lot of the value that went into making it'. Energy use is not mentioned."
+        },
+        {
+          "q": "Why does the professor mention companies that lease lighting or washing machines?",
+          "opts": [
+            "To show how keeping ownership encourages longer-lasting products",
+            "To give an example of downcycling in the manufacturing industry",
+            "To argue that consumers should never buy household appliances",
+            "To explain why repair costs have risen for ordinary households"
+          ],
+          "skill": "function",
+          "why": "He says that if the company owns the machine and pays for repairs, it 'suddenly' wants the product to be 'durable and easy to fix'. Leasing illustrates a change in incentives."
+        },
+        {
+          "q": "What is the professor's attitude toward the circular economy?",
+          "opts": [
+            "He finds it promising but warns that it has limits.",
+            "He thinks it will replace the linear economy very soon.",
+            "He doubts that it offers any real advantage over recycling.",
+            "He considers it useful for businesses but not for consumers."
+          ],
+          "skill": "attitude",
+          "why": "He presents its ideas positively, then says, 'I don't want to oversell this', noting that circular models do not automatically reduce consumption. He is supportive but cautious."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "geography", "title": "Shelter from the Sea",
+      "context": "Listen to part of a talk in a geography class.",
+      "voice": "au_m1",
+      "text": "Right, let's turn to natural harbors. A harbor, basically, is a stretch of water where ships can shelter from wind and waves. Plenty of places have water, though. What makes a good natural harbor is a combination of things: shelter, enough depth for ships to float close to shore, and ideally a narrow entrance that keeps the open sea out. So how do these places form? Well, one common way is through rising sea levels. At the end of the last ice age, as the great ice sheets melted, the sea rose a long way and flooded river valleys along many coasts. Geographers call these drowned river valleys. Sydney Harbour, which I know rather well, is a classic example. What used to be a river valley is now a deep, branching inlet with dozens of sheltered bays. Fjords are a related case, except the valleys were carved by glaciers rather than rivers, which is why they're often so deep and steep-sided. Now, for most of history, a good natural harbor was a huge advantage, and a lot of great port cities grew up around one. But here's a twist. Modern container ships are so big that many natural harbors simply aren't deep enough anymore. So ports either dredge their channels constantly, or, like Rotterdam, they build new docks out on land reclaimed from the sea. In other words, engineering has partly taken over from geography.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How natural harbors form and why they matter less than before",
+            "Why Sydney grew faster than other port cities in the world",
+            "How glaciers carved the coastlines of northern Europe",
+            "Why container ships are replacing smaller cargo vessels"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines a good natural harbor, explains how drowned river valleys and fjords form, and ends by saying modern ships have made engineering more important than geography."
+        },
+        {
+          "q": "According to the professor, how did drowned river valleys form?",
+          "opts": [
+            "Water from melting ice raised the sea, which then filled river valleys.",
+            "Glaciers dug deep valleys that the rivers later filled with water.",
+            "Rivers wore away the coast until the sea broke through the cliffs.",
+            "Engineers flooded river mouths to create deeper places for ships."
+          ],
+          "skill": "detail",
+          "why": "He says that as the ice sheets melted at the end of the last ice age, 'the sea rose a long way and flooded river valleys'. Glacier-carved valleys are fjords, a different case."
+        },
+        {
+          "q": "What can be inferred from the professor's comment about Sydney Harbour?",
+          "opts": [
+            "He has personal experience of the place.",
+            "He thinks it is too deep for modern ships.",
+            "He believes it was formed by a glacier.",
+            "He considers it the largest harbor in the world."
+          ],
+          "skill": "inference",
+          "why": "He calls it a harbor 'which I know rather well', suggesting he has spent time there. He describes it as a drowned river valley, not a glacier-carved fjord."
+        },
+        {
+          "q": "Why does the professor mention Rotterdam?",
+          "opts": [
+            "To give an example of a port that relies on engineering",
+            "To give an example of a typical drowned river valley",
+            "To show that fjords are found outside northern countries",
+            "To explain why container ships avoid European ports"
+          ],
+          "skill": "function",
+          "why": "Rotterdam is cited as a port that builds 'new docks out on land reclaimed from the sea' because natural depth is no longer enough, supporting his point that 'engineering has partly taken over from geography'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "transport",
+      "text": "Did you hear that the campus shuttle stops running at ten now?",
+      "opts": ["Really? That makes getting home a lot harder.", "It stops right in front of the gym.", "I've been running every morning.", "About ten people were on it."],
+      "skill": "inference",
+      "why": "The speaker shares news about earlier service hours. A natural reply reacts to how the change affects the listener. The others only echo 'stops', 'running' or 'ten'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "Could you look over my essay before I hand it in?",
+      "opts": ["Sure, send it to me tonight.", "I handed mine in last week.", "It's over there by the door.", "I looked for it everywhere."],
+      "skill": "purpose",
+      "why": "This is a request for help with checking an essay. Agreeing and saying how to share it answers the request; the others misuse 'look', 'over' and 'hand in'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classes",
+      "text": "Just so you know, tomorrow's lecture has been moved to the science building.",
+      "opts": ["Thanks. I'd have gone to the wrong place.", "Yes, I'm moving next month.", "Science is my favorite subject.", "The lecture was really long."],
+      "skill": "inference",
+      "why": "The speaker is passing on useful information. Thanking them and explaining why it helps is the natural reply. The lecture is tomorrow, so it cannot already have been long."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "making plans",
+      "text": "I'm thinking of ordering pizza for the study group. Any objections?",
+      "opts": ["Fine with me, as long as there's a vegetarian one.", "The study group meets on Mondays.", "I already ordered my textbooks.", "No, I don't think I can study tonight."],
+      "skill": "purpose",
+      "why": "The speaker wants to know whether anyone disagrees with the plan. Agreeing with one condition answers that; the others talk about the group, orders or studying."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "library",
+      "text": "Do you happen to know how many books we can borrow at once?",
+      "opts": ["Up to ten, I believe.", "Yes, I borrowed two last week.", "It's happened twice already.", "Once a week is enough for me."],
+      "skill": "inference",
+      "why": "'Do you happen to know' is a polite way to ask for information: the borrowing limit. Only 'Up to ten' gives a number of books. 'Yes' alone does not answer 'how many'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "housing",
+      "text": "My roommate keeps leaving his dirty dishes in the sink.",
+      "opts": ["Have you tried talking to him about it?", "The sink is next to the window.", "I'll keep them for you.", "Yes, the dishes are clean now."],
+      "skill": "inference",
+      "why": "The speaker is complaining about a repeated problem. Suggesting a way to deal with it is the natural response. The others only repeat words such as 'keeps', 'sink' and 'dishes'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "coursework",
+      "text": "Weren't you supposed to give your presentation today?",
+      "opts": ["It got pushed back to next week.", "Yes, I suppose it was a present.", "I gave it to my brother.", "The room is upstairs."],
+      "skill": "inference",
+      "why": "The speaker is surprised that the presentation did not happen. Explaining that it was postponed answers the real question. The others confuse 'supposed', 'present' and 'give'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "invitations",
+      "text": "We're having a few friends over on Friday, if you'd like to come.",
+      "opts": ["I'd love to. What time should I come?", "Friday is the fifth, isn't it?", "I'll come over the bridge.", "Yes, a few friends are coming."],
+      "skill": "purpose",
+      "why": "This is an invitation. Accepting it and asking for details is the appropriate response; the others treat it as a question about dates or simply repeat its words."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "sports",
+      "text": "How long have you been playing on the volleyball team?",
+      "opts": ["Since my first year here.", "About two hours a game.", "On Tuesdays and Thursdays.", "It's a long walk to the gym."],
+      "skill": "inference",
+      "why": "'How long have you been...' asks how much time has passed since something began. 'Since my first year' answers this. The length of a game and the days of practice answer different questions."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "money",
+      "text": "I can't believe how much the textbook for this course costs.",
+      "opts": ["Maybe the library has a copy you could use.", "It's a course about the history of art.", "I believe it starts in March.", "The course is very popular this year."],
+      "skill": "inference",
+      "why": "The speaker is complaining that the book is expensive. Suggesting a cheaper way to get it responds to that complaint. The others pick up 'course' and 'believe'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "professors",
+      "text": "Is Professor Mendes in her office this afternoon?",
+      "opts": ["She's at a conference until Thursday.", "Her office is on the third floor.", "Yes, it's a very nice office.", "This afternoon is fine with me."],
+      "skill": "inference",
+      "why": "Saying that she is at a conference until Thursday answers the question indirectly: she is not in her office today. The others give a location, an opinion or agreement."
+    },
+    {
+      "type": "conversation", "topic": "health services",
+      "context": "Listen to a conversation between a student and a receptionist at the campus health clinic.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I need to book a follow-up for my ankle. Doctor Osei wanted to see me again this week." },
+        { "voice": "uk_f1", "text": "Let me check. She has openings on Wednesday and Friday, but only in the afternoon." },
+        { "voice": "us_m1", "text": "Oh, that's a problem. I have labs every afternoon this week, and I can't miss them." },
+        { "voice": "uk_f1", "text": "I see. Her first morning opening is a week from Monday." },
+        { "voice": "us_m1", "text": "She said it really shouldn't wait that long, though." },
+        { "voice": "uk_f1", "text": "Well, here's another option. Our physiotherapist could look at your ankle on Thursday at nine, and Doctor Osei would read her notes the same day." },
+        { "voice": "us_m1", "text": "Would that still count as my follow-up?" },
+        { "voice": "uk_f1", "text": "Yes. And if the doctor has any concerns, she'll call you." },
+        { "voice": "us_m1", "text": "OK, that works. Thursday at nine, then." }
+      ],
+      "questions": [
+        {
+          "q": "What is the student's problem?",
+          "opts": [
+            "The doctor's free times are when he has classes.",
+            "The doctor will be away until a week from Monday.",
+            "He missed his first appointment at the clinic.",
+            "He cannot get to the clinic without help."
+          ],
+          "skill": "main_idea",
+          "why": "Doctor Osei has openings only in the afternoon, and he has labs every afternoon that he cannot miss. Her first morning opening is a week from Monday, but she is not away."
+        },
+        {
+          "q": "What will happen on Thursday?",
+          "opts": [
+            "A different staff member will examine the student.",
+            "Doctor Osei will see the student before his lab.",
+            "The student will phone the doctor with questions.",
+            "The student will skip a lab to see the doctor."
+          ],
+          "skill": "detail",
+          "why": "The receptionist arranges for the physiotherapist to look at his ankle on Thursday at nine; the doctor will only read the notes. The doctor may call him, not the other way round."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between a student and a study abroad coordinator.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, I'm applying for the exchange in Seoul next spring, and I wanted some advice." },
+        { "voice": "au_m1", "text": "Sure. What's on your mind?" },
+        { "voice": "us_f2", "text": "I don't speak any Korean. I planned to take a language class this fall, but it clashes with two required courses." },
+        { "voice": "au_m1", "text": "Well, the classes there are taught in English. But Korean definitely helps with daily life." },
+        { "voice": "us_f2", "text": "That's what worries me. Should I just use an app?" },
+        { "voice": "au_m1", "text": "You could. But here's another idea. Every September, about a dozen students from Seoul arrive here, and we need volunteers to be their buddies." },
+        { "voice": "us_f2", "text": "Buddies? What would I do?" },
+        { "voice": "au_m1", "text": "Show them around, meet for coffee, that kind of thing. Most of them are happy to teach you some Korean in return." },
+        { "voice": "us_f2", "text": "Oh, I hadn't thought of that. And I'd know people there before I even go." },
+        { "voice": "au_m1", "text": "Exactly. The sign-up form is on our web page." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the student take a Korean class this fall?",
+          "opts": [
+            "It is at the same time as other courses she needs.",
+            "It is only offered to students who already speak Korean.",
+            "It is not useful because her classes will be in English.",
+            "It is full because many students are going to Seoul."
+          ],
+          "skill": "detail",
+          "why": "She says the class 'clashes with two required courses', meaning they meet at the same time. The coordinator says Korean is still useful for daily life."
+        },
+        {
+          "q": "What does the coordinator suggest?",
+          "opts": [
+            "Helping visiting students and practicing Korean with them",
+            "Postponing the exchange until she has learned Korean",
+            "Taking a Korean class after she arrives in Seoul",
+            "Using a language app instead of taking a class"
+          ],
+          "skill": "detail",
+          "why": "He suggests volunteering as a buddy for students from Seoul, who usually teach their buddies some Korean in return. The app is her idea, and he offers something different."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "course events",
+      "context": "Listen to a conversation between two students after a lecture.",
+      "turns": [
+        { "voice": "us_m2", "text": "Did you sign up for Professor Tanaka's review session before the midterm?" },
+        { "voice": "us_f1", "text": "I tried, but it was already full. The room only holds forty people." },
+        { "voice": "us_m2", "text": "Seriously? She only announced it this morning." },
+        { "voice": "us_f1", "text": "I know. She sent the link during the lecture, and people signed up right away. I'm number twelve on the waiting list." },
+        { "voice": "us_m2", "text": "Twelve? That doesn't sound very hopeful." },
+        { "voice": "us_f1", "text": "Actually, she said if more than ten people are waiting, she'll add a second session on Friday." },
+        { "voice": "us_m2", "text": "Oh, so you'll probably get in after all. Should I add my name too?" },
+        { "voice": "us_f1", "text": "Definitely. The longer the list, the more likely she is to add it." },
+        { "voice": "us_m2", "text": "Good point. I'll do it right now on my phone." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's problem?",
+          "opts": [
+            "She was too late to get a place in a session.",
+            "She missed the lecture where a session was announced.",
+            "She cannot attend a session because of the midterm.",
+            "She does not know which room the session is in."
+          ],
+          "skill": "main_idea",
+          "why": "She tried to sign up for the review session, but it was already full, so she is on the waiting list. She was at the lecture when the link was sent."
+        },
+        {
+          "q": "Why does the woman encourage the man to join the waiting list?",
+          "opts": [
+            "More names could lead the professor to add a session.",
+            "The first forty names will get places on Friday.",
+            "People on the list can attend without signing up.",
+            "She wants someone to study with her on Friday."
+          ],
+          "skill": "inference",
+          "why": "The professor will add a second session if more than ten people are waiting, and the woman says, 'The longer the list, the more likely she is to add it.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "library",
+      "context": "Listen to an announcement in a university library.",
+      "voice": "us_m2",
+      "text": "Good afternoon, library users. Today at three o'clock, the library is offering a free workshop on reference software. That's the kind of program that organizes your sources and formats your citations for you. The workshop will take place in the training room on the second floor and lasts about an hour. There are only fifteen computers in that room, so places are limited to fifteen students. To reserve a seat, please sign up at the information desk on the ground floor. If you have a laptop, you're welcome to bring it, and we'll help you install the program on your own machine. Thank you.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To invite students to a short training session",
+            "To tell students that the training room is closed",
+            "To explain how to borrow laptops from the library",
+            "To remind students to include citations in papers"
+          ],
+          "skill": "purpose",
+          "why": "The speaker announces a free one-hour workshop on reference software and explains how to reserve a place. Laptops are mentioned only as something students may bring."
+        },
+        {
+          "q": "What should students do if they want to attend?",
+          "opts": [
+            "Put their names down at a desk downstairs",
+            "Go to the training room before three o'clock",
+            "Install the program on their laptops first",
+            "Email the library to ask for a computer"
+          ],
+          "skill": "detail",
+          "why": "To reserve a seat, students must 'sign up at the information desk on the ground floor'. The workshop is on the second floor, and staff will help with installing the program during it."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus store",
+      "context": "Listen to an announcement in a campus bookstore.",
+      "voice": "uk_m1",
+      "text": "Attention, shoppers. We're sorry, but our card machines aren't working at the moment because of a problem with the internet connection. Until it's fixed, we can only accept cash at the registers. If you'd prefer to pay by card, you have two options. There's a cash machine just outside the store, next to the coffee shop. Or you can leave your items at the front counter with your name, and we'll keep them for you until closing time today. Customers collecting online orders aren't affected, since those orders have already been paid for. We expect the problem to be solved within the hour.",
+      "questions": [
+        {
+          "q": "What problem does the speaker describe?",
+          "opts": [
+            "Shoppers cannot pay by card at the moment.",
+            "Online orders have been delayed until tomorrow.",
+            "The cash machine near the coffee shop is broken.",
+            "The store will close earlier than usual today."
+          ],
+          "skill": "detail",
+          "why": "The card machines are not working, so only cash is accepted. The speaker says online orders are not affected, and the cash machine is offered as a solution."
+        },
+        {
+          "q": "What can a shopper without cash do?",
+          "opts": [
+            "Ask staff to hold the items until later today",
+            "Pick up the items as an online order instead",
+            "Pay for the items at the coffee shop next door",
+            "Take the items now and pay for them tomorrow"
+          ],
+          "skill": "detail",
+          "why": "Shoppers can leave their items at the front counter, and the store will keep them until closing time. The coffee shop is only a landmark for the cash machine."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "dining services",
+      "context": "Listen to an announcement in a university cafeteria.",
+      "voice": "au_f1",
+      "text": "Hi, everyone, and welcome back. Starting today, the main cafeteria is using a new ordering system for hot meals, so here's how it works. First, choose your meal on one of the touch screens near the entrance. Next, pay with your student card or a bank card, right at the screen. You'll get a paper ticket with an order number on it, so don't throw that away. Then find a table and watch the large screen above the kitchen. When your number appears, come to the pickup window and show your ticket. Salads and drinks aren't part of the new system. You can still help yourself to those and pay at the regular cash register.",
+      "questions": [
+        {
+          "q": "What should students do after paying for a hot meal?",
+          "opts": [
+            "Keep their ticket and wait for their number to appear",
+            "Show their student card at the window by the kitchen",
+            "Take their ticket to the regular cash register",
+            "Choose a table on the touch screen at the entrance"
+          ],
+          "skill": "detail",
+          "why": "After paying, students get a ticket with an order number, find a table and watch the screen; when the number appears, they show the ticket at the pickup window."
+        },
+        {
+          "q": "What can be inferred about a student who wants only a salad and a drink?",
+          "opts": [
+            "The student does not need to use the touch screens.",
+            "The student must wait for a number on the large screen.",
+            "The student will receive a paper ticket with a number.",
+            "The student has to pay with a student card or bank card."
+          ],
+          "skill": "inference",
+          "why": "Salads and drinks are not part of the new system; students take them and pay at the regular register, so the screens and tickets are not needed."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "computer science", "title": "Pixels and Digital Images",
+      "context": "Listen to part of a talk in a computer science class.",
+      "voice": "us_f1",
+      "text": "OK, today let's look at what a digital photo actually is. If you zoom in far enough on any picture on your phone, what do you see? Little squares. Those squares are called pixels, which is short for picture elements. A digital image is really just a grid of these tiny squares, a bit like a mosaic made of colored tiles. From a distance, the tiles blend together, and you see a face or a tree. Now, each pixel can only be one color. So how does the computer store that color? It uses three numbers: one for red, one for green, and one for blue light. Each number usually goes from zero up to two hundred fifty-five. Zero means none of that color, and two hundred fifty-five means as much as possible. So if all three numbers are zero, the pixel is black. And if all three are at the maximum, you get, well, a lot of students guess gray, but it's actually white. By mixing these three kinds of light in different amounts, a screen can show millions of colors. The number of pixels in an image is called its resolution. More pixels give you finer detail, but they also make the file bigger. That's one reason your phone compresses photos before it saves them.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How digital images are built from small units that store color as numbers",
+            "Why photos taken with phones are usually lower in quality than other photos",
+            "How artists in the past created mosaics out of many small colored tiles",
+            "Why the colors on a computer screen differ from the colors of paint"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that an image is a grid of pixels, how each pixel's color is stored with three numbers, and what resolution means. Mosaics are only a comparison."
+        },
+        {
+          "q": "Why does the professor mention a mosaic?",
+          "opts": [
+            "To compare pixels to small pieces that together form a picture",
+            "To show that digital images were invented by artists",
+            "To explain why some photos look blurry from far away",
+            "To describe a common problem when phones zoom in"
+          ],
+          "skill": "function",
+          "why": "Like colored tiles in a mosaic, pixels are small units that blend together into a recognizable image when seen from a distance."
+        },
+        {
+          "q": "According to the professor, what do the three numbers for each pixel represent?",
+          "opts": [
+            "The amounts of red, green and blue light in that pixel",
+            "The position of the pixel across, down and in depth",
+            "The brightness, size and sharpness of the pixel",
+            "The number of pixels in each row of the image"
+          ],
+          "skill": "detail",
+          "why": "Each pixel's color is stored as 'one for red, one for green, and one for blue light', each from zero to two hundred fifty-five."
+        },
+        {
+          "q": "What would a pixel most likely look like if its red number were at the maximum and its green and blue numbers were zero?",
+          "opts": [
+            "Bright red",
+            "Pure white",
+            "Dark gray",
+            "Completely black"
+          ],
+          "skill": "inference",
+          "why": "The maximum means as much of that color as possible and zero means none, so a pixel with only red at full strength would show bright red. White needs all three at the maximum, and black needs all three at zero."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "archaeology", "title": "Shipwrecks as Time Capsules",
+      "context": "Listen to part of a talk in an archaeology class.",
+      "voice": "uk_m1",
+      "text": "Let's turn now to archaeology underwater. You might think it's just ordinary archaeology, only wetter. But shipwrecks offer something that's quite rare on land. Think about a typical site on land, say, an old town. People lived there for centuries. They built houses, knocked them down, built again, and threw things away. So the objects you dig up come from many different periods, all mixed together. A ship that sinks is different. It goes down in minutes or hours, with everything on board, tools, coins, food, people's personal belongings. It's like a photograph of a single day. That's why archaeologists sometimes call wrecks time capsules. In some waters, conditions help too. The Baltic Sea, for instance, isn't salty enough for shipworms, small creatures that bore into wood. So wooden ships there can survive for centuries. The Swedish warship Vasa, which sank near Stockholm in sixteen twenty-eight, is a famous example. Almost the whole ship survived. Of course, the work is hard. Divers can only stay down for a limited time, and the water is often so cloudy that they can barely see their own hands. And here's something students don't expect. Bringing objects up is risky too. Wood that has been soaking for centuries can shrink and crack as it dries, so it has to be treated very slowly, sometimes for years.",
+      "questions": [
+        {
+          "q": "What is the main topic of the talk?",
+          "opts": [
+            "Why shipwrecks are valuable to archaeologists and what makes them hard to study",
+            "How divers learned to raise a Swedish warship from the bottom of the sea",
+            "Why most old ships were built of wood rather than of other materials",
+            "How archaeologists decide where on land an old town is likely to be"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains what makes wrecks special (objects from one moment, good preservation in some waters) and then the difficulties of diving and of raising objects. The Vasa is one example."
+        },
+        {
+          "q": "According to the professor, how are objects found at land sites different from those found in shipwrecks?",
+          "opts": [
+            "They usually come from many different time periods.",
+            "They are usually in better condition when found.",
+            "They usually belonged to just a few wealthy people.",
+            "They are usually larger and harder to move."
+          ],
+          "skill": "relationship",
+          "why": "At land sites people lived for centuries, so objects 'come from many different periods, all mixed together', while a wreck preserves a single moment."
+        },
+        {
+          "q": "Why does the professor compare a shipwreck to a photograph?",
+          "opts": [
+            "To stress that a wreck records one moment in time",
+            "To explain how divers record what they find",
+            "To show that wrecks are easier to study than towns",
+            "To suggest that most wrecks are found by cameras"
+          ],
+          "skill": "function",
+          "why": "A ship sinks quickly with everything on board, so, like a photograph, it captures 'a single day'."
+        },
+        {
+          "q": "What can be inferred about a wooden wreck in a sea with very salty water?",
+          "opts": [
+            "It is more likely to be damaged by shipworms.",
+            "It is easier for divers to see clearly.",
+            "It can be brought to the surface more safely.",
+            "It is more likely to contain coins and tools."
+          ],
+          "skill": "inference",
+          "why": "The Baltic is 'not salty enough for shipworms', which is why wooden ships survive there. A saltier sea would allow shipworms to eat into the wood."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "When is the essay due?",
+      "opts": ["Next Monday, I think.", "It's about two pages.", "I wrote it at home.", "Yes, it's very good."],
+      "skill": "purpose",
+      "why": "'When' asks for a time. Only 'Next Monday' gives one; the others give a length, a place or an opinion."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "offers",
+      "text": "Would you like a copy of my notes?",
+      "opts": ["Yes, please. That would really help.", "I made ten copies.", "I wrote them yesterday.", "No, I can't find it."],
+      "skill": "purpose",
+      "why": "This is an offer. 'Yes, please' accepts it and says why it is welcome. The others repeat 'copy' and 'notes' without answering the offer."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "shopping",
+      "text": "Where did you buy that backpack?",
+      "opts": ["At the mall downtown.", "Last weekend.", "About forty dollars.", "Yes, I bought two."],
+      "skill": "purpose",
+      "why": "'Where' asks for a place. Only 'At the mall downtown' names one; the others give a time, a price or a yes-or-no answer."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "requests",
+      "text": "Could you hold the door for me, please?",
+      "opts": ["Of course. Go ahead.", "It's a very old door.", "The door opens at nine.", "I held it last week."],
+      "skill": "purpose",
+      "why": "This is a polite request. 'Of course. Go ahead' agrees and lets the speaker through. The others describe the door or repeat 'hold' without answering."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "classes",
+      "text": "Can I borrow your eraser for a minute?",
+      "opts": ["Sure, here you are.", "I erased it yesterday.", "It's a minute past ten.", "Yes, I borrowed one."],
+      "skill": "purpose",
+      "why": "This is a polite request. 'Sure, here you are' agrees and hands over the eraser. The others repeat 'eraser', 'minute' and 'borrow' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "offers",
+      "text": "Which would you prefer, tea or coffee?",
+      "opts": ["Tea, please.", "Yes, I would.", "In the kitchen.", "It's very hot."],
+      "skill": "purpose",
+      "why": "The question offers a choice between two drinks, so 'Yes' does not answer it. 'Tea, please' makes a choice."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "sports",
+      "text": "How long does the football game last?",
+      "opts": ["About an hour and a half.", "Every Saturday afternoon.", "At the city stadium.", "Our team won last week."],
+      "skill": "purpose",
+      "why": "'How long' asks about a length of time. Only 'About an hour and a half' gives one; the others answer 'how often' or 'where', or talk about a result."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "library",
+      "text": "Is the library open on Sundays?",
+      "opts": ["Only in the afternoon.", "It's a very big library.", "I'm busy on Sunday morning.", "Yes, I opened it."],
+      "skill": "inference",
+      "why": "'Only in the afternoon' answers the question indirectly: yes, but for part of the day. The others describe the library or the speaker's plans."
+    },
+    {
+      "type": "conversation", "topic": "volunteering",
+      "context": "Listen to a conversation between a student volunteer and a campus security officer.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, Officer Grant. I'm here to help with Bike Safety Day." },
+        { "voice": "au_m1", "text": "Great, thanks for coming. I'd like you to put the number stickers on the bikes, and I'll do the paperwork." },
+        { "voice": "us_f2", "text": "Actually, could we switch? I've never put those stickers on before. I don't want to make a mistake." },
+        { "voice": "au_m1", "text": "It's really easy. But the forms take longer, and students ask a lot of questions about them." },
+        { "voice": "us_f2", "text": "That's fine. I filled in the same form myself last year, so I can answer questions." },
+        { "voice": "au_m1", "text": "OK, then. You take the forms. But if the line gets long, I might ask you to help with the stickers." },
+        { "voice": "us_f2", "text": "Sure, that's fair. Where should I sit?" },
+        { "voice": "au_m1", "text": "At the table by the door. The forms are already there." }
+      ],
+      "questions": [
+        {
+          "q": "What do the speakers disagree about at first?",
+          "opts": [
+            "Which job each of them should do",
+            "What time the event should start",
+            "Where the stickers should go on a bike",
+            "How long the forms should be"
+          ],
+          "skill": "main_idea",
+          "why": "The officer wants the student to do the stickers, but she asks to switch and do the forms instead. They agree that she will take the forms."
+        },
+        {
+          "q": "What will the student do first?",
+          "opts": [
+            "Help students fill in forms",
+            "Put stickers on students' bikes",
+            "Wait in a long line outside",
+            "Fill in her own form again"
+          ],
+          "skill": "prediction",
+          "why": "The officer agrees: 'You take the forms,' and tells her to sit at the table where the forms are. She may help with stickers only later, if the line gets long."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank clerk.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, my bank card stopped working. I'd like a new one, please." },
+        { "voice": "uk_f1", "text": "Sure. A new card usually takes about seven days to arrive by mail." },
+        { "voice": "us_m2", "text": "Seven days? That's a long time. Is there a faster way?" },
+        { "voice": "uk_f1", "text": "We can print one here today, but there's a five-dollar fee for that." },
+        { "voice": "us_m2", "text": "Hmm. Then I'll just wait for the mail. I can pay with my phone in most shops." },
+        { "voice": "uk_f1", "text": "Oh, wait. The fee isn't charged for student accounts, and I see you have one." },
+        { "voice": "us_m2", "text": "Really? In that case, I'd like it printed today, please." },
+        { "voice": "uk_f1", "text": "No problem. It'll be ready in about ten minutes." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the man go to the bank?",
+          "opts": [
+            "His card was not working.",
+            "He wanted to open an account.",
+            "He lost his phone in a shop.",
+            "He needed to pay a bill."
+          ],
+          "skill": "detail",
+          "why": "He says, 'My bank card stopped working. I'd like a new one.' He already has a student account."
+        },
+        {
+          "q": "Why does the man change his mind?",
+          "opts": [
+            "He learns that he will not have to pay.",
+            "He learns that the mail is slower than usual.",
+            "He realizes that he cannot pay with his phone.",
+            "He needs his new card for a trip tomorrow."
+          ],
+          "skill": "detail",
+          "why": "He first decides to wait because of the five-dollar fee, but when the clerk says the fee is not charged for student accounts, he asks for the card to be printed today."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student events",
+      "context": "Listen to an announcement at a student union event.",
+      "voice": "us_f1",
+      "text": "Hi, everyone, and welcome to Trivia Night! Before we start, here's what you need to do. First, every team gets one answer sheet. Please write your team name at the top. Second, put your phones away. If we see a phone on your table, your team loses a point. Third, after each round, one person from your team brings the answer sheet to me here at the front. There are five rounds, and each round has ten questions. The winning team gets free pizza. OK, is everyone ready? Let's begin!",
+      "questions": [
+        {
+          "q": "What should each team do at the end of every round?",
+          "opts": [
+            "Bring its answer sheet to the host",
+            "Write its team name on a new sheet",
+            "Choose a new person to answer",
+            "Check its answers on a phone"
+          ],
+          "skill": "detail",
+          "why": "After each round, 'one person from your team brings the answer sheet to me here at the front'. The team name is written once, at the top of the sheet."
+        },
+        {
+          "q": "What happens if a team has a phone on its table?",
+          "opts": [
+            "It loses one point.",
+            "It must leave the game.",
+            "It misses the next round.",
+            "It cannot win the pizza."
+          ],
+          "skill": "detail",
+          "why": "The host says, 'If we see a phone on your table, your team loses a point.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "transport",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "au_m1",
+      "text": "Good morning, passengers. This Saturday, Central Station is celebrating its one hundredth birthday. There will be free guided tours of the old station building, including the clock tower, which is usually closed to the public. Tours start every hour from ten in the morning until three in the afternoon. Each tour can take only twenty people, so you must sign up first at the ticket office. Children under twelve can join only with an adult. Please wear comfortable shoes, because there are a lot of stairs. Thank you, and enjoy your journey.",
+      "questions": [
+        {
+          "q": "What is happening at the station on Saturday?",
+          "opts": [
+            "Free tours for the station's anniversary",
+            "Repairs to the old clock tower",
+            "A sale on train tickets for families",
+            "The opening of a new station building"
+          ],
+          "skill": "main_idea",
+          "why": "The station is celebrating its one hundredth birthday with free guided tours of the old building. The clock tower is part of the tour, not being repaired."
+        },
+        {
+          "q": "What must people do to join a tour?",
+          "opts": [
+            "Register at the ticket office",
+            "Buy a train ticket for Saturday",
+            "Arrive before ten in the morning",
+            "Bring a child under twelve"
+          ],
+          "skill": "detail",
+          "why": "Each tour takes only twenty people, 'so you must sign up first at the ticket office'. Tours run all day, and children need an adult, not the other way round."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "making plans",
+      "text": "I'd jump at the chance to go on that field trip if I weren't working that weekend.",
+      "opts": ["Couldn't you swap shifts with someone?", "Great, I'm glad you're coming along.", "The field is right behind the gym.", "I jumped higher than everyone."],
+      "skill": "inference",
+      "why": "'I'd jump at the chance... if I weren't working' means the speaker wants to go but cannot. Suggesting a way around the work problem fits. 'Glad you're coming' misreads the conditional."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "everyday questions",
+      "text": "You haven't by any chance seen my calculator lying around, have you?",
+      "opts": ["Check under those papers on your desk.", "I saw it by chance on television.", "No, I'm not lying.", "It was around ten dollars."],
+      "skill": "inference",
+      "why": "The speaker is politely asking for help finding a lost calculator. Suggesting where to look answers the real request; the others misuse 'by chance', 'lying' and 'around'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "group work",
+      "text": "I'm not sure the library's the best place for our group to meet.",
+      "opts": ["We could book a room at the student center instead.", "I'm sure the meeting went really well.", "The group has five members, I think.", "Yes, the library has the best books."],
+      "skill": "inference",
+      "why": "'I'm not sure ... is the best place' is a polite way of suggesting a different place. Proposing another location responds to that hint; the others echo 'sure', 'group' and 'best'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "social plans",
+      "text": "Is it all right if I take a rain check on lunch today?",
+      "opts": ["Of course. How about tomorrow instead?", "It isn't supposed to rain until tonight.", "Sure, I'll check the lunch menu.", "Don't worry, I'll pay the check."],
+      "skill": "inference",
+      "why": "'Take a rain check' means to postpone an invitation until another time. Accepting and suggesting a new day is the natural reply. The others take 'rain' and 'check' literally."
+    },
+    {
+      "type": "conversation", "topic": "bookstore policy",
+      "context": "Listen to a conversation between a student and a bookstore clerk.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'd like to return this chemistry textbook. I dropped the course." },
+        { "voice": "au_f1", "text": "Sure. Do you have the receipt?" },
+        { "voice": "us_m2", "text": "Right here. I bought it about three weeks ago, so I'm still within the thirty days, aren't I?" },
+        { "voice": "au_f1", "text": "Ah, the thirty-day policy is for general books, actually. Textbooks only get a full refund during the first two weeks of term." },
+        { "voice": "us_m2", "text": "Seriously? Nobody mentioned that." },
+        { "voice": "au_f1", "text": "It's printed on the back of the receipt, but I know hardly anyone reads it. The good news is the book's in perfect shape, so we could buy it back." },
+        { "voice": "us_m2", "text": "For how much?" },
+        { "voice": "au_f1", "text": "Usually about half of what you paid. Although, since the deadline only passed yesterday, I could ask my manager to make an exception." },
+        { "voice": "us_m2", "text": "Would you? That'd really help." },
+        { "voice": "au_f1", "text": "I can't promise anything, but she's usually pretty reasonable when it's this close." }
+      ],
+      "questions": [
+        {
+          "q": "What had the student misunderstood?",
+          "opts": [
+            "He thought the return period for all books was the same.",
+            "He thought he had bought the book less than two weeks ago.",
+            "He thought textbooks could only be returned with a receipt.",
+            "He thought the store would buy back books at the full price."
+          ],
+          "skill": "detail",
+          "why": "He assumed the thirty-day policy applied to his textbook, but it covers general books only; textbooks have a two-week period at the start of term."
+        },
+        {
+          "q": "What does the clerk imply about her manager?",
+          "opts": [
+            "She may agree to a full refund since he is only a day late.",
+            "She is the person who decided on the new return policy.",
+            "She usually pays more than half price for books in good shape.",
+            "She rarely changes a decision once a deadline has passed."
+          ],
+          "skill": "inference",
+          "why": "The clerk offers to ask for an exception because the deadline 'only passed yesterday' and says the manager is 'usually pretty reasonable when it's this close', suggesting a full refund is possible."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "graduation",
+      "context": "Listen to a conversation between a student and an assistant in the registrar's office.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Hi, I'm in a bit of a panic. I'm meant to graduate in May, and I just saw that the application deadline was last Friday." },
+        { "voice": "us_m1", "text": "OK, let's take a look. Which deadline did you see?" },
+        { "voice": "uk_f1", "text": "It was on your web page. Graduation applications due October thirty-first." },
+        { "voice": "us_m1", "text": "Ah, that one's for students finishing this December. For May, you've got until February fifteenth." },
+        { "voice": "uk_f1", "text": "Oh, thank goodness. So I haven't missed anything?" },
+        { "voice": "us_m1", "text": "Not at all. Still, I wouldn't leave it too long. Your advisor has to confirm you'll have enough credits, and that can take a few weeks." },
+        { "voice": "uk_f1", "text": "Do I need to make an appointment with her for that?" },
+        { "voice": "us_m1", "text": "No, the form goes to her automatically once you submit it. Just make sure every section's filled in." },
+        { "voice": "uk_f1", "text": "Great. I'll do it tonight, then." }
+      ],
+      "questions": [
+        {
+          "q": "Why was the student worried when she arrived?",
+          "opts": [
+            "She believed she had missed the chance to apply to graduate.",
+            "She believed she did not have enough credits to graduate.",
+            "She believed her advisor had refused to sign her application.",
+            "She believed graduation had been moved from May to December."
+          ],
+          "skill": "main_idea",
+          "why": "She saw an application deadline that had passed and thought it applied to her May graduation. In fact, it was for students finishing in December."
+        },
+        {
+          "q": "Why does the assistant advise her to apply soon?",
+          "opts": [
+            "Checking her credits can take a while after she applies.",
+            "Applications that arrive late in the term cost more.",
+            "Her advisor will be away for several weeks in February.",
+            "She must book a meeting with her advisor before applying."
+          ],
+          "skill": "detail",
+          "why": "He says her advisor 'has to confirm you'll have enough credits, and that can take a few weeks'. No meeting is needed because the form goes to the advisor automatically."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "technology", "title": "How GPS Works",
+      "context": "Listen to part of a talk in a technology class.",
+      "voice": "au_m1",
+      "text": "Most of you probably used GPS today without giving it a second thought. So how does your phone actually know where you are? First, let me clear up a common misunderstanding. Your phone doesn't send anything up to the satellites. The signal only goes one way, down. There are around thirty GPS satellites circling the Earth, and each one constantly broadcasts two things: where it is, and exactly what time it is, according to an extremely accurate atomic clock on board. Your phone picks up that message and notes when it arrived. Since the signal travels at the speed of light, the delay tells the phone how far away that satellite is. Now, knowing your distance from one satellite doesn't get you very far. It only tells you that you're somewhere on a huge imaginary sphere around it. Add a second satellite, then a third, and those spheres overlap in a very small area. So why do receivers actually need at least four? Because the clock in your phone is cheap and nowhere near as precise. The fourth signal lets it work out and correct its own timing error. And precision really matters here. If the timing were off by just one millionth of a second, your position could be wrong by about three hundred meters. That's the difference between finding the cafe and ending up in the river.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How a receiver uses the timing of satellite signals to work out its position",
+            "Why satellites need extremely accurate clocks to stay in their correct orbits",
+            "How phones send their locations to satellites so that maps can be updated",
+            "Why the number of satellites in orbit has increased so quickly in recent years"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that satellites broadcast their position and time, that the delay gives distance, and that several distances fix a location. He says phones do not send anything to the satellites."
+        },
+        {
+          "q": "What can be inferred from the professor's point that phones do not send signals to the satellites?",
+          "opts": [
+            "The satellites cannot tell who is using them.",
+            "The satellites need less power than people think.",
+            "Phones must be close to a satellite to use GPS.",
+            "Phones can use only one satellite at a time."
+          ],
+          "skill": "inference",
+          "why": "Since 'the signal only goes one way, down', satellites simply broadcast and receive nothing from phones, so they have no information about who is listening."
+        },
+        {
+          "q": "According to the professor, why is a signal from a fourth satellite needed?",
+          "opts": [
+            "It allows the phone to correct its own less accurate clock.",
+            "It shows the phone which of the first three signals is wrong.",
+            "It tells the phone exactly how fast the signals are traveling.",
+            "It replaces the signal from a satellite that has moved away."
+          ],
+          "skill": "detail",
+          "why": "The clock in a phone is 'cheap and nowhere near as precise', and 'the fourth signal lets it work out and correct its own timing error'."
+        },
+        {
+          "q": "Why does the professor mention ending up in the river?",
+          "opts": [
+            "To show how a tiny timing error can cause a large position error",
+            "To warn students not to depend on GPS when they are driving",
+            "To give an example of a place where GPS signals are blocked",
+            "To explain why GPS works poorly near water and in cities"
+          ],
+          "skill": "function",
+          "why": "He says an error of a millionth of a second could put your position about three hundred meters off, and the river is a humorous picture of how far off that is."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "history", "title": "The First Public Libraries",
+      "context": "Listen to part of a talk in a history class.",
+      "voice": "us_f2",
+      "text": "Today I want to start with a question that sounds easy. When did the first public library open? Well, the answer depends on what you mean by public. Ancient Rome had libraries that were described as public, some of them attached to the great public baths. But in practice, the readers were mostly wealthy, educated men. So, public, yes, but not exactly for everyone. Let's jump forward. In the seventeen hundreds, many towns in Britain and North America had what were called subscription libraries. Benjamin Franklin helped start one in Philadelphia in seventeen thirty-one. Members paid a fee, and their money bought books that everyone in the group could share. A clever arrangement, but of course, if you couldn't afford the fee, you were out of luck. The real change came in the middle of the eighteen hundreds. In eighteen fifty, the British Parliament passed a law allowing towns to use local taxes to run free libraries, and a few years later the Boston Public Library opened its doors in the United States. Supporters argued that working people deserved the chance to educate themselves. Not everyone agreed, by the way. Some taxpayers complained that they were paying for other people's reading. But the idea spread, and the library as we know it today, free, open to all, and paid for by the whole community, really dates from this period.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How libraries gradually became free and open to the whole public",
+            "Why the libraries of ancient Rome were built inside public baths",
+            "How Benjamin Franklin raised money for the first library in America",
+            "Why taxpayers in Britain refused to pay for libraries in their towns"
+          ],
+          "skill": "main_idea",
+          "why": "The professor traces libraries from Roman ones used by the elite, through subscription libraries, to the tax-funded free libraries of the eighteen hundreds. The other options are details or distortions."
+        },
+        {
+          "q": "Why does the professor mention the libraries of ancient Rome?",
+          "opts": [
+            "To show that early libraries called public were not really used by everyone",
+            "To explain where the idea of paying for books with local taxes came from",
+            "To argue that ancient libraries were larger than modern public libraries",
+            "To give an example of a library that was paid for by its members"
+          ],
+          "skill": "function",
+          "why": "She says Roman libraries were described as public, but their readers were mostly wealthy, educated men: 'public, yes, but not exactly for everyone'."
+        },
+        {
+          "q": "How did subscription libraries obtain their books?",
+          "opts": [
+            "Members paid fees that were used to buy shared books.",
+            "Towns collected taxes from local residents to buy books.",
+            "Wealthy individuals gave their private collections away.",
+            "Readers paid a small charge each time they borrowed a book."
+          ],
+          "skill": "detail",
+          "why": "In subscription libraries, 'members paid a fee, and their money bought books that everyone in the group could share'. Taxes came later, with the free public libraries."
+        },
+        {
+          "q": "What does the professor imply about subscription libraries?",
+          "opts": [
+            "They left out people who had little money.",
+            "They were the first libraries to be free.",
+            "They were found mainly in Philadelphia.",
+            "They were less clever than Roman libraries."
+          ],
+          "skill": "inference",
+          "why": "She calls them clever but adds that 'if you couldn't afford the fee, you were out of luck', meaning poorer people could not use them."
+        }
+      ]
+    }
+  ]
+}

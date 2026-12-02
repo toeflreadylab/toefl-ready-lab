@@ -1,0 +1,172 @@
+{
+ "number": 20,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "medicine and health",
+     "topic": "vitamins"
+    },
+    {
+     "discipline": "astronomy",
+     "topic": "solar eclipses"
+    }
+   ],
+   "daily": [
+    {
+     "format": "text_messages",
+     "subject": "classmates coordinating a project"
+    },
+    {
+     "format": "schedule",
+     "subject": "a weekly timetable of club activities"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "chemistry",
+     "topic": "why metals rust"
+    },
+    {
+     "discipline": "biology",
+     "topic": "hibernation and torpor"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "sociology",
+     "topic": "social institutions"
+    }
+   ],
+   "daily": [
+    {
+     "format": "webpage",
+     "subject": "an FAQ about a campus service"
+    },
+    {
+     "format": "notice",
+     "subject": "a change to opening hours"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "cocoa cultivation"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "ecology",
+     "topic": "pollinator decline"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and registrar's assistant",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "two students in a study group",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "student and academic advisor",
+     "situation": "a misunderstanding about a rule or deadline"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a student union event host",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a career center workshop leader",
+     "content": "a temporary closure and an alternative"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "architecture",
+     "topic": "the elevator and tall buildings"
+    },
+    {
+     "discipline": "education",
+     "topic": "formative feedback"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two lab partners",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "student and registrar's assistant",
+     "situation": "a disagreement about how to divide work"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a club president at a meeting",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a campus radio bulletin",
+     "content": "a change of time or place with a reason"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and campus security officer",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "business and marketing",
+     "topic": "just-in-time production"
+    },
+    {
+     "discipline": "anthropology",
+     "topic": "tool use among early humans"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a campus gym manager about starting a beginners' yoga group",
+  "discussion": {
+   "course": "Child Development",
+   "question": "whether children should receive pocket money for household chores"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new assistant at an archaeology dig listening to the site director",
+  "interview_topic": "City life and country life"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

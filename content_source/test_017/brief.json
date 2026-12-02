@@ -1,0 +1,172 @@
+{
+ "number": 17,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "technology",
+     "topic": "how search engines rank pages"
+    },
+    {
+     "discipline": "history",
+     "topic": "medieval guilds"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "confirmation of a booking with one condition"
+    },
+    {
+     "format": "advertisement",
+     "subject": "a part-time job opening"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "art history",
+     "topic": "the invention of oil paint"
+    },
+    {
+     "discipline": "climate and weather",
+     "topic": "why deserts form near mountains"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "zoology",
+     "topic": "tool use in crows"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a call for volunteers"
+    },
+    {
+     "format": "schedule",
+     "subject": "exam or tutoring session times"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "medicine and health",
+     "topic": "how anesthesia changed surgery"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "astronomy",
+     "topic": "auroras and the solar wind"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two students at a bus stop",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "tenant and landlord",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "student and print shop employee",
+     "situation": "a complaint handled politely"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an airport gate announcement",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "a deadline reminder with consequences"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "chemistry",
+     "topic": "why salt melts ice"
+    },
+    {
+     "discipline": "biology",
+     "topic": "why zebras have stripes"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "student and museum guide",
+     "situation": "a choice between two options with different advantages"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus gym announcement",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "a service disruption and what to do"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and career counselor",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "sociology",
+     "topic": "migration networks"
+    },
+    {
+     "discipline": "agriculture and food science",
+     "topic": "the history of tea"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "tell a professor you will miss a class for a competition and ask how to keep up",
+  "discussion": {
+   "course": "Environmental Science",
+   "question": "whether zoos help or harm wildlife conservation"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new employee at the campus bookstore listening to the manager",
+  "interview_topic": "Managing time"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

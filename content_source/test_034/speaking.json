@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a student at a briefing before a university exam. Listen to the chief invigilator and repeat what he says.",
+    "voice": "uk_m1",
+    "sentences": [
+      "Please leave your bags by the door.",
+      "Phones must be switched off and put away.",
+      "Write your candidate number on every page you use.",
+      "You can't leave the hall during the first thirty minutes.",
+      "If you need extra paper, raise your hand and wait until someone comes over.",
+      "Anyone who arrives more than half an hour late won't be allowed into the hall.",
+      "When I announce that time is up, put your pens down at once and stay seated until every script has been collected."
+    ]
+  },
+  "interview": {
+    "topic": "Traditions and festivals",
+    "voice": "au_f1",
+    "intro": "Hi, and thanks for helping with our project on how people celebrate traditions and festivals. I'll ask you four questions. Just answer naturally; there are no right or wrong answers.",
+    "questions": [
+      {
+        "q": "To start with, which festival or special occasion do you celebrate every year, and what do you usually do on that day?",
+        "function": "personal experience",
+        "model": "The occasion I always celebrate is the new year, and in my family it's a big event. A few days before, we clean the whole house, because the idea is to start the year fresh. On the day itself, my relatives come to my parents' home, and we spend most of the afternoon cooking together. In the evening we have a long dinner, and the older people give small gifts to the children. Then we usually stay up late talking. It's my favorite day of the year, mostly because the whole family is together.",
+        "stronger": "For me, the one occasion I never miss is the new year, which in my family is a real production. Preparations start several days earlier with a thorough clean of the house, since the idea is to sweep out the old year and begin with a clean slate. On the day itself, my aunts and cousins descend on my parents' home, and the kitchen turns into a kind of friendly chaos for most of the afternoon. Dinner goes on for hours, and the older relatives hand out small gifts to the children. What I value most isn't the food, though. It's that it's the only day when all three generations are around one table.",
+        "tips": [
+          "Name the festival in your first sentence, then describe what happens in time order.",
+          "Use sequence words such as 'a few days before', 'on the day itself' and 'in the evening'.",
+          "End with a short personal comment on why the day matters to you."
+        ]
+      },
+      {
+        "q": "Do you prefer celebrating festivals in a big public setting, like a street festival, or quietly at home with family? Why?",
+        "function": "preference",
+        "model": "I prefer celebrating at home with my family. Public festivals can be fun, with music and food stalls, but they're usually very crowded and noisy, and it's hard to have a proper conversation. At home I can relax and actually spend time with people I care about. For example, last year I went to a big street festival in my city. It was exciting for an hour, but then I mostly felt tired and wanted to leave. When we celebrate at home, the day feels more personal, and I remember it much better afterwards.",
+        "stronger": "If I had to choose, I'd go for a quiet celebration at home. I do enjoy the energy of a big public event now and then, the music, the food stalls, the sense that a whole city is celebrating. But after an hour or so, the crowds and the noise start to wear me down, and I realize I've barely spoken to the friends I came with. Last year, for instance, I spent an evening at a huge street festival, and honestly, I remember the queues more than the fun. At home, on the other hand, the day is built around people rather than spectacle, and those are the celebrations that stay with me.",
+        "tips": [
+          "State your preference clearly at the start, then give your main reason.",
+          "Show balance by admitting one advantage of the other option.",
+          "Support your choice with a short real example from your own life."
+        ]
+      },
+      {
+        "q": "Many traditional festivals have become very commercial, with lots of shopping and advertising. Do you think this is a problem? Why or why not?",
+        "function": "opinion",
+        "model": "I think it's partly a problem. Shops and advertising can make festivals more colorful, and they help local businesses earn money. But sometimes the shopping becomes more important than the meaning of the festival. For example, in my country, people now start buying decorations and gifts weeks before the holiday, and many families feel pressure to spend more than they can afford. Some young people even think the festival is only about presents. So I don't think commercial activity is bad in itself, but it becomes a problem when people forget why the festival exists.",
+        "stronger": "I'd say it's a problem, but only up to a point. Commercial activity isn't new, and it does bring real benefits: festive markets keep small businesses going, and the decorations give cities a lively atmosphere. What worries me is when spending becomes the main way of taking part. In my country, the advertising now starts weeks in advance, and I know families who feel they've failed if they can't afford expensive gifts. That pressure seems completely at odds with festivals that were originally about generosity or gratitude. So my view is that commerce can sit alongside tradition quite comfortably, as long as it doesn't become the whole point of the celebration.",
+        "tips": [
+          "Give a balanced view: mention one benefit before explaining the problem.",
+          "Use a concrete example, such as pressure on families to spend money.",
+          "Finish with a clear summary sentence that states your position."
+        ]
+      },
+      {
+        "q": "Some people say that, as societies change, old traditions will gradually disappear. Others think they'll survive in new forms. What do you think will happen to traditions in the future?",
+        "function": "prediction",
+        "model": "I think most traditions will survive, but they'll change. People still need occasions to bring families and communities together, so I don't think festivals will disappear. However, the way people celebrate will probably be different. For example, my cousins who live abroad now join our family celebration by video call, which was impossible twenty years ago. Some details, like traditional clothes or long ceremonies, may become less common, because people are busier. But the main idea of each festival will probably stay. In my opinion, traditions are strong because they can adapt.",
+        "stronger": "My guess is that traditions will prove more resilient than people expect, though they'll keep changing shape. The underlying need they meet, a regular reason to gather and mark the passing of the year, isn't going anywhere. What's likely to change is the form. My cousins abroad, for example, now join our new year dinner on a video call, which would have been unthinkable not long ago, and yet nobody feels it's less of a family occasion. Certain elements, like lengthy ceremonies or traditional dress, might fade as lives get busier. But I suspect that's exactly how traditions have always survived: by quietly adapting rather than staying frozen in time.",
+        "tips": [
+          "Use future forms and hedging: 'will probably', 'is likely to', 'my guess is that'.",
+          "Separate what will stay the same from what will change.",
+          "A personal example of a tradition already changing makes a prediction more convincing."
+        ]
+      }
+    ]
+  }
+}

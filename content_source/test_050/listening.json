@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "exams",
+      "text": "You're not seriously planning to pull an all-nighter before the final, are you?",
+      "opts": ["Got a better plan? I'm hopelessly behind.", "No, I pulled it out last night.", "The final is in the main hall.", "I think it ends around nine."],
+      "skill": "inference",
+      "why": "The speaker disapproves of staying up all night to study. The fitting reply defends the plan by admitting to being behind. The others reuse 'pull' and 'final' or give a place or time nobody asked for."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "campus food",
+      "text": "I'd give the cafeteria curry a miss today, if I were you.",
+      "opts": ["Thanks for the tip. Soup it is, then.", "I'll give you a miss next time.", "Yes, I was there all day as well.", "No, I've never made curry myself."],
+      "skill": "purpose",
+      "why": "To 'give something a miss' is to avoid it, so this is a friendly warning. Thanking the speaker and choosing something else accepts the advice. 'Give you a miss' takes the phrase literally."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "social plans",
+      "text": "Remind me what we agreed to bring to Saturday's potluck.",
+      "opts": ["You're on drinks; I've got dessert.", "We agreed it was a great party.", "On Saturday, from about seven.", "Sure, I'll bring you along."],
+      "skill": "purpose",
+      "why": "The speaker asks for a reminder of who is bringing what. Only the first reply assigns the items. The others answer when, give an opinion, or misread 'bring'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "study spaces",
+      "text": "The study room booking system is down again, of all days.",
+      "opts": ["Typical. Want to try the café instead?", "Then book it for two days.", "It's on the lower level.", "It went down by ten percent."],
+      "skill": "inference",
+      "why": "'Of all days' shows frustration that the system failed when it was most needed. The fitting reply sympathizes and suggests an alternative place to work. 'Went down by ten percent' misreads 'down'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "feedback",
+      "text": "Professor Okoye's comments on my draft were, let's say, thorough.",
+      "opts": ["That much red ink, huh?", "Let's say Tuesday at four.", "She teaches two sections, I think.", "Yes, she said it was thorough."],
+      "skill": "inference",
+      "why": "The hesitant 'let's say' signals understatement: there were a great many critical comments. The fitting reply picks up that implication. The others echo 'let's say' and 'thorough' without understanding it."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "transport",
+      "text": "I'd be glad of a ride to the library, if you happen to be passing it.",
+      "opts": ["Hop in. It's right on my route.", "I'm glad you liked the library.", "The bus just passed a minute ago.", "Yes, I passed that exam too."],
+      "skill": "purpose",
+      "why": "'I'd be glad of' is an indirect way of asking for a ride. Offering the ride answers the request. The others misread 'glad' and 'passing'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "printing",
+      "text": "Please tell me the scanner isn't broken again.",
+      "opts": ["Afraid it is. I've called the tech desk.", "Sure, I'll tell you the whole story.", "I scanned twenty pages.", "It's right next to the copier."],
+      "skill": "inference",
+      "why": "'Please tell me...' expresses dismay at expected bad news rather than asking for a story. The fitting reply confirms the problem and says what is being done. 'I'll tell you the whole story' takes the phrase literally."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "deadlines",
+      "text": "I could have sworn the essay deadline was next Friday.",
+      "opts": ["So could I. Let's check the syllabus.", "Please don't swear in the seminar.", "Friday suits me perfectly well.", "It was a dead end, I'm afraid."],
+      "skill": "inference",
+      "why": "'I could have sworn' means the speaker was sure but now doubts it. Sharing the confusion and proposing to check responds to that. The others misread 'sworn' and 'deadline'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "outdoor plans",
+      "text": "Count me out for the hike this weekend; my ankle's still acting up.",
+      "opts": ["Shame. Rest it, and come next time.", "I've counted eight people so far.", "It's acting very well, then.", "It's a ten-kilometer trail."],
+      "skill": "inference",
+      "why": "'Count me out' means 'I won't take part', and an ankle that is 'acting up' is still painful. Expressing regret and wishing recovery fits. The other replies misread 'count' and 'acting'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "invitations",
+      "text": "Fancy grabbing a bite once this lecture wraps up?",
+      "opts": ["Love to, but I've got a lab at two.", "It wrapped up early, didn't it?", "Just a small bite, thanks.", "Yes, I fancy the lecturer's style."],
+      "skill": "purpose",
+      "why": "'Fancy grabbing a bite?' is an informal invitation to eat together. Declining politely with a reason answers it. The lecture has not yet ended, so 'it wrapped up early' does not fit."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "news",
+      "text": "You'll never guess who's been asked to give the welcome speech this year.",
+      "opts": ["Not you, surely? That's fantastic!", "I guess it was a long speech.", "Yes, I asked them twice.", "It's at the welcome center."],
+      "skill": "inference",
+      "why": "The excited 'you'll never guess' hints that the news concerns the speaker. Guessing that and offering congratulations fits. The speech has not happened yet, so it cannot already have been long."
+    },
+    {
+      "type": "conversation", "topic": "travel plans",
+      "context": "Listen to a conversation between two friends.",
+      "turns": [
+        { "voice": "us_f2", "text": "Bad news about Saturday. The scholarship committee just emailed. They've moved my interview to Saturday at ten." },
+        { "voice": "au_m1", "text": "Ten in the morning? Well, there goes our early train to the coast." },
+        { "voice": "us_f2", "text": "I know. I'm gutted. Do you want to go ahead and I'll catch up later?" },
+        { "voice": "au_m1", "text": "Nah, half the fun's the trip down. Is the interview online or in person?" },
+        { "voice": "us_f2", "text": "Online. Forty minutes, tops." },
+        { "voice": "au_m1", "text": "Then here's a thought. We skip the train, and I borrow my brother's car. You do the interview from my place, and we're on the road by eleven." },
+        { "voice": "us_f2", "text": "Wouldn't we get stuck in the beach traffic, though?" },
+        { "voice": "au_m1", "text": "Probably, but we'd still be there by mid-afternoon. And we wouldn't have to drag our bags right across town to the station." },
+        { "voice": "us_f2", "text": "Okay, you've sold me. I'll cancel the train tickets tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why do the friends have to change their plan?",
+          "opts": [
+            "One of them now has an appointment on the morning they meant to leave.",
+            "The early train to the coast has been canceled by the rail company this week.",
+            "The man's brother needs his car back before the weekend is over.",
+            "The woman has been asked to travel to an interview in another city."
+          ],
+          "skill": "detail",
+          "why": "The scholarship committee moved her interview to Saturday at ten, the time of their early train. The interview is online, and nothing is said about the train being canceled."
+        },
+        {
+          "q": "What advantage of the new plan does the man mention?",
+          "opts": [
+            "They will not need to carry their luggage through the city.",
+            "They will reach the coast earlier than the train would have.",
+            "They will avoid the traffic heading toward the beaches.",
+            "They will save the money they had spent on train tickets."
+          ],
+          "skill": "detail",
+          "why": "He says they 'wouldn't have to drag our bags right across town to the station'. He admits they will probably hit traffic and arrive only by mid-afternoon."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "financial aid",
+      "context": "Listen to a conversation between a student and a financial aid officer.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I just wanted to check something about renewing my grant. The website says applications close on the thirtieth, right?" },
+        { "voice": "uk_f1", "text": "The portal closes then, yes. But are you hoping to keep your work-study job as well?" },
+        { "voice": "us_m2", "text": "Definitely. I work at the language lab." },
+        { "voice": "uk_f1", "text": "Then the date you need is the fifteenth. Work-study places are given out from the first round, and by the thirtieth they're usually gone." },
+        { "voice": "us_m2", "text": "The fifteenth? That's this Friday. My parents haven't even got their tax statement back yet." },
+        { "voice": "uk_f1", "text": "That's very common. You can enter estimated figures for now and upload the statement when it arrives. Just tick the box that says the figures are provisional." },
+        { "voice": "us_m2", "text": "And that won't count against me?" },
+        { "voice": "uk_f1", "text": "Not as long as the final numbers are in before the award letters go out." },
+        { "voice": "us_m2", "text": "Right. I'd better make a start tonight, then." }
+      ],
+      "questions": [
+        {
+          "q": "What had the student failed to realize?",
+          "opts": [
+            "Keeping his campus job depended on applying by an earlier date.",
+            "The online portal for grant renewals had already been closed.",
+            "Students in work-study jobs are not eligible for grant renewal.",
+            "His parents' tax statement had to be submitted by the thirtieth."
+          ],
+          "skill": "inference",
+          "why": "He assumed the thirtieth was the only deadline, but to keep his work-study position he must apply by the fifteenth, because places are allocated from the first round. The portal is still open."
+        },
+        {
+          "q": "What does the officer tell him to do about the missing tax statement?",
+          "opts": [
+            "Submit estimated figures now and add the document later",
+            "Wait until it arrives and then apply in the second round",
+            "Ask his parents to send the statement directly to her",
+            "Apply for the grant now and for the job once it comes"
+          ],
+          "skill": "detail",
+          "why": "She says he 'can enter estimated figures for now and upload the statement when it arrives', marking the figures as provisional. Waiting would mean missing the work-study round."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "course registration",
+      "context": "Listen to a conversation between a student and an academic advisor.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hi, Doctor Haddad. I'm ninth on the waiting list for the urban design studio, and I need it to graduate next spring." },
+        { "voice": "us_m1", "text": "Ninth. Hmm. Honestly, in a typical term that list moves by four or five places at most." },
+        { "voice": "au_f1", "text": "So I'm basically out of luck." },
+        { "voice": "us_m1", "text": "Not necessarily. There are two ways round it. The studio runs again in the summer session, with smaller groups." },
+        { "voice": "au_f1", "text": "Summer's tricky. I've already accepted an internship starting in June." },
+        { "voice": "us_m1", "text": "Then the other route is a substitution. The graduate design workshop covers similar ground, and with the program director's signature, it can count instead." },
+        { "voice": "au_f1", "text": "Isn't that a lot harder, though?" },
+        { "voice": "us_m1", "text": "The reading load's heavier, I won't pretend otherwise. But the projects are much the same." },
+        { "voice": "au_f1", "text": "I'll take my chances. Who do I ask for the form?" },
+        { "voice": "us_m1", "text": "Leave that with me. I'll email the director this afternoon." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the advisor mention that the list usually moves by four or five places?",
+          "opts": [
+            "To indicate that the student is unlikely to get a place from it",
+            "To reassure the student that she will be admitted before spring",
+            "To explain why the studio is also being offered in the summer",
+            "To suggest that she should add her name to a second waiting list"
+          ],
+          "skill": "function",
+          "why": "She is ninth, and the list rarely moves more than four or five places, so a place is improbable; she draws exactly that conclusion ('basically out of luck')."
+        },
+        {
+          "q": "What will most likely happen next?",
+          "opts": [
+            "The advisor will contact the program director about a substitution.",
+            "The student will enroll in the summer session of the studio.",
+            "The student will turn down her internship to free up the summer.",
+            "The advisor will ask the studio instructor to admit one more student."
+          ],
+          "skill": "prediction",
+          "why": "She chooses the graduate workshop, and the advisor says he will 'email the director this afternoon' to arrange the signature. Summer is ruled out by her internship."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus transport",
+      "context": "Listen to an announcement made by the driver of a campus shuttle.",
+      "voice": "us_m2",
+      "text": "Evening, everyone. Quick heads-up before you hop off. Tomorrow morning the city's holding its charity fun run, and University Avenue will be closed to traffic until about eleven. That means I can't get to the library stop. Instead, the morning shuttles will pick up from the east entrance of the parking garage on Birch Road. That's about a five-minute walk from the library. And because we'll be going the long way round, on the ring road, the first shuttle leaves twenty minutes earlier, at six forty instead of seven. After eleven, everything's back to normal, and the afternoon service isn't affected at all.",
+      "questions": [
+        {
+          "q": "Why will the shuttle not stop at the library tomorrow morning?",
+          "opts": [
+            "A road it normally uses will be closed for a public event.",
+            "The library stop is being moved permanently to Birch Road.",
+            "The parking garage needs a shuttle service of its own.",
+            "Fewer students need the library stop on weekend mornings."
+          ],
+          "skill": "detail",
+          "why": "University Avenue will be closed for the charity fun run until about eleven, so the driver 'can't get to the library stop'. The change lasts only for the morning."
+        },
+        {
+          "q": "What does the driver imply about tomorrow morning's journeys?",
+          "opts": [
+            "They will take longer than usual because of the detour.",
+            "They will be cheaper because they start at the garage.",
+            "They will run less often than the afternoon shuttles.",
+            "They will end at the library once the race has begun."
+          ],
+          "skill": "inference",
+          "why": "The shuttle will be 'going the long way round, on the ring road', which is why it has to leave twenty minutes earlier. Nothing is said about fares or frequency."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "conference",
+      "context": "Listen to an announcement at the opening session of a conference.",
+      "voice": "uk_m1",
+      "text": "Before we get going, a word about Thursday's field trip to the saltmarsh restoration site. We've got one coach, which means forty seats, and last year they were gone within an hour, so please don't leave it till later. Sign-up is at the registration desk, and the list closes at the end of today's lunch break. The trip itself is included in the full conference fee. If you're here on a one-day pass, I'm sorry, but it isn't open to you. Lunch isn't provided out on the marsh, so when you sign up you can order a packed lunch for twelve dollars, or bring your own. And it is a working marsh. Waterproof boots, please, not trainers.",
+      "questions": [
+        {
+          "q": "Who is not allowed to go on the field trip?",
+          "opts": [
+            "Attendees who have bought only a single day's pass",
+            "Attendees who do not order a packed lunch in advance",
+            "Attendees who took part in last year's trip to the marsh",
+            "Attendees who have not yet paid the full conference fee"
+          ],
+          "skill": "detail",
+          "why": "The speaker says that for anyone 'here on a one-day pass' the trip 'isn't open to you'. Packed lunches are optional, since people may bring their own."
+        },
+        {
+          "q": "Why does the speaker mention what happened last year?",
+          "opts": [
+            "To encourage people to sign up without delay",
+            "To explain why only one coach has been hired",
+            "To warn people that the marsh can be very wet",
+            "To justify the price charged for packed lunches"
+          ],
+          "skill": "function",
+          "why": "Last year the forty seats 'were gone within an hour', so he urges listeners 'don't leave it till later'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "orientation",
+      "context": "Listen to an orientation leader speaking to new students.",
+      "voice": "au_f1",
+      "text": "Okay, listen up, everyone, because there's been a change to this afternoon. The campus tour was meant to kick off at two outside the student union, but the fire alarms in that building are being tested all afternoon, and trust me, you don't want to be standing next to them. So we're meeting at the sundial on the main lawn instead. We're also pushing the start back to two thirty, because the guides are helping set up for tonight's quiz night. The tour still finishes at the library, where you'll pick up your student cards. For that you'll need photo ID, like a passport or a driver's license, so if yours is back in your room, now's the time to go and grab it.",
+      "questions": [
+        {
+          "q": "Why has the meeting place for the tour been changed?",
+          "opts": [
+            "Equipment at the original location will be making a lot of noise.",
+            "The guides are using the student union to prepare for an event.",
+            "The library has asked for the tour to finish closer to its doors.",
+            "The main lawn is easier for new students to find on their own."
+          ],
+          "skill": "detail",
+          "why": "The fire alarms at the student union 'are being tested all afternoon', and she jokes that nobody wants to stand next to them. The quiz-night preparation explains the later start, not the new place."
+        },
+        {
+          "q": "What does the speaker suggest some students do now?",
+          "opts": [
+            "Go back for identification they have left behind",
+            "Fill in the application forms for their new student cards",
+            "Sign up to help the guides with the quiz",
+            "Walk ahead to the library to avoid the queue"
+          ],
+          "skill": "inference",
+          "why": "Collecting a student card requires photo ID, so anyone whose ID 'is back in your room' should 'go and grab it' now."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "astronomy", "title": "Two Bulges, One Moon",
+      "context": "Listen to part of a talk in an astronomy class.",
+      "voice": "us_f1",
+      "text": "Okay, so, tides. You all know the Moon's responsible, but here's the puzzle I want to start with. If the Moon is pulling the ocean toward it, why are there two high tides a day and not one? Why is there a bulge of water on the side of the Earth facing away from the Moon? The answer is that what matters isn't the Moon's pull as such. It's the difference in that pull from one side of the Earth to the other. Gravity weakens with distance. So the ocean on the near side is pulled a bit more strongly than the Earth's center, and the center is pulled a bit more strongly than the ocean on the far side. Picture three runners joined by lengths of elastic, where the front runner is the fastest and the back one the slowest. The line doesn't just move along. It stretches, at both ends. That stretching gives you two bulges, and the Earth turns underneath them. Now, the Moon is also moving along its orbit, so each day the Earth needs a little extra time to catch up with it. That's why high tide comes roughly fifty minutes later every day. And the Sun? It does exactly the same thing, just less than half as strongly. When the Sun and Moon line up, at new moon and full moon, you get the biggest tides of the month. They're called spring tides, which, by the way, has nothing whatever to do with the season.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How uneven gravitational pull produces the pattern of the tides",
+            "Why the Sun's influence on the oceans is weaker than the Moon's",
+            "How the Moon's orbit has changed the length of the Earth's day",
+            "Why the highest tides of the year occur in the spring"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that tides come from the difference in the Moon's pull across the Earth, which creates two bulges, and then adds the daily delay and the Sun's role. The Sun is only one part of the talk."
+        },
+        {
+          "q": "Why does the professor describe runners joined by elastic?",
+          "opts": [
+            "To show how unequal pulls can stretch something in two directions",
+            "To compare the speed of the Moon with the speed of the Earth",
+            "To illustrate how the Earth catches up with the moving Moon",
+            "To explain why the near-side bulge is larger than the far-side one"
+          ],
+          "skill": "function",
+          "why": "The front runner, center and back runner stand for the near-side ocean, the Earth's center and the far-side ocean; because each moves at a different speed, the line 'stretches, at both ends', just as the Earth gets two bulges."
+        },
+        {
+          "q": "According to the professor, why does high tide occur later each day?",
+          "opts": [
+            "The Moon has moved along its orbit in the meantime.",
+            "The Sun pulls the bulges slightly away from the Moon.",
+            "Gravity grows weaker as the Moon moves farther away.",
+            "The Earth's rotation slows down under the Moon's pull."
+          ],
+          "skill": "detail",
+          "why": "She says the Moon 'is also moving along its orbit, so each day the Earth needs a little extra time to catch up with it', which delays high tide by about fifty minutes."
+        },
+        {
+          "q": "What does the professor imply about the term spring tides?",
+          "opts": [
+            "Its name could easily mislead people about when such tides occur.",
+            "It refers to tides that happen only when the Sun is strongest.",
+            "It was chosen because the tides are highest at that time of year.",
+            "It describes the smallest tides, which come between full moons."
+          ],
+          "skill": "inference",
+          "why": "Spring tides happen at new and full moon, and she stresses that the name 'has nothing whatever to do with the season', which implies it could be wrongly linked to springtime."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "chemistry", "title": "Who Found Oxygen?",
+      "context": "Listen to part of a talk in a chemistry class.",
+      "voice": "uk_m1",
+      "text": "So, who discovered oxygen? It sounds like a quiz question with a one-word answer, but it's actually a lovely example of how slippery the idea of discovery can be. There are three candidates. In the early seventeen seventies, the Swedish apothecary Carl Wilhelm Scheele heated various compounds and collected a gas that made things burn brilliantly. He called it fire air. Unfortunately, his book was held up at the printer's and didn't appear until seventeen seventy-seven. Meanwhile, in England, Joseph Priestley produced the same gas in seventeen seventy-four by heating a red compound of mercury, and he published promptly. But Priestley understood it through the old theory of phlogiston, a supposed substance given off by anything that burns. To him, this was simply air with its phlogiston removed, which is why it supported burning so well. Then there's Antoine Lavoisier in Paris, who repeated the experiments and argued that this wasn't altered air at all, but an element in its own right, one that combines with things as they burn. He's the one who named it, and, I should add, he got part of it wrong. He believed it was present in every acid, hence the name, which means acid-maker. Still, his interpretation is what turned chemistry around. So who discovered it? The one who made it first, the one who announced it first, or the one who understood it? Historians still argue, and frankly, I think the argument is the interesting part.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "The answer to who discovered oxygen depends on what counts as discovery.",
+            "Lavoisier deserves the credit because he gave the element its name.",
+            "Priestley's results were considerably less reliable than those of the other two.",
+            "The theory of phlogiston delayed the discovery of oxygen for decades."
+          ],
+          "skill": "main_idea",
+          "why": "The professor presents three candidates who made, announced and understood the gas, and asks which of these counts as discovering it. He does not award the credit to anyone."
+        },
+        {
+          "q": "Why did Scheele's work become known only after Priestley's?",
+          "opts": [
+            "The publication of his findings was delayed.",
+            "He did not succeed in collecting the gas itself.",
+            "He kept his results secret until Lavoisier's work.",
+            "His experiments were carried out several years later."
+          ],
+          "skill": "detail",
+          "why": "Scheele made the gas in the early seventeen seventies, but 'his book was held up at the printer's' until seventeen seventy-seven, after Priestley had published."
+        },
+        {
+          "q": "What can be inferred about how Priestley saw the gas he produced?",
+          "opts": [
+            "He regarded it as a modified form of air rather than as a new substance.",
+            "He realized that it combined with materials as they were burning.",
+            "He believed that it was present in every single acid that he had ever tested.",
+            "He considered it a kind of phlogiston that could be stored in jars."
+          ],
+          "skill": "inference",
+          "why": "To Priestley it was 'simply air with its phlogiston removed'; it was Lavoisier who argued it was 'an element in its own right' that combines with burning things and who linked it to acids."
+        },
+        {
+          "q": "What is the professor's attitude toward the unresolved question he describes?",
+          "opts": [
+            "He thinks the disagreement itself is the most revealing part.",
+            "He is frustrated that historians have not yet settled the matter.",
+            "He believes the question is too trivial to deserve much attention.",
+            "He suspects that new documents will eventually provide an answer."
+          ],
+          "skill": "attitude",
+          "why": "He calls the case 'a lovely example' and ends, 'frankly, I think the argument is the interesting part'. He does not treat it as a quiz question or expect a final answer."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "library",
+      "text": "Is this the line for returning books, or for checking them out?",
+      "opts": ["Returns are at the other desk.", "I checked it twice already.", "It's a really long book.", "Yes, it's due on Monday."],
+      "skill": "purpose",
+      "why": "The speaker asks which of two services this line is for. Only the first reply answers that. 'Yes' cannot answer an either-or question."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classroom",
+      "text": "Would you mind closing that window? There's a bit of a draft.",
+      "opts": ["Not at all. It is chilly in here.", "I drafted it last night.", "The window seat is free.", "No, I don't mind the noise."],
+      "skill": "purpose",
+      "why": "This is a polite request. 'Not at all' means the listener does not mind and will do it. A 'draft' here is cold air, not a first version of a text."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "travel",
+      "text": "How long did it take you to get here from the station?",
+      "opts": ["About twenty minutes on foot.", "It's longer than the other one.", "I came by train.", "The station's on Park Road."],
+      "skill": "purpose",
+      "why": "'How long' asks about time. Only the first reply gives a length of time; the others describe size, transport or a place."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "campus services",
+      "text": "I've lost the key to my bike lock and can't remember where.",
+      "opts": ["Try retracing your steps from this morning.", "Please lock the door when you leave.", "I like riding my bike too.", "It's locked at the south gate."],
+      "skill": "inference",
+      "why": "The speaker has lost something. Suggesting a way to look for it is a helpful response. The other replies only repeat 'lock', 'bike' and 'key'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "group work",
+      "text": "Who's in charge of booking a room for our group meeting?",
+      "opts": ["Maya said she'd do it.", "In the library, probably.", "We booked it for an hour.", "The meeting went well."],
+      "skill": "purpose",
+      "why": "'Who' asks for a person, and only the first reply names one. The meeting has not happened yet, so it cannot have gone well."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "food",
+      "text": "Do you want to split a pizza after class?",
+      "opts": ["Sure, as long as it isn't too spicy.", "I split my notes into two files.", "Class ends at three today.", "It was a large pizza."],
+      "skill": "purpose",
+      "why": "This is an invitation to share a pizza. Accepting with a condition answers it. 'Split my notes' uses 'split' in another sense."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "textbooks",
+      "text": "The bookstore has run out of the textbook for our course.",
+      "opts": ["Maybe the library has a copy.", "It ran very quickly.", "The book is about history.", "I'll take the course too."],
+      "skill": "inference",
+      "why": "'Run out of' means there are no copies left. Suggesting another place to find the book responds to the problem. 'It ran very quickly' misreads 'run'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "jobs",
+      "text": "Have you heard back about the job at the campus café?",
+      "opts": ["Not yet. They said by Friday.", "I heard it from the back.", "Yes, the coffee there is good.", "I work every Friday."],
+      "skill": "inference",
+      "why": "To 'hear back' is to get a reply after applying. The correct response says no answer has come yet and when it is expected."
+    },
+    {
+      "type": "conversation", "topic": "parking",
+      "context": "Listen to a conversation between a student and a campus security officer.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Hi. I got a parking ticket this morning, but I have a permit. It's right there on my windshield." },
+        { "voice": "us_m1", "text": "Let me look it up. What's your name?" },
+        { "voice": "uk_f1", "text": "Hannah Clarke." },
+        { "voice": "us_m1", "text": "Okay, I see the problem. Your permit is linked to a different license plate. One letter in the plate number is wrong." },
+        { "voice": "uk_f1", "text": "Oh no. I must have typed it wrong when I applied online." },
+        { "voice": "us_m1", "text": "It happens a lot. Update the plate number on the parking website today, and then bring your car registration papers here." },
+        { "voice": "uk_f1", "text": "And what about the ticket?" },
+        { "voice": "us_m1", "text": "Once your record is fixed, I can cancel it. You won't have to pay anything." },
+        { "voice": "uk_f1", "text": "That's a relief. I'll do it this afternoon." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the student get a parking ticket?",
+          "opts": [
+            "Her permit record had the wrong plate number.",
+            "Her permit was not displayed properly in the car window.",
+            "She had parked in a space for visitors.",
+            "Her permit had run out the week before."
+          ],
+          "skill": "detail",
+          "why": "The officer says the permit 'is linked to a different license plate' because one letter is wrong. The permit was on her windshield."
+        },
+        {
+          "q": "What must the student do to have the ticket canceled?",
+          "opts": [
+            "Correct her details online and show her registration",
+            "Pay the ticket first and then ask for the money back later",
+            "Apply for a new permit at the security office",
+            "Move her car to a different parking area today"
+          ],
+          "skill": "detail",
+          "why": "She must update the plate number on the website and bring her registration papers; then the officer will cancel the ticket."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "computer repair",
+      "context": "Listen to a conversation between a student and an IT help desk worker.",
+      "turns": [
+        { "voice": "us_f1", "text": "So the screen needs to be replaced. That usually takes three working days." },
+        { "voice": "au_m1", "text": "Three days? I have an online quiz on Wednesday, and I need my laptop for it." },
+        { "voice": "us_f1", "text": "I see. We do have loan laptops, but they're all out this week." },
+        { "voice": "au_m1", "text": "Could I bring it in after the quiz instead?" },
+        { "voice": "us_f1", "text": "Sure. If you drop it off on Wednesday afternoon, it'll be ready by Monday morning. Can you still use the screen?" },
+        { "voice": "au_m1", "text": "Mostly. There's just a crack in one corner." },
+        { "voice": "us_f1", "text": "Then that should work. Just back up your files before you bring it in." },
+        { "voice": "au_m1", "text": "Okay. I'll come on Wednesday, right after the quiz." }
+      ],
+      "questions": [
+        {
+          "q": "What is the student's problem?",
+          "opts": [
+            "He needs his laptop during the time the repair would take.",
+            "The help desk cannot find a new screen for his laptop.",
+            "He cannot afford to have the cracked screen replaced this week.",
+            "His quiz has been moved to a day when he has no laptop."
+          ],
+          "skill": "main_idea",
+          "why": "The repair takes three working days, but he has an online quiz on Wednesday and needs the laptop for it. No loan laptops are available."
+        },
+        {
+          "q": "What does the worker ask the student to do?",
+          "opts": [
+            "Save copies of his files before the repair",
+            "Borrow a loan laptop from the help desk this week",
+            "Take his quiz in the computer lab",
+            "Come back on Monday afternoon"
+          ],
+          "skill": "detail",
+          "why": "She says, 'Just back up your files before you bring it in.' The loan laptops are all out."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports",
+      "context": "Listen to a coach speaking to a team before practice.",
+      "voice": "us_m1",
+      "text": "Alright, team, gather round before we start. Your medical forms are due this Friday by five o'clock. If I don't have yours by then, you can't play in Saturday's match against Westfield. No exceptions. You can hand the form to me, or leave it at the athletics office. Also, team photos are on Thursday after practice, so please wear your home jersey that day. Okay, two laps to warm up.",
+      "questions": [
+        {
+          "q": "What will happen if a player's form is late?",
+          "opts": [
+            "The player will miss Saturday's match.",
+            "The player will not be in the team photo.",
+            "The player will have to run extra laps.",
+            "The player will need to see a doctor."
+          ],
+          "skill": "detail",
+          "why": "The coach says that without the form by Friday at five, 'you can't play in Saturday's match'. The photo is a separate event."
+        },
+        {
+          "q": "Where can players hand in their forms?",
+          "opts": [
+            "To the coach or at the athletics office",
+            "Only at the athletics office, not from the coach",
+            "At Saturday's match against Westfield",
+            "At the team photo on Thursday"
+          ],
+          "skill": "detail",
+          "why": "He says players can hand the form to him or leave it at the athletics office."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "exams",
+      "context": "Listen to an announcement before an exam.",
+      "voice": "uk_f1",
+      "text": "Good morning, everyone. Before we begin, please note that this exam will finish fifteen minutes later than the time on your timetable. Because of the heavy snow, we waited for students arriving on the late buses, so we're starting later than planned. You'll still have the full two hours. Also, the history exam that was planned for this room this afternoon will now take place in the sports hall. Please put your phones in your bags and leave your bags at the front. You may begin when I tell you.",
+      "questions": [
+        {
+          "q": "Why will the exam finish later than planned?",
+          "opts": [
+            "It started late so that delayed students could arrive.",
+            "The exam has been made fifteen minutes longer than planned.",
+            "The room had to be changed at the last minute.",
+            "The buses will not leave until the afternoon."
+          ],
+          "skill": "detail",
+          "why": "The start was delayed while staff waited for students on late buses because of the snow; the exam is still two hours long."
+        },
+        {
+          "q": "What must students do with their phones?",
+          "opts": [
+            "Put them in their bags at the front",
+            "Hand them to the speaker at the end",
+            "Switch them off and keep them on the desk",
+            "Take them to the sports hall"
+          ],
+          "skill": "detail",
+          "why": "She asks students to put their phones in their bags and leave the bags at the front of the room."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "group work",
+      "text": "I'd take anything Marco says about the group project with a pinch of salt.",
+      "opts": ["Oh? He made it sound like we were nearly done.", "I'll add some salt once it's ready.", "He said it to the whole group.", "Yes, I took his last project."],
+      "skill": "inference",
+      "why": "To take something 'with a pinch of salt' is to doubt it. The fitting reply reveals what Marco claimed and implies it may be too optimistic. The salt reply takes the idiom literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "lectures",
+      "text": "Well, that guest lecture went right over my head.",
+      "opts": ["Mine too. Maybe we could compare notes later?", "It was held right above the cafeteria.", "Yes, I headed there right afterward.", "The guest arrived a bit late, actually."],
+      "skill": "inference",
+      "why": "If something 'goes over your head', you do not understand it. Admitting the same confusion and suggesting a way to understand the material fits. The others misread 'over' and 'head'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "writing",
+      "text": "I'm not saying your essay's weak, but it could do with another pair of eyes.",
+      "opts": ["Fair enough. Would you mind reading it?", "My eyes are fine, thanks.", "Then I won't change a word.", "I paired up with Ana for it."],
+      "skill": "purpose",
+      "why": "The speaker tactfully suggests that someone else should check the essay. Accepting the hint and asking for help is the natural reply. 'Then I won't change a word' ignores the suggestion."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "hospitality",
+      "text": "You've really outdone yourself with this dinner.",
+      "opts": ["Oh, it was nothing. I'm glad you like it.", "Then I'll do it myself next time.", "Yes, I went out for dinner.", "It's done in about ten minutes."],
+      "skill": "purpose",
+      "why": "To 'outdo yourself' is to do even better than usual, so this is a compliment. Accepting it modestly is the polite response."
+    },
+    {
+      "type": "conversation", "topic": "train tickets",
+      "context": "Listen to a conversation between a passenger and an agent at a train station.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, I need a return to Harwick for tomorrow. I've got an assessment day, and I've no idea when it'll wrap up." },
+        { "voice": "au_m1", "text": "Right. Two ways to play it, then. An anytime return's sixty-two dollars, and you can hop on whatever train you like coming back." },
+        { "voice": "us_f2", "text": "Ouch. And the other way?" },
+        { "voice": "au_m1", "text": "Advance fares. Thirty-four for the round trip, but you're tied to the trains you book. Miss the return and the ticket's worthless." },
+        { "voice": "us_f2", "text": "That's what worries me. It could run till six, or be done by three." },
+        { "voice": "au_m1", "text": "Then I'd book the outward leg in advance, since you know when you've got to be there, and get an anytime single home." },
+        { "voice": "us_f2", "text": "What would that come to?" },
+        { "voice": "au_m1", "text": "Seventeen for the advance single, thirty-nine for the anytime one. Fifty-six all in." },
+        { "voice": "us_f2", "text": "So I save a bit and keep my options open. Let's do that." }
+      ],
+      "questions": [
+        {
+          "q": "What is the main disadvantage of the advance return fare?",
+          "opts": [
+            "It would be lost if she failed to catch the train she had booked.",
+            "It costs more than buying an anytime single and an advance single.",
+            "It can be bought only on the day before the journey is made.",
+            "It is not valid on trains that leave Harwick after six o'clock."
+          ],
+          "skill": "detail",
+          "why": "The agent says she would be 'tied to the trains you book', and if she missed the return 'the ticket's worthless'. The advance return is the cheapest option."
+        },
+        {
+          "q": "Why does the agent recommend combining two kinds of ticket?",
+          "opts": [
+            "She is sure when she must arrive but not when she can leave.",
+            "Advance tickets are unavailable for the journey back that day.",
+            "Anytime tickets for the outward trip are sold out already.",
+            "Buying two tickets entitles her to a discount on the total."
+          ],
+          "skill": "inference",
+          "why": "He suggests the advance fare outward 'since you know when you've got to be there', and a flexible ticket home because the assessment could end at three or six."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between a student and an academic advisor.",
+      "turns": [
+        { "voice": "us_m1", "text": "So I've narrowed it down to two. A full semester in Lisbon, or the six-week summer program in Porto." },
+        { "voice": "uk_f1", "text": "Both solid choices. What's pulling you toward Lisbon?" },
+        { "voice": "us_m1", "text": "Immersion, mostly. With six weeks, you're just finding your feet and then you're on a plane home." },
+        { "voice": "uk_f1", "text": "Fair point. The catch with Lisbon is the credits. Only three of their five courses are pre-approved, so unless the other two get signed off, you'd be graduating a term late." },
+        { "voice": "us_m1", "text": "And Porto?" },
+        { "voice": "uk_f1", "text": "Everything transfers. But it isn't cheap, and summer is when you'd normally be earning." },
+        { "voice": "us_m1", "text": "Hmm. Could I get those two Lisbon courses approved before I commit?" },
+        { "voice": "uk_f1", "text": "You could try. Send the syllabuses to the department. If they say yes, I wouldn't think twice." },
+        { "voice": "us_m1", "text": "Then that's my homework for this week." }
+      ],
+      "questions": [
+        {
+          "q": "What is the advisor's main concern about the Lisbon option?",
+          "opts": [
+            "It could delay the student's graduation.",
+            "It would cost more than the Porto program.",
+            "It is too short to allow real immersion.",
+            "It would prevent him from earning money."
+          ],
+          "skill": "detail",
+          "why": "Only three of five courses are pre-approved, so unless the others are accepted 'you'd be graduating a term late'. Cost and lost earnings are her concerns about Porto."
+        },
+        {
+          "q": "What does the advisor imply when she says she wouldn't think twice?",
+          "opts": [
+            "She would favor Lisbon once the credit problem is solved.",
+            "She expects the department to reject the two courses.",
+            "She thinks the student should choose Porto immediately.",
+            "She does not consider the decision important enough."
+          ],
+          "skill": "inference",
+          "why": "She says this right after 'If they say yes', meaning that if the two courses are approved, Lisbon would clearly be the right choice."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "biology", "title": "Bats, Moths and Silence",
+      "context": "Listen to part of a talk in a biology class.",
+      "voice": "us_f2",
+      "text": "Alright, last week we covered the basics of echolocation. Bats produce high-pitched calls, mostly far above the range of human hearing, and listen for the echoes. Today I want to look at it from the prey's side, because insects haven't simply sat there and taken it. Take moths. Many moths have ears, very simple ones, tuned more or less to the frequencies bats use. When a moth picks up a bat's call from a distance, it tends to just turn away. If the bat is close, it does something more drastic. It folds its wings and drops, or flies in erratic loops. Now, as a bat closes in on its target, its calls speed up, from perhaps ten or so a second while it's searching to something like two hundred a second just before capture. That's known as the terminal buzz. And some tiger moths answer the buzz with rapid clicks of their own. In at least one species, those clicks seem to jam the bat's sonar, so it misses. But here's the twist. The bats haven't stood still either. A European species called the barbastelle calls far more quietly than its relatives, so quietly that moths don't detect it until it's too late to escape. It's a bit like tiptoeing past someone you know is a light sleeper. Each side's adaptation changes the problem for the other, which is exactly what biologists mean by an evolutionary arms race.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How bats and their prey keep adapting to each other's abilities",
+            "How bats produce sounds that are too high for humans to hear",
+            "Why moths are the insects that bats most prefer to hunt",
+            "Why some bat species have lost the ability to echolocate"
+          ],
+          "skill": "main_idea",
+          "why": "The professor describes moths' defenses against echolocation and a bat's counter-adaptation, calling the process an evolutionary arms race. The basics of calling were covered the week before."
+        },
+        {
+          "q": "According to the professor, what does a moth do when a bat is very close?",
+          "opts": [
+            "It falls or flies unpredictably.",
+            "It turns away from the sound.",
+            "It hides among the quieter species of bats.",
+            "It calls as loudly as it can."
+          ],
+          "skill": "detail",
+          "why": "When the bat is close, the moth 'folds its wings and drops, or flies in erratic loops'. Turning away is its response to a distant bat."
+        },
+        {
+          "q": "What does the professor imply about the clicks made by tiger moths?",
+          "opts": [
+            "Their jamming effect has not been shown for every clicking species.",
+            "They are produced only after a bat has already caught the moth.",
+            "They allow the moths to locate approaching bats in complete darkness.",
+            "They are loud enough to be heard clearly by human listeners."
+          ],
+          "skill": "inference",
+          "why": "She says that 'in at least one species' the clicks 'seem to' jam the sonar, which implies the effect is established only for some species. The clicks answer the terminal buzz, before capture."
+        },
+        {
+          "q": "Why does the professor mention tiptoeing past a light sleeper?",
+          "opts": [
+            "To illustrate how the barbastelle avoids alerting its prey",
+            "To explain why moths fold their wings when they drop",
+            "To describe how quietly most bats call while they are searching",
+            "To suggest that moths rest during the daylight hours"
+          ],
+          "skill": "function",
+          "why": "The comparison follows the barbastelle, which calls 'so quietly that moths don't detect it'; like someone tiptoeing, it reduces noise because it knows its target can hear."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "sociology", "title": "What Is Being Shared?",
+      "context": "Listen to part of a talk in a sociology class.",
+      "voice": "uk_m1",
+      "text": "Let's turn to what's usually called the sharing economy, although I'd want to put the word sharing in inverted commas, and I'll come back to why. Think about what's actually being exchanged when you book a room in a stranger's flat through an app. You're not sharing the way neighbors once shared a lawnmower. You're paying, the platform takes a cut, and the host is running what amounts to a small business. Some sociologists prefer the term access-based consumption, meaning you pay to use something without owning it. Now, what interests me most is trust. Traditionally, you'd lend your car to someone you knew, or to someone vouched for by someone you knew. Trust ran through personal networks. These platforms have managed to manufacture it between complete strangers, through ratings and reviews. And it works remarkably well, up to a point. The catch is that when everyone knows a poor rating can hurt someone's livelihood, people hand out five stars almost automatically. So the scores pile up at the top, and a four-star rating, which sounds perfectly respectable, can actually be a red flag. The second issue is who carries the risk. Drivers and hosts are usually classed as independent contractors rather than employees, so if bookings dry up, that's their problem, not the platform's. So, sharing? In some cases, perhaps. But quite often, what gets shared most efficiently is the risk, passed from the company to the individual.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why the label sharing economy may describe the activity poorly",
+            "How neighbors traditionally shared tools and other equipment",
+            "Why platforms should treat their drivers and hosts as employees",
+            "How ratings could be redesigned to give more accurate results"
+          ],
+          "skill": "main_idea",
+          "why": "The professor questions the word 'sharing' at the start and returns to it at the end, examining payment, trust and risk. He describes contractor status but does not propose a reform."
+        },
+        {
+          "q": "According to the professor, how do the platforms make trust between strangers possible?",
+          "opts": [
+            "By replacing personal connections with public ratings",
+            "By checking the employment history of every host",
+            "By encouraging users to lend only to people in their neighborhood",
+            "By paying back users who have a bad experience"
+          ],
+          "skill": "detail",
+          "why": "Trust once 'ran through personal networks'; the platforms 'manufacture it between complete strangers, through ratings and reviews'."
+        },
+        {
+          "q": "What does the professor imply about a four-star rating?",
+          "opts": [
+            "Because most scores are so high, it may point to a real problem.",
+            "It shows that the user was honest rather than merely polite.",
+            "It is the score that most hosts and drivers actually end up receiving.",
+            "It is high enough to protect a provider's income completely."
+          ],
+          "skill": "inference",
+          "why": "People give five stars 'almost automatically', so scores 'pile up at the top', and a four-star rating, though it sounds respectable, 'can actually be a red flag'."
+        },
+        {
+          "q": "Why does the professor say that what gets shared most efficiently is the risk?",
+          "opts": [
+            "To turn the industry's own label into a criticism of it",
+            "To praise the platforms for spreading costs among many users",
+            "To argue that customers bear more risk than providers do",
+            "To explain why bookings tend to dry up for some hosts"
+          ],
+          "skill": "function",
+          "why": "He reuses the word 'sharing' ironically: the burden of uncertainty is passed 'from the company to the individual' providers, which is a criticism, not praise."
+        }
+      ]
+    }
+  ]
+}

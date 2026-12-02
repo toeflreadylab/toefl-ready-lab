@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are attending a research workshop at the university library. Listen to the librarian and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Welcome to today's research workshop.",
+      "Please log in to your computer.",
+      "First, we'll look at the library's online catalog.",
+      "You can search by title, author, or subject.",
+      "If a book you need is checked out, you can place a hold on it.",
+      "Articles that are marked with a small lock need your student login to open.",
+      "Before you leave today, try to find three sources that you think will be useful for your project."
+    ]
+  },
+  "interview": {
+    "topic": "Living with roommates",
+    "voice": "us_m2",
+    "intro": "Thanks for taking part in our study on student housing. I'd like to ask you a few questions about sharing a home with other people. Please answer as fully as you can.",
+    "questions": [
+      {
+        "q": "Let's begin with your own situation. Who do you live with at the moment, and how did you end up in that arrangement?",
+        "function": "personal experience",
+        "model": "At the moment, I share an apartment with two other students near the campus. One of them is a friend from my high school, and the other is someone we found through an online group for students. We decided to live together mainly because rent in this city is very expensive, and sharing a place makes it much more affordable. It's a two-bedroom apartment, so my friend and I share the larger room. It isn't always easy, but overall it works well, and I've learned a lot about living with other people.",
+        "stronger": "Right now I'm living in a three-bedroom apartment about ten minutes from campus with two roommates. One is an old friend from high school, and the other, Malik, answered an ad we posted in a student housing group last summer. Honestly, the main reason we ended up together was money. Rent here is so high that living alone just wasn't realistic on a student budget. I was a bit nervous about sharing with a stranger at first, but it turned out really well. Malik is very organized, and he's the one who set up our system for splitting bills and chores. So what started as a practical decision has become a pretty comfortable home.",
+        "tips": [
+          "Answer both parts: who you live with, and how it happened.",
+          "Add one or two concrete details, such as the type of apartment or how you met, so the answer sounds real.",
+          "If you live alone or with family, simply describe that; the question is about your real situation."
+        ]
+      },
+      {
+        "q": "Do you prefer living with roommates or living on your own? Tell me why.",
+        "function": "preference",
+        "model": "I prefer living with roommates, at least while I'm a student. First of all, it's cheaper, because we share the rent, the internet, and other bills. Second, I don't feel lonely. When I come home after a long day, there's usually someone to talk to or cook dinner with. Of course, there are some disadvantages. Sometimes it's noisy when I want to study, and we don't always agree about cleaning. But I think the benefits are bigger than the problems. Maybe later, when I have a full-time job, I'll want my own place.",
+        "stronger": "For now, I'd definitely choose roommates over living alone. The financial side is obvious. Splitting rent and utilities three ways saves me hundreds of dollars a month. But what I didn't expect was how much the social side would matter. During exam season last year, my roommates and I ended up studying together at the kitchen table almost every night, and that kept me going when I was exhausted. That said, it does come with compromises. You can't always have silence when you want it, and not everyone has the same standard of tidiness. Still, I think the company is worth the occasional frustration. I might feel differently once I'm working full time, though.",
+        "tips": [
+          "State your preference in the first sentence.",
+          "Give two reasons, then briefly admit one disadvantage before returning to your choice.",
+          "Words like 'first of all', 'that said' and 'still' make the structure easy to follow."
+        ]
+      },
+      {
+        "q": "Some universities ask new students to fill out a detailed questionnaire about their habits, so they can be matched with a compatible roommate. Do you think this is a good idea?",
+        "function": "opinion",
+        "model": "Yes, I think it's a good idea. Habits like sleeping times, tidiness, and noise cause most problems between roommates. If one person goes to bed at ten and the other stays up until two, they will probably argue a lot. A questionnaire can prevent that kind of conflict from the beginning. However, it isn't perfect, because some students may not answer honestly, or they may describe the person they want to be. So I think universities should use questionnaires, but they should also make it easy for students to change rooms if there's a serious problem.",
+        "stronger": "On the whole, I think it's a sensible idea. Most roommate conflicts I've heard about aren't about big personality differences. They're about everyday habits, like one person getting up at six while the other is still gaming at two in the morning. Matching people on those basics can prevent a lot of tension before it starts. The weakness, though, is that people don't always describe themselves accurately. Someone might say they're very tidy because that's who they'd like to be. There's another argument, too: living with someone quite different can teach you patience. So I'd support questionnaires, but universities should also have a simple process for changing rooms when a match clearly isn't working.",
+        "tips": [
+          "Give a clear yes or no, then explain which habits a questionnaire could help with.",
+          "Mention one weakness of the idea to show balanced thinking.",
+          "Finish with a practical suggestion or condition."
+        ]
+      },
+      {
+        "q": "Some people say that living with roommates prepares young people for adult life better than living alone does. Others disagree. What's your view, and why?",
+        "function": "evaluation",
+        "model": "I mostly agree that living with roommates is better preparation. In adult life, we have to work and live with many different people, and we can't always choose them. With roommates, you learn to communicate, to solve problems, and to make compromises, for example about cleaning or guests. On the other hand, living alone teaches you to be completely independent, because you have to do everything yourself. Both are useful. But I think social skills are harder to learn, so roommates probably give young people more valuable experience for the future.",
+        "stronger": "I'd say roommates probably offer better preparation, although living alone teaches something too. When you live on your own, you become fully responsible for everything, from paying bills to fixing a leaking tap, and that's a real kind of independence. But most of adult life involves sharing space and making decisions with other people, whether that's colleagues, a partner, or eventually a family. Living with roommates forces you to practise exactly those skills: raising a problem politely, negotiating chores, and accepting that your way isn't the only way. I learned more about communication from one argument over dirty dishes than from any class. So, on balance, I think the social lessons are harder to learn and more valuable.",
+        "tips": [
+          "Compare the two options: say what each one teaches before choosing.",
+          "Connect your answer to adult life, such as work or family, not only student life.",
+          "Use a phrase like 'on balance' to signal your final judgement."
+        ]
+      }
+    ]
+  }
+}

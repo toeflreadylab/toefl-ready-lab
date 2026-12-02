@@ -1,0 +1,797 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "courses",
+      "text": "I'm thinking of dropping the seminar, but I've already done half the readings.",
+      "opts": ["Then you might as well see it through.", "You dropped them on the way to the seminar?", "Half the readings were posted online, I think.", "The seminar room is upstairs, isn't it?"],
+      "skill": "inference",
+      "why": "The speaker is unsure whether to quit a course after investing effort in it. Advising them to finish what they started responds to that dilemma. The other replies take 'dropping' literally or pick up 'half the readings' and 'seminar'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "borrowing",
+      "text": "Is there any way I could borrow your phone charger for ten minutes?",
+      "opts": ["Mine only fits a different phone, sorry.", "No, it wasn't charged at all.", "It's about ten minutes on foot.", "Yes, the borrowed books are due today."],
+      "skill": "purpose",
+      "why": "This is a polite request to borrow a charger. The reply explains why the speaker cannot help. The others react to 'charger', 'ten minutes' and 'borrow' in different senses."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "weather",
+      "text": "Well, that's the last time I trust the weather app.",
+      "opts": ["Did you get caught in the downpour too?", "The app costs about three dollars a month, I think.", "Yes, it was the last time I saw it.", "I trust you'll enjoy the trip, then."],
+      "skill": "inference",
+      "why": "The remark implies that the forecast was wrong and the speaker suffered for it, probably by getting wet. Asking whether the speaker was caught in the rain shows understanding. The other replies take 'last time' and 'trust' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "schedules",
+      "text": "Remind me why I signed up for a class at eight in the morning?",
+      "opts": ["You said you wanted your afternoons free.", "I'll remind you at eight tomorrow morning.", "You can sign up at the registration office.", "It was the morning class I liked best."],
+      "skill": "inference",
+      "why": "The question is a humorous complaint, not a real request for a reminder. Recalling the reason the speaker chose the early class is a natural, friendly reply. The second reply takes 'remind me' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "job applications",
+      "text": "I could use a second pair of eyes on this cover letter.",
+      "opts": ["Sure, send it over and I'll take a look.", "My glasses are in my bag, I think.", "Two pairs should be enough for now.", "Cover it up before it starts to rain."],
+      "skill": "purpose",
+      "why": "'A second pair of eyes' means someone else to check a piece of work, so the speaker is asking for feedback. Offering to read the letter accepts the request. The others misinterpret 'eyes', 'pair' and 'cover'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "equipment",
+      "text": "The new printer's not exactly a step up from the old one.",
+      "opts": ["Why, is it jamming as well?", "The stairs are just round the corner.", "Yes, it's much faster than before.", "I'll step aside so you can get by."],
+      "skill": "inference",
+      "why": "'Not exactly a step up' is an understated way of saying the new printer is no better. Asking whether it has the same fault as the old one fits. Agreeing that it is faster contradicts the remark, and the others play on 'step'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "meeting places",
+      "text": "If it's all the same to you, I'd rather meet at the library.",
+      "opts": ["Fine by me. It's closer anyway.", "It isn't the same library as before.", "Sure, they're all the same price.", "I'd rather you didn't read that."],
+      "skill": "purpose",
+      "why": "'If it's all the same to you' politely introduces a preference, so the speaker is suggesting a different meeting place. Agreeing to it is the natural response. The other replies echo 'same' and 'rather'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "assignments",
+      "text": "Don't tell me the lab report's due this Friday.",
+      "opts": ["Afraid so. It was moved up a week.", "Okay, I won't say a word to anyone.", "The lab is open on Fridays, I think.", "I reported it to the office already."],
+      "skill": "inference",
+      "why": "'Don't tell me...' expresses dismay at bad news the speaker suspects is true. Confirming the news with an explanation fits. Promising silence takes the words literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "deadlines",
+      "text": "Professor Adeyemi said she'd make an exception for me, just this once.",
+      "opts": ["Lucky you. She's usually so strict.", "Once a week should be plenty.", "Where did she make it, exactly?", "Was it an exceptional lecture?"],
+      "skill": "inference",
+      "why": "The speaker has been allowed to break a rule, which implies the professor rarely does this. Commenting on the speaker's luck and her usual strictness fits. The others react to 'once', 'make' and 'exception' in other senses."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "group work",
+      "text": "I'm not sure our group's going to pull this off by Monday.",
+      "opts": ["Should we ask for a short extension, then?", "Give the rope a harder tug, then.", "The Monday group usually meets in the library at noon.", "Take it off if you're too warm."],
+      "skill": "inference",
+      "why": "To 'pull something off' is to succeed in doing something difficult, so the speaker doubts the group will finish on time. Suggesting more time responds to that worry. The others take 'pull' and 'off' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "studying",
+      "text": "Mind if I pick your brain about the statistics assignment for a minute?",
+      "opts": ["Go ahead, though I'm a bit rusty myself.", "I'd rather you picked another seat.", "My brain's been tired all week.", "The assignment's on page twelve."],
+      "skill": "purpose",
+      "why": "To 'pick someone's brain' is to ask them for ideas or information. Agreeing, with a modest warning, answers the request. The others react to 'pick', 'brain' and 'assignment' separately."
+    },
+    {
+      "type": "conversation", "topic": "reference letter",
+      "context": "Listen to a conversation between a student and a department secretary.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. I'm applying for a summer research program, and I need a letter from Professor Haddad. But her door says she's on leave?" },
+        { "voice": "uk_f1", "text": "She is, until August. She's doing fieldwork abroad, though she does check her email now and then." },
+        { "voice": "us_m2", "text": "The deadline's the fifteenth. That's less than two weeks away." },
+        { "voice": "uk_f1", "text": "Then I wouldn't rely on email alone. Does the program use an online system for letters?" },
+        { "voice": "us_m2", "text": "Yes, referees upload them directly." },
+        { "voice": "uk_f1", "text": "Then enter her name today, so the request is waiting the moment she logs on. And ask someone else as a backup. Doctor Ruiz supervised your lab project, didn't he?" },
+        { "voice": "us_m2", "text": "He did. I just figured a letter from Professor Haddad would carry more weight." },
+        { "voice": "uk_f1", "text": "Maybe. But a strong letter that arrives beats a famous name that doesn't." },
+        { "voice": "us_m2", "text": "Fair point. I'll ask him this afternoon." }
+      ],
+      "questions": [
+        {
+          "q": "What problem does the student have?",
+          "opts": [
+            "The professor he hoped would write for him is away.",
+            "He has missed the deadline for a summer program.",
+            "The online letter system is not working properly.",
+            "Doctor Ruiz has refused to write him a letter."
+          ],
+          "skill": "detail",
+          "why": "Professor Haddad is on leave doing fieldwork abroad until August, and the deadline is less than two weeks away. The deadline has not passed, and Doctor Ruiz has not yet been asked."
+        },
+        {
+          "q": "What does the secretary imply when she compares a strong letter with a famous name?",
+          "opts": [
+            "A letter that arrives on time matters more than who signs it.",
+            "Doctor Ruiz is better known than Professor Haddad in the field.",
+            "Letters from senior professors are usually weaker than expected.",
+            "Professor Haddad will probably refuse to write the letter."
+          ],
+          "skill": "function",
+          "why": "Her point is that a letter from the less senior Doctor Ruiz that actually reaches the program is worth more than a letter from Professor Haddad that may come too late. She says nothing about either person's reputation or willingness."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "booking a room",
+      "context": "Listen to a conversation between a student and the manager of a campus cafeteria.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hi, I'm Lucia from the Film Society. We'd like to book the Garden Room for our end-of-year dinner on the twentieth." },
+        { "voice": "us_m1", "text": "Ah, the twentieth's gone, I'm afraid. It's graduation week, and everyone wants that room. I can put you third on the waiting list." },
+        { "voice": "au_f1", "text": "Third? That doesn't sound very promising." },
+        { "voice": "us_m1", "text": "Well, cancellations do happen, but I wouldn't bank on it. How many people are you expecting?" },
+        { "voice": "au_f1", "text": "Around thirty." },
+        { "voice": "us_m1", "text": "Then what about the terrace? It seats forty, and it's free that night. The only catch is that if it rains, we'd have to move you into the main hall with all the other diners." },
+        { "voice": "au_f1", "text": "Hmm. Okay, we'll take the terrace. But could you keep us on the list as well?" },
+        { "voice": "us_m1", "text": "Sure. If the room comes up, I'll switch you over and let you know by the fifteenth." }
+      ],
+      "questions": [
+        {
+          "q": "What does the manager mean when he says he \"wouldn't bank on it\"?",
+          "opts": [
+            "The student should not count on getting the room.",
+            "The society will not have to pay a deposit in advance.",
+            "Cancellations are not accepted during graduation week.",
+            "He cannot give her an answer before the fifteenth."
+          ],
+          "skill": "function",
+          "why": "He admits that cancellations happen but warns that she should not rely on one, which is why he goes on to suggest an alternative. Payment and the cancellation rules are not discussed."
+        },
+        {
+          "q": "What is the disadvantage of the terrace?",
+          "opts": [
+            "In bad weather the group may end up sharing a space with others.",
+            "It has too few seats for everyone in the society to attend.",
+            "It is available only if another group cancels its booking.",
+            "It must be booked earlier than the Garden Room."
+          ],
+          "skill": "detail",
+          "why": "If it rains, the group would be moved 'into the main hall with all the other diners'. The terrace seats forty, more than the thirty expected, and it is already free that night."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "building access",
+      "context": "Listen to a conversation between a student and a campus security officer.",
+      "turns": [
+        { "voice": "us_f1", "text": "Excuse me, officer. My card won't open the door to the engineering building. It worked fine last night." },
+        { "voice": "au_m1", "text": "Let's have a look. The light's going red, so the reader itself is working. It's your access that's the problem." },
+        { "voice": "us_f1", "text": "But I'm in there every evening. I've got a project due on Thursday." },
+        { "voice": "au_m1", "text": "It looks like your after-hours permission ran out on the thirtieth. They're usually set to end with the term." },
+        { "voice": "us_f1", "text": "Oh, I'm in the extended project course. It runs three weeks longer than the others." },
+        { "voice": "au_m1", "text": "That'd explain it. I can't change permissions from here, though. That has to come from your department." },
+        { "voice": "us_f1", "text": "So I'm locked out tonight?" },
+        { "voice": "au_m1", "text": "Not tonight. I'll let you in myself and note it in the log. But get your department to renew it tomorrow. I'm not on duty every night." },
+        { "voice": "us_f1", "text": "I really appreciate it. I'll go over there first thing." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the student get into the building?",
+          "opts": [
+            "Her evening access ended on the date set for the regular term.",
+            "The card reader on the door has stopped working properly.",
+            "Her student card was damaged sometime after last night.",
+            "The building has started closing earlier in the evening."
+          ],
+          "skill": "detail",
+          "why": "Her after-hours permission 'ran out on the thirtieth', because such permissions usually end with the term, but her course runs longer. The officer says the reader itself is working."
+        },
+        {
+          "q": "What does the officer imply about the following nights?",
+          "opts": [
+            "She cannot rely on him being there to let her in.",
+            "He will leave the door unlocked for her until Thursday.",
+            "Her department will not renew her access before Thursday.",
+            "She will need to sign the log each time she enters."
+          ],
+          "skill": "inference",
+          "why": "He tells her to get the permission renewed because 'I'm not on duty every night', meaning another officer might not help her. Nothing suggests he will leave the door open or that the department will refuse."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "bookstore event",
+      "context": "Listen to an announcement in a campus bookstore.",
+      "voice": "uk_m1",
+      "text": "Good afternoon, shoppers. A quick announcement about this Thursday's book signing with the novelist Marisol Vega. Because far more people have registered than we expected, the event will no longer take place here in the store. It's moving to the Brennan Lecture Theatre, just across the courtyard in the Arts Building. It will also start half an hour later, at six thirty, to give us time to set up extra seating. If you've already bought a copy of her new novel here, bring your receipt, and you'll be able to join the signing line first. Copies will also be on sale at the theatre, but by card only, please.",
+      "questions": [
+        {
+          "q": "Why is the event being moved?",
+          "opts": [
+            "More people are planning to attend than the store can hold.",
+            "The author has asked for a larger and quieter venue.",
+            "The store is closing early on Thursday for stocktaking.",
+            "The theatre has better equipment for selling books by card."
+          ],
+          "skill": "detail",
+          "why": "The speaker says 'far more people have registered than we expected', so the store is too small. The later start is to set up extra seating, which supports the same reason."
+        },
+        {
+          "q": "Who will be able to join the signing line first?",
+          "opts": [
+            "Customers who can prove they bought the novel at the store",
+            "People who registered for the event before Thursday",
+            "Anyone who arrives at the theatre before six thirty",
+            "Customers who buy a copy by card at the theatre"
+          ],
+          "skill": "detail",
+          "why": "People who have already bought the novel in the store should 'bring your receipt' to go first. Buying a copy at the theatre does not give priority."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "hiking club",
+      "context": "Listen to the president of a student hiking club speaking at a meeting.",
+      "voice": "au_f1",
+      "text": "Okay, everyone, before we finish, here's how sign-ups for the coastal hiking weekend will work, because it's changed since last time. Step one: the sign-up form goes live on the club website at noon tomorrow, and places are given in the order the forms come in. Step two: once you get a confirmation email, you have forty-eight hours to pay the thirty-dollar deposit. If you miss that window, your place goes to the next person on the waiting list, no exceptions. And step three: everyone has to fill in the equipment checklist and drop it off at the gear room by next Friday, so we know who needs to borrow a tent or a sleeping bag. Any questions, come and see me afterwards.",
+      "questions": [
+        {
+          "q": "What happens to a member who does not pay the deposit in time?",
+          "opts": [
+            "Their place is offered to someone who is waiting.",
+            "They must pay a higher deposit to keep their place.",
+            "They have to complete the sign-up form again.",
+            "They are allowed to pay at the gear room instead."
+          ],
+          "skill": "detail",
+          "why": "If members miss the forty-eight-hour window, 'your place goes to the next person on the waiting list, no exceptions'. No second chance or alternative payment is offered."
+        },
+        {
+          "q": "Why must members hand in the equipment checklist?",
+          "opts": [
+            "So the club can plan which gear it will need to lend",
+            "So the club can check that members paid their deposit",
+            "So members can reserve a place on the waiting list",
+            "So the club can decide who receives a confirmation"
+          ],
+          "skill": "purpose",
+          "why": "The checklist is due 'so we know who needs to borrow a tent or a sleeping bag'. Places and confirmations depend on the sign-up form, not on the checklist."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trip",
+      "context": "Listen to a field trip leader speaking to students on a bus.",
+      "voice": "us_f1",
+      "text": "Okay, everybody, we'll reach the wetland reserve in about ten minutes. Before we get off, one more thing. At four o'clock, the reserve staff are running an optional guided canoe trip out to the heron colony. There's room for twelve people, and it's first come, first served at the boathouse. To go, you'll need to have signed the water safety form, which I have here, and you must be able to swim, because the life jackets are only a backup. If you do go, you won't be back until five thirty, so you'll miss the bird-banding demonstration. The bus leaves at six sharp either way.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To explain an optional activity and the requirements for joining it",
+            "To warn students that the bus will leave earlier than planned",
+            "To tell students where to meet for the bird-banding demonstration",
+            "To ask students to return their safety forms before arriving"
+          ],
+          "skill": "main_idea",
+          "why": "Most of the announcement describes the canoe trip: when it is, how many can go, and the conditions of a signed form and the ability to swim. The bus time is mentioned only at the end and is not a change."
+        },
+        {
+          "q": "What can be inferred about students who choose the canoe trip?",
+          "opts": [
+            "They will have to give up another planned activity.",
+            "They will be late for the bus back to campus.",
+            "They will need to bring their own life jackets.",
+            "They will have to pay the reserve staff a fee."
+          ],
+          "skill": "inference",
+          "why": "Canoeists return at five thirty and 'will miss the bird-banding demonstration'. They will still be back before the bus leaves at six, and life jackets are provided."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "agriculture and food science", "title": "The Olive Tree",
+      "context": "Listen to part of a talk in an agriculture class.",
+      "voice": "uk_f1",
+      "text": "Okay, so today we're turning to a crop that's been grown around the Mediterranean for thousands of years: the olive. And I want to start with something that surprises a lot of people. If you picked an olive straight off the tree and bit into it, you'd spit it out. Seriously. Fresh olives are intensely bitter, mainly because of a compound called oleuropein. So nearly every olive you've ever eaten has been cured first, soaked in water or brine, sometimes treated with lye, for days or even months, to break that bitterness down. Now, why is the tree so well suited to hot, dry summers? Look at the leaves. They're small and tough, and the underside is covered in tiny silvery scales that cut down water loss. Think of it as the tree wearing sunscreen. But here's something growers find frustrating. Olive trees tend toward what's called alternate bearing: a heavy crop one year, a light one the next. A big harvest uses up the tree's reserves, so it produces fewer flowers the following season. Oh, and I should have mentioned this earlier: olives actually need a fairly cool winter in order to flower well. So a run of mild winters isn't necessarily good news for growers, even though the tree loves summer heat.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Traits of the olive tree that shape how it is grown and eaten",
+            "Methods that growers use to make olive harvests more reliable",
+            "The spread of olive farming from the Mediterranean to other regions",
+            "The chemical changes that take place as olives ripen on the tree"
+          ],
+          "skill": "main_idea",
+          "why": "The professor covers the bitterness of fresh fruit, leaf adaptations to drought, alternate bearing and the need for cool winters, all features of the tree that matter for eating and growing it. No methods for fixing harvests or history of its spread are given."
+        },
+        {
+          "q": "According to the professor, why are olives cured before they are eaten?",
+          "opts": [
+            "To reduce a substance that makes them taste unpleasant",
+            "To soften fruit that is too hard to bite when picked",
+            "To preserve them through the long Mediterranean summer",
+            "To bring out the flavor of the oil inside the fruit"
+          ],
+          "skill": "detail",
+          "why": "Fresh olives are 'intensely bitter, mainly because of a compound called oleuropein', and curing breaks that bitterness down. Hardness, storage and oil are not mentioned."
+        },
+        {
+          "q": "Why does the professor compare the olive's leaves to wearing sunscreen?",
+          "opts": [
+            "To make the protective job of the leaf surface easy to picture",
+            "To suggest that olive leaves are used in skin care products",
+            "To explain why olive trees grow best in partial shade",
+            "To show that the leaves reflect light away from the fruit"
+          ],
+          "skill": "function",
+          "why": "The silvery scales protect the tree in hot, dry conditions by cutting water loss, and the sunscreen image helps students imagine a protective outer layer. She makes no claim about skin care, shade or the fruit."
+        },
+        {
+          "q": "What does the professor imply about mild winters?",
+          "opts": [
+            "They could lead to a smaller crop the following season.",
+            "They allow the trees to recover after a heavy harvest.",
+            "They make the fruit less bitter and easier to cure.",
+            "They protect the leaves from losing too much water."
+          ],
+          "skill": "inference",
+          "why": "Olives 'need a fairly cool winter in order to flower well', so mild winters may mean fewer flowers and therefore less fruit. That is why they are 'not necessarily good news for growers'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "ecology", "title": "Urban Wildlife",
+      "context": "Listen to part of a talk in an ecology class.",
+      "voice": "us_m2",
+      "text": "All right, let's pick up where we left off: animals that live in cities. There's a tempting assumption that city animals have all evolved special urban traits. Sometimes that's true. But more often, the city works as a filter. Take the peregrine falcon. In the wild, it nests on cliff ledges and dives on other birds in open air. Well, a skyscraper, from a falcon's point of view, is basically a cliff, with a steady supply of pigeons thrown in. The falcon didn't need to change much. It already had what the city rewards. So which species succeed in cities? Generally, flexible ones. They'll eat almost anything, and they don't frighten easily. Now, there are also genuine changes in behavior. Studies of songbirds in a number of cities have found that birds in noisy areas tend to sing at a higher pitch than birds of the same species in quiet woodland. Why would that help? Because traffic noise is mostly low-pitched, so a higher song isn't drowned out. And some mammals, coyotes for instance, are far more active at night in cities than in the countryside, which keeps them out of people's way. Whether shifts like these are learned or inherited, by the way, is often still an open question. In many cases, it's probably a bit of both.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why some animal species manage to thrive in urban areas",
+            "How cities could be designed to protect wild animals",
+            "Why birds have adapted to cities better than mammals have",
+            "How noise in cities harms the health of wild animals"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains city success through existing traits that the city 'rewards' and through changes in behavior. He does not discuss city design or harm to health, and he gives examples from both birds and mammals."
+        },
+        {
+          "q": "What point does the professor make with the example of the peregrine falcon?",
+          "opts": [
+            "Some animals succeed in cities because of traits they already had.",
+            "City birds have developed new hunting methods to catch pigeons.",
+            "Tall buildings have pushed falcons away from their natural cliffs.",
+            "Urban falcons now nest in places that wild falcons would avoid."
+          ],
+          "skill": "function",
+          "why": "A skyscraper is 'basically a cliff', so the falcon 'didn't need to change much' and 'already had what the city rewards'. This illustrates the idea of the city as a filter, not new evolution."
+        },
+        {
+          "q": "Why do songbirds in noisy parts of cities sing at a higher pitch?",
+          "opts": [
+            "Their songs are then less likely to be masked by traffic.",
+            "Higher notes carry farther between tall buildings.",
+            "City birds need to attract mates more quickly.",
+            "They are imitating sounds that they hear in the city."
+          ],
+          "skill": "detail",
+          "why": "Traffic noise 'is mostly low-pitched, so a higher song isn't drowned out'. Buildings, mating speed and imitation are not mentioned."
+        },
+        {
+          "q": "What is the professor's position on whether these behavioral changes are learned or inherited?",
+          "opts": [
+            "He treats the matter as unsettled and likely mixed.",
+            "He is confident that most of them are inherited.",
+            "He believes that they are almost always learned.",
+            "He considers the question to be of little importance."
+          ],
+          "skill": "attitude",
+          "why": "He says it 'is often still an open question' and that 'it's probably a bit of both'. He neither chooses one side nor dismisses the question."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "classes",
+      "text": "Is anyone sitting here, or is this seat free?",
+      "opts": ["Go ahead. My friend just left.", "Yes, I sat here yesterday.", "The seats are very comfortable.", "I usually sit near the window."],
+      "skill": "purpose",
+      "why": "The speaker is asking whether they may take the seat. The reply gives permission and explains why the seat is free. The others mention seats without answering the question."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "directions",
+      "text": "Could you tell me where the registration office is?",
+      "opts": ["It's on the second floor, next to the lifts.", "I registered for all my classes there last week.", "It opens at nine, I think.", "Yes, I'll tell her you called."],
+      "skill": "purpose",
+      "why": "The question asks for a location, so a reply giving directions fits. Opening hours answer a 'when' question instead."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "punctuality",
+      "text": "Sorry I'm late. The bus didn't turn up.",
+      "opts": ["Don't worry. We've only just started.", "The bus is usually painted blue, isn't it?", "That's fine, you can turn it up.", "I'll be late tomorrow too."],
+      "skill": "inference",
+      "why": "The speaker is apologizing. A reassuring reply accepts the apology. The others react to 'bus' and 'turn up' in different senses."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "social plans",
+      "text": "Would you like to join us for lunch after class?",
+      "opts": ["I'd love to, but I have a meeting.", "I joined the film club at the start of last year.", "The class ends at noon.", "We had lunch at the cafe."],
+      "skill": "purpose",
+      "why": "This is an invitation. Declining politely with a reason is appropriate. The other replies pick up 'join', 'class' and 'lunch' without answering."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "homework",
+      "text": "Have you finished reading the chapter for tomorrow?",
+      "opts": ["Almost. I've got a few pages left.", "Tomorrow is Thursday, not Wednesday, isn't it?", "The chapter was in the library.", "I finished my coffee already."],
+      "skill": "inference",
+      "why": "The question asks whether the reading is done. 'Almost' with a few pages left answers it. The others repeat 'tomorrow', 'chapter' and 'finished'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "printing",
+      "text": "This printer keeps running out of paper.",
+      "opts": ["There's more in the cupboard under it.", "It runs every single day of the week except Sunday.", "I ran out of the room too.", "The paper was due on Monday."],
+      "skill": "inference",
+      "why": "The speaker is complaining and needs paper. Telling them where to find more is helpful. The others play on 'running' and 'paper'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "exams",
+      "text": "Why don't we study together for the exam?",
+      "opts": ["Good idea. How about Tuesday evening?", "Because the exam is very hard.", "I studied history last year.", "Together they cost about twenty dollars in total."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a real question about reasons. Accepting and proposing a time fits. Giving a reason with 'because' misreads it."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "lost property",
+      "text": "Excuse me, I think you dropped your scarf.",
+      "opts": ["Oh, thank you! I didn't notice.", "No, I dropped the class.", "It's a cold day for a scarf.", "I bought it at the market last winter, actually."],
+      "skill": "inference",
+      "why": "Someone is pointing out a dropped item, so thanking them is the natural reply. The others talk about the scarf or 'dropped' without responding to the help."
+    },
+    {
+      "type": "conversation", "topic": "apartment repair",
+      "context": "Listen to a conversation between a tenant and her landlord.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Hi, Mister Novak. It's Hannah from apartment six. Sorry to call so late." },
+        { "voice": "us_m1", "text": "No problem, Hannah. What's up?" },
+        { "voice": "uk_f1", "text": "The kitchen tap is still dripping. I mentioned it last week, but I think it was forgotten." },
+        { "voice": "us_m1", "text": "Oh, I'm really sorry. That's my fault. I can get a plumber there on Thursday morning." },
+        { "voice": "uk_f1", "text": "Thursday morning is difficult. I have classes until one." },
+        { "voice": "us_m1", "text": "That's okay. If you're comfortable with it, I can let him in with my key and stay while he works." },
+        { "voice": "uk_f1", "text": "That would be great. Thank you." },
+        { "voice": "us_m1", "text": "And if the drip gets worse before then, put a bowl under it and call me straight away." }
+      ],
+      "questions": [
+        {
+          "q": "Why does Hannah call Mister Novak?",
+          "opts": [
+            "A problem she reported earlier has not been fixed.",
+            "She wants to change the day of a plumber's visit.",
+            "Her kitchen tap broke for the first time that day.",
+            "She needs to borrow his key to her apartment."
+          ],
+          "skill": "purpose",
+          "why": "She says the tap 'is still dripping' and that she mentioned it last week. The plumber's visit is arranged only during the call."
+        },
+        {
+          "q": "What does Mister Novak offer to do?",
+          "opts": [
+            "Let the plumber in while Hannah is out",
+            "Send a plumber on Thursday afternoon",
+            "Fix the dripping tap himself that evening",
+            "Bring Hannah a bowl for the kitchen"
+          ],
+          "skill": "detail",
+          "why": "Because Hannah has classes, he offers to 'let him in with my key and stay while he works'. The visit stays on Thursday morning."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "clinic appointment",
+      "context": "Listen to a conversation between a patient and a clinic receptionist.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'd like to book a flu shot for this week, please." },
+        { "voice": "au_f1", "text": "I'm sorry, all of this week's appointments are taken. We've had a lot more requests than usual." },
+        { "voice": "us_m2", "text": "Oh. Is there anything next week?" },
+        { "voice": "au_f1", "text": "Next week isn't open for booking yet. But I can put your name on the waiting list. If someone cancels, we'll send you a text." },
+        { "voice": "us_m2", "text": "Okay, please do. How likely is that?" },
+        { "voice": "au_f1", "text": "Quite likely, actually. We get a few cancellations every day. There's also a walk-in clinic on Saturday morning, from nine to twelve. No appointment needed." },
+        { "voice": "us_m2", "text": "Saturday works for me. I'll come then if I don't hear from you first." },
+        { "voice": "au_f1", "text": "Great. Just remember to bring your health card." }
+      ],
+      "questions": [
+        {
+          "q": "What problem does the man have?",
+          "opts": [
+            "No appointments are left for the current week.",
+            "The clinic has run out of flu vaccine.",
+            "He cannot come to the clinic on weekdays.",
+            "He has forgotten to bring his health card."
+          ],
+          "skill": "detail",
+          "why": "The receptionist says that 'all of this week's appointments are taken'. Nothing suggests a lack of vaccine, and the health card is mentioned only as a reminder."
+        },
+        {
+          "q": "What will the man probably do?",
+          "opts": [
+            "Go to the Saturday clinic unless he gets a text first",
+            "Call back next week to book a regular appointment",
+            "Try a different clinic that has free appointments",
+            "Wait until next week's appointments are available"
+          ],
+          "skill": "prediction",
+          "why": "He says, 'I'll come then if I don't hear from you first', meaning he will use the walk-in clinic unless a cancellation text arrives earlier."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus shuttle",
+      "context": "Listen to an announcement by the driver of a campus shuttle bus.",
+      "voice": "au_m1",
+      "text": "Good morning, everyone, and welcome aboard the campus shuttle. Before we set off, a quick safety reminder. Because the roads are icy today, I'm asking all passengers to take a seat if one is free. If you have to stand, please hold on to one of the yellow poles or straps the whole time, not just when we stop. Large bags and backpacks should go on the floor between your feet, not on the seats, so that more people can sit down. Our first stop is the Science Library, in about five minutes. Thanks, and stay warm.",
+      "questions": [
+        {
+          "q": "Why does the driver give this reminder today?",
+          "opts": [
+            "The roads are slippery because of the weather.",
+            "The bus is more crowded than it usually is.",
+            "Some of the yellow poles have been damaged.",
+            "The bus will make more stops than usual."
+          ],
+          "skill": "detail",
+          "why": "He says 'the roads are icy today', which is why everyone should sit or hold on. Crowding and damage are not mentioned."
+        },
+        {
+          "q": "What should passengers do with large bags?",
+          "opts": [
+            "Put them down on the floor",
+            "Hold them on their laps",
+            "Leave them on an empty seat",
+            "Hang them on the yellow straps"
+          ],
+          "skill": "detail",
+          "why": "Bags 'should go on the floor between your feet, not on the seats', so that more people can sit."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "classroom rules",
+      "context": "Listen to a professor speaking at the start of a lecture.",
+      "voice": "us_f2",
+      "text": "Good morning, everyone. Before we start, there's a new rule for this course. From today, laptops and tablets should stay closed during lectures. I've found that screens distract not only the people using them but also the students sitting behind them. You're welcome to take notes on paper, and I'll post my slides online after each class. There's one exception. If you have an approved learning accommodation that involves using a device, please carry on as normal. You don't need to explain anything to me in class. All right, let's turn to chapter seven.",
+      "questions": [
+        {
+          "q": "Why has the professor introduced the new rule?",
+          "opts": [
+            "Screens can disturb students who are not using them.",
+            "Students have not been taking notes during lectures.",
+            "The slides are now available only on paper.",
+            "Some students have been doing other coursework."
+          ],
+          "skill": "detail",
+          "why": "She says screens distract 'not only the people using them but also the students sitting behind them'. The slides will be posted online, not handed out."
+        },
+        {
+          "q": "Who may continue to use a laptop in class?",
+          "opts": [
+            "Students with official permission to use one",
+            "Students who sit at the back of the room",
+            "Students who ask the professor before class",
+            "Students who do not want to take notes on paper"
+          ],
+          "skill": "detail",
+          "why": "The exception is for students with 'an approved learning accommodation that involves using a device'. They do not need to explain anything to her."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "deadlines",
+      "text": "I wouldn't say no to an extension, if you're offering.",
+      "opts": ["I'm afraid it's not mine to offer.", "Then I'll say no on your behalf.", "The extension cord's under the desk.", "I offered it to him last week."],
+      "skill": "inference",
+      "why": "'I wouldn't say no to...' is an indirect way of saying the speaker would like something, here more time. The reply politely explains that the listener lacks the authority to grant it. The others take 'say no' literally or read 'extension' as a cable."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "course load",
+      "text": "Well, you've certainly got your work cut out for you this term.",
+      "opts": ["Tell me about it. Three lab courses at once.", "Yes, I cut it out of a magazine at the library.", "I'll work it out after the term.", "Thanks, I'm glad it's all finished."],
+      "skill": "inference",
+      "why": "To 'have your work cut out' is to face a very demanding task. 'Tell me about it' agrees emphatically and the reply adds the reason. Being glad it is finished contradicts the remark, and the other replies take 'cut out' and 'work' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "course advice",
+      "text": "I'd take what Jeremy says about that course with a grain of salt.",
+      "opts": ["Why? Did he have a bad experience with it?", "Sure, I'll pass him the salt.", "I took that course last term too.", "He said a single grain was more than enough for him."],
+      "skill": "inference",
+      "why": "To take something 'with a grain of salt' means not to believe it completely. Asking why Jeremy's opinion might be unreliable is the natural follow-up. The others treat salt literally or echo 'take' and 'course'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "paperwork",
+      "text": "Not that it's any of my business, but are you sure that's the right form?",
+      "opts": ["Good catch. This is last year's version.", "It's not your business, it's the office's.", "The form seems quite sure of itself.", "I'm sure you'll do the right thing."],
+      "skill": "inference",
+      "why": "'Not that it's any of my business' politely softens a warning that something may be wrong. Thanking the speaker for noticing the error fits. The others react to 'business' and 'sure' without accepting the point."
+    },
+    {
+      "type": "conversation", "topic": "swim team",
+      "context": "Listen to a conversation between a student and her swimming coach.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Leila, have you got a minute? I'd like you to swim in the relay at the regional championships next month." },
+        { "voice": "us_f1", "text": "Me? I'm flattered, Coach, but I'm not sure. That's the week before my finals." },
+        { "voice": "uk_m1", "text": "I know. That's why I'm asking now rather than the week before. It'd be one event, on the Saturday morning." },
+        { "voice": "us_f1", "text": "It's not the race that worries me, it's the training. Two sessions a day would wipe me out." },
+        { "voice": "uk_m1", "text": "Who said anything about two? Relay swimmers stay on the normal schedule. And you'd be back on campus by Saturday evening." },
+        { "voice": "us_f1", "text": "Hmm. Honestly, I assumed you'd want someone faster." },
+        { "voice": "uk_m1", "text": "Your starts are the best on the squad. In a relay, that counts for more than you'd think." },
+        { "voice": "us_f1", "text": "Well, if it really is just the one morning, all right. Count me in." },
+        { "voice": "uk_m1", "text": "Great. I'll put your name down today." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the student reluctant at first?",
+          "opts": [
+            "She expects the commitment to cut into her exam preparation.",
+            "She has never swum in a relay race before.",
+            "She would rather compete in an individual event than in a relay.",
+            "She cannot travel to the championships on a Saturday."
+          ],
+          "skill": "detail",
+          "why": "The championships fall 'the week before my finals', and she fears that extra training 'would wipe me out'. Once she learns there is no extra training, she agrees."
+        },
+        {
+          "q": "What does the coach imply about the student's starts?",
+          "opts": [
+            "They make her valuable even if others swim faster.",
+            "They are the part of her swimming she most needs to improve.",
+            "They will require extra practice before the championships.",
+            "They matter less in a relay than in an individual race."
+          ],
+          "skill": "inference",
+          "why": "In reply to her doubt that she is fast enough, he says her starts are the best on the squad and count 'for more than you'd think' in a relay, so they outweigh raw speed. He does not suggest more practice."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "work schedule",
+      "context": "Listen to a conversation between a student worker and the manager of a campus cafeteria.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi, Grace. Have you got a second? It's about my lunch shifts on Tuesdays and Thursdays." },
+        { "voice": "us_f2", "text": "Sure, Ravi. What's going on?" },
+        { "voice": "au_m1", "text": "My department's just moved a required lab to eleven on those days. I won't be out till one." },
+        { "voice": "us_f2", "text": "Ugh. Lunch is exactly when I can't spare anyone, especially on Thursdays with the farmers' market crowd." },
+        { "voice": "au_m1", "text": "I know, I'm sorry. Could I switch to evenings?" },
+        { "voice": "us_f2", "text": "Evenings are fully staffed. Here's a thought, though. Could you come in at one thirty on Thursdays and stay through the cleanup? That's when the lunch crew is worn out." },
+        { "voice": "au_m1", "text": "That works for Thursdays. On Tuesdays I've got a class at two." },
+        { "voice": "us_f2", "text": "Then let's see if Mei would trade her Tuesday breakfast shift for your lunch. She's been asking me for more lunch hours." },
+        { "voice": "au_m1", "text": "Perfect. I'll message her right away." }
+      ],
+      "questions": [
+        {
+          "q": "What problem does the student have?",
+          "opts": [
+            "A course requirement now clashes with his work hours.",
+            "He has been given too few shifts at the cafeteria.",
+            "The cafeteria is closing earlier on Thursdays.",
+            "He wants to work evenings to earn higher pay."
+          ],
+          "skill": "detail",
+          "why": "A required lab has been moved to eleven on Tuesdays and Thursdays, during his lunch shifts. He asks about evenings only as a solution."
+        },
+        {
+          "q": "What can be inferred about the manager's plan for Tuesdays?",
+          "opts": [
+            "It would give each worker a shift that suits them better.",
+            "It depends on Ravi dropping his class at two o'clock.",
+            "It means the cafeteria will be short-staffed at lunch.",
+            "It would move Ravi to an evening shift instead."
+          ],
+          "skill": "inference",
+          "why": "Ravi can work mornings but not lunch on Tuesdays, while Mei 'has been asking for more lunch hours', so trading shifts helps both and keeps lunch covered. Evenings are full, so they are not part of the plan."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "architecture", "title": "The Crystal Palace",
+      "context": "Listen to part of a talk in an architecture class.",
+      "voice": "uk_f1",
+      "text": "So, the Crystal Palace. It was put up in London's Hyde Park to house the Great Exhibition of eighteen fifty-one, and I want to use it today to talk about prefabrication. The organizers had held a design competition, received well over two hundred entries, and, rather embarrassingly, turned all of them down. Time was running out. The solution came from Joseph Paxton, who wasn't trained as an architect at all. He was a gardener who had designed large glasshouses. His idea was essentially a gigantic greenhouse: a cast-iron frame filled in with glass. But the real innovation wasn't the materials. It was the method. Nearly every part was standardized, made in factories in huge numbers and then bolted together on site. If you need thousands of identical panes and columns, a factory can turn them out far faster than craftsmen working one piece at a time. And so this enormous building went up in a matter of months. Now, not everyone was impressed. Some critics doubted that a glass shed counted as architecture at all. Ironically, the fact that it could be taken apart meant it was later rebuilt in south London, where it stood until a fire destroyed it in nineteen thirty-six. And whenever you see a tower assembled from factory-made panels, you're looking at Paxton's logic, whether its architects admit it or not.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the talk?",
+          "opts": [
+            "To present the building as an early case of a construction method",
+            "To explain why critics considered the building a failure",
+            "To describe the objects shown at the Great Exhibition",
+            "To compare the work of gardeners with that of architects"
+          ],
+          "skill": "main_idea",
+          "why": "The professor says she wants to use the building 'to talk about prefabrication' and stresses that 'the real innovation' was the method of standardized factory-made parts. The critics are a brief aside."
+        },
+        {
+          "q": "Why does the professor mention the design competition?",
+          "opts": [
+            "To explain how an unconventional proposal came to be accepted",
+            "To show that the exhibition attracted many famous architects",
+            "To suggest that Paxton's design had been entered and rejected",
+            "To criticize the organizers for spending too long on the plans"
+          ],
+          "skill": "function",
+          "why": "All the entries were rejected and 'time was running out', which opened the way for a non-architect's idea. She does not say Paxton entered the competition or name any famous entrants."
+        },
+        {
+          "q": "According to the professor, what made rapid construction possible?",
+          "opts": [
+            "Its parts were mass-produced to identical designs.",
+            "Its glass panels were much lighter than stone walls.",
+            "Large teams of skilled craftsmen worked day and night.",
+            "Its frame was copied from an existing glasshouse."
+          ],
+          "skill": "detail",
+          "why": "Nearly every part was standardized and made in factories, which can produce identical pieces 'far faster than craftsmen working one piece at a time'. Weight and copying are not mentioned."
+        },
+        {
+          "q": "What does the professor suggest about modern buildings made from factory-made panels?",
+          "opts": [
+            "They owe more to Paxton than is usually acknowledged.",
+            "They are less impressive than the Crystal Palace was.",
+            "They are rarely considered to be real architecture.",
+            "They are more likely to be destroyed by fire."
+          ],
+          "skill": "inference",
+          "why": "She says such towers show 'Paxton's logic, whether its architects admit it or not', implying an unrecognized debt. She does not compare their quality or safety."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "education", "title": "School Start Times",
+      "context": "Listen to part of a talk in an education class.",
+      "voice": "us_m1",
+      "text": "Okay, today's topic is one that parents argue about a lot: what time high school should start. Let's begin with the biology, because it's often misunderstood. When teenagers stay up late and then can't get up, adults tend to put it down to laziness, or to their phones. Phones may play a part, but there's a more basic factor. During puberty, the body's internal clock shifts later. The hormone that makes us sleepy is released later in the evening, so a typical sixteen-year-old genuinely isn't tired at ten. Yet many high schools start before eight, which means getting up around six. Do the arithmetic, and a lot of teenagers are chronically short of sleep. So what happens when schools push the start later? Studies of districts that have tried it have generally found that students do get more sleep, rather than simply going to bed later, and attendance tends to improve. So why hasn't every district switched? Mostly logistics. Many districts use the same buses for several schools in turn, so moving one start time moves another. After-school sports and part-time jobs get pushed later into the evening. And parents' work schedules don't move at all. In other words, the evidence points fairly clearly in one direction. The obstacles are practical, not scientific.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The case for later school start times and what stands in the way",
+            "The effect of phone use on how long teenagers sleep at night",
+            "How school districts organize their bus routes and schedules",
+            "Why teenagers need more sleep than younger children do"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains why teenagers are short of sleep, reports the benefits of later starts, and then discusses the practical obstacles. Phones and buses are only parts of that argument."
+        },
+        {
+          "q": "Why does the professor mention laziness and phones?",
+          "opts": [
+            "To introduce a common explanation that he considers incomplete",
+            "To argue that teenagers should spend less time on their phones",
+            "To show that parents understand teenagers' sleep problems well",
+            "To give the main reasons why schools start so early"
+          ],
+          "skill": "function",
+          "why": "He says adults 'tend to put it down to laziness, or to their phones', allows that phones 'may play a part', and then presents 'a more basic factor', the biological shift of the internal clock."
+        },
+        {
+          "q": "According to the professor, what have studies found when schools start later?",
+          "opts": [
+            "Students actually sleep longer instead of just staying up later.",
+            "Students go to bed later, so their total sleep stays the same.",
+            "Students do better in after-school sports and part-time jobs.",
+            "Students' attendance improves, but their sleep does not change."
+          ],
+          "skill": "detail",
+          "why": "Studies found that 'students do get more sleep, rather than simply going to bed later', and attendance tends to improve. Sports and jobs are mentioned as obstacles, not benefits."
+        },
+        {
+          "q": "What does the professor imply about districts that have kept early start times?",
+          "opts": [
+            "Their reasons are mainly organizational rather than scientific.",
+            "They have found the research on sleep unconvincing.",
+            "They have more students with part-time jobs than other districts.",
+            "They will probably change their start times within a few years."
+          ],
+          "skill": "inference",
+          "why": "He explains the delay as 'mostly logistics' and concludes that 'the obstacles are practical, not scientific', so those districts are held back by buses and schedules, not by doubts about the evidence."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+ "number": 34,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "philosophy",
+     "topic": "Stoicism"
+    },
+    {
+     "discipline": "physics",
+     "topic": "the Doppler effect"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "a reply to a complaint or request"
+    },
+    {
+     "format": "memo",
+     "subject": "a change of meeting arrangements"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "environmental science",
+     "topic": "composting"
+    },
+    {
+     "discipline": "geography",
+     "topic": "megacities"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "literature",
+     "topic": "satire"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a temporary closure for repairs"
+    },
+    {
+     "format": "notice",
+     "subject": "a policy about fees or fines"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "linguistics",
+     "topic": "reading direction"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "geology",
+     "topic": "how caves form in limestone"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "customer and bicycle mechanic",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "student and housing officer",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an orientation leader to new students",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a bookstore announcement",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "an opportunity with limited places"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "computer science",
+     "topic": "error-correcting codes"
+    },
+    {
+     "discipline": "archaeology",
+     "topic": "cave paintings"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and housing officer",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "student and academic advisor",
+     "situation": "one speaker is reluctant and is persuaded"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus safety officer",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "an opportunity with limited places"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and department secretary",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "a surprise opportunity"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "technology",
+     "topic": "the elevator safety brake"
+    },
+    {
+     "discipline": "history",
+     "topic": "the spice trade"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a professor for feedback on a draft before the final deadline",
+  "discussion": {
+   "course": "Technology and Society",
+   "question": "whether schools should ban smartphones during the school day"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student at an exam invigilation briefing listening to the chief invigilator",
+  "interview_topic": "Traditions and festivals"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

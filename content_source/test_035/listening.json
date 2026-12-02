@@ -1,0 +1,798 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus life",
+      "text": "You wouldn't have a phone charger I could borrow for an hour, would you?",
+      "opts": ["Mine won't fit your phone, unfortunately.", "No, they don't charge for borrowing books here.", "An hour ago, but it had already gone.", "I'd rather you didn't call me after nine."],
+      "skill": "inference",
+      "why": "The negative question with a tag is a tentative request. The reply explains why the speaker cannot help. The other replies play on 'charge', 'hour' and 'phone' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "coursework",
+      "text": "I've rewritten that introduction four times, and it still doesn't hang together.",
+      "opts": ["Want me to read it with fresh eyes?", "Try hanging it a bit closer to the window.", "Four times is the most they'll allow, I think.", "The introduction was the best bit of the talk."],
+      "skill": "inference",
+      "why": "If writing doesn't 'hang together', its parts do not connect logically. The speaker is frustrated, and the natural reply offers help. The distractors take 'hang' literally or pick up 'four times' and 'introduction'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "housing",
+      "text": "Apparently the landlord's fixing the heating this week, but I'll believe it when I see it.",
+      "opts": ["He's promised that before, hasn't he?", "Great, so you can stop worrying about it.", "You'll see it in the basement, by the boiler.", "I believe the heating is on a timer."],
+      "skill": "inference",
+      "why": "'I'll believe it when I see it' expresses doubt that the promise will be kept. The reply shares that doubt by recalling broken promises. Telling her to stop worrying ignores her skepticism."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "group work",
+      "text": "Between you and me, I don't think Priya's pulling her weight on this project.",
+      "opts": ["Have you tried raising it with her directly?", "She has lost some weight lately, hasn't she?", "I'll pull from the other end, then.", "Me neither. She's been really reliable so far."],
+      "skill": "inference",
+      "why": "Someone who isn't 'pulling her weight' is not doing a fair share of the work. Suggesting that the speaker talk to her responds to the complaint. 'Me neither' followed by praise contradicts itself and misreads the remark."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "library",
+      "text": "I'm told the reading room is packed solid during exam week.",
+      "opts": ["Then let's book a group room while we still can.", "Yes, I've packed everything I need for the trip.", "It's the solid oak desks that keep it so quiet.", "I was told it's in the west wing, actually."],
+      "skill": "inference",
+      "why": "'Packed solid' means completely full. The fitting reply draws a practical conclusion: reserve another space early. The other replies react to 'packed', 'solid' and 'told' in different senses or answer a question about location."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "scheduling",
+      "text": "Could we push our meeting back to three, or is that cutting it fine for you?",
+      "opts": ["Three works, as long as we're done by four.", "I'd rather you didn't push, if that's all right.", "It's a fine room for meetings, isn't it?", "We met at three last week, if I remember."],
+      "skill": "purpose",
+      "why": "The speaker asks to move the meeting later and wonders whether the new time leaves too little margin. The reply accepts with a condition. 'Push back' means postpone, and 'cutting it fine' has nothing to do with a fine room."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "sports",
+      "text": "I can't believe I let them talk me into running the half marathon.",
+      "opts": ["You'll be glad you did once it's over.", "They talked for nearly half an hour.", "I didn't know you were letting your room.", "The route goes right past the stadium."],
+      "skill": "inference",
+      "why": "Being 'talked into' something means being persuaded against your first wishes, so the speaker is regretting the decision. Encouragement fits. The distractors echo 'talk', 'half' and 'let'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "roommates",
+      "text": "If you're making coffee, I wouldn't say no to a cup.",
+      "opts": ["Milk in it, or just black?", "No, I'm not making anything today.", "I'd never say that to anyone.", "The cups here are a bit small, aren't they?"],
+      "skill": "inference",
+      "why": "'I wouldn't say no to...' is an indirect way of saying 'I'd like some'. Asking how the speaker takes the coffee treats it as the request it is. The other replies take the words literally or comment on the cups."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "feedback",
+      "text": "Your argument's interesting, but I'm not sure the evidence quite bears it out.",
+      "opts": ["Should I look for stronger sources, then?", "Thank you. I'm glad you found it convincing.", "I'm sure the bears were out that day.", "Yes, the argument lasted most of the seminar."],
+      "skill": "inference",
+      "why": "If evidence doesn't 'bear out' an argument, it does not fully support it. This is polite criticism, so the reply asks how to improve. Thanking the speaker for finding it convincing misses the criticism."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "technology",
+      "text": "I wouldn't bother with the printer on our floor. It's on its last legs.",
+      "opts": ["Then I'll use the one in the library.", "Does it really have more than four legs?", "Thanks, I'll bother you about it later.", "It's the last floor before the roof."],
+      "skill": "inference",
+      "why": "Something 'on its last legs' is about to stop working, so the speaker is advising the listener to use another printer. The other replies take 'legs', 'bother' and 'last' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "travel",
+      "text": "Did you end up getting your money back for that cancelled flight?",
+      "opts": ["Only a voucher, which isn't much use to me.", "The refund desk is just past gate twelve.", "It was cancelled because of the fog.", "It ended at the gate, I think."],
+      "skill": "purpose",
+      "why": "The question asks how the refund claim turned out. Explaining that the airline gave only a voucher answers it. The other replies give a location, a cause, or misuse 'end'."
+    },
+    {
+      "type": "conversation", "topic": "pharmacy",
+      "context": "Listen to a conversation at the counter of a pharmacy.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. Do you have the allergy tablets in the blue box? I can't see them on the shelf." },
+        { "voice": "uk_f1", "text": "We've run out of those until Monday, I'm afraid. But the pharmacy's own version is right here, and it's about half the price." },
+        { "voice": "us_m2", "text": "Hmm. I tried a store brand once and it didn't do a thing. I think I'd rather wait." },
+        { "voice": "uk_f1", "text": "Was it this one, though? Because this has exactly the same active ingredient, in exactly the same dose. The only real difference is the box." },
+        { "voice": "us_m2", "text": "Really? Then why does the other one cost twice as much?" },
+        { "voice": "uk_f1", "text": "Mostly advertising, to be honest. And with the pollen as high as it is this week, waiting till Monday means four pretty miserable days." },
+        { "voice": "us_m2", "text": "That's true. My eyes are already streaming." },
+        { "voice": "uk_f1", "text": "Try the small pack, then. If it doesn't suit you, bring it back with the receipt and we'll sort something out." },
+        { "voice": "us_m2", "text": "OK, you've talked me into it. Just the small one, please." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the man reluctant at first to buy the tablets the pharmacist suggests?",
+          "opts": [
+            "A similar cheaper product failed to help him in the past.",
+            "He has been told to take only the product in the blue box.",
+            "He thinks they are more expensive than his usual tablets.",
+            "He would need a prescription to buy the stronger version."
+          ],
+          "skill": "detail",
+          "why": "He says, 'I tried a store brand once and it didn't do a thing.' The pharmacy's version is cheaper, not more expensive, and no prescription is mentioned."
+        },
+        {
+          "q": "What does the pharmacist imply about the difference in price between the two products?",
+          "opts": [
+            "It reflects marketing costs rather than any difference in effect.",
+            "It shows that the cheaper tablets contain a lower dose.",
+            "It will disappear once the new delivery arrives on Monday.",
+            "It means the cheaper tablets should be taken less often."
+          ],
+          "skill": "inference",
+          "why": "She says the tablets have the same ingredient and dose and that the price difference is 'mostly advertising'. So the extra cost buys branding, not a better medicine."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "course registration",
+      "context": "Listen to a conversation between a student and her academic advisor.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, Mister Brennan. I was hoping you could sign me into the graduate seminar on urban water policy next term." },
+        { "voice": "au_m1", "text": "Ah. That one's restricted to master's students, Leila. Undergraduates can't enroll, even with a signature. It's a faculty rule." },
+        { "voice": "us_f2", "text": "Even in my final year? I've taken every water course we offer." },
+        { "voice": "au_m1", "text": "Even then. But you could audit it, if Professor Adeyemi agrees. You'd attend, but it wouldn't count toward your degree." },
+        { "voice": "us_f2", "text": "I really need the credit, though. I'm one course short of graduating." },
+        { "voice": "au_m1", "text": "Then a directed reading course might suit you better. You'd work through the seminar's reading list with her one-on-one, and it counts as a full course." },
+        { "voice": "us_f2", "text": "Would she have time for something like that?" },
+        { "voice": "au_m1", "text": "She's done it before. But email her this week, before her schedule fills up." },
+        { "voice": "us_f2", "text": "I'll write to her this afternoon." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the advisor approve the student's original request?",
+          "opts": [
+            "A faculty rule limits the seminar to graduate students.",
+            "The student has not taken enough courses on water.",
+            "The professor has already filled every place in it.",
+            "The student needs the professor's signature first."
+          ],
+          "skill": "detail",
+          "why": "He explains that the seminar is 'restricted to master's students' and that this is 'a faculty rule'. She has in fact taken every water course, and a signature would not help."
+        },
+        {
+          "q": "Why is auditing the seminar not a good solution for the student?",
+          "opts": [
+            "It would not help her complete the requirements for her degree.",
+            "It would require her to attend more sessions than she can manage.",
+            "The professor rarely allows undergraduates to audit her seminars.",
+            "Auditing is too expensive for an undergraduate student."
+          ],
+          "skill": "inference",
+          "why": "An audited course 'wouldn't count toward your degree', and she is 'one course short of graduating', so she needs something that earns credit. Nothing is said about the professor's attitude to auditors."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "medical records",
+      "context": "Listen to a conversation between a new patient and a receptionist at a medical clinic.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. I'm registering as a new patient, and the form says I need to get my records sent over from my old clinic in Halifax." },
+        { "voice": "au_f1", "text": "That's right. We need them before your first appointment with Doctor Mensah." },
+        { "voice": "us_m1", "text": "Couldn't you just request them yourselves? You must do this all the time, and I wouldn't even know who to call." },
+        { "voice": "au_f1", "text": "We can send the request, but they won't release anything without your written consent. And honestly, clinics tend to answer patients faster than they answer us." },
+        { "voice": "us_m1", "text": "So I end up doing it either way." },
+        { "voice": "au_f1", "text": "Not quite. Sign this consent form now, and I'll send it off today. If you could also ring them tomorrow to say it's on its way, that usually gets things moving." },
+        { "voice": "us_m1", "text": "Fine, I can manage a phone call. But what if they're slow anyway?" },
+        { "voice": "au_f1", "text": "Then we'll move your appointment. Better that than the doctor going in without your history." }
+      ],
+      "questions": [
+        {
+          "q": "What do the speakers initially disagree about?",
+          "opts": [
+            "Who should take responsibility for obtaining the man's records",
+            "Whether the man needs to see Doctor Mensah at all",
+            "How long the old clinic usually takes to answer requests",
+            "Whether the man's records are needed before his appointment"
+          ],
+          "skill": "main_idea",
+          "why": "The man thinks the clinic should request the records itself, while the receptionist wants him to be involved; they end by sharing the work. The need for the records before the appointment is not disputed."
+        },
+        {
+          "q": "Why does the receptionist want the man to phone his old clinic?",
+          "opts": [
+            "A call from him is likely to speed up the release of the records.",
+            "The old clinic does not accept consent forms sent by other clinics.",
+            "She does not have the phone number of the clinic in Halifax.",
+            "He must confirm the date of his new appointment with them."
+          ],
+          "skill": "inference",
+          "why": "She says clinics 'answer patients faster' and that a call 'usually gets things moving'. She will still send the consent form herself."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student union event",
+      "context": "Listen to an announcement made by the host of an event at the student union.",
+      "voice": "au_m1",
+      "text": "Hi, everyone, and thanks for coming to tonight's international food fair. Quick change of plan. The rooftop terrace, where the dessert stalls and the live music were supposed to be, is closed this evening, because the wind's picked up and the canopies aren't safe. So we've moved both into the Riverside Lounge on the second floor. Please take the stairs next to the information desk. The lift is reserved for stallholders carrying equipment and for anyone who needs step-free access. Your tasting tokens work exactly the same way up there. One other thing has changed, though. The band will start at eight rather than seven thirty, to give them time to set up again. Enjoy the evening.",
+      "questions": [
+        {
+          "q": "Why is the rooftop terrace closed?",
+          "opts": [
+            "The weather has made the coverings there unsafe.",
+            "The stallholders need it for storing equipment.",
+            "It has no step-free access for some visitors.",
+            "The band needs the space to set up for later."
+          ],
+          "skill": "detail",
+          "why": "The terrace is closed 'because the wind's picked up and the canopies aren't safe'. Step-free access concerns the lift, and the band is moving to the lounge."
+        },
+        {
+          "q": "Apart from the location, what is different from the original plan?",
+          "opts": [
+            "The music will begin half an hour later.",
+            "Tasting tokens must be exchanged at the desk.",
+            "The dessert stalls will close earlier than planned.",
+            "Visitors must now use the lift to reach the lounge."
+          ],
+          "skill": "detail",
+          "why": "The band will start 'at eight rather than seven thirty'. Tokens 'work exactly the same way', and most visitors are asked to take the stairs."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "bookstore",
+      "context": "Listen to an announcement in a campus bookstore.",
+      "voice": "us_f2",
+      "text": "Attention, shoppers. Earlier today we announced that our used textbook buyback would run until Friday. I'm sorry to say that was incorrect. The buyback will actually end this Wednesday at five p.m., because the company that purchases the books is collecting them first thing Thursday morning. Please remember that we can only buy back titles that appear on next term's reading lists, and you'll need to show your student card. If you're not sure whether a book qualifies, staff at the buyback table near the entrance can check it for you in a few seconds. We apologize for any confusion.",
+      "questions": [
+        {
+          "q": "Why does the buyback end earlier than first announced?",
+          "opts": [
+            "The books will be taken away by the buyer on Thursday.",
+            "Next term's reading lists are being published on Wednesday.",
+            "The buyback table is needed for another event on Thursday.",
+            "Too many students have already sold their books this week."
+          ],
+          "skill": "detail",
+          "why": "The buyback ends Wednesday 'because the company that purchases the books is collecting them first thing Thursday morning'. The reading lists only determine which titles qualify."
+        },
+        {
+          "q": "What should a student who planned to sell books on Friday do?",
+          "opts": [
+            "Bring them in by Wednesday afternoon instead",
+            "Ask staff whether Friday sales are still possible",
+            "Check next term's reading lists online on Friday",
+            "Take them directly to the purchasing company"
+          ],
+          "skill": "inference",
+          "why": "Friday was the wrong date; the last chance is Wednesday at five p.m. Staff can check whether a book qualifies, but they cannot extend the deadline."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "cafeteria",
+      "context": "Listen to an announcement in a university cafeteria.",
+      "voice": "uk_m1",
+      "text": "Good afternoon. A quick correction to the notice on the screens this morning. It said the cafeteria would close at two o'clock tomorrow for staff training. In fact, only the hot food counter will close at two. The salad bar, the sandwich counter and the coffee station will stay open until six, as usual. The notice also said that meal plan swipes could be used at the Ridgeway Cafe across the road during the training. Unfortunately, that isn't the case, as Ridgeway is a separate business. If you'd like a hot dinner tomorrow evening on your meal plan, you can order a packed one on the cafeteria app by noon today and collect it before two.",
+      "questions": [
+        {
+          "q": "What was one thing wrong with the notice on the screens?",
+          "opts": [
+            "It made the closure sound more extensive than it is.",
+            "It gave the wrong time for the start of the training.",
+            "It said the coffee station would close at six.",
+            "It forgot to mention the packed dinner service."
+          ],
+          "skill": "detail",
+          "why": "The notice said the whole cafeteria would close, but 'only the hot food counter will close at two'. It also wrongly said meal plans could be used at Ridgeway, which is not among the options."
+        },
+        {
+          "q": "What should a meal plan holder who wants a hot meal tomorrow evening do?",
+          "opts": [
+            "Place an order on the app before noon today",
+            "Use a meal plan swipe at the Ridgeway Cafe",
+            "Come to the hot food counter before six",
+            "Buy a dinner at the sandwich counter at two"
+          ],
+          "skill": "inference",
+          "why": "Packed hot dinners must be ordered 'on the cafeteria app by noon today'. Ridgeway does not accept meal plans, and the hot counter closes at two."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "sociology", "title": "Two Kinds of Social Mobility",
+      "context": "Listen to part of a talk in a sociology class.",
+      "voice": "us_f1",
+      "text": "OK, so today, social mobility. And I want to start by separating two ideas that get mixed up constantly, in the news especially. The first is absolute mobility. That simply asks: are people better off, or in higher-status jobs, than their parents were? The second is relative mobility, and it asks something quite different. How much does where you start shape where you end up, compared with everyone else? Here's an analogy. Picture an escalator with people standing on every step. If the escalator rises, everyone goes up. That's absolute mobility. But notice that nobody has changed places. The person on the bottom step is still on the bottom step. Relative mobility is about whether people can actually overtake one another. Now, why does this distinction matter? Well, in many industrialized countries, the middle of the twentieth century saw huge numbers of children of farmers and factory workers move into office and professional jobs. It's tempting to read that as society becoming more open. But a lot of it was the escalator. The economy simply created far more of those jobs, so there was more room at the top. When researchers take that into account, the link between parents' position and children's position often turns out to have changed surprisingly little. That doesn't mean nothing improved, of course. It means we need to be clear about which question we're asking.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the talk?",
+          "opts": [
+            "To show why rising prosperity and greater openness should not be confused",
+            "To argue that office jobs offer more security than factory work does",
+            "To explain why the economy created more professional jobs after the war",
+            "To describe how sociologists first measured the incomes of families"
+          ],
+          "skill": "main_idea",
+          "why": "The professor distinguishes absolute from relative mobility and shows that a general rise in jobs and living standards can hide unchanged relative positions. The growth in office jobs is an example, not the topic."
+        },
+        {
+          "q": "According to the professor, what does relative mobility measure?",
+          "opts": [
+            "How strongly a person's starting point affects their position compared with others",
+            "Whether people earn more money than their parents did at the same age",
+            "How quickly a country's economy creates new kinds of professional work",
+            "Whether children choose the same occupations as their parents chose"
+          ],
+          "skill": "detail",
+          "why": "Relative mobility asks 'how much does where you start shape where you end up, compared with everyone else'. Earning more than one's parents is absolute mobility."
+        },
+        {
+          "q": "Why does the professor describe an escalator?",
+          "opts": [
+            "To illustrate how everyone can rise while the order among them stays fixed",
+            "To suggest that social progress usually happens slowly and steadily",
+            "To show that people at the bottom rise faster than people at the top",
+            "To explain why some people choose not to compete for better positions"
+          ],
+          "skill": "function",
+          "why": "On a rising escalator everyone goes up, but 'nobody has changed places'. The image separates moving up from overtaking others."
+        },
+        {
+          "q": "What does the professor imply about the mid-century movement of workers' children into office jobs?",
+          "opts": [
+            "It owed more to changes in the economy than to a fairer society.",
+            "It was much smaller than most researchers had previously believed.",
+            "It made it harder for professionals' children to find good jobs.",
+            "It proves that relative mobility increased sharply in that period."
+          ],
+          "skill": "inference",
+          "why": "She says 'a lot of it was the escalator': the economy 'created far more of those jobs', while the link between parents' and children's positions changed little."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "agriculture and food science", "title": "The Discovery of Bee Space",
+      "context": "Listen to part of a talk in an agricultural science class.",
+      "voice": "au_m1",
+      "text": "Right, let's talk about beehives, because the box you probably picture when I say beehive is actually a fairly recent invention. For most of history, people kept bees in things like straw baskets or hollow logs. And there was a basic problem with those. Bees build their comb wherever they like, and they attach it firmly to the walls. So to get the honey out, you more or less had to break the comb apart, and often the colony didn't survive the process. Then, in the eighteen fifties, an American clergyman named Lorenzo Langstroth noticed something about how bees behave. If the gap between two surfaces is small, a bit under a centimeter, bees leave it open as a passageway. Make the gap smaller, and they seal it up with a sticky resin called propolis. Make it bigger, and they fill it with comb. That gap is now known as bee space. So Langstroth designed a box with wooden frames hanging inside it, each one separated from the walls and from its neighbors by exactly that distance. The bees build comb inside the frames but don't fix the frames to anything. Which means you can lift a frame out, inspect it, take the honey, and slot it back in. Now, I'll admit that sounds like a small thing. But being able to look inside a hive without wrecking it turned beekeeping from guesswork into something much closer to management.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How an insight into bee behavior made hives that could be opened without harm",
+            "How beekeepers learned to use propolis to protect their colonies",
+            "Why straw baskets produced more honey than modern wooden boxes",
+            "Why the clergy played a central role in the history of agriculture"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the problem with older hives, Langstroth's observation about bee space, and how frames built on it allow beekeepers to inspect and harvest without destroying the comb."
+        },
+        {
+          "q": "What was the main drawback of keeping bees in baskets or logs?",
+          "opts": [
+            "Collecting honey usually meant damaging the comb and the colony.",
+            "Bees refused to build comb unless the container was made of wood.",
+            "The containers were too small to hold a colony through the winter.",
+            "Bees sealed every opening, so the colony ran short of fresh air."
+          ],
+          "skill": "detail",
+          "why": "Because the comb was attached to the walls, 'you more or less had to break the comb apart', and the colony often did not survive. The talk says nothing about winter or ventilation."
+        },
+        {
+          "q": "According to the professor, what do bees do with a gap that is smaller than bee space?",
+          "opts": [
+            "They close it with a sticky substance.",
+            "They use it as a route through the hive.",
+            "They fill it with new comb for honey.",
+            "They widen it by removing old comb."
+          ],
+          "skill": "detail",
+          "why": "'Make the gap smaller, and they seal it up with a sticky resin called propolis.' A gap of the right size is kept open as a passage, and a larger one is filled with comb."
+        },
+        {
+          "q": "Why does the professor say that the invention \"sounds like a small thing\"?",
+          "opts": [
+            "To acknowledge that listeners may underestimate its importance",
+            "To suggest that Langstroth deserves less credit than he receives",
+            "To admit that the design has not been widely adopted by beekeepers",
+            "To indicate that he is about to describe a more important invention"
+          ],
+          "skill": "function",
+          "why": "He concedes that removable frames might seem minor and then explains that they transformed beekeeping 'from guesswork into something much closer to management'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "library",
+      "text": "Sorry, is anyone using this chair, or could I take it to our table?",
+      "opts": ["Take it. My friend left a while ago.", "I'd rather borrow a book, thanks.", "Our table is booked until noon.", "It's a very solid chair, isn't it?"],
+      "skill": "purpose",
+      "why": "The speaker is asking permission to take a chair. The reply gives permission and explains that it is free. The other replies talk about books, a booking, or the chair itself."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "Did you catch which pages the professor told us to read for Thursday?",
+      "opts": ["Chapter six, I think, from page ninety.", "No, I didn't catch the bus this morning.", "She's reading them to us on Thursday.", "I'm reading a great novel at the moment."],
+      "skill": "purpose",
+      "why": "'Did you catch...' here means 'did you hear'. The reply gives the reading assignment. The other replies use 'catch' and 'read' in other senses."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "shopping",
+      "text": "These shoes are a bit tight. Do you have them in a bigger size?",
+      "opts": ["Let me check in the back for you.", "Yes, our shop is quite big.", "They looked tight on the shelf, too.", "We close at six on weekdays."],
+      "skill": "purpose",
+      "why": "The customer is asking for a larger size. The assistant offers to look for one. The other replies misread 'bigger' or answer a question about opening hours."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "errands",
+      "text": "I'm heading to the post office. Do you need me to mail anything?",
+      "opts": ["Actually, yes. Could you take this letter?", "No, I've never been to that office.", "The post office opened last year.", "I'm heading home after class, too."],
+      "skill": "purpose",
+      "why": "The speaker is offering to mail something. Accepting the offer and handing over a letter is the natural response. The others react only to 'post office' or 'heading'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "study groups",
+      "text": "Why don't we meet in the library instead of the cafe this time?",
+      "opts": ["Good idea. It'll be quieter there.", "Because the cafe opened at eight.", "I met him in the library once.", "This time last year, I think."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a real question about reasons. The reply accepts the suggestion and supports it. Giving a reason with 'because' misreads the question."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "roommates",
+      "text": "I've just made a big pot of soup. Help yourself if you're hungry.",
+      "opts": ["Thanks, it smells wonderful.", "Sorry, I can't help you right now.", "No, the pot is in the cupboard.", "I made some last weekend, actually."],
+      "skill": "inference",
+      "why": "'Help yourself' is an invitation to take some food. Thanking the speaker accepts it politely. The other replies misunderstand 'help' or talk about something else."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "sports",
+      "text": "We're one player short for Saturday's football match. Are you free?",
+      "opts": ["I am, and I'd love to play.", "It's a short walk to the field.", "I got it for free on Saturday.", "Yes, I watched the match on TV."],
+      "skill": "purpose",
+      "why": "The speaker is inviting the listener to join the team. The reply accepts. The distractors use 'short', 'free' and 'match' in other ways."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "transport",
+      "text": "The bus is running late again. Should we just walk?",
+      "opts": ["Sure, it's only about fifteen minutes.", "It ran very well last year.", "I don't think it's that late at night.", "I walked here on Monday."],
+      "skill": "purpose",
+      "why": "The speaker suggests walking instead of waiting. The reply agrees and says the walk is short. The others misread 'running' and 'late' or talk about the past."
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between a student and an exchange program coordinator.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. I'm Ana Ferreira. I'm going on the exchange to Melbourne in July. I was told I'd get an information pack two weeks ago, but nothing has arrived." },
+        { "voice": "uk_m1", "text": "Oh, I'm sorry about that, Ana. Let me check. Yes, I can see it was sent to your old address." },
+        { "voice": "us_f1", "text": "That's a problem. I need the acceptance letter in that pack for my visa application, and it's due next Friday." },
+        { "voice": "uk_m1", "text": "I understand. I'll email you a copy of the letter right now. The visa office accepts electronic copies." },
+        { "voice": "us_f1", "text": "Are you sure? I really don't want my application rejected." },
+        { "voice": "uk_m1", "text": "Yes, they changed the rule last year. And I'll post the full pack to your new address today." },
+        { "voice": "us_f1", "text": "OK, thank you. Could you update my address in the system, too?" },
+        { "voice": "uk_m1", "text": "It's already done. Again, I'm sorry for the trouble." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the student come to see the coordinator?",
+          "opts": [
+            "She has not received documents she was told to expect.",
+            "Her visa application has been rejected by the visa office.",
+            "She wants to change the date of her exchange program.",
+            "She needs help writing a letter for the visa office."
+          ],
+          "skill": "main_idea",
+          "why": "She says she was told she would get an information pack two weeks ago, 'but nothing has arrived'. Her visa application has not been rejected; she is worried that it might be."
+        },
+        {
+          "q": "What will the coordinator do first to solve the problem?",
+          "opts": [
+            "Send her an electronic copy of the letter",
+            "Call the visa office to explain the delay",
+            "Ask the visa office to extend her deadline",
+            "Give her the information pack in person"
+          ],
+          "skill": "detail",
+          "why": "He says, 'I'll email you a copy of the letter right now.' He will post the full pack later, and he does not contact the visa office."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "IT help desk",
+      "context": "Listen to a conversation between a student and a worker at the campus IT help desk.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. My laptop hasn't connected to the campus wifi since the update last night." },
+        { "voice": "au_f1", "text": "You're not the only one today. Have you tried forgetting the network and logging in again?" },
+        { "voice": "us_m2", "text": "Yes. I also reset my network settings, and I checked that my password still works on my phone. It does." },
+        { "voice": "au_f1", "text": "Wow, you've done everything I would have done. OK, there's one more setting. Let me show you. There. You're connected." },
+        { "voice": "us_m2", "text": "Great, thanks so much." },
+        { "voice": "au_f1", "text": "By the way, have you ever thought about working here? We're hiring two student assistants for next term, and you clearly know what you're doing." },
+        { "voice": "us_m2", "text": "Really? I didn't know students could work at the help desk." },
+        { "voice": "au_f1", "text": "Ten hours a week, and the pay's not bad. Here's the form. Applications close on Monday." },
+        { "voice": "us_m2", "text": "I'll fill it out tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the help desk worker suggest that the student apply for a job?",
+          "opts": [
+            "He had already tried sensible steps to fix the problem.",
+            "He mentioned that he was looking for part-time work.",
+            "The help desk is too busy because of the update.",
+            "He knew a setting that she had not heard of."
+          ],
+          "skill": "inference",
+          "why": "She is impressed that he has 'done everything I would have done' and says he clearly knows what he is doing. It is she who knows the extra setting, and he never asks about work."
+        },
+        {
+          "q": "What will the student probably do next?",
+          "opts": [
+            "Complete the application before the deadline",
+            "Ask his friends to apply for the second job",
+            "Return on Monday to have his laptop checked",
+            "Change his password on his phone and laptop"
+          ],
+          "skill": "prediction",
+          "why": "He says, 'I'll fill it out tonight', and applications close on Monday. His laptop is already working."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "conference",
+      "context": "Listen to an announcement at the opening session of a student conference.",
+      "voice": "us_f2",
+      "text": "Good morning, and welcome to the Northern Student Research Conference. Before we begin, here's how to sign up for this afternoon's workshops. First, open the conference app and log in with the six-letter code printed on the back of your name badge. Second, tap the button marked Workshops and choose one session. Each workshop has only thirty places, so please don't wait too long. Third, when you arrive at the workshop room, show your confirmation screen to the volunteer at the door. Sign-up closes at eleven thirty. If you don't have a smartphone, the help desk next to the coffee area can register you instead.",
+      "questions": [
+        {
+          "q": "Where can participants find the code they need to log in?",
+          "opts": [
+            "On the back of their name badge",
+            "On the screen at the workshop door",
+            "At the help desk by the coffee area",
+            "In an email sent before the conference"
+          ],
+          "skill": "detail",
+          "why": "The speaker says to use 'the six-letter code printed on the back of your name badge'. The confirmation screen is shown at the door later."
+        },
+        {
+          "q": "What should a participant without a smartphone do?",
+          "opts": [
+            "Ask the help desk to sign them up",
+            "Wait until after eleven thirty to register",
+            "Show their badge to the volunteer at the door",
+            "Borrow a phone from another participant"
+          ],
+          "skill": "detail",
+          "why": "'If you don't have a smartphone, the help desk next to the coffee area can register you instead.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "chemistry lab",
+      "context": "Listen to an instructor speaking to students at the start of a lab class.",
+      "voice": "au_m1",
+      "text": "OK, everyone, before you start today's experiment, there's one change. The two sinks at the back of the lab are out of use today, because a pipe underneath them is leaking. Please don't use them, even just for rinsing. Use the sinks by the windows instead. That means there may be a short wait, so plan ahead, and don't leave all your washing up until the end of the session. Also, the floor near the back may be slippery, so keep your bags on the shelves, not on the floor. We'll still finish at four o'clock as usual.",
+      "questions": [
+        {
+          "q": "Why can't students use the sinks at the back of the lab?",
+          "opts": [
+            "There is a leak in a pipe below them.",
+            "They are needed for today's experiment.",
+            "The floor around them is being cleaned.",
+            "They are reserved for washing glassware."
+          ],
+          "skill": "detail",
+          "why": "The sinks are out of use 'because a pipe underneath them is leaking'. The slippery floor is a result of the leak, not the reason."
+        },
+        {
+          "q": "What does the instructor advise students to do?",
+          "opts": [
+            "Wash their equipment during the session, not only at the end",
+            "Finish the experiment earlier than four o'clock today",
+            "Leave their bags near the windows for the whole session",
+            "Use the back sinks only for rinsing small items"
+          ],
+          "skill": "detail",
+          "why": "Because there may be a wait at the window sinks, students should not 'leave all your washing up until the end'. Bags go on the shelves, and the back sinks must not be used at all."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "presentations",
+      "text": "Our pitch to the funding panel wasn't exactly a triumph, to put it mildly.",
+      "opts": ["Was it the slides or the panel's questions?", "So they loved it as much as we hoped?", "Put it on the panel, mildly or not.", "It's mild out, so we could walk back."],
+      "skill": "inference",
+      "why": "'Wasn't exactly a triumph, to put it mildly' is understatement: the pitch went badly. Asking what went wrong shows sympathy. Asking whether the panel loved it misses the understatement."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "exams",
+      "text": "Marco's convinced the exam will be a breeze, but I'd want a second opinion before I stopped revising.",
+      "opts": ["Fair enough. Shall we ask someone who's taken it before?", "A second helping would be lovely, thanks.", "Yes, there's a lovely breeze in the exam hall.", "Great, so we can stop revising right now."],
+      "skill": "inference",
+      "why": "The speaker doubts Marco's confident claim and wants more evidence before relaxing. Suggesting that they ask someone with experience responds to that caution. The others play on 'second' and 'breeze' or ignore the doubt."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "classmates",
+      "text": "You're a lifesaver. I'd have been completely sunk without those notes.",
+      "opts": ["Don't mention it. You'd have done the same.", "Did you get caught in the rain on the way?", "I didn't know you'd trained as a lifeguard.", "They sank to the bottom of my bag."],
+      "skill": "inference",
+      "why": "'You're a lifesaver' and 'I'd have been sunk' are informal ways of giving strong thanks. 'Don't mention it' accepts the thanks modestly. The others take the water imagery literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "summer plans",
+      "text": "I'm in two minds about taking the internship or staying for the summer course.",
+      "opts": ["What's pulling you toward the course?", "Two would be too many, I think.", "The internship was in two cities.", "I'll mind your things while you're away."],
+      "skill": "inference",
+      "why": "Being 'in two minds' means being undecided. Asking what attracts the speaker to one option helps her think it through. The other replies play on 'two' and 'mind'."
+    },
+    {
+      "type": "conversation", "topic": "gym membership",
+      "context": "Listen to a conversation between a student and a receptionist at a university gym.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. I'd like to renew my membership for a year, and book a squash court for Thursday evenings." },
+        { "voice": "uk_f1", "text": "I can do that, but before you commit to a full year, you should know the squash courts close at the end of March. They're becoming a cycling studio." },
+        { "voice": "us_m1", "text": "You're kidding. Squash is the only reason I come here." },
+        { "voice": "uk_f1", "text": "I've seen a few long faces today. The sports centre on Elm Road has courts, and they're offering our members a discount until December." },
+        { "voice": "us_m1", "text": "So with twelve months here, I'm paying for a gym I won't use after March." },
+        { "voice": "uk_f1", "text": "Pretty much. I'd take the three-month option. It's a bit more per month, but you're not locked in." },
+        { "voice": "us_m1", "text": "And the discount at Elm Road. Can anyone get it?" },
+        { "voice": "uk_f1", "text": "Only current members here. That's the catch. Your card has to be valid." },
+        { "voice": "us_m1", "text": "Huh. Three months for now, then, and I'll see where things stand in March." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the receptionist advise the student not to buy a yearly membership?",
+          "opts": [
+            "The facility he mainly uses will soon be unavailable.",
+            "The yearly option costs more per month than the shorter one.",
+            "The gym is about to raise its prices for the coming year.",
+            "Squash courts must now be booked at the city sports centre."
+          ],
+          "skill": "detail",
+          "why": "The squash courts close at the end of March, and squash is 'the only reason' he comes. The three-month option, not the yearly one, costs more per month."
+        },
+        {
+          "q": "What does the receptionist mean when she says \"that's the catch\"?",
+          "opts": [
+            "The discount depends on a condition that makes it less attractive.",
+            "The squash courts at Elm Road are more difficult to book.",
+            "Members must show their card every time they visit the gym.",
+            "The discount will end sooner than the student expects."
+          ],
+          "skill": "inference",
+          "why": "The discount at Elm Road is available only to current members, so to keep it he would have to keep paying for a gym he no longer uses. 'The catch' is a hidden drawback of an apparently good offer."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "job application",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "us_f1", "text": "Dev, your cover letter's strong, but in the second paragraph you say you're excited to join Harbour Analytics." },
+        { "voice": "au_m1", "text": "Right, that's who it's for." },
+        { "voice": "us_f1", "text": "Is it? The ad you forwarded me is from Kestrel Consulting." },
+        { "voice": "au_m1", "text": "Oh no. I reused last month's letter. And I submitted it to Kestrel this morning." },
+        { "voice": "us_f1", "text": "OK, deep breath. It's not the end of the world. Can you edit it on their portal?" },
+        { "voice": "au_m1", "text": "I don't think so. It just says received." },
+        { "voice": "us_f1", "text": "Then email the recruiter. Keep it short: own the mistake, attach the corrected letter, and don't grovel. They see this more often than you'd think." },
+        { "voice": "au_m1", "text": "But won't that just draw attention to it?" },
+        { "voice": "us_f1", "text": "They've probably spotted it already. A quick, professional correction shows you can handle a slip, and that's worth something." }
+      ],
+      "questions": [
+        {
+          "q": "What mistake did the student make?",
+          "opts": [
+            "He sent a letter that named the wrong company.",
+            "He applied for a job whose deadline had passed.",
+            "He forwarded the wrong job advertisement to the counselor.",
+            "He forgot to attach his cover letter to the application."
+          ],
+          "skill": "detail",
+          "why": "His letter to Kestrel Consulting says he is excited to join Harbour Analytics, because he reused a letter from an earlier application."
+        },
+        {
+          "q": "Why does the counselor think that emailing the recruiter is a good idea?",
+          "opts": [
+            "Dealing with the error promptly could count in the student's favor.",
+            "The recruiter is unlikely to have read the letter so far.",
+            "The portal will reject applications that contain errors.",
+            "A long apology will show how seriously he takes the job."
+          ],
+          "skill": "inference",
+          "why": "She says a 'quick, professional correction shows you can handle a slip, and that's worth something'. She thinks the recruiter has probably noticed already, and she advises against a long apology."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "ecology", "title": "Mangroves as Sea Defenses",
+      "context": "Listen to part of a talk in an ecology class.",
+      "voice": "uk_m1",
+      "text": "So, mangroves. These are trees that grow in the zone between high and low tide along tropical coasts, and over the last few decades they've gone from being seen as, frankly, swampy wasteland to being talked about as natural sea defenses. Is that reputation deserved? Mostly, yes, but with some important qualifications. Let's start with how it works. A mangrove forest is a tangle of roots. Some species stand on arching prop roots; others send up pencil-like roots that poke out of the mud. When a wave pushes into that tangle, it loses energy every time water is forced around a root. It's a bit like trying to run through a crowded train station rather than an empty corridor. Each individual person hardly matters, but together they slow you right down. And the roots trap mud, so a healthy forest can actually build the shoreline up over time, which no concrete wall can do. Now, the qualifications. The protection depends heavily on width. A thin fringe of trees left along a beach is mostly decorative. And ordinary waves are one thing, but a storm surge, where the sea level itself stays raised for hours, is quite another. Mangroves reduce surges too, but far less dramatically. So I'd put it this way. They're an excellent first line of defense, just not the only one you'd want.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "Mangroves do protect coasts, but their protection has clear limits.",
+            "Mangroves have been undervalued because they grow in muddy areas.",
+            "Concrete walls protect coasts better than mangrove forests do.",
+            "Mangroves are the most effective defense against storm surges."
+          ],
+          "skill": "main_idea",
+          "why": "The professor says the reputation is 'mostly' deserved 'but with some important qualifications', then explains both the mechanism and its limits. Mangroves reduce surges 'far less dramatically' than waves."
+        },
+        {
+          "q": "According to the professor, how do mangroves reduce the energy of waves?",
+          "opts": [
+            "Water loses force each time it has to flow around a root.",
+            "The trees lift the shoreline above the level of the waves.",
+            "The roots absorb seawater and release it slowly at low tide.",
+            "The mud in the forest is too soft for waves to move across."
+          ],
+          "skill": "detail",
+          "why": "A wave 'loses energy every time water is forced around a root'. Building up the shoreline is a separate, slower benefit."
+        },
+        {
+          "q": "Why does the professor mention a crowded train station?",
+          "opts": [
+            "To show how many small obstacles can add up to a large effect",
+            "To suggest that coastal areas are becoming too crowded with people",
+            "To explain why mangroves grow more densely near cities",
+            "To compare the speed of waves with the speed of a runner"
+          ],
+          "skill": "function",
+          "why": "He says each person 'hardly matters, but together they slow you right down', just as each root removes only a little of a wave's energy."
+        },
+        {
+          "q": "What does the professor imply about a narrow strip of mangroves along a beach?",
+          "opts": [
+            "It would do little to protect the coast behind it.",
+            "It would be enough to stop most storm surges.",
+            "It would build up the shoreline faster than a wide forest.",
+            "It would be more attractive than a concrete wall."
+          ],
+          "skill": "inference",
+          "why": "Protection 'depends heavily on width', and 'a thin fringe of trees left along a beach is mostly decorative', meaning it looks good but offers little real defense."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "architecture", "title": "Joints Without Nails",
+      "context": "Listen to part of a talk in an architecture class.",
+      "voice": "au_f1",
+      "text": "Today I want to look at something you could easily walk past without noticing: the way pieces of wood are joined in traditional Japanese buildings. Many of these joints use no nails, no screws and no glue. Two beams are cut so that they lock into each other, sometimes in shapes so intricate that you can't tell from the outside how they were assembled. Now, you might assume this is craftsmanship for its own sake. Showing off, if you like. There's some pride involved, sure. But mostly it's practical. Think about what wood does. It swells when it's damp and shrinks when it's dry, and Japan has very humid summers. A nail holds two pieces rigidly, so as the wood moves, something has to give, and quite often it's the wood that splits. Iron nails also rust. A well-cut joint, by contrast, can tolerate a little movement. That same tolerance may help in earthquakes, too. Joints that can shift slightly and then settle back seem to absorb some of the shaking rather than fighting it, though I'd add that engineers are still working out how much this really contributes. And here's the part I find most remarkable. Because nothing is glued or nailed, a building can be taken apart. Some temples have been dismantled, had their decayed pieces replaced, and been put back together. The building, in a sense, is designed to be repaired.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The practical advantages of joining timber without metal or glue",
+            "The pride Japanese carpenters take in decorating their buildings",
+            "The reasons Japanese temples are rebuilt at regular intervals",
+            "The methods engineers use to test buildings for earthquakes"
+          ],
+          "skill": "main_idea",
+          "why": "After raising the idea that the joints are just craftsmanship, the professor explains their practical benefits: coping with moving wood, possibly earthquakes, and repair. Pride is mentioned only in passing."
+        },
+        {
+          "q": "Why does the professor mention \"showing off\"?",
+          "opts": [
+            "To raise a possible explanation that she considers only a minor factor",
+            "To criticize builders who care more about appearance than strength",
+            "To suggest that the joints are mainly decorative in modern buildings",
+            "To explain why the joints are hidden from people looking at them"
+          ],
+          "skill": "function",
+          "why": "She suggests listeners might assume the joints are 'craftsmanship for its own sake', admits there is 'some pride involved', and then says 'mostly it's practical'."
+        },
+        {
+          "q": "According to the professor, what problem can nails cause in wooden buildings?",
+          "opts": [
+            "They stop the wood from moving, so the wood may crack instead.",
+            "They make the beams too heavy for the joints to support.",
+            "They loosen in dry weather and fall out of the beams.",
+            "They make it impossible to cut the beams into shapes."
+          ],
+          "skill": "detail",
+          "why": "A nail 'holds two pieces rigidly', so when the wood swells or shrinks, 'quite often it's the wood that splits'. She also mentions rust, but not loosening or weight."
+        },
+        {
+          "q": "What is the professor's attitude toward the claim that the joints help in earthquakes?",
+          "opts": [
+            "She finds it plausible but is careful not to overstate it.",
+            "She regards it as the most important benefit of the joints.",
+            "She thinks engineers have shown it to be largely mistaken.",
+            "She believes it applies to temples but not to houses."
+          ],
+          "skill": "attitude",
+          "why": "She says the joints 'may help' and 'seem to absorb' shaking, but adds that engineers 'are still working out how much this really contributes'. Her view is hedged, neither enthusiastic nor dismissive."
+        }
+      ]
+    }
+  ]
+}

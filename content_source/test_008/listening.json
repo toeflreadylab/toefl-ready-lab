@@ -1,0 +1,797 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "transport",
+      "text": "Do you happen to know where I can top up my bus pass?",
+      "opts": ["There's a machine by the bookstore.", "Yes, the bus was really crowded.", "I passed the test, thanks.", "It's twenty minutes by bus."],
+      "skill": "inference",
+      "why": "The speaker wants a place to add money to a bus pass. Only the reply naming a machine gives a location; the others echo 'bus' or 'pass'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "academic plans",
+      "text": "I'm thinking of switching my major to economics.",
+      "opts": ["Really? Why the change?", "The economy is growing again.", "I switched off the lights already.", "My major exam is in May."],
+      "skill": "inference",
+      "why": "The speaker shares a possible decision. Asking about the reason is a natural, interested reply. The others only repeat 'switch', 'major' or a word related to economics."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "Shall I save you a seat at the lecture?",
+      "opts": ["Please. I might be a bit late.", "I saved my essay on a memory stick.", "The hall seats two hundred people.", "No, I didn't see it."],
+      "skill": "purpose",
+      "why": "'Shall I...?' is an offer. The correct reply accepts and explains why the help is useful. 'Save' here means keep a place, not store a computer file."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus facilities",
+      "text": "The vending machine just took my coins and didn't give me anything.",
+      "opts": ["The office downstairs can refund you.", "I like those crisps too.", "Coins are heavier than notes.", "It gave a great talk yesterday."],
+      "skill": "inference",
+      "why": "The speaker is complaining about losing money. Saying where to get a refund responds to the problem; the other replies pick up 'coins' or 'give' without helping."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "course choice",
+      "text": "Which would you recommend, the morning section or the evening one?",
+      "opts": ["The evening one. The teacher's great.", "Yes, I'd recommend it to anyone.", "I recommended it to her yesterday.", "It's in the morning paper."],
+      "skill": "inference",
+      "why": "The question offers two choices, so 'Yes' does not answer it. The correct reply chooses one section and gives a reason."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "Would it be all right if I handed in my essay a day late?",
+      "opts": ["Only if you've got a good reason.", "It's a really long essay.", "I handed it to him yesterday.", "Yes, it was a lovely day."],
+      "skill": "purpose",
+      "why": "The speaker is asking for permission. The correct reply gives a condition for allowing it. The others respond to 'essay', 'handed' or 'day'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "campus life",
+      "text": "Isn't the gym usually busier than this?",
+      "opts": ["Most people are studying for exams.", "Yes, I'm busy tonight as well.", "It's much bigger than this one.", "It opens at six every morning."],
+      "skill": "inference",
+      "why": "The speaker is surprised the gym is quiet. Giving a likely reason for the quiet answers the real point. 'Busy tonight' wrongly applies 'busy' to a person."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "lost property",
+      "text": "I left my headphones on the train this morning.",
+      "opts": ["Try the station's lost property.", "I left early this morning too.", "They're very good headphones.", "The train leaves at nine."],
+      "skill": "inference",
+      "why": "The speaker has lost something, so pointing to where lost items are kept is a helpful reply. The others repeat 'left', 'headphones' or 'train'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "campus facilities",
+      "text": "How long have you been waiting for the elevator?",
+      "opts": ["Ages. I think it's broken.", "It goes up to the fifth floor.", "About two meters wide.", "I'll wait for you after class."],
+      "skill": "inference",
+      "why": "'How long' asks about time. 'Ages' means a very long time, and the speaker adds a likely reason. The others give a floor, a size or an unrelated promise."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "career planning",
+      "text": "You're not going to the career fair tomorrow, are you?",
+      "opts": ["Actually, I am. I need a summer job.", "It's a very fair price.", "Tomorrow's a public holiday, isn't it?", "The fair was in the gym last year."],
+      "skill": "inference",
+      "why": "The speaker expects a 'no' and checks it. The correct reply corrects that assumption and gives a reason. 'Fair' in the question means an event, not 'reasonable'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "offers",
+      "text": "Let me know if you need a hand carrying those boxes.",
+      "opts": ["Thanks. Could you get the door?", "They're made of cardboard.", "I'll let you know the score.", "My hands are cold today."],
+      "skill": "purpose",
+      "why": "The speaker is offering help. Accepting by asking for a small, specific action is the natural reply. 'A hand' means help, not a part of the body."
+    },
+    {
+      "type": "conversation", "topic": "sports",
+      "context": "Listen to a conversation between a student and her swimming coach.",
+      "turns": [
+        { "voice": "us_f1", "text": "Coach Adeyemi, do you have a second? I've got a problem with Thursday's practice." },
+        { "voice": "au_m1", "text": "Sure, Lina. What's up?" },
+        { "voice": "us_f1", "text": "My chemistry lab just got moved to Thursday afternoon, so I'd have to miss practice. Is that OK?" },
+        { "voice": "au_m1", "text": "Hmm. Normally I'd say yes, but it's the last practice before the regional meet. I need everyone there for the relay changes." },
+        { "voice": "us_f1", "text": "I understand. The lab's required, though. I really can't skip it." },
+        { "voice": "au_m1", "text": "No, of course not. Well, the distance swimmers have an extra session on Friday at six thirty in the morning. Join them, and I'll go through the relay changes with you myself." },
+        { "voice": "us_f1", "text": "Six thirty? That's early. But sure, I'll be there." },
+        { "voice": "au_m1", "text": "Great. Bring your fins. We'll work on your starts too." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the coach not agree at first to the student's request?",
+          "opts": [
+            "An important competition is coming soon.",
+            "She has already missed several practices.",
+            "The chemistry lab could be taken another day.",
+            "The distance swimmers need her on Thursday."
+          ],
+          "skill": "detail",
+          "why": "The coach says it is 'the last practice before the regional meet' and he needs everyone for the relay changes. The student says the lab is required and cannot be skipped."
+        },
+        {
+          "q": "What will the student probably do on Friday?",
+          "opts": [
+            "Attend an early practice with another group",
+            "Go to her chemistry lab in the morning",
+            "Lead a session for the distance swimmers",
+            "Meet the coach to discuss a new schedule"
+          ],
+          "skill": "prediction",
+          "why": "The coach invites her to join the distance swimmers' Friday session at six thirty in the morning, and she agrees. He will cover the relay changes there."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "travel",
+      "context": "Listen to a conversation between a passenger and an agent at a train station.",
+      "turns": [
+        { "voice": "us_m2", "text": "Excuse me, the screen says the twelve forty to Riverton is cancelled. Is that right?" },
+        { "voice": "uk_f1", "text": "I'm afraid so. There's a signal problem further up the line." },
+        { "voice": "us_m2", "text": "Oh no. I've got an appointment there at two, to look at an apartment. When's the next train?" },
+        { "voice": "uk_f1", "text": "The next direct one leaves at three fifteen. It gets in just before four." },
+        { "voice": "us_m2", "text": "That's way too late. Is there any other way to get there?" },
+        { "voice": "uk_f1", "text": "There's a replacement bus outside, but it stops in every village on the way. You wouldn't arrive before quarter to three." },
+        { "voice": "us_m2", "text": "So I'll miss it either way. I'd better call the landlord and ask if we can meet later." },
+        { "voice": "uk_f1", "text": "That sounds sensible. And your ticket's still valid on the three fifteen, so you won't have to pay again." },
+        { "voice": "us_m2", "text": "Thanks. If she agrees to half past four, I'll take that train." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man decide not to take the replacement bus?",
+          "opts": [
+            "It would get him there too late.",
+            "His ticket cannot be used on the bus.",
+            "It leaves later than the next direct train.",
+            "It does not stop in the town of Riverton."
+          ],
+          "skill": "inference",
+          "why": "The bus would not arrive before quarter to three, but his appointment is at two, so he says he will miss it 'either way'. The agent mentions the ticket only in connection with the later train."
+        },
+        {
+          "q": "What will the man probably do next?",
+          "opts": [
+            "Phone the landlord to ask for a later time",
+            "Buy a new ticket for the three fifteen train",
+            "Ask the agent to find him a faster bus",
+            "Look for an apartment closer to the station"
+          ],
+          "skill": "prediction",
+          "why": "He says, 'I'd better call the landlord and ask if we can meet later.' He does not need a new ticket, because his ticket is still valid."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between a student and the coordinator of an exchange program.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hi. I'm here about the summer program in Seoul. I'd like to apply." },
+        { "voice": "us_m1", "text": "I'm sorry, all twelve places were filled last week. I can put you on the waiting list, though." },
+        { "voice": "au_f1", "text": "How likely is it that I'd actually get a place?" },
+        { "voice": "us_m1", "text": "Well, you'd be fourth on the list. Usually two or three people drop out by April, once they've worked out the costs." },
+        { "voice": "au_f1", "text": "So it's possible, but not certain." },
+        { "voice": "us_m1", "text": "Exactly. If you want a guaranteed spot, the Osaka program still has places, and the courses are very similar." },
+        { "voice": "au_f1", "text": "Hmm. I've been studying Korean, not Japanese, though." },
+        { "voice": "us_m1", "text": "That's fine. The Osaka classes are all taught in English. But applications close this Friday." },
+        { "voice": "au_f1", "text": "OK. Put me on the Seoul list anyway, and I'll think about Osaka tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the coordinator mention that people usually drop out by April?",
+          "opts": [
+            "To explain how a place in Seoul could become free",
+            "To warn the student that the program is expensive",
+            "To suggest that the student apply again next year",
+            "To show that the Osaka program is more popular"
+          ],
+          "skill": "function",
+          "why": "The student is fourth on the waiting list, and two or three people usually drop out, so a place may open up. Costs are only the reason others leave."
+        },
+        {
+          "q": "What concern does the student have about the Osaka program?",
+          "opts": [
+            "She has learned a different language.",
+            "Its courses are not like those in Seoul.",
+            "She cannot apply before the deadline.",
+            "It has fewer places than the Seoul program."
+          ],
+          "skill": "detail",
+          "why": "She says, 'I've been studying Korean, not Japanese.' The coordinator answers that the classes are taught in English and that the courses are very similar."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "library",
+      "context": "Listen to an announcement in a university library.",
+      "voice": "au_f1",
+      "text": "Good morning, everyone. At eleven o'clock today, the library will hold a fire evacuation drill. When the alarm sounds, everyone must leave the building, even if you're in a group study room with the door closed. Please use the stairs only. The elevators will be switched off during the drill. Leave your bags and laptops where they are. Staff will lock the doors behind us, and nothing will be touched. Once you're outside, please gather on the lawn in front of the Arts Building, where staff will check that every floor is empty. The whole drill should take about fifteen minutes.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To prepare people for a practice evacuation",
+            "To report that the library's alarm is broken",
+            "To explain new rules for the group study rooms",
+            "To announce that the library will close early"
+          ],
+          "skill": "purpose",
+          "why": "The speaker announces a fire evacuation drill at eleven o'clock and explains what people must do. The library reopens after about fifteen minutes."
+        },
+        {
+          "q": "What should people do with their belongings during the drill?",
+          "opts": [
+            "Leave them in the library",
+            "Take them to the lawn",
+            "Give them to a staff member",
+            "Lock them in a study room"
+          ],
+          "skill": "detail",
+          "why": "The speaker says, 'Leave your bags and laptops where they are,' and explains that staff will lock the doors and nothing will be touched."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "transport",
+      "context": "Listen to an announcement on a campus shuttle bus.",
+      "voice": "us_m2",
+      "text": "Morning, folks. Quick reminder from the transport office. Your shuttle passes for this term run out at the end of this week. To keep riding after that, you need to renew online by Sunday at midnight. If you don't, your card won't scan on Monday morning, and you'll have to pay the cash fare, two dollars fifty each way, until your new pass is processed. And that can take up to three working days. Renewing is free for full-time students, so there's really no reason to wait. OK, next stop, Science Park.",
+      "questions": [
+        {
+          "q": "What will happen to riders who do not renew by Sunday?",
+          "opts": [
+            "They will have to pay for each ride for a few days.",
+            "They will lose their shuttle pass for the whole term.",
+            "They will have to renew in person at the office.",
+            "They will be charged a fee to process a new pass."
+          ],
+          "skill": "detail",
+          "why": "Their cards will not scan, and they will pay the cash fare 'until your new pass is processed', which can take up to three working days."
+        },
+        {
+          "q": "What can be inferred about part-time students?",
+          "opts": [
+            "They may have to pay to renew their passes.",
+            "They cannot use the shuttle on weekends.",
+            "They must renew their passes at the office.",
+            "They will be allowed to renew after Sunday."
+          ],
+          "skill": "inference",
+          "why": "The driver says renewing is free 'for full-time students', which suggests that it may not be free for others. Nothing else is said about part-time students."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student residence",
+      "context": "Listen to an announcement in a student residence.",
+      "voice": "uk_m1",
+      "text": "Hello, Kestrel House residents. The laundry room in the basement will be closed from tomorrow, Wednesday, until Saturday morning, while new washing machines and dryers are put in. In the meantime, you're welcome to use the laundry room in Larch House, just across the courtyard. Your residence key card will open the door there between eight in the morning and ten at night. Please collect your clothes as soon as they're done, because Larch House residents will need the machines too. And here's the good news: the new machines take payment through the campus app, so you won't need coins anymore.",
+      "questions": [
+        {
+          "q": "Why is the laundry room in Kestrel House closing?",
+          "opts": [
+            "Its equipment is being replaced.",
+            "It is being moved to the basement.",
+            "Its door will not open with key cards.",
+            "It is needed by Larch House residents."
+          ],
+          "skill": "detail",
+          "why": "The room is closed 'while new washing machines and dryers are put in'. It is already in the basement, and it is Larch House's room that residents will share."
+        },
+        {
+          "q": "What will be different when the Kestrel House laundry room reopens?",
+          "opts": [
+            "Residents will pay without using coins.",
+            "Residents will need a key card to enter.",
+            "The room will be open until ten at night.",
+            "Larch House residents will be able to use it."
+          ],
+          "skill": "detail",
+          "why": "The new machines 'take payment through the campus app, so you won't need coins anymore'. The key card and the hours describe access to Larch House."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "physics", "title": "The Swing of a Pendulum",
+      "context": "Listen to part of a talk in a physics class.",
+      "voice": "us_m2",
+      "text": "OK, today let's look at something that seems really simple: a pendulum. That's just a weight hanging from a string or a rod that swings back and forth. Now, a question for you. If I hang a heavy metal ball and a light plastic ball from strings of the same length and let them swing, which one swings faster? Most people guess the heavy one. But actually, they take the same amount of time. The time for one complete swing, what we call the period, doesn't depend on the weight at all. What it does depend on is the length of the string. A longer pendulum swings more slowly, and a shorter one swings faster. There's a famous story that Galileo noticed this as a young man while watching a lamp swing in a cathedral. Historians aren't sure that really happened, but he certainly studied pendulums carefully. And here's another surprising thing. A pendulum takes almost the same time for each swing whether it moves a long way or a short way. Oh, I should be careful here. That's only true for fairly small swings. With really big ones, it doesn't quite hold. Anyway, this steady rhythm is exactly what made pendulums so useful for keeping time. In the sixteen fifties, the Dutch scientist Christiaan Huygens built one of the first pendulum clocks, and it was far more accurate than the clocks that came before it.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What controls a pendulum's speed, and why that matters",
+            "How Galileo designed the first accurate clocks in a cathedral",
+            "Why heavy objects fall faster than light ones in most experiments",
+            "How the length of a string changes the weight of a pendulum"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that the period depends on length, not weight, and that the steady rhythm made pendulums useful for clocks. Huygens, not Galileo, built an early pendulum clock."
+        },
+        {
+          "q": "According to the professor, what determines how long one swing takes?",
+          "opts": [
+            "The length of the string",
+            "The weight of the ball",
+            "The material of the ball",
+            "The distance it is pulled back"
+          ],
+          "skill": "detail",
+          "why": "'What it does depend on is the length of the string.' The professor says the period does not depend on weight, and for small swings it hardly depends on the distance either."
+        },
+        {
+          "q": "What is the professor's attitude toward the story about Galileo and the lamp?",
+          "opts": [
+            "He is not sure it is true.",
+            "He thinks it is clearly false.",
+            "He believes it is well documented.",
+            "He finds it hard to understand."
+          ],
+          "skill": "attitude",
+          "why": "He says 'historians aren't sure that really happened', while adding that Galileo did study pendulums. He neither rejects nor fully accepts the story."
+        },
+        {
+          "q": "What can be inferred about a pendulum clock whose swings slowly become smaller?",
+          "opts": [
+            "It would still keep fairly accurate time.",
+            "It would gradually begin to run faster.",
+            "It would stop working within a few hours.",
+            "It would need a heavier weight to be accurate."
+          ],
+          "skill": "inference",
+          "why": "Each small swing takes almost the same time whether the pendulum moves a long or short way, so smaller swings would not change the clock's timing much. Weight does not affect the period."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "environmental science", "title": "Fishing Without Running Out",
+      "context": "Listen to part of a talk in an environmental science class.",
+      "voice": "uk_f1",
+      "text": "Today I want to talk about fishing, and in particular, how we can catch fish without running out of them. The basic idea is fairly simple. Think of a fish population as money in a savings account. If you only spend the interest, the account lasts forever. But if you start spending the savings themselves, the account shrinks, and every year there's less interest to spend. With fish, the interest is the new fish that are born and grow each year. Sustainable fishing means taking no more than that. So how do governments try to manage this? One common tool is a quota, a limit on the total amount of fish that boats can catch in a season. Another is rules about the size of the holes in fishing nets. If the holes are big enough, young fish can swim through and survive long enough to reproduce. Now, does this always work? Unfortunately, no. A well-known example is the cod fishery off the coast of Newfoundland, in Canada. For many years, catches were too high, and in nineteen ninety-two the cod had become so scarce that the government closed the fishery completely. Thousands of people lost their jobs. And here's what surprised many scientists. Even after fishing stopped, the cod were very slow to come back. Actually, I should say, they're still nowhere near their old numbers. So the lesson is that it's much easier to protect a population than to rebuild one.",
+      "questions": [
+        {
+          "q": "What is the main topic of the talk?",
+          "opts": [
+            "How to keep fish stocks from running out, and why it matters",
+            "Why cod is the most valuable fish caught off the coast of Canada",
+            "How fishing boats use modern equipment to find large groups of fish",
+            "Why governments should close every fishery for a few years"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains sustainable fishing, describes quotas and net rules, and uses the Newfoundland cod collapse to show what happens when catches are too high."
+        },
+        {
+          "q": "Why does the professor talk about a savings account?",
+          "opts": [
+            "To explain the idea of taking only what is replaced",
+            "To show how much money the fishing industry earns",
+            "To describe how fishing families plan for the future",
+            "To compare the price of fish with the cost of a boat"
+          ],
+          "skill": "function",
+          "why": "Spending only the interest keeps an account going, just as catching only the new fish each year keeps a population going. The comparison makes the idea of sustainability clear."
+        },
+        {
+          "q": "According to the professor, what is the purpose of rules about fishing nets?",
+          "opts": [
+            "To let young fish escape so they can breed",
+            "To limit the total weight that boats can catch",
+            "To stop boats from catching the wrong species",
+            "To make nets stronger so that fewer are lost"
+          ],
+          "skill": "detail",
+          "why": "If the holes are big enough, 'young fish can swim through and survive long enough to reproduce'. A limit on the total catch is a quota, a different tool."
+        },
+        {
+          "q": "What does the professor imply with the example of the Newfoundland cod?",
+          "opts": [
+            "Preventing overfishing is better than repairing the damage later.",
+            "Closing a fishery usually brings fish numbers back within a few years.",
+            "Quotas are less effective than rules about the size of fishing nets.",
+            "The loss of jobs was more serious than the loss of the fish."
+          ],
+          "skill": "inference",
+          "why": "Even after fishing stopped, the cod are 'still nowhere near their old numbers', and she concludes that 'it's much easier to protect a population than to rebuild one'."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "When is the history assignment due?",
+      "opts": ["Next Monday, I think.", "It's a reading assignment.", "Yes, I've finished it.", "In the blue folder."],
+      "skill": "purpose",
+      "why": "'When' asks for a time. Only 'Next Monday' gives one; the others describe the assignment or its location."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "shopping",
+      "text": "Where did you find that winter jacket?",
+      "opts": ["At the sports store downtown.", "Last spring, I think.", "It was about sixty dollars.", "Yes, it's new."],
+      "skill": "purpose",
+      "why": "'Where' asks for a place. The correct reply names a store; the others give a time, a price, or a yes-or-no answer."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday requests",
+      "text": "Could you turn your speaker down? I'm trying to study.",
+      "opts": ["Oh, sorry. I'll use my headphones.", "I turned my essay in already.", "The speaker was really interesting.", "The study room is down the hall."],
+      "skill": "purpose",
+      "why": "This is a polite request to make the sound quieter. Apologizing and offering to use headphones is the natural reply. The others misuse 'turn', 'speaker', 'study' and 'down'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classes",
+      "text": "Who's teaching the history course this term?",
+      "opts": ["A new professor, Doctor Patel.", "It's on Tuesdays and Fridays.", "Yes, I took it last term.", "In Room four, I think."],
+      "skill": "purpose",
+      "why": "'Who' asks about a person. Only the first reply names one; the others give a day, a room, or a yes-or-no answer."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "making plans",
+      "text": "Do you want to sit inside or outside?",
+      "opts": ["Inside, please. It's a bit cold.", "Yes, I do.", "I sat there yesterday.", "Next to the library."],
+      "skill": "inference",
+      "why": "The question offers two choices, so 'Yes, I do' does not answer it. The correct reply chooses one and gives a reason."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "small talk",
+      "text": "I'm so sorry I'm late.",
+      "opts": ["Don't worry. We just started.", "Yes, it's very late now.", "I'm sorry to hear that.", "I'll be there at eight."],
+      "skill": "purpose",
+      "why": "The speaker is apologizing. 'Don't worry' accepts the apology and explains that nothing important was missed."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "events",
+      "text": "How much is a ticket for the concert?",
+      "opts": ["Ten dollars for students.", "It starts at seven.", "Two tickets, please.", "It's a great band."],
+      "skill": "purpose",
+      "why": "'How much' asks for a price. Only 'Ten dollars for students' gives one."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "directions",
+      "text": "Can you help me find the chemistry building?",
+      "opts": ["Sure. I'm going that way.", "Chemistry is a hard subject.", "I found it on the floor.", "It's made of red brick."],
+      "skill": "purpose",
+      "why": "The speaker is asking for help with directions. Offering to walk the same way answers the request; the others only repeat 'chemistry', 'find' or 'building'."
+    },
+    {
+      "type": "conversation", "topic": "study group",
+      "context": "Listen to a conversation between two students in a study group.",
+      "turns": [
+        { "voice": "us_f2", "text": "I tried to book a study room for Sunday, but they're all taken." },
+        { "voice": "uk_m1", "text": "All of them? There are about ten rooms." },
+        { "voice": "us_f2", "text": "I know. It's exam week, so everyone wants one. I put our names on the waiting list, though." },
+        { "voice": "uk_m1", "text": "What number are we?" },
+        { "voice": "us_f2", "text": "Sixth. So I wouldn't count on it." },
+        { "voice": "uk_m1", "text": "Hmm. We could meet at my flat, but my flatmates are having friends over on Sunday." },
+        { "voice": "us_f2", "text": "What about the café on Elm Street? It's quiet in the morning." },
+        { "voice": "uk_m1", "text": "Good idea. Let's meet there at nine, before it gets busy." },
+        { "voice": "us_f2", "text": "OK. And if a room becomes free, I'll text everyone." }
+      ],
+      "questions": [
+        {
+          "q": "What is the students' problem?",
+          "opts": [
+            "No study rooms are available on Sunday.",
+            "The café on Elm Street is closed on Sunday.",
+            "Their study group has too many members.",
+            "They missed the waiting list for a room."
+          ],
+          "skill": "main_idea",
+          "why": "The woman says all the study rooms are taken for Sunday. She did put their names on the waiting list, but they are sixth."
+        },
+        {
+          "q": "What do the students decide to do?",
+          "opts": [
+            "Meet at a café early in the day",
+            "Study at the man's flat on Sunday",
+            "Wait at the library for a free room",
+            "Change their meeting to another day"
+          ],
+          "skill": "detail",
+          "why": "The man agrees to the woman's idea: 'Let's meet there at nine, before it gets busy.' His flat is not possible because of his flatmates' guests."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study group",
+      "context": "Listen to a conversation between two students in a study group.",
+      "turns": [
+        { "voice": "us_m2", "text": "Uh-oh. My laptop won't turn on. I think the battery's dead." },
+        { "voice": "au_f1", "text": "Did you bring your charger?" },
+        { "voice": "us_m2", "text": "No, I left it at home. And all our flashcards are on it." },
+        { "voice": "au_f1", "text": "Wait, didn't you put them in the shared folder last night?" },
+        { "voice": "us_m2", "text": "I meant to, but I'm not sure I did." },
+        { "voice": "au_f1", "text": "Let me check on my phone. Yes, here they are. The file's from eleven last night." },
+        { "voice": "us_m2", "text": "Oh, good. So we only lost the cards I added this morning. That's just a few." },
+        { "voice": "au_f1", "text": "We can make those again together. Let's use my tablet for now." }
+      ],
+      "questions": [
+        {
+          "q": "What problem does the man have?",
+          "opts": [
+            "His computer has no power.",
+            "He forgot to make the flashcards.",
+            "He cannot find the shared folder.",
+            "His phone is not working."
+          ],
+          "skill": "main_idea",
+          "why": "His laptop 'won't turn on' because the battery is dead, and he left his charger at home."
+        },
+        {
+          "q": "What does the woman find out?",
+          "opts": [
+            "Most of the flashcards were saved online.",
+            "The man's charger is in her bag.",
+            "All of this morning's cards were saved.",
+            "The tablet has a copy of every file."
+          ],
+          "skill": "detail",
+          "why": "She finds the flashcards in the shared folder, saved at eleven the night before. Only the few cards added this morning are lost."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "exams",
+      "context": "Listen to an announcement at the beginning of an exam in a computer lab.",
+      "voice": "us_f1",
+      "text": "Good morning, everyone. Today's exam is on the computers, so please listen carefully. First, log in with your student number and the password on the card next to your keyboard. Don't open any other programs or websites, because the system records everything you do. You'll have ninety minutes, and a clock in the corner of the screen shows how much time is left. Your answers are saved automatically every minute. So if your computer freezes, don't restart it. Just raise your hand, and I'll move you to a spare computer. When you finish, click the submit button, and then you may leave quietly. Good luck.",
+      "questions": [
+        {
+          "q": "What should students do if their computer stops working?",
+          "opts": [
+            "Raise a hand and wait for help",
+            "Restart the computer right away",
+            "Write their answers on paper",
+            "Begin the exam again from the start"
+          ],
+          "skill": "detail",
+          "why": "The speaker says, 'don't restart it. Just raise your hand, and I'll move you to a spare computer.'"
+        },
+        {
+          "q": "Why don't students need to worry about losing their answers?",
+          "opts": [
+            "The answers are saved every minute.",
+            "The teacher keeps a paper copy.",
+            "The exam has no time limit.",
+            "They can take the exam again later."
+          ],
+          "skill": "detail",
+          "why": "'Your answers are saved automatically every minute.' The exam lasts ninety minutes, so it does have a time limit."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "laboratory safety",
+      "context": "Listen to a voicemail message from a department office.",
+      "voice": "au_f1",
+      "text": "Hi, this is Ingrid from the Biology Department office, calling for Sofia Marquez. You're signed up for your first lab session next Tuesday. Before you can go into the lab, you need to finish the online safety training and bring the printed certificate with you. Also, please remember that long hair must be tied back, and you need to wear closed shoes. Sandals aren't allowed. If you don't have safety glasses, you can borrow a pair from our office. Call us back if you have any questions. Thanks, and see you next week.",
+      "questions": [
+        {
+          "q": "Why is the woman calling Sofia?",
+          "opts": [
+            "To explain what she needs before her first lab",
+            "To tell her that her lab session has moved",
+            "To ask her to return some safety glasses",
+            "To invite her to give a safety training course"
+          ],
+          "skill": "purpose",
+          "why": "Ingrid explains what Sofia must do and wear before her first lab session next Tuesday. The session has not changed."
+        },
+        {
+          "q": "What must Sofia bring to the lab?",
+          "opts": [
+            "A paper showing she completed the training",
+            "Her own pair of safety glasses",
+            "A pair of sandals to change into",
+            "A form signed by the department"
+          ],
+          "skill": "detail",
+          "why": "She must 'bring the printed certificate' from the online safety training. Safety glasses can be borrowed, and sandals are not allowed."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday requests",
+      "text": "I could really use a hand with these chairs, if you've got a minute.",
+      "opts": ["Sure. Where do they need to go?", "I bought chairs like those last year.", "Yes, it's a minute past ten.", "My hand's much better now."],
+      "skill": "purpose",
+      "why": "'I could really use a hand' is an indirect request for help. Agreeing and asking where to move the chairs answers it. 'Hand' and 'minute' are not meant literally."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "transport",
+      "text": "I wouldn't count on the bus being on time in this weather.",
+      "opts": ["Then I'd better leave a bit earlier.", "I counted three buses this morning.", "The weather report is on at six.", "Good, then I won't be late."],
+      "skill": "inference",
+      "why": "'I wouldn't count on it' is a warning that the bus will probably be late. Leaving earlier is the sensible response. 'Then I won't be late' misunderstands the warning."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "coursework",
+      "text": "So much for finishing the report early.",
+      "opts": ["Why? Did something come up?", "Thanks so much for finishing it.", "Yes, it's much too early.", "The report has so much detail."],
+      "skill": "inference",
+      "why": "'So much for...' means a plan has failed. Asking what went wrong responds to that meaning. Thanking the speaker wrongly assumes the report is finished."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "You might want to double-check those figures before you send the report off.",
+      "opts": ["Good idea. I did them in a hurry.", "Sure, I'll send off two copies.", "I already checked out the book.", "The figures are on the last page."],
+      "skill": "inference",
+      "why": "'You might want to...' is a polite suggestion that there may be mistakes. Agreeing and admitting the work was rushed responds to it. The others play on 'send off', 'check' and 'figures'."
+    },
+    {
+      "type": "conversation", "topic": "housing",
+      "context": "Listen to a telephone conversation between a tenant and her landlord.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hi, Graham, it's Mei from apartment six. Sorry to bother you on a weekend, but the heating's on the blink again." },
+        { "voice": "us_m2", "text": "Again? I had someone look at that boiler just last month." },
+        { "voice": "au_f1", "text": "I know. It runs for about ten minutes, then cuts out. It's freezing in here at night." },
+        { "voice": "us_m2", "text": "Right. The trouble is, the repair company doesn't come out on weekends unless it's an emergency, and then they charge double." },
+        { "voice": "au_f1", "text": "Well, it's supposed to go below zero tonight. I'd say that counts." },
+        { "voice": "us_m2", "text": "Fair enough. Tell you what. I'll drop off a couple of electric heaters this afternoon to tide you over, and I'll have them replace the whole unit instead of patching it up again." },
+        { "voice": "au_f1", "text": "That'd be great. Patching it clearly isn't working." },
+        { "voice": "us_m2", "text": "Agreed. I'll be round at about three." }
+      ],
+      "questions": [
+        {
+          "q": "What does the woman imply when she says, \"I'd say that counts\"?",
+          "opts": [
+            "The cold weather makes the problem urgent.",
+            "The landlord should pay her for the repairs.",
+            "The boiler has broken down several times.",
+            "She is willing to wait until next week."
+          ],
+          "skill": "inference",
+          "why": "The landlord says the company comes on weekends only for an emergency. She replies that temperatures will fall below zero, meaning the situation is an emergency."
+        },
+        {
+          "q": "What does the landlord decide to do about the heating system?",
+          "opts": [
+            "Have it replaced rather than repaired",
+            "Ask the company to come next month",
+            "Fix it himself later that afternoon",
+            "Turn it off until the weather improves"
+          ],
+          "skill": "detail",
+          "why": "He says he will have the company 'replace the whole unit instead of patching it up again'. In the afternoon he will only bring electric heaters."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "shared kitchen",
+      "context": "Listen to a conversation between two students in a residence kitchen.",
+      "turns": [
+        { "voice": "us_m1", "text": "Have you seen my blue pot? The big heavy one. I left it on the drying rack last night." },
+        { "voice": "uk_f1", "text": "Oh. I think Oscar from upstairs had it this morning. He was making soup for his study group." },
+        { "voice": "us_m1", "text": "He just took it? Without asking?" },
+        { "voice": "uk_f1", "text": "To be fair, he probably thought it belonged to the kitchen. Half the stuff in here is shared." },
+        { "voice": "us_m1", "text": "Well, that one definitely isn't. It was a present from my aunt." },
+        { "voice": "uk_f1", "text": "Maybe it's worth putting your name on your things. A bit of tape would do." },
+        { "voice": "us_m1", "text": "I suppose. But right now I need it back. I'm cooking dinner for six tonight." },
+        { "voice": "uk_f1", "text": "He's in room three twelve. Or I could lend you my wok in the meantime, if that helps." },
+        { "voice": "us_m1", "text": "Thanks, but nothing else is big enough. I'll go and knock on his door." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the woman say that half the things in the kitchen are shared?",
+          "opts": [
+            "To suggest Oscar did not know the pot was private",
+            "To complain that people leave too much in the kitchen",
+            "To explain why she borrowed the pot herself",
+            "To point out that the man should share his pot"
+          ],
+          "skill": "function",
+          "why": "She says 'to be fair, he probably thought it belonged to the kitchen', and the comment about shared items explains why Oscar might have made that mistake."
+        },
+        {
+          "q": "What will the man probably do next?",
+          "opts": [
+            "Go to Oscar's room to ask for his pot",
+            "Borrow the woman's wok to cook dinner",
+            "Put labels with his name on his things",
+            "Cancel the dinner he planned for tonight"
+          ],
+          "skill": "prediction",
+          "why": "He refuses the wok because 'nothing else is big enough' and says, 'I'll go and knock on his door.' Labeling his things is only something he may do later."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "geography", "title": "Making Land from Water",
+      "context": "Listen to part of a talk in a geography class.",
+      "voice": "uk_m1",
+      "text": "Right, let's turn to the Netherlands, a country that has, quite literally, made a large part of its own land. About a quarter of the country lies below sea level. So how is that possible? Well, the Dutch method is called the polder. First, you build a dike, a wall of earth, around a shallow lake or a marshy area. Then you pump the water out, and what's left is new, flat farmland. For centuries, the pumping was done by windmills. In fact, that's why so many of those famous Dutch windmills were built. Many of them weren't for grinding grain at all. They were for moving water. Later, steam pumps and then electric pumps took over. The biggest project came in the twentieth century. In nineteen thirty-two, a dam about thirty kilometers long closed off a large inland sea, and parts of it were drained over the following decades. One of the new areas eventually became a whole new province, called Flevoland. But here's the catch. When you drain soft, wet soil, it dries out and shrinks, so the land slowly sinks even lower. That means the pumps can never stop. And interestingly, in recent years, Dutch planners have sometimes done the opposite of reclamation. They've given some land back to the rivers, so that floodwater has somewhere safe to go.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How the Dutch made new land, and the problems this caused",
+            "Why Dutch windmills were mainly built to grind grain for farmers",
+            "How the province of Flevoland became the center of Dutch farming",
+            "Why rising sea levels are forcing the Dutch to leave their farms"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains polders, pumping and the twentieth-century project, then describes sinking land and the recent decision to return some land to rivers."
+        },
+        {
+          "q": "According to the professor, what was the purpose of many Dutch windmills?",
+          "opts": [
+            "To pump water off the land",
+            "To grind grain for bread",
+            "To power steam engines",
+            "To build walls of earth"
+          ],
+          "skill": "detail",
+          "why": "He says many windmills 'weren't for grinding grain at all. They were for moving water.' Steam pumps later replaced them."
+        },
+        {
+          "q": "Why can the pumps in the polders never stop?",
+          "opts": [
+            "Drained soil shrinks, so the land keeps getting lower.",
+            "The dikes slowly let seawater flow back into the fields.",
+            "Farmers need more water for their crops every year.",
+            "Heavy rain falls in the Netherlands throughout the year."
+          ],
+          "skill": "relationship",
+          "why": "When soft, wet soil is drained, 'it dries out and shrinks, so the land slowly sinks even lower. That means the pumps can never stop.'"
+        },
+        {
+          "q": "What does the professor suggest about giving land back to the rivers?",
+          "opts": [
+            "Reclaiming more land is not always the safest choice.",
+            "The Dutch can no longer afford to buy and run new pumps.",
+            "The old polders have become too low to farm.",
+            "Flevoland will soon be returned to the sea."
+          ],
+          "skill": "inference",
+          "why": "Planners now sometimes do 'the opposite of reclamation' so that floodwater 'has somewhere safe to go', which implies that creating ever more land can increase flood risk."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "literature", "title": "More Than Seventeen Syllables",
+      "context": "Listen to part of a talk in a literature class.",
+      "voice": "au_f1",
+      "text": "OK, let's move on to haiku. Most of you probably learned at school that a haiku is a poem of three lines with five, seven and five syllables. Well, that's sort of right, but it misses a lot. For one thing, Japanese poets weren't counting syllables in the English sense. They counted sound units, which are generally shorter. So a seventeen-syllable poem in English actually holds quite a bit more than a traditional Japanese haiku does. That's why many people who write haiku in English today don't bother with the five, seven, five pattern at all. They just aim for something very brief. So what matters more than counting? Two things, really. First, a traditional haiku includes a seasonal word, something that tells you the time of year. Cherry blossoms suggest spring, for example, and falling leaves suggest autumn. Second, a haiku usually places two images side by side, with a kind of pause or cut between them, and lets the reader feel the connection. The most famous example is by Matsuo Basho, from the sixteen hundreds. In translation, it goes roughly like this: an old pond, a frog jumps in, the sound of water. Notice that Basho doesn't tell you what to feel. There's the stillness of the pond, then this sudden small sound, and the meaning lives in the gap between them. Honestly, that's much harder to write than it looks. Your task this week is to try three of your own.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Features of haiku that matter more than counting syllables",
+            "The life of a famous Japanese poet from the sixteen hundreds",
+            "Why haiku written in English are better than Japanese haiku",
+            "How to translate Japanese poems into English accurately"
+          ],
+          "skill": "main_idea",
+          "why": "The professor says the syllable rule 'misses a lot' and then explains the seasonal word and the two images with a pause. Basho is used only as an example."
+        },
+        {
+          "q": "According to the professor, why do many English writers ignore the five, seven, five pattern?",
+          "opts": [
+            "English syllables carry more than Japanese sound units do.",
+            "English has too few words that fit a short line.",
+            "Japanese poets themselves stopped using the pattern long ago.",
+            "Readers of English find the pattern hard to hear."
+          ],
+          "skill": "detail",
+          "why": "Japanese sound units are shorter, so a seventeen-syllable English poem 'holds quite a bit more'. Writers therefore just aim for something very brief."
+        },
+        {
+          "q": "Why does the professor discuss Basho's poem about a frog?",
+          "opts": [
+            "To show how two images placed together create meaning",
+            "To compare a Japanese haiku with an English one",
+            "To prove that Basho counted syllables very carefully",
+            "To explain why haiku are usually about animals"
+          ],
+          "skill": "function",
+          "why": "She points out the stillness of the pond and the sudden sound, and says 'the meaning lives in the gap between them', which illustrates her second point about two images."
+        },
+        {
+          "q": "What is the professor's attitude toward the definition of haiku that students learned at school?",
+          "opts": [
+            "She considers it incomplete rather than completely wrong.",
+            "She thinks it is the best way to begin writing haiku.",
+            "She believes it should never be taught to students.",
+            "She thinks it is accurate for English but not Japanese."
+          ],
+          "skill": "attitude",
+          "why": "She says the definition is 'sort of right, but it misses a lot', which shows she sees it as partly correct but incomplete."
+        }
+      ]
+    }
+  ]
+}

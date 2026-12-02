@@ -1,0 +1,803 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "volunteering",
+      "text": "You're still up for running the club stall at the fair on Saturday, right?",
+      "opts": ["Wouldn't miss it. What time do you need me?", "I ran past the fair on my way home.", "The tickets were a bit overpriced, honestly.", "Yes, it's up on the top shelf."],
+      "skill": "inference",
+      "why": "'Still up for' asks whether the listener is still willing to take part. The fitting reply confirms with enthusiasm and asks a practical question. The others play on 'running' and 'up', or comment on prices."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "applications",
+      "text": "Would you mind casting an eye over my cover letter before I send it?",
+      "opts": ["Send it over and I'll go through it tonight.", "I cast my vote in the morning.", "My eyes are tired from all that reading, too.", "The cover got torn on the way here."],
+      "skill": "purpose",
+      "why": "To 'cast an eye over' something is to read it quickly and check it. The correct reply agrees to read the letter. The distractors take 'cast', 'eye' and 'cover' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "small talk",
+      "text": "Funny, I always had you down as more of a morning person.",
+      "opts": ["Not since I started closing at the café.", "I'll write it down in my planner, then.", "Good morning to you too, Priya.", "It was hilarious, wasn't it?"],
+      "skill": "inference",
+      "why": "To 'have someone down as' something is to assume that is their character. The speaker is surprised the listener is not an early riser, and the reply explains why that has changed. 'Funny' here means 'strange', not 'amusing'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus facilities",
+      "text": "Don't tell me the photocopier on this floor is out of paper again.",
+      "opts": ["Afraid so. I've already let the office know.", "Don't worry, I won't tell a soul.", "It copied all forty pages perfectly.", "Again? I only read it last week."],
+      "skill": "inference",
+      "why": "'Don't tell me...' expresses annoyed expectation, not a request for secrecy. The correct reply confirms the bad news and says what has been done. One distractor confuses 'paper' with a newspaper."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "research",
+      "text": "Hold your horses. We haven't actually been awarded the grant yet.",
+      "opts": ["Fair point. I'll hold off on booking flights.", "Sure, I'll hold the door for you.", "I picked it up from the front office this morning.", "Yes, they awarded it to us last week."],
+      "skill": "purpose",
+      "why": "'Hold your horses' warns against acting too early. The reply accepts the warning by postponing a booking. Saying the grant was awarded contradicts the speaker."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "campus food",
+      "text": "I'd steer clear of the lasagna today, if I were you.",
+      "opts": ["Thanks for the tip. Soup it is, then.", "You steer and I'll read the map.", "Were you there when they made it?", "It's written clearly on the board."],
+      "skill": "inference",
+      "why": "To 'steer clear of' something is to avoid it, so the speaker is warning the listener off a dish. The correct reply takes the advice and chooses something else. The others pick up 'steer', 'were' and 'clear'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "classes",
+      "text": "Honestly, that whole lecture went straight over my head.",
+      "opts": ["Same here. Shall we look over the slides at lunch?", "The projector was mounted far too high for anyone to see.", "It's in the lecture hall upstairs.", "I sat right at the back, I think."],
+      "skill": "inference",
+      "why": "Something that 'goes over your head' is too difficult to understand. The appropriate reply admits the same difficulty and suggests a way to deal with it. The projector reply treats the idiom literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "personal finance",
+      "text": "You couldn't spare a few minutes to look over my budget, could you?",
+      "opts": ["Sure, as long as we're done by two.", "I spent every last minute on it.", "No, the budget has been spared.", "Yes, I looked it over yesterday."],
+      "skill": "purpose",
+      "why": "The negative question with a tag is a polite request for help. The correct reply agrees but sets a time limit. The others reuse 'spare', 'spent' and 'look over' in ways that do not answer the request."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "housing",
+      "text": "I'm not sure the landlord is going to see it quite that way.",
+      "opts": ["Then let's get it in writing before we ask him.", "He can see it from his front window.", "That's the way to the landlord's office.", "No, I'm sure I left it over there."],
+      "skill": "inference",
+      "why": "'See it that way' means agree with a point of view. The speaker expects the landlord to disagree, so the sensible reply suggests a careful next step. The distractors take 'see' and 'way' literally."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "coursework",
+      "text": "So much for an early night. They've added two more chapters to the reading.",
+      "opts": ["Typical. There goes my evening as well.", "Thanks so much, that's very kind of you.", "I had an early night too, actually.", "Chapter two is easily the longest."],
+      "skill": "inference",
+      "why": "'So much for...' signals that a plan has been ruined. The fitting reply shares the frustration. Thanking the speaker misreads 'so much', and the chapter reply echoes 'two'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "exams",
+      "text": "You might want to double-check the room. They've been known to move these exams.",
+      "opts": ["Good call. I'll look at the portal before I leave.", "It's a double room, as far as I know.", "Yes, I moved in at the very start of last year, actually.", "That exam is known to be really tough."],
+      "skill": "purpose",
+      "why": "The speaker is giving friendly advice to confirm the exam location. The correct reply accepts it and says how. The distractors reuse 'double', 'move' and 'known'."
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank clerk.",
+      "turns": [
+        { "voice": "au_f1", "text": "Hi. I paid in a check from my aunt at the machine on Monday, and the money still hasn't turned up in my account." },
+        { "voice": "us_m2", "text": "Let me take a look. Have you got the receipt from the machine?" },
+        { "voice": "au_f1", "text": "Somewhere. Hang on. Here it is." },
+        { "voice": "us_m2", "text": "Okay, I see what's happened. The check was scanned, but it's been flagged, because the amount in words doesn't match the amount in numbers." },
+        { "voice": "au_f1", "text": "You're joking. She wrote three hundred in numbers, and, oh. She's written thirty in words." },
+        { "voice": "us_m2", "text": "That'll be it. So we can only credit the lower amount, or you could ask her for a new check." },
+        { "voice": "au_f1", "text": "She lives in Perth, though. A new one would take a week to get here." },
+        { "voice": "us_m2", "text": "Then she could simply transfer the money online. It'd be with you by tomorrow." },
+        { "voice": "au_f1", "text": "Good thinking. And what happens to the original check?" },
+        { "voice": "us_m2", "text": "We'll cancel it here, so it can't be paid in twice." }
+      ],
+      "questions": [
+        {
+          "q": "Why has the money not appeared in the customer's account?",
+          "opts": [
+            "The check states two different amounts.",
+            "The machine failed to scan the check.",
+            "The check was sent from another country.",
+            "The receipt from the machine was lost."
+          ],
+          "skill": "detail",
+          "why": "The check was flagged because 'the amount in words doesn't match the amount in numbers': three hundred against thirty. It was scanned, and the receipt is found."
+        },
+        {
+          "q": "What will the customer most likely do?",
+          "opts": [
+            "Ask her aunt to send the money electronically",
+            "Accept the lower amount written on the check",
+            "Wait for her aunt to mail a corrected check",
+            "Pay the original check in again at the desk"
+          ],
+          "skill": "prediction",
+          "why": "A new check would take a week, and she calls the clerk's suggestion of an online transfer 'good thinking'. The original check will be cancelled, so it cannot be paid in again."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "community garden",
+      "context": "Listen to a conversation between two roommates.",
+      "turns": [
+        { "voice": "us_m2", "text": "Bad news about the garden. All forty plots are taken, and we're twelfth on the waiting list." },
+        { "voice": "uk_f1", "text": "Twelfth? We'll be lucky to get a plot before the summer's over." },
+        { "voice": "us_m2", "text": "That's what I thought. Although the coordinator did mention something about shared plots." },
+        { "voice": "uk_f1", "text": "Shared with whom?" },
+        { "voice": "us_m2", "text": "Some of the older members can't manage a whole plot anymore, so they take on a partner. You do the heavy digging, and they show you the ropes." },
+        { "voice": "uk_f1", "text": "Honestly, that's better than what we were after. Neither of us knows the first thing about growing tomatoes." },
+        { "voice": "us_m2", "text": "True. The catch is that you have to attend an orientation on Saturday morning." },
+        { "voice": "uk_f1", "text": "I'm working Saturday. Could you go for both of us?" },
+        { "voice": "us_m2", "text": "I'll ask whether one of us is enough. If not, we just stay on the list." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the woman think a shared plot would suit them?",
+          "opts": [
+            "They could learn from someone who knows how to garden.",
+            "They would move up the waiting list more quickly.",
+            "They would not have to do any of the heavy digging.",
+            "They could avoid going to the Saturday orientation."
+          ],
+          "skill": "inference",
+          "why": "She says it is better than what they wanted because 'neither of us knows the first thing about growing tomatoes', and the older partners 'show you the ropes'. The newcomers are the ones who dig."
+        },
+        {
+          "q": "What does the man say he will do?",
+          "opts": [
+            "Find out whether one person can attend for both of them",
+            "Take the woman's place at work on Saturday morning",
+            "Ask to be moved further up the waiting list",
+            "Offer to share his plot with an older member"
+          ],
+          "skill": "detail",
+          "why": "He says, 'I'll ask whether one of us is enough', meaning whether he alone can go to the orientation; otherwise they stay on the list."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "careers",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "us_f1", "text": "I've more or less decided to skip the summer internship and take extra courses instead. I'd like to graduate a term early." },
+        { "voice": "au_m1", "text": "That's a reasonable plan. Can I ask what's behind the hurry?" },
+        { "voice": "us_f1", "text": "Money, mostly. Every extra term is another four months of rent." },
+        { "voice": "au_m1", "text": "Understood. You do know the engineering firms on our list pay their interns, though? Some of them pretty well." },
+        { "voice": "us_f1", "text": "Seriously? I assumed they were unpaid, like the one my brother did." },
+        { "voice": "au_m1", "text": "Not in your field. And a couple of them provide housing on top of that." },
+        { "voice": "us_f1", "text": "Huh. So I could actually come out of the summer with savings." },
+        { "voice": "au_m1", "text": "Quite possibly. And an internship often turns into a job offer, which a summer course won't." },
+        { "voice": "us_f1", "text": "Okay, that changes things. When do applications close?" },
+        { "voice": "au_m1", "text": "End of the month. I'd get started on a cover letter this week." }
+      ],
+      "questions": [
+        {
+          "q": "Why was the student planning to skip the internship?",
+          "opts": [
+            "She wanted to cut down on her living costs.",
+            "She had been told the firms were not hiring.",
+            "Her brother had advised her against it.",
+            "She needed extra courses to meet a requirement."
+          ],
+          "skill": "detail",
+          "why": "She wants to finish early because 'every extra term is another four months of rent'. Her brother is mentioned only as someone whose internship was unpaid."
+        },
+        {
+          "q": "What led the student to change her mind?",
+          "opts": [
+            "Learning that she had been wrong about the pay",
+            "Discovering that summer courses were full",
+            "Hearing that her brother found a job that way",
+            "Realizing the deadline was later than she thought"
+          ],
+          "skill": "inference",
+          "why": "She had 'assumed they were unpaid', and the counselor tells her the firms pay and sometimes provide housing, so she could save money. That is when she says 'that changes things'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "thesis submission",
+      "context": "Listen to a voicemail message from a department office.",
+      "voice": "uk_m1",
+      "text": "Hello, this message is for everyone in the history honors program. It's Graham from the department office. Ahead of Friday's deadline, here's how to submit your thesis, step by step, because the process has changed. First, upload your final version to the online portal as one single file, not chapter by chapter. Second, wait for the confirmation email. That can take up to an hour, and please don't print anything until you've received it. Third, bring one bound copy, together with a printout of that email, to room three twelve. Your supervisor no longer has to sign anything in person. We'll contact them ourselves. Any questions, give me a ring back.",
+      "questions": [
+        {
+          "q": "What should students do before printing their thesis?",
+          "opts": [
+            "Wait until the confirmation email arrives",
+            "Ask their supervisor to approve the file",
+            "Bring each chapter to room three twelve",
+            "Call the office to check the deadline"
+          ],
+          "skill": "detail",
+          "why": "Graham asks students not to print anything until they have received the confirmation email. The office, not the student, now contacts supervisors."
+        },
+        {
+          "q": "What does the speaker imply about supervisors' signatures?",
+          "opts": [
+            "Students no longer need to collect them.",
+            "They must be printed out with the email.",
+            "They have to reach the office by Friday.",
+            "They are now added through the portal."
+          ],
+          "skill": "inference",
+          "why": "He says supervisors no longer have to sign anything in person and that the office will contact them, so students do not have to obtain signatures themselves."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "career services",
+      "context": "Listen to a workshop leader at a university career center.",
+      "voice": "au_f1",
+      "text": "Okay, everyone, before we get into interview skills, a quick heads-up. The career center's online booking system went down this morning, and the tech team reckon it won't be back before Thursday at the earliest. So if you were planning to book a one-on-one résumé review after today's session, you won't be able to do that online. Instead, just add your name and email to the sheet that's going round, and one of the advisors will email you a time. And if you've already got an appointment this week, it still stands. You just won't get the usual reminder, so make a note of it somewhere. Right, let's get started.",
+      "questions": [
+        {
+          "q": "What should students who want a résumé review do?",
+          "opts": [
+            "Write their contact details on a sheet",
+            "Book a time online after Thursday",
+            "Email an advisor after the session",
+            "Ask the tech team for an appointment"
+          ],
+          "skill": "detail",
+          "why": "They should 'add your name and email to the sheet', and an advisor will email them a time. The advisor contacts them, not the other way round."
+        },
+        {
+          "q": "What does the speaker imply about students who already have an appointment this week?",
+          "opts": [
+            "They will have to remember it themselves.",
+            "They will need to book it again online.",
+            "Their appointment will be moved to Thursday.",
+            "They should sign the sheet to confirm it."
+          ],
+          "skill": "inference",
+          "why": "Existing appointments 'still stand', but there will be no reminder, so students should 'make a note of it somewhere'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "residence life",
+      "context": "Listen to an announcement over the loudspeaker in a residence hall.",
+      "voice": "us_m2",
+      "text": "Good evening, Fairview Hall. This is the residence office with a reminder that room condition forms are due by five p.m. this Friday. If you haven't done it yet, go through your room using the checklist, note any damage that was already there when you moved in, and drop the form in the box at the front desk. Here's why it matters. Any damage that isn't listed on your form will be treated as new when you move out, and the cost of repairing it will come out of your deposit. Late forms won't be accepted, no exceptions. If you've lost yours, spare copies are at the desk.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To remind residents to hand in a form before a deadline",
+            "To explain how the residence office repairs damage",
+            "To warn residents about damage found in some rooms",
+            "To tell residents that deposits are being increased"
+          ],
+          "skill": "purpose",
+          "why": "The message is 'a reminder that room condition forms are due' on Friday, with an explanation of why they matter."
+        },
+        {
+          "q": "A resident's desk was already scratched when she moved in, but she does not submit a form. What will probably happen?",
+          "opts": [
+            "She may have to pay for damage she did not cause.",
+            "She will be allowed to hand the form in late.",
+            "She will be moved to a different room.",
+            "The office will inspect the desk on Friday."
+          ],
+          "skill": "inference",
+          "why": "Damage not listed on the form 'will be treated as new' at move-out, and repairs come out of the deposit. Late forms are not accepted."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "history", "title": "New Crops, Old Cuisines",
+      "context": "Listen to part of a talk in a history class.",
+      "voice": "uk_m1",
+      "text": "Okay, let's start with a little test. Think of the dish you'd call most typical of Italy. Pasta with tomato sauce, probably. For India, maybe a curry with plenty of chili. For Ireland, potatoes. Now here's the catch. Not one of those ingredients grew anywhere in Europe or Asia before the fifteen hundreds. The tomato, the chili pepper and the potato all came from the Americas, as part of what historians call the Columbian exchange, the movement of plants, animals and, sadly, diseases across the Atlantic after Columbus's voyages. The exchange ran both ways, of course. Wheat, rice and coffee went west. But I want to focus on crops that went east, because what's striking is how quickly some were adopted and how slowly others were. Chili peppers spread across much of Asia within a few decades, carried along Portuguese trade routes, partly, I'd guess, because they slotted neatly into cuisines that already prized hot, pungent spices such as black pepper. The tomato, by contrast, was treated in parts of Europe as a decorative curiosity, and it took well over a century to become a staple of Italian cooking. So adoption was never automatic. A new crop had to fit existing tastes, existing farming habits and, sometimes, existing beliefs about what was safe to eat.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How crops from the Americas entered other cuisines, and why at different speeds",
+            "How Portuguese traders came to control most of the world's trade in valuable spices",
+            "Why crops from Europe and Asia failed to thrive in the Americas",
+            "How national dishes such as curry changed after the fifteen hundreds"
+          ],
+          "skill": "main_idea",
+          "why": "After showing that familiar ingredients came from the Americas, the professor focuses on how quickly or slowly they were adopted and what made the difference. Trade routes and national dishes are only part of the illustration."
+        },
+        {
+          "q": "Why does the professor ask the students to think of typical national dishes?",
+          "opts": [
+            "To show that foods considered traditional rest on fairly recent arrivals",
+            "To find out which of the national cuisines the students know best",
+            "To argue that Italian cooking owes far more to Asia than it does to the Americas",
+            "To explain why some crops were adopted faster than others"
+          ],
+          "skill": "function",
+          "why": "He then reveals 'the catch': tomatoes, chilies and potatoes were unknown in Europe and Asia before the fifteen hundreds, so dishes thought of as traditional depend on crops from the Columbian exchange."
+        },
+        {
+          "q": "According to the professor, what may explain how fast chili peppers spread in Asia?",
+          "opts": [
+            "They suited cooks who already valued strong, hot flavors.",
+            "They grew more easily in Asia than in the Americas.",
+            "They were cheaper to transport than black pepper.",
+            "They were thought to be safer to eat than tomatoes."
+          ],
+          "skill": "detail",
+          "why": "He suggests that chilies 'slotted neatly into cuisines that already prized hot, pungent spices such as black pepper'. Cost and ease of growing are not mentioned."
+        },
+        {
+          "q": "What does the professor imply about the tomato in Europe?",
+          "opts": [
+            "For a long time it was grown without being widely eaten.",
+            "It replaced the chili pepper in Italian cooking.",
+            "It was brought to Europe later than other American crops.",
+            "Its adoption was quick once Portuguese traders sold it."
+          ],
+          "skill": "inference",
+          "why": "It was treated as 'a decorative curiosity' and took 'well over a century' to become a staple, and he mentions beliefs about what was safe to eat. So it was present in Europe long before it was commonly eaten."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "art history", "title": "Windows of Colored Light",
+      "context": "Listen to part of a talk in an art history class.",
+      "voice": "us_f2",
+      "text": "When you stand inside a Gothic cathedral like Chartres, the windows can seem almost miraculous. Today, though, I want you to look at them as the product of some very practical limits. Medieval glassmakers couldn't produce large, clear sheets. Glass was colored in the pot, by adding metal compounds to the molten glass, cobalt for blue, for example, and then blown and flattened into fairly small pieces. So a window is really a kind of mosaic. The pieces are held together by strips of lead, and those dark lead lines weren't something the artist tried to hide. Good designers used them as outlines, the way a cartoonist uses a pen. Faces and the folds of clothing were then painted on in a dark paint and fired, so the detail fused to the glass. Now, here's a nice puzzle. Red glass colored all the way through came out so dark that hardly any light got through it. The solution? Coat clear glass with a very thin layer of red, a technique called flashing. One more thing people often get wrong. You'll hear that these windows were picture books for people who couldn't read. There's something in that, but many scenes are so high up and so crowded that nobody on the floor could have followed them unaided.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How the limits of medieval materials shaped the look of stained glass",
+            "How the cathedral at Chartres was designed and decorated",
+            "Why cobalt blue became the most valued color in medieval glass",
+            "Why medieval artists preferred painting on glass to painting on walls"
+          ],
+          "skill": "main_idea",
+          "why": "The professor says she wants the class to see the windows 'as the product of some very practical limits' and goes on to small pieces, lead lines, painted detail and flashed red glass."
+        },
+        {
+          "q": "Why does the professor mention a cartoonist?",
+          "opts": [
+            "To show how the lead strips could serve the design instead of spoiling it",
+            "To suggest that medieval windows were meant to be humorous in places",
+            "To explain how the painted details were fused to the surface of the glass",
+            "To compare the size of the glass pieces with the drawings in a comic"
+          ],
+          "skill": "function",
+          "why": "She says the lead lines 'weren't something the artist tried to hide' and that good designers used them as outlines, 'the way a cartoonist uses a pen'."
+        },
+        {
+          "q": "Why did glassmakers use flashing for red glass?",
+          "opts": [
+            "Glass that was red throughout let too little light pass.",
+            "Red coloring could not be added to glass in the pot.",
+            "A thin layer of red was much cheaper than cobalt blue.",
+            "Red paint would not fuse to the glass when it was fired."
+          ],
+          "skill": "detail",
+          "why": "Red glass 'colored all the way through came out so dark that hardly any light got through it', so a thin red layer was put on clear glass instead."
+        },
+        {
+          "q": "What is the professor's view of the idea that the windows were picture books for people who could not read?",
+          "opts": [
+            "It has some truth but cannot be the whole explanation.",
+            "It was invented by modern historians with no evidence.",
+            "It explains why the scenes were placed so high up.",
+            "It is entirely accurate for the windows at Chartres."
+          ],
+          "skill": "attitude",
+          "why": "She grants that 'there's something in that' but notes that many scenes are too high and crowded for anyone on the floor to follow, so the idea is at best partial."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "classes",
+      "text": "Sorry, is this seat free, or are you saving it?",
+      "opts": ["It's free. Help yourself.", "I came here by bus.", "Yes, I'm saving money for a trip.", "It's a very comfortable chair."],
+      "skill": "purpose",
+      "why": "The speaker wants to know whether the seat is available. The correct reply says it is and invites the speaker to sit."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "library",
+      "text": "Where can I return library books when the building is closed?",
+      "opts": ["There's a drop box by the front door.", "They're due back next Tuesday, I think.", "I've already read both of them.", "About two hours, I think."],
+      "skill": "purpose",
+      "why": "This is a 'where' question about returning books after hours. Only the first reply names a place. The others answer when, what or how long."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "directions",
+      "text": "Is the stadium close enough to walk to from here?",
+      "opts": ["Yes, if you don't mind twenty minutes.", "It holds around ten thousand people.", "I walked there with my brother.", "The game starts at seven tonight."],
+      "skill": "purpose",
+      "why": "The speaker wants to know if walking is possible. The correct reply says yes and gives the time needed. The others give the stadium's size, a past experience or a start time."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "events",
+      "text": "Do you want me to save you a seat at the talk?",
+      "opts": ["Yes, please. I'm running a little late.", "I'd like to talk to you, too.", "The seats were really expensive.", "I saved the file already."],
+      "skill": "purpose",
+      "why": "The speaker offers to keep a seat for the listener. The correct reply accepts and explains why it is needed. The others pick up 'talk' and 'save'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "everyday problems",
+      "text": "I've looked everywhere, and I still can't find my bus pass.",
+      "opts": ["Maybe you left it in the library this morning?", "The bus stop is just outside the main entrance, I think.", "I found the test quite easy.", "Passes cost forty dollars a month."],
+      "skill": "inference",
+      "why": "The speaker has lost something, so a helpful reply suggests where to look. The others reuse 'bus', 'pass' and 'find' without helping."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "making plans",
+      "text": "Do you want to grab some lunch after class?",
+      "opts": ["Sure, but I only have half an hour.", "I grabbed it from the top shelf.", "Lunch was really good yesterday.", "Class is in Room twelve."],
+      "skill": "purpose",
+      "why": "'Grab some lunch' is an invitation to eat together. The correct reply accepts with a condition. The others misuse 'grab' or talk about other things."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "transport",
+      "text": "Why don't we take the bus instead of walking?",
+      "opts": ["Good idea. It looks like rain.", "Because the walk was nice.", "The bus stop is painted red.", "I walked all the way home."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a real question about reasons. The correct reply agrees and gives a reason. 'Because the walk was nice' treats it as a why-question."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "grades",
+      "text": "Has the professor put our grades online yet?",
+      "opts": ["Not yet. Maybe by Friday.", "She put her coat on the chair.", "I got a good grade in math.", "The internet is slow today."],
+      "skill": "purpose",
+      "why": "The speaker asks whether grades are available. The first reply answers that question directly. The others reuse 'put' and 'grade' or change the subject."
+    },
+    {
+      "type": "conversation", "topic": "bookstore",
+      "context": "Listen to a conversation between a student and a bookstore clerk.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I'm looking for the textbook for Introduction to Biology, but the shelf is empty." },
+        { "voice": "au_f1", "text": "Sorry, we sold our last copy yesterday. More are coming next Wednesday." },
+        { "voice": "us_m1", "text": "Next Wednesday? Our first quiz is on Monday." },
+        { "voice": "au_f1", "text": "I can put your name on the waiting list. We'll send you a text when they arrive." },
+        { "voice": "us_m1", "text": "Okay, but I still need something to study from this weekend." },
+        { "voice": "au_f1", "text": "Well, the library keeps two copies on reserve. You can borrow one for three hours at a time." },
+        { "voice": "us_m1", "text": "Only three hours?" },
+        { "voice": "au_f1", "text": "Yes, but you could copy the chapters you need for the quiz." },
+        { "voice": "us_m1", "text": "That should work. Please put me on the list, too." },
+        { "voice": "au_f1", "text": "Sure. What's your phone number?" }
+      ],
+      "questions": [
+        {
+          "q": "What is the student's problem?",
+          "opts": [
+            "The book he needs has sold out.",
+            "He has lost his biology textbook.",
+            "His quiz has been moved to Monday.",
+            "The library has no copies of the book."
+          ],
+          "skill": "detail",
+          "why": "The shelf is empty because the store 'sold our last copy yesterday', and new copies come after his quiz. The library does have two copies."
+        },
+        {
+          "q": "What will the student probably do this weekend?",
+          "opts": [
+            "Use a library copy and copy some chapters",
+            "Wait for a text message from the bookstore",
+            "Borrow a classmate's copy for three hours",
+            "Buy the book from another store"
+          ],
+          "skill": "prediction",
+          "why": "The clerk suggests borrowing a reserve copy and copying the chapters he needs, and he says 'That should work'. The new books will not arrive until Wednesday."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "lab equipment",
+      "context": "Listen to a conversation between a student and a teaching assistant.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Excuse me, the microscope at my bench isn't working. The light won't come on." },
+        { "voice": "us_f1", "text": "Is it plugged in? The cable sometimes comes loose." },
+        { "voice": "uk_m1", "text": "Yes, it's plugged in. I tried another socket as well." },
+        { "voice": "us_f1", "text": "Then it's probably the bulb. I'm afraid I can't change it during the lab." },
+        { "voice": "uk_m1", "text": "So what should I do? I need to finish my drawings today." },
+        { "voice": "us_f1", "text": "There's a free microscope at the back, by the window. Use that one." },
+        { "voice": "uk_m1", "text": "Great. Should I take my slides over there?" },
+        { "voice": "us_f1", "text": "Yes, take everything. And put this sign on the broken one so nobody else tries to use it." },
+        { "voice": "uk_m1", "text": "Will do. Thanks a lot." }
+      ],
+      "questions": [
+        {
+          "q": "What does the teaching assistant think is wrong with the microscope?",
+          "opts": [
+            "The bulb needs replacing.",
+            "The cable has come loose.",
+            "The socket is not working.",
+            "The slides are too thick."
+          ],
+          "skill": "detail",
+          "why": "After the student says it is plugged in and he tried another socket, she says 'it's probably the bulb'."
+        },
+        {
+          "q": "What will the student do next?",
+          "opts": [
+            "Move his work to another microscope",
+            "Wait for the bulb to be changed",
+            "Finish his drawings at home",
+            "Plug the microscope in somewhere else"
+          ],
+          "skill": "prediction",
+          "why": "She tells him to use the free microscope at the back and to take everything, including his slides. The bulb cannot be changed during the lab."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "train travel",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "uk_f1",
+      "text": "Attention, please. From Monday, bicycles will no longer be allowed on trains during the morning rush hour, between seven and nine thirty. This is because trains are very crowded at that time. There is one exception. Folding bicycles may still be carried at any time, as long as they are folded and kept away from the doors. Outside the rush hour, all bicycles are welcome as usual. Free bicycle parking is available next to platform one. Thank you.",
+      "questions": [
+        {
+          "q": "What is the new rule?",
+          "opts": [
+            "Most bicycles cannot be taken on morning rush-hour trains.",
+            "Bicycles must now be parked in the area next to platform one.",
+            "Bicycles are no longer allowed on trains at all.",
+            "Passengers must pay to bring a bicycle on board."
+          ],
+          "skill": "detail",
+          "why": "From Monday, bicycles are not allowed between seven and nine thirty, except folding ones. At other times all bicycles are welcome, and parking is free."
+        },
+        {
+          "q": "Who can still bring a bicycle on a train at eight in the morning?",
+          "opts": [
+            "Someone with a folded bicycle",
+            "Someone who stands near the doors",
+            "Someone who arrives before seven",
+            "Someone who uses the free parking"
+          ],
+          "skill": "inference",
+          "why": "Eight o'clock is within the rush hour, but folding bicycles 'may still be carried at any time' if they are folded and kept away from the doors."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus events",
+      "context": "Listen to an announcement made by the driver of a campus shuttle.",
+      "voice": "au_m1",
+      "text": "Hi, everyone. Quick message before the next stop. This Saturday, the shuttle is running a special trip to the Harbor Food Festival. The bus leaves from the main library at ten in the morning and comes back at four. The ride is free, but you need to sign up at the student center by Thursday, because there are only forty seats. You'll also need to show your student card when you get on. The food at the festival isn't free, though, so bring some money. Okay, next stop, the Science Building.",
+      "questions": [
+        {
+          "q": "What do students need to do to get a seat on the trip?",
+          "opts": [
+            "Sign up at the student center by Thursday",
+            "Buy a ticket from the driver on Saturday",
+            "Wait outside the main library at four",
+            "Get on at the Science Building stop"
+          ],
+          "skill": "detail",
+          "why": "There are only forty seats, so students 'need to sign up at the student center by Thursday'. The ride is free, and four o'clock is the return time."
+        },
+        {
+          "q": "Why does the driver tell students to bring money?",
+          "opts": [
+            "They will have to pay for the food.",
+            "The bus ride costs a small fee.",
+            "The festival charges for entry.",
+            "They may need it to get home."
+          ],
+          "skill": "detail",
+          "why": "He says the ride is free but 'the food at the festival isn't free', so students should bring money. An entry fee is not mentioned."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "housework",
+      "text": "Well, that's certainly one way of getting out of the washing-up.",
+      "opts": ["I'll do double tomorrow night, I promise.", "The washing machine has broken down again.", "There's another way out at the back.", "Yes, I washed it this morning."],
+      "skill": "inference",
+      "why": "The remark is ironic: the speaker suspects the listener has avoided a chore on purpose. The fitting reply acknowledges this and promises to make up for it. The others respond to 'washing' and 'way out' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "friendship",
+      "text": "I wouldn't read too much into the fact that she hasn't texted back.",
+      "opts": ["You're right. She's probably just swamped.", "I didn't get round to reading it.", "The fact sheet was far too long.", "No, she can't read my handwriting."],
+      "skill": "inference",
+      "why": "'Don't read too much into it' means not to assume it has a special meaning. The correct reply accepts the reassurance and offers an innocent explanation. The others take 'read' and 'fact' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "punctuality",
+      "text": "Talk about cutting it fine. They shut the doors right behind you.",
+      "opts": ["I know. My tram broke down halfway.", "Thanks, I only had it cut last week.", "The doors seemed perfectly fine to me.", "I'll talk to them about it later."],
+      "skill": "inference",
+      "why": "'Cutting it fine' means arriving with almost no time to spare. The appropriate reply explains the late arrival. The distractors treat 'cut', 'fine' and 'talk' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "It's not that I'm ungrateful, but I'd rather choose the topic myself.",
+      "opts": ["Fair enough. I'll stop making suggestions, then.", "You're welcome. It was no trouble at all.", "I chose it from the list as well.", "The topic is due by Monday."],
+      "skill": "purpose",
+      "why": "The speaker politely rejects help while softening the refusal. The fitting reply accepts this gracefully. 'You're welcome' wrongly hears thanks in 'not ungrateful'."
+    },
+    {
+      "type": "conversation", "topic": "pharmacy",
+      "context": "Listen to a conversation between a customer and a pharmacist.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'm here to pick up a refill of my inhaler. The name's Darnell Hayes." },
+        { "voice": "uk_f1", "text": "Ah, Mister Hayes. I'm afraid we've been caught short. There's a nationwide supply problem with that brand, and our last delivery was snapped up by Tuesday." },
+        { "voice": "us_m2", "text": "Great. I'm down to my last few puffs, and I'm heading off hiking on Friday." },
+        { "voice": "uk_f1", "text": "Right. Well, you're on our list for the next batch, but honestly, I couldn't tell you when that'll land. What I can do is ring your doctor. There's an equivalent from another maker that contains the same medicine." },
+        { "voice": "us_m2", "text": "Is it any different to use?" },
+        { "voice": "uk_f1", "text": "The device works a little differently, so I'd want to run through the technique with you before you walk out with it. Five minutes, tops." },
+        { "voice": "us_m2", "text": "And would I lose my place on the list?" },
+        { "voice": "uk_f1", "text": "Not unless you ask me to take you off it." },
+        { "voice": "us_m2", "text": "Then go ahead and call. I'll wait." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the customer mention his hiking trip?",
+          "opts": [
+            "To stress that he cannot wait indefinitely for the next batch",
+            "To explain why he used his inhaler more often than usual",
+            "To ask whether the new device is suitable for outdoor use",
+            "To suggest that he could simply collect the refill when he returns"
+          ],
+          "skill": "function",
+          "why": "He says he is down to his last few puffs and leaving on Friday, while the pharmacist cannot say when the next batch will come. He is signalling that he needs a solution before the trip."
+        },
+        {
+          "q": "Why does the pharmacist want to spend a few minutes with the customer?",
+          "opts": [
+            "The alternative product is used in a slightly different way.",
+            "The alternative contains a different kind of medicine.",
+            "His doctor needs him to confirm his details by phone.",
+            "He must sign a form to keep his place on the waiting list."
+          ],
+          "skill": "detail",
+          "why": "The device 'works a little differently', so she wants to 'run through the technique' with him. The medicine itself is the same, and his place on the list is kept automatically."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "tuition fees",
+      "context": "Listen to a conversation between a student and a financial aid officer.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi. I got an email saying I owe a late fee of seventy-five dollars, but my tuition went through on time. I've got the bank statement right here." },
+        { "voice": "us_f2", "text": "Let's see. Okay, the payment reached us on the fifteenth, so you're right, it wasn't late. The trouble is, it was forty dollars short." },
+        { "voice": "au_m1", "text": "Short? I paid exactly what the invoice said." },
+        { "voice": "us_f2", "text": "You paid what the first invoice said. A revised one went out on the second, once the lab fees were added." },
+        { "voice": "au_m1", "text": "To my university email, I bet. Which I never check." },
+        { "voice": "us_f2", "text": "That's the one. Strictly speaking, an underpayment triggers the same fee as a late payment." },
+        { "voice": "au_m1", "text": "That seems a bit rough, given nobody told me properly." },
+        { "voice": "us_f2", "text": "I hear you. Look, if you settle the forty today, I can put in a request to waive the seventy-five. They're usually granted the first time round." },
+        { "voice": "au_m1", "text": "Deal. Can I pay here?" }
+      ],
+      "questions": [
+        {
+          "q": "Why was the student charged a fee?",
+          "opts": [
+            "His payment did not cover a cost added after the first invoice.",
+            "His payment reached the university several days after the due date.",
+            "He paid the lab fees twice by mistake.",
+            "He had not replied to a message from the office."
+          ],
+          "skill": "detail",
+          "why": "The payment was on time but 'forty dollars short', because a revised invoice added lab fees, and an underpayment 'triggers the same fee as a late payment'."
+        },
+        {
+          "q": "What does the officer imply about the request she will make?",
+          "opts": [
+            "It is likely to succeed because it is the student's first.",
+            "It will succeed only if the student proves he paid on time.",
+            "It will reduce the fee to forty dollars rather than cancel it.",
+            "It is rarely approved for students who ignore their email."
+          ],
+          "skill": "inference",
+          "why": "She says such requests are 'usually granted the first time round', so his chances are good. The forty dollars is what he still owes, not a reduced fee."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "climate and weather", "title": "What a Monsoon Really Is",
+      "context": "Listen to part of a talk in a climate science class.",
+      "voice": "uk_f1",
+      "text": "Let's clear something up first. In everyday speech, people use the word monsoon to mean a downpour. Strictly speaking, though, it refers to wind, a seasonal reversal of the prevailing wind. The word reached English through Portuguese from an Arabic word meaning season, which tells you something about who named it. For traders sailing the Indian Ocean, when the wind turned mattered a great deal more than the rain. Now, the classic explanation is a sea breeze writ large. You know how, on a hot afternoon at the beach, the breeze blows in off the water? Land heats up faster than the sea, the air above it rises, and cooler air from the sea moves in underneath. Scale that up to a whole subcontinent and a whole season, and you've got the summer monsoon over South Asia: moist air drawn in from the ocean, rising, cooling and dropping its water as rain. In winter the pattern flips, and dry air flows out from the land. Neat, isn't it? A little too neat, actually. Many climate scientists now treat the land and sea contrast as only part of the story. They'd describe the monsoon as the seasonal migration of the entire tropical rain belt, which follows the sun north and south over the year, with continents and mountain ranges steering where it goes.",
+      "questions": [
+        {
+          "q": "According to the professor, what did the word monsoon originally refer to?",
+          "opts": [
+            "A seasonal change in the direction of the wind",
+            "A period of very heavy rainfall in summer",
+            "The rain belt that moves north and south",
+            "A breeze blowing in from the sea at noon"
+          ],
+          "skill": "detail",
+          "why": "She says that strictly speaking it 'refers to wind, a seasonal reversal of the prevailing wind', and that the everyday meaning of a downpour is a later use."
+        },
+        {
+          "q": "What does the professor imply about the people who first used the word?",
+          "opts": [
+            "Their livelihoods depended on traveling by sea.",
+            "They were the first to explain how monsoons form.",
+            "They lived mainly from growing crops that needed rain.",
+            "They borrowed the word from Portuguese sailors."
+          ],
+          "skill": "inference",
+          "why": "The word comes from an Arabic word for season, and she says that 'for traders sailing the Indian Ocean', the timing of the wind mattered more than the rain, implying they were seafarers. Portuguese was the route into English, not the source."
+        },
+        {
+          "q": "Why does the professor mention a hot afternoon at the beach?",
+          "opts": [
+            "To illustrate on a small scale the process said to drive monsoons",
+            "To explain why monsoon rain falls mostly in the afternoon",
+            "To show that coastal areas receive the heaviest monsoon rain",
+            "To give an example of the way the rain belt follows the sun"
+          ],
+          "skill": "function",
+          "why": "The classic explanation is 'a sea breeze writ large', so the beach breeze, with land heating faster than the sea, is a small version of the same mechanism scaled up to a subcontinent."
+        },
+        {
+          "q": "What is the professor's attitude toward the classic explanation?",
+          "opts": [
+            "It is helpful but leaves out a larger process.",
+            "It is wrong and should no longer be taught.",
+            "It is the only account that fits the evidence.",
+            "It is too complicated for most students."
+          ],
+          "skill": "attitude",
+          "why": "She calls it 'a little too neat': many scientists now see the land and sea contrast 'as only part of the story', set within the movement of the whole tropical rain belt. She does not reject it outright."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "zoology", "title": "Selfish Sentinels and Patient Teachers",
+      "context": "Listen to part of a talk in a zoology class.",
+      "voice": "us_m1",
+      "text": "So, meerkats. You've probably seen the footage: one animal standing bolt upright on a mound while the rest of the group digs for food below. It looks like selfless heroism, doesn't it? The sentry risking its neck so everyone else can eat. Well, researchers working in the Kalahari took a closer look, and the picture turned out to be a bit less noble. Guards tend to go on duty after they've eaten well, when there's not much else worth doing, and since they're the first to spot a predator, they're often the first to bolt for a burrow. So standing guard may cost the guard rather less than it appears. That doesn't mean there's no cooperation. There's plenty. In a typical group, one dominant female produces most of the pups, and the others, who are mostly her relatives, help raise them, babysitting at the burrow and bringing food. And here's my favorite finding. Helpers feeding scorpions to the young don't simply hand them over. Very young pups get scorpions that are dead, or that have had the sting disabled. As the pups grow, they're given live ones to practice on. That's been called one of the clearest examples of teaching in a wild animal. So, cooperative? Absolutely. But it's cooperation among relatives, and it doesn't require anyone to be a saint.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "Meerkats cooperate a great deal, but less selflessly than it may seem.",
+            "Meerkat sentries put themselves at greater risk than other members.",
+            "Meerkat pups learn to hunt mainly by watching adults on guard duty.",
+            "Meerkat groups survive mainly because the dominant female does most of the work."
+          ],
+          "skill": "main_idea",
+          "why": "He questions the image of 'selfless heroism', describes real cooperation among relatives, and concludes that it 'doesn't require anyone to be a saint'."
+        },
+        {
+          "q": "What does the professor imply about meerkats on guard duty?",
+          "opts": [
+            "The role may serve the guard's own interests as well as the group's.",
+            "They are usually the youngest and least experienced in the group.",
+            "They go without food so that the others can feed in safety.",
+            "They are more likely than others to be caught by a predator."
+          ],
+          "skill": "inference",
+          "why": "Guards go on duty after eating well and, seeing predators first, are often first to escape, so guarding 'may cost the guard rather less than it appears'."
+        },
+        {
+          "q": "According to the professor, how do helpers change the way they feed scorpions to pups as the pups grow?",
+          "opts": [
+            "They move from harmless prey to live prey.",
+            "They stop feeding them and let them watch.",
+            "They hand over smaller scorpions each time.",
+            "They let the dominant female do the feeding."
+          ],
+          "skill": "detail",
+          "why": "Very young pups get dead scorpions or ones with the sting disabled; older pups are 'given live ones to practice on'."
+        },
+        {
+          "q": "What is the professor's attitude toward the scorpion research?",
+          "opts": [
+            "He finds it especially striking evidence of teaching.",
+            "He doubts that it shows anything like real teaching.",
+            "He thinks it matters less than the sentry studies.",
+            "He considers its methods too limited to be trusted."
+          ],
+          "skill": "attitude",
+          "why": "He calls it 'my favorite finding' and reports it as 'one of the clearest examples of teaching in a wild animal', without expressing doubt."
+        }
+      ]
+    }
+  ]
+}

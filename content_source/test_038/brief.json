@@ -1,0 +1,172 @@
+{
+ "number": 38,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "chemistry",
+     "topic": "how batteries work"
+    },
+    {
+     "discipline": "biology",
+     "topic": "the role of fungi in forests"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "a weekly timetable of club activities"
+    },
+    {
+     "format": "schedule",
+     "subject": "exam or tutoring session times"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "sociology",
+     "topic": "group conformity"
+    },
+    {
+     "discipline": "agriculture and food science",
+     "topic": "vertical farming"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "ecology",
+     "topic": "kelp forest ecosystems"
+    }
+   ],
+   "daily": [
+    {
+     "format": "social_post",
+     "subject": "a lost-and-found post"
+    },
+    {
+     "format": "email",
+     "subject": "an invitation with a request to reply"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "architecture",
+     "topic": "adobe building"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "education",
+     "topic": "note-taking methods"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "a problem with a payment or fee"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a request that is first refused, then an alternative is offered"
+    },
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "a scheduling conflict that needs a compromise"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an orientation leader to new students",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a voicemail from a department office",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "business and marketing",
+     "topic": "pricing strategies"
+    },
+    {
+     "discipline": "anthropology",
+     "topic": "ethnographic fieldwork"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "one speaker changes their mind after new information"
+    },
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a problem with a payment or fee"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a bookstore announcement",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "a service disruption and what to do"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "psychology",
+     "topic": "childhood language acquisition"
+    },
+    {
+     "discipline": "music",
+     "topic": "the orchestra's sections"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "tell your group members you must change the meeting time and suggest alternatives",
+  "discussion": {
+   "course": "Data Science",
+   "question": "whether algorithms should be used to help make hiring decisions"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new member of a cycling club listening to the ride leader",
+  "interview_topic": "Leadership"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

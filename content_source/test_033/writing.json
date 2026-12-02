@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Where did you put the spare key for the darkroom?",
+      "pre": "I", "chunks": ["put it", "back in", "the drawer", "by the", "sink"], "post": ".",
+      "sentence": "I put it back in the drawer by the sink.",
+      "focus": "phrasal verb with object pronoun + place phrases",
+      "why": "With a pronoun object, 'put back' is split: 'put it back'. The place phrase 'in the drawer' comes first and is then made more precise by 'by the sink'."
+    },
+    {
+      "prompt": "Have you decided on a topic for your term paper?",
+      "pre": "Not yet. I'm", "chunks": ["still", "trying to", "choose", "between", "two ideas"], "post": ".",
+      "extra": ["choosing"],
+      "sentence": "Not yet. I'm still trying to choose between two ideas.",
+      "focus": "try + infinitive; adverb position",
+      "why": "'Still' sits between the auxiliary 'am' and the main verb, and 'try' is followed by 'to' + base form, so 'choosing' cannot follow 'trying to'."
+    },
+    {
+      "prompt": "Why did you decide to move out of the dorm?",
+      "pre": "I needed", "chunks": ["a place", "where", "I could", "study", "without interruptions"], "post": ".",
+      "sentence": "I needed a place where I could study without interruptions.",
+      "focus": "relative clause with 'where'",
+      "why": "'Where' introduces a relative clause describing 'a place'; inside it the normal order is subject + modal + verb, followed by the prepositional phrase."
+    },
+    {
+      "prompt": "Do you know who's giving the keynote at the conference?",
+      "pre": "I have no idea", "chunks": ["who", "the organizers", "have", "invited", "this year"], "post": ".",
+      "extra": ["did"],
+      "sentence": "I have no idea who the organizers have invited this year.",
+      "focus": "embedded question",
+      "why": "An embedded question keeps statement word order (who + subject + verb), so no auxiliary 'did' is inverted before the subject."
+    },
+    {
+      "prompt": "Was the field trip to the coast worth it?",
+      "pre": "If I'd known", "chunks": ["how long", "the drive was,", "I wouldn't", "have", "gone"], "post": ".",
+      "sentence": "If I'd known how long the drive was, I wouldn't have gone.",
+      "focus": "third conditional with embedded question",
+      "why": "An unreal past condition takes 'if + past perfect' and 'would have + past participle' in the result clause; 'how long the drive was' keeps statement order."
+    },
+    {
+      "prompt": "How did the soil experiment turn out?",
+      "pre": "The results", "chunks": ["were", "far more", "promising", "than", "we had", "expected"], "post": ".",
+      "sentence": "The results were far more promising than we had expected.",
+      "focus": "intensified comparative + past perfect",
+      "why": "'Far' strengthens the comparative 'more promising', and the past perfect 'had expected' refers to expectations held before the results came in."
+    },
+    {
+      "prompt": "Why was the outdoor concert moved into the gym?",
+      "pre": "It", "chunks": ["was", "decided", "that", "the forecast", "was too", "uncertain"], "post": ".",
+      "sentence": "It was decided that the forecast was too uncertain.",
+      "focus": "impersonal passive with 'it'",
+      "why": "In the pattern 'It was decided that...', 'it' is a dummy subject and the that-clause carries the content of the decision."
+    },
+    {
+      "prompt": "Did Professor Lin explain the assignment clearly?",
+      "pre": "Not really. Only", "chunks": ["after", "the lecture", "did", "I", "understand", "what she wanted"], "post": ".",
+      "extra": ["understood"],
+      "sentence": "Not really. Only after the lecture did I understand what she wanted.",
+      "focus": "inversion after 'only' + time phrase",
+      "why": "When a sentence begins with 'Only after...', the auxiliary comes before the subject ('did I'), and the main verb stays in the base form, so 'understood' is wrong."
+    },
+    {
+      "prompt": "What's the new library annex like?",
+      "pre": "It's a glass building", "chunks": ["designed", "by", "the same", "architect", "who built", "the museum"], "post": ".",
+      "sentence": "It's a glass building designed by the same architect who built the museum.",
+      "focus": "reduced relative clause (past participle)",
+      "why": "'Designed by...' is a reduced form of 'which was designed by...', and the full relative clause 'who built the museum' then describes the architect."
+    },
+    {
+      "prompt": "Should I sign up for the advanced statistics course?",
+      "pre": "Having", "chunks": ["taken it", "myself,", "I'd", "say", "it's worth", "the effort"], "post": ".",
+      "sentence": "Having taken it myself, I'd say it's worth the effort.",
+      "focus": "perfect participle clause",
+      "why": "'Having + past participle' shows an action completed before the main clause, and its subject must be the same as the main clause subject, 'I'."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking Introduction to Statistics. Last Wednesday you missed the lecture because of a job interview off campus. A quiz on that material is coming up on Friday. A classmate, Daniela Ruiz, sits near you and seems to take very detailed notes, but you have never really spoken to her. Write an email to Daniela.",
+    "to": "Daniela Ruiz",
+    "subject_hint": "Notes from Wednesday's lecture",
+    "bullets": [
+      "Introduce yourself and explain why you missed the lecture",
+      "Ask whether she would be willing to share her notes",
+      "Suggest how you could make it easy for her or offer something in return"
+    ],
+    "keywords": [
+      ["my name", "i'm", "sit", "missed", "interview", "absent", "wednesday"],
+      ["share", "notes", "willing", "would you mind", "could you", "possible", "borrow"],
+      ["photo", "return the favor", "in return", "coffee", "my notes", "easy", "whenever"]
+    ],
+    "register": "semi-formal",
+    "sample": "Subject: Notes from Wednesday's statistics lecture\n\nHi Daniela,\n\nI hope you don't mind me emailing you out of the blue. My name is Kenji, and I usually sit two rows behind you in Introduction to Statistics. I missed Wednesday's lecture because I had a job interview off campus that could only be scheduled that morning.\n\nI've noticed that you take very thorough notes, so I wanted to ask whether you'd be willing to share the ones from that lecture. I completely understand if you'd rather not, but they would really help me prepare for Friday's quiz.\n\nTo keep it simple, you could just send me a few photos of the pages. In return, I'd be happy to share my notes whenever you need them, or buy you a coffee after class.\n\nThanks so much for considering it,\nKenji Watanabe",
+    "why_effective": [
+      "It opens by acknowledging that the email is unexpected and then identifies the writer in a way Daniela will recognize.",
+      "The reason for missing class is given briefly and is clearly a legitimate one.",
+      "The request is polite and gives her an easy way to say no, which suits writing to someone the writer does not know well.",
+      "It makes sharing effortless (photos) and offers something concrete in return.",
+      "The tone is friendly but respectful, matching a message to a classmate who is not yet a friend."
+    ],
+    "phrases": [
+      "I hope you don't mind me emailing you out of the blue.",
+      "I wanted to ask whether you'd be willing to ...",
+      "I completely understand if you'd rather not, but ...",
+      "they would really help me prepare for ...",
+      "To keep it simple, you could just ...",
+      "In return, I'd be happy to ...",
+      "Thanks so much for considering it"
+    ],
+    "pitfalls": [
+      "Demanding the notes as if the classmate were obliged to share them",
+      "Forgetting to say who you are, so the reader cannot place you",
+      "Writing too formally, as if to a professor, or too casually, as if to a close friend"
+    ]
+  },
+  "discussion": {
+    "course": "Media Studies",
+    "professor": "Doctor Haddad",
+    "prof_post": "This week we have been looking at how public debate has moved online. Social media lets anyone join a conversation about science, local issues or current events, and ordinary people can now question experts and leaders directly. At the same time, critics argue that these platforms reward outrage, spread false claims quickly and push people into groups that only hear their own views. Overall, has social media improved or harmed the quality of public discussion? Why?",
+    "students": [
+      {
+        "name": "Amira",
+        "post": "I think it has improved public discussion overall. Before social media, a few newspapers and TV channels decided whose voices were heard. Now people from small towns or minority communities can share their experiences directly, and journalists sometimes pick up stories that would otherwise have been ignored. More voices make for a richer debate, even if it is messier."
+      },
+      {
+        "name": "Lukas",
+        "post": "I see it differently. The problem is not who can speak but how people speak. Posts that are angry or shocking get more likes and shares, so users learn that exaggeration is rewarded. Careful arguments backed by evidence rarely go viral. As a result, many discussions turn into shouting matches where nobody changes their mind."
+      }
+    ],
+    "keywords": ["social media", "public discussion", "misinformation", "false", "voices", "debate", "platforms", "outrage", "evidence", "share"],
+    "sample": "In my view, social media has harmed the quality of public discussion more than it has helped, although I agree with Amira that it has given many new people a voice. My concern is slightly different from Lukas's point about anger. I think the biggest problem is speed. On most platforms, a claim can reach millions of people within hours, while checking whether it is true takes days. For example, last year a post claiming that the tap water in my city was unsafe was shared thousands of times, and the official correction a day later reached only a small fraction of those people. When false information always arrives first, even a calm debate starts from the wrong facts. Having more voices is valuable, but only if they are discussing what actually happened. Platforms could help by slowing down the sharing of unverified posts.",
+    "why_effective": [
+      "It states a clear position in the first sentence while fairly acknowledging Amira's point.",
+      "It distinguishes its argument from Lukas's instead of repeating it, adding a new idea: the speed of false information.",
+      "A concrete local example makes the abstract point about corrections easy to picture.",
+      "It ends with a practical suggestion that follows logically from the argument."
+    ],
+    "vocab": [
+      { "term": "give someone a voice", "meaning": "allow someone to express their views publicly" },
+      { "term": "go viral", "meaning": "spread very quickly to a huge number of people online" },
+      { "term": "unverified", "meaning": "not yet checked to see if it is true" },
+      { "term": "a correction", "meaning": "a statement that fixes an earlier mistake" },
+      { "term": "reward outrage", "meaning": "give more attention to angry or shocking content" },
+      { "term": "a fraction of", "meaning": "a small part of" },
+      { "term": "start from the wrong facts", "meaning": "begin a discussion with incorrect information" }
+    ],
+    "structure_tip": "State your position and acknowledge one classmate → show how your reason differs from the other classmate's → give a specific example → explain its wider effect → end with a practical suggestion.",
+    "pitfalls": [
+      "Repeating Lukas's point about angry posts without adding a different reason",
+      "Listing advantages and disadvantages without ever taking a clear side",
+      "Using a vague example such as 'many people believe fake news' instead of a specific case"
+    ]
+  }
+}

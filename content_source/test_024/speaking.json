@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a new tutor at the campus writing center. Listen to the director and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Welcome to the writing center.",
+      "Each appointment lasts fifty minutes.",
+      "Always ask students what their assignment is about.",
+      "Please don't correct every mistake on the page for them.",
+      "If a student brings a draft, start by reading the introduction together.",
+      "Students who arrive more than ten minutes late may need to rebook online.",
+      "Before the session ends, write a short note about what you worked on and what comes next."
+    ]
+  },
+  "interview": {
+    "topic": "News and information",
+    "voice": "au_m1",
+    "intro": "Hi, and thanks for helping with our survey on how young people keep up with the news. I've got a few questions for you, so just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To begin with, how do you usually find out what's happening in the world, and how often do you check the news?",
+        "function": "personal experience",
+        "model": "Most of the time, I get my news from my phone. In the morning, while I'm having breakfast, I open a news app and read the main headlines for about ten minutes. If a story looks important, I read the whole article. I also see a lot of news on social media during the day, although I don't always trust it. Sometimes, in the evening, I watch the news on television with my parents. So I'd say I check the news two or three times a day, but usually only for a short time.",
+        "stronger": "Honestly, my phone is where almost all my news comes from. I've got a habit of scrolling through the headlines on a news app over breakfast, usually for ten minutes or so, and if something catches my eye, I'll read the full article. During the day, stories also pop up on social media, but I treat those with a bit of caution until I've seen them reported somewhere reliable. Then, a couple of evenings a week, I'll watch the main news bulletin with my family, which is nice because we end up discussing it. So I check in fairly often, but in short bursts rather than long sessions.",
+        "tips": [
+          "Answer both parts: say where you get the news and how often.",
+          "Mention a specific time or routine (over breakfast, on the bus) to make the answer sound real.",
+          "Use frequency expressions such as 'two or three times a day' or 'a couple of evenings a week'."
+        ]
+      },
+      {
+        "q": "Do you prefer reading the news or watching it in a video? Why?",
+        "function": "preference",
+        "model": "I prefer reading the news. The main reason is that I can go at my own speed. If a part is difficult, I can read it again, and if it's not interesting, I can skip it. With videos, I have to wait for the reporter to get to the point. Also, articles usually give more details and numbers. For example, last month I read a long article about housing prices, and it explained the causes much better than a two-minute video. However, videos are useful for big events, like storms, because you can see what's happening.",
+        "stronger": "I'd definitely go for reading. For one thing, it puts me in control of the pace. I can skim the parts I already know and slow down when something's complicated, whereas with a video I'm stuck waiting for the reporter to get to the point. Written articles also tend to go into more depth. Last month, for instance, I read a long piece on why rents have gone up so much in my city, and it laid out the causes far more clearly than any short clip could. That said, I'll admit video has the edge for dramatic events, like a major storm, where seeing the images really helps you grasp what's going on.",
+        "tips": [
+          "Give your preference in the first sentence, then at least two reasons.",
+          "A brief example of a real article or video makes the reason convincing.",
+          "Mention one advantage of the other option to show balance, but finish clearly on your side."
+        ]
+      },
+      {
+        "q": "Lots of people now get their news from social media rather than from news organizations. Do you think this is a positive or negative change?",
+        "function": "opinion",
+        "model": "In my opinion, it's mostly a negative change. On social media, anyone can post a story, and false information spreads very quickly because people share it without checking. Also, the apps show us posts that match what we already believe, so we don't see other points of view. Of course, there are some positive sides. News travels faster, and ordinary people can share what they see, for example during a natural disaster. But overall, I think people should still use professional news organizations as their main source and use social media only as an extra.",
+        "stronger": "I'd say it's more negative than positive, mainly because of how easily misinformation spreads. A post doesn't have to be accurate to go viral; it just has to be shocking, and most people share things without checking where they came from. On top of that, the algorithms tend to feed us content that confirms what we already think, so we end up in a kind of bubble. To be fair, there are real benefits. During floods in my region last year, local residents posted updates faster than any news channel. But I think social media works best as a starting point, and it shouldn't replace organizations that actually check their facts.",
+        "tips": [
+          "Choose a side clearly; 'mostly' or 'more negative than positive' lets you stay balanced.",
+          "Explain one specific risk, such as false information or filter bubbles, instead of listing many.",
+          "Finish with a recommendation or conclusion rather than stopping mid-thought."
+        ]
+      },
+      {
+        "q": "Some people say that in the future, most news will be written by computers instead of journalists. How likely do you think that is, and would it matter?",
+        "function": "prediction",
+        "model": "I think computers will write more news in the future, especially simple stories like sports results, weather reports or company earnings. Those stories follow a pattern, so a program can produce them quickly. However, I don't think computers will replace journalists completely. Good journalism needs people to interview witnesses, ask difficult questions and decide which stories matter. A computer can't build trust with a source. So yes, it would matter if we lost human journalists, because we would lose investigation. I hope news companies use computers for routine work and let journalists focus on important stories.",
+        "stronger": "I think it's quite likely for certain kinds of stories. Things like match results, weather updates or quarterly earnings already follow a fixed template, so it makes sense to automate them. But I'd be surprised if machines took over journalism as a whole. The most valuable reporting depends on things a computer can't really do, like persuading a nervous witness to talk, or noticing that an official's answer doesn't add up. And yes, it would matter a great deal if we lost that, because investigative reporting is how a lot of problems come to light in the first place. Ideally, automation would handle the routine pieces and free up journalists for the work that really needs a human.",
+        "tips": [
+          "This question has two parts: how likely it is, and whether it matters. Answer both.",
+          "Distinguish between types of news (routine versus investigative) to give a more nuanced prediction.",
+          "Use language of probability: 'quite likely', 'I'd be surprised if', 'it's possible that'."
+        ]
+      }
+    ]
+  }
+}

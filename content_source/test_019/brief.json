@@ -1,0 +1,172 @@
+{
+ "number": 19,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "geography",
+     "topic": "canals"
+    },
+    {
+     "discipline": "literature",
+     "topic": "children's literature"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "new rules for a shared space"
+    },
+    {
+     "format": "notice",
+     "subject": "new rules for a shared space"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "linguistics",
+     "topic": "how new words are formed"
+    },
+    {
+     "discipline": "geology",
+     "topic": "earthquake waves"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "computer science",
+     "topic": "passwords and security"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "new rules for a shared space"
+    },
+    {
+     "format": "text_messages",
+     "subject": "classmates coordinating a project"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "archaeology",
+     "topic": "early bread making"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "technology",
+     "topic": "the microwave oven's discovery"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "two roommates",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus safety officer",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a department secretary over an intercom",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a campus safety officer",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "history",
+     "topic": "the telegraph"
+    },
+    {
+     "discipline": "art history",
+     "topic": "the Bauhaus school"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two members of a student club",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "a plan must change because of unexpected news"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a club president at a meeting",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "a change of time or place with a reason"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a choice between two options with different advantages"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "climate and weather",
+     "topic": "the jet stream"
+    },
+    {
+     "discipline": "zoology",
+     "topic": "why flamingos are pink"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "report a lost item to campus security and describe it",
+  "discussion": {
+   "course": "Urban Planning",
+   "question": "whether city centers should be closed to private cars"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student moving into a shared office listening to the building manager",
+  "interview_topic": "Choosing a career"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

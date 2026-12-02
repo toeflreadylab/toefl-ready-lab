@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "Did the registrar explain why my enrollment was refused?",
+      "pre": "Apparently, the course", "chunks": ["was already", "oversubscribed", "by the time", "you applied"], "post": ".",
+      "sentence": "Apparently, the course was already oversubscribed by the time you applied.",
+      "focus": "time clause with 'by the time'; adverb 'already'",
+      "why": "'Already' follows the auxiliary 'was', and the clause 'by the time you applied' closes the sentence with a past simple verb."
+    },
+    {
+      "prompt": "What was the most surprising thing in the audit report?",
+      "pre": "What surprised me most was", "chunks": ["the sheer scale", "of the funding", "quietly", "diverted", "from the project"], "post": ".",
+      "alt": [["the sheer scale", "of the funding", "diverted", "quietly", "from the project"]],
+      "sentence": "What surprised me most was the sheer scale of the funding quietly diverted from the project.",
+      "focus": "pseudo-cleft sentence; complex noun phrase with a reduced relative clause",
+      "why": "'The funding quietly diverted' is a reduced form of 'the funding that was quietly diverted'. The adverb may precede or follow the participle, and 'from the project' completes the phrase."
+    },
+    {
+      "prompt": "Can I leave the cell samples out on the bench overnight?",
+      "pre": "Under no circumstances", "chunks": ["should", "they", "be left", "out", "overnight"], "post": ".",
+      "extra": ["they should"],
+      "sentence": "Under no circumstances should they be left out overnight.",
+      "focus": "negative inversion with passive modal",
+      "why": "After a fronted negative expression, the modal comes before the subject ('should they'), and the passive 'be left' follows. 'They should' would not be inverted."
+    },
+    {
+      "prompt": "How did the chair respond to the criticism at the meeting?",
+      "pre": "", "chunks": ["Faced with", "mounting criticism,", "the chair", "withdrew", "the proposal", "altogether"], "post": ".",
+      "sentence": "Faced with mounting criticism, the chair withdrew the proposal altogether.",
+      "focus": "reduced adverbial clause (past participle)",
+      "why": "'Faced with mounting criticism' stands for 'Because she was faced with mounting criticism'. Its understood subject must be the subject of the main clause, 'the chair'."
+    },
+    {
+      "prompt": "Do you know why Thursday's lecture was cancelled?",
+      "pre": "No, though", "chunks": ["I gather", "it had", "something to do with", "the visiting speaker's", "delayed flight"], "post": ".",
+      "sentence": "No, though I gather it had something to do with the visiting speaker's delayed flight.",
+      "focus": "'I gather' + clause; possessive noun phrase",
+      "why": "'I gather' introduces an unsure report, followed by a full clause. 'Something to do with' needs a noun phrase, and the possessive 'the visiting speaker's' comes before 'delayed flight'."
+    },
+    {
+      "prompt": "Was it the data or the interpretation that people criticized?",
+      "pre": "What drew the criticism was", "chunks": ["not", "the data", "but", "the interpretation", "placed on it"], "post": ".",
+      "extra": ["neither"],
+      "sentence": "What drew the criticism was not the data but the interpretation placed on it.",
+      "focus": "pseudo-cleft with 'not ... but'; reduced relative clause",
+      "why": "'Not X but Y' joins two parallel noun phrases. 'Placed on it' is a reduced passive relative clause that modifies 'interpretation'."
+    },
+    {
+      "prompt": "Did you realize the experiment would take so long?",
+      "pre": "Little did", "chunks": ["we", "suspect", "that the analysis", "would occupy", "us for", "the better part", "of a year"], "post": ".",
+      "sentence": "Little did we suspect that the analysis would occupy us for the better part of a year.",
+      "focus": "negative inversion after 'little'; idiom 'the better part of'",
+      "why": "'Little' at the start of a sentence takes auxiliary inversion ('did we suspect'), and the verb returns to its base form. 'The better part of a year' means most of a year."
+    },
+    {
+      "prompt": "Will the archive survive without the government grant?",
+      "pre": "Were it not for", "chunks": ["the small donations", "we receive", "from alumni,", "it would", "have closed", "long ago"], "post": ".",
+      "extra": ["had"],
+      "sentence": "Were it not for the small donations we receive from alumni, it would have closed long ago.",
+      "focus": "inverted conditional ('Were it not for'); mixed time reference",
+      "why": "'Were it not for' replaces 'If it were not for'. The noun phrase 'the small donations we receive' contains a reduced relative clause, and the main clause uses 'would have' + participle."
+    },
+    {
+      "prompt": "Why is the new policy so controversial?",
+      "pre": "Hardly", "chunks": ["had the policy", "been announced", "when", "objections", "began pouring in", "from every department"], "post": ".",
+      "extra": ["did"],
+      "sentence": "Hardly had the policy been announced when objections began pouring in from every department.",
+      "focus": "'Hardly ... when' with inversion; past perfect passive",
+      "why": "'Hardly' takes the past perfect with inversion ('had the policy been announced') and is completed by 'when' plus the past simple event."
+    },
+    {
+      "prompt": "Why do critics still take the study seriously despite its weaknesses?",
+      "pre": "Flawed", "chunks": ["though", "it undoubtedly is,", "the study", "remains", "the most thorough", "analysis of its kind"], "post": ".",
+      "sentence": "Flawed though it undoubtedly is, the study remains the most thorough analysis of its kind.",
+      "focus": "concessive inversion ('Adjective + though + subject + be')",
+      "why": "Moving the adjective 'flawed' to the front before 'though' creates a concessive clause meaning 'although it is undoubtedly flawed'. The main clause follows after the comma."
+    }
+  ],
+  "email": {
+    "scenario": "You are a third-year biology student. You would like to take Marine Ecology, but the course is already full. You need it to graduate on time. Write an email to the instructor, Professor Bianchi, to ask whether you may join the course.",
+    "to": "Professor Bianchi",
+    "subject_hint": "Request to join Marine Ecology",
+    "bullets": [
+      "Explain why you want to take this particular course",
+      "Explain why you need to take it this term",
+      "Ask what options might be open to you, such as permission or the waitlist"
+    ],
+    "keywords": [
+      ["interested", "research", "course", "graduate school", "enjoyed", "topic", "relevant", "passion"],
+      ["this term", "graduate", "on time", "once a year", "requirement", "schedule", "prerequisite", "only"],
+      ["permission", "waitlist", "enroll", "possible", "would it be", "options", "attend", "priority"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request to join Marine Ecology\n\nDear Professor Bianchi,\n\nI am writing to ask whether there is any possibility of joining Marine Ecology, which I understand is now full. I am a third-year biology major, and the course matches the research I hope to pursue in graduate school. I particularly enjoyed your guest lecture on kelp forests last spring.\n\nThis term matters because the course is offered only once a year, and I need it to graduate on schedule in April. Having completed the prerequisites with strong grades, I am confident that I could keep pace with the material.\n\nWould it be possible to receive your permission to enroll, or at least to move up the waitlist? In the meantime, I would be glad to attend the first sessions informally.\n\nThank you for considering my request.\n\nYours sincerely,\nMei Tanaka",
+    "why_effective": [
+      "The opening sentence states the request and admits the obstacle (the course is full), so the professor knows exactly what is being asked.",
+      "The reason for wanting the course is specific, linked to the writer's research plans and to something the professor actually taught.",
+      "The deadline argument is factual: the course is offered once a year and is needed for graduation.",
+      "The writer supports the case with evidence of readiness (prerequisites completed) instead of simply pleading.",
+      "The closing question offers realistic options and shows flexibility."
+    ],
+    "phrases": [
+      "I am writing to ask whether there is any possibility of ...",
+      "I understand that ... is now full.",
+      "The course matches the research I hope to pursue.",
+      "I need it to graduate on schedule.",
+      "Having completed the prerequisites, I am confident that ...",
+      "Would it be possible to receive your permission to ...?",
+      "Thank you for considering my request."
+    ],
+    "pitfalls": [
+      "Demanding a place instead of politely asking whether it is possible",
+      "Giving only a personal reason (I need it) without showing interest in the subject",
+      "Forgetting to propose any concrete option, such as permission, the waitlist or attending informally"
+    ]
+  },
+  "discussion": {
+    "course": "Marketing",
+    "professor": "Doctor Vasquez",
+    "prof_post": "In this week's reading we compared two ways of persuading consumers. Traditional advertising presents a message openly paid for by a company, while influencer marketing relies on individuals who share products with followers who feel they know them personally. Supporters say influencers seem more genuine, whereas critics point to hidden payments and staged enthusiasm. In your opinion, is influencer marketing more honest or less honest than traditional advertising? Explain your reasoning.",
+    "students": [
+      {
+        "name": "Keiko",
+        "post": "I think it is more honest. A television advertisement is obviously a performance written by a company, but an influencer shows a product in real life and has to keep the trust of followers who can leave at any moment. That pressure keeps most of them reasonably truthful."
+      },
+      {
+        "name": "Idris",
+        "post": "I would say less honest. Everyone knows a commercial is an advertisement, but many posts feel like personal recommendations while being paid for, and the disclosure is often tiny or missing. Because the promotion is disguised as friendship, followers lower their guard."
+      }
+    ],
+    "keywords": ["influencer", "advertising", "disclosure", "trust", "sponsored", "audience", "authentic", "regulation", "transparency", "endorsement"],
+    "sample": "I would argue that the two forms differ less in honesty than in how visible their dishonesty is. Idris is right that an advertisement is openly an advertisement, so viewers expect exaggeration and discount it automatically. However, I doubt that trust in influencers is as fragile as Keiko suggests. Followers often forgive a lot, and many never notice when a post is sponsored. What matters, in my view, is whether the payment is disclosed clearly. A cooking creator I follow always says at the start that a brand supplied the pan, and I trust her recommendations more, not less, because she is candid about it. So influencer marketing can be more honest than a polished commercial, but only where the rules on disclosure are clear and strictly enforced. Without them, it is the less honest option.",
+    "why_effective": [
+      "The first sentence reframes the question: the difference lies in how visible the dishonesty is, which is more original than a plain yes or no.",
+      "Both classmates are mentioned by name, and each receives a fair response rather than a quick dismissal.",
+      "The writer adds a new criterion, clear disclosure, that decides the answer.",
+      "A short personal example of a creator who reveals sponsorship supports the argument.",
+      "The conclusion answers the question precisely, with a condition."
+    ],
+    "vocab": [
+      { "term": "disclosure", "meaning": "the act of making a hidden fact, such as a payment, publicly known" },
+      { "term": "sponsored", "meaning": "paid for by a company in return for promotion" },
+      { "term": "candid", "meaning": "honest and direct, even when this is uncomfortable" },
+      { "term": "lower one's guard", "meaning": "become less careful or suspicious" },
+      { "term": "discount", "meaning": "to treat something as less believable or important" },
+      { "term": "strictly enforced", "meaning": "followed and checked firmly, with penalties for breaking the rule" },
+      { "term": "an endorsement", "meaning": "public support for a product by a well-known person" }
+    ],
+    "structure_tip": "Reframe the question in a precise claim → respond to both classmates by name → add one new criterion → support it with a concrete example → conclude with a condition.",
+    "pitfalls": [
+      "Repeating Keiko's point about followers' trust or Idris's point about disguised promotion without developing it",
+      "Saying both forms are honest and dishonest in turn without deciding which is more honest",
+      "Describing influencers in general without any specific example or evidence"
+    ]
+  }
+}

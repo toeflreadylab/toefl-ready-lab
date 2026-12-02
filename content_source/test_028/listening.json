@@ -1,0 +1,801 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "Would you mind terribly if I borrowed your lab notes over the weekend?",
+      "opts": ["Not at all. Just bring them to Monday's class.", "Yes, the weekend went by terribly fast.", "I borrowed them from the lab last term.", "They're in the lab, so I wouldn't mind going."],
+      "skill": "inference",
+      "why": "'Would you mind...?' asks for permission, and 'Not at all' grants it, here with a condition. The other replies pick up 'terribly', 'borrowed' and 'lab' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "shopping",
+      "text": "I'm not sure the bookshop's still open. It's gone half past six.",
+      "opts": ["Let's try anyway. It might stay open later in exam week.", "Half of the books are on sale, I heard.", "I'm sure the address is on their website.", "It went at half past six, didn't it?"],
+      "skill": "inference",
+      "why": "'It's gone half past six' means it is already later than six thirty, so the speaker doubts the shop is open. Suggesting they try anyway, with a reason, responds to that doubt. The other replies misread 'half' or 'gone'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "food",
+      "text": "You've really outdone yourself with this curry, honestly.",
+      "opts": ["Thanks. It's my grandmother's recipe.", "Sorry, I'll try to do better next time.", "Honestly, I'm done with it myself.", "Yes, it's just come out of the oven."],
+      "skill": "inference",
+      "why": "'You've outdone yourself' is a compliment meaning the cook did even better than usual. Thanking the speaker is the natural response; apologizing treats it as a complaint."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "classes",
+      "text": "Weren't you supposed to be giving your presentation today?",
+      "opts": ["It got pushed back a week, thankfully.", "Yes, I suppose that's the right room.", "I bought her a present yesterday, actually.", "Today's lecture was very well attended."],
+      "skill": "inference",
+      "why": "The negative question expresses surprise that the listener is not presenting. Explaining that the presentation was postponed answers that surprise. The others respond to 'supposed' or 'present' in different senses."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "campus dining",
+      "text": "I'd steer clear of the cafeteria lasagna if I were you.",
+      "opts": ["Thanks for the warning. I'll get the soup.", "I can't steer a car very well either.", "If I were you, I'd have it every day.", "The cafeteria's clearly on the left."],
+      "skill": "purpose",
+      "why": "'Steer clear of' means avoid, so the speaker is warning the listener about the lasagna. Accepting the advice and choosing something else is the fitting reply. The others take 'steer' and 'clear' literally."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classes",
+      "text": "Do you reckon the professor will let us off the quiz this week?",
+      "opts": ["I doubt it. She's quite strict about those.", "Let's get off at the next stop, then.", "The quiz room is just down this corridor.", "I reckon it was let out at noon."],
+      "skill": "inference",
+      "why": "'Let us off' means excuse us from, so the speaker is asking whether the quiz might be cancelled for them. The doubtful reply gives a reason based on the professor's habits. The others play on 'off', 'let' and 'quiz'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "social plans",
+      "text": "Fancy grabbing a bite after the seminar?",
+      "opts": ["I'd love to, but I've got a shift at six.", "No, the dog's never bitten anyone.", "I grabbed one before it started.", "The seminar's a bit fancy for me."],
+      "skill": "inference",
+      "why": "'Fancy grabbing a bite?' is an informal invitation to eat something. Declining politely with a reason responds to it. The other replies treat 'bite', 'grabbing' and 'fancy' in their literal senses."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "assignments",
+      "text": "I can't make heads or tails of these assignment instructions.",
+      "opts": ["Me neither. Shall we email the teaching assistant?", "Heads, I think. Let's toss the coin again.", "I made the cover out of paper, actually.", "Yes, the assignment is worth a lot of marks."],
+      "skill": "inference",
+      "why": "If you 'can't make heads or tails of' something, you cannot understand it. The reply shares the confusion and suggests asking for help. The others pick up 'heads', 'tails' and 'make' without understanding the idiom."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "Please tell me that's not the last bus pulling away.",
+      "opts": ["Afraid so. We'll have to get a taxi.", "It's the last time I'll tell you, I promise.", "Pull the handle harder and it'll open.", "The bus pass is cheaper this year."],
+      "skill": "inference",
+      "why": "The speaker fears they have missed the final bus. Confirming the bad news and suggesting an alternative fits. The other replies respond to 'tell', 'last' and 'pulling' in other senses."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "writing support",
+      "text": "It might be worth running your essay past the writing centre before you hand it in.",
+      "opts": ["Good idea. I'll book a slot tomorrow.", "I ran past it on my way here.", "It's worth about a third of the grade.", "I handed it to the centre last year."],
+      "skill": "purpose",
+      "why": "'It might be worth...' is a suggestion, and 'running it past' someone means asking them to check it. Accepting and planning to book an appointment is the appropriate response. 'Ran past' and 'worth' are misread in the distractors."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "research",
+      "text": "So, are you any closer to picking a topic for your thesis?",
+      "opts": ["Well, I've narrowed it down to two, at least.", "It's closer to the library than I expected.", "I picked it up from the printer this morning.", "My topic's on the table next to yours."],
+      "skill": "inference",
+      "why": "'Any closer to picking' asks about progress in a decision. Saying the choice is down to two shows partial progress. The others interpret 'closer' as distance or 'picking' as collecting."
+    },
+    {
+      "type": "conversation", "topic": "grade correction",
+      "context": "Listen to a conversation between a student and a secretary in a university department office.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi. I'm Hana Sato. My record shows an incomplete for organic chemistry, but I took the final in May." },
+        { "voice": "uk_m1", "text": "Let me pull it up. Ah, I see what's happened. There's another Sato in that section, and your grade went onto his record." },
+        { "voice": "us_f2", "text": "So he's got two grades and I've got none?" },
+        { "voice": "uk_m1", "text": "Exactly. It's a simple slip, but I can't move a grade myself. Doctor Reyes has to submit a correction form." },
+        { "voice": "us_f2", "text": "She's away on fieldwork until the end of the month. And my scholarship renewal checks grades on the fifteenth." },
+        { "voice": "uk_m1", "text": "Then there's no need to wait for her to come back. She can sign the form online. I'll send it to her today and copy you in." },
+        { "voice": "us_f2", "text": "Should I write to her as well?" },
+        { "voice": "uk_m1", "text": "It wouldn't hurt. A short note from you might get it to the top of her inbox." },
+        { "voice": "us_f2", "text": "OK, I'll do that this afternoon. Thanks so much." }
+      ],
+      "questions": [
+        {
+          "q": "What caused the student's problem?",
+          "opts": [
+            "Her result was entered on another student's file.",
+            "She missed the final exam that was held in May.",
+            "The professor forgot to submit grades for the section.",
+            "The scholarship office misread her official record."
+          ],
+          "skill": "detail",
+          "why": "The secretary explains that another student named Sato is in the section and 'your grade went onto his record'. She did take the final, and the problem is a clerical slip, not a missing set of grades."
+        },
+        {
+          "q": "Why does the secretary say that a note from the student \"might get it to the top of her inbox\"?",
+          "opts": [
+            "A message from her could make the professor deal with it sooner.",
+            "The professor will not sign the form unless the student asks.",
+            "The professor's email is not working while she is on fieldwork.",
+            "A note is required by the scholarship office as extra proof."
+          ],
+          "skill": "function",
+          "why": "Having said 'It wouldn't hurt', he suggests that a personal note could help the request stand out and be handled quickly, which matters because of the scholarship date. He does not say the note is required."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "rent increase",
+      "context": "Listen to a conversation between a tenant and his landlord.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi, Joanna, it's Ravi from apartment three. Have you got a minute? It's about the rent notice." },
+        { "voice": "us_f1", "text": "Sure. The increase starts in March, like it says." },
+        { "voice": "au_m1", "text": "That's the thing. My lease runs until the end of June, and it fixes the rent until then." },
+        { "voice": "us_f1", "text": "Really? I thought all the leases in the building renewed in January." },
+        { "voice": "au_m1", "text": "Most do, I think, but I moved in mid-year. I've got my copy here if you want to look." },
+        { "voice": "us_f1", "text": "No, I believe you. I must have worked from the wrong list. I'll check my files tonight." },
+        { "voice": "au_m1", "text": "Thanks. I'm not trying to dodge it or anything. I just budgeted for the current amount." },
+        { "voice": "us_f1", "text": "Fair enough. If you're right, the new rate starts in July, and I'll send you a corrected notice." },
+        { "voice": "au_m1", "text": "Great. And is it the same increase in July?" },
+        { "voice": "us_f1", "text": "Same amount, yes. Just later." }
+      ],
+      "questions": [
+        {
+          "q": "What mistake has the landlord made?",
+          "opts": [
+            "She applied a change to his rent before his lease allows it.",
+            "She told him the wrong amount for the coming increase.",
+            "She delivered the notice to the wrong apartment.",
+            "She forgot to renew his lease at the start of the year."
+          ],
+          "skill": "detail",
+          "why": "His lease 'fixes the rent' until the end of June, but the notice says the increase starts in March. The landlord confirms the amount stays the same, so only the timing is wrong."
+        },
+        {
+          "q": "Why does Ravi say he is \"not trying to dodge it\"?",
+          "opts": [
+            "To make clear that he accepts the increase itself",
+            "To admit that he has fallen behind with his rent",
+            "To suggest that the increase is larger than is fair",
+            "To ask whether he could pay the new rate in March"
+          ],
+          "skill": "function",
+          "why": "He reassures the landlord that he is not trying to avoid paying more; his only concern is the start date, since he 'budgeted for the current amount'. He does not object to the size of the increase."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "boiler inspection",
+      "context": "Listen to a phone conversation between a tenant and her landlord.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, Sophie, it's Marcus. Just confirming the boiler inspection tomorrow at ten." },
+        { "voice": "uk_f1", "text": "Ah, I was about to ring you. I've got an exam at half nine, so I won't be in." },
+        { "voice": "us_m2", "text": "Hmm. The engineer only covers this area on Tuesdays. Could you leave a key with someone?" },
+        { "voice": "uk_f1", "text": "My flatmate's away all week. Couldn't you let him in yourself? You've got a spare key." },
+        { "voice": "us_m2", "text": "I could, but I'm not keen on going in when nobody's home. It's your place, after all." },
+        { "voice": "uk_f1", "text": "Honestly, I'd rather that than wait another week. The hot water keeps cutting out." },
+        { "voice": "us_m2", "text": "Fair point. All right, I'll meet him there at ten and lock up afterwards." },
+        { "voice": "uk_f1", "text": "Brilliant. Could you text me once he's finished?" },
+        { "voice": "us_m2", "text": "Will do. Good luck with the exam." }
+      ],
+      "questions": [
+        {
+          "q": "What is the landlord reluctant to do at first?",
+          "opts": [
+            "Enter the apartment while the tenant is out",
+            "Lend his spare key to the tenant's flatmate",
+            "Pay the engineer for a second visit next week",
+            "Change the inspection to a time after her exam"
+          ],
+          "skill": "inference",
+          "why": "He says he is 'not keen on going in when nobody's home' because it is her place. Moving the visit is difficult because the engineer only comes on Tuesdays, but that is a practical limit, not reluctance."
+        },
+        {
+          "q": "Why does the tenant prefer that the inspection go ahead without her?",
+          "opts": [
+            "She does not want a problem with her hot water left for another week.",
+            "She expects her flatmate to return home before the engineer arrives.",
+            "She thinks the engineer will finish before her exam has ended.",
+            "She would rather not pay a fee for cancelling the appointment."
+          ],
+          "skill": "detail",
+          "why": "She says she would rather he let the engineer in 'than wait another week', because 'the hot water keeps cutting out'. Her flatmate is away all week, and no cancellation fee is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student union event",
+      "context": "Listen to an announcement made by the host of a student union party.",
+      "voice": "au_f1",
+      "text": "Hi everyone, sorry to cut into the music for a second. Earlier tonight I told you the raffle draw would be at ten o'clock here in the main hall. That's not right, I'm afraid. Because the band's running late, the draw has been moved to half past ten, and it'll happen out on the terrace, not in here. You still need to be there in person to claim a prize, so if your name's called and nobody answers, we'll simply draw another ticket. And one more thing: tickets are on sale at the front table until a quarter past ten, two dollars each or three for five. Right, back to the music.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To revise information that was given earlier about the draw",
+            "To explain why the band has not yet started to play",
+            "To encourage people to buy tickets before they sell out",
+            "To announce the names of the people who won prizes"
+          ],
+          "skill": "purpose",
+          "why": "The host says that what she told people earlier is 'not right' and gives a new time and place for the raffle. The band's delay is only the reason for the change, and no winners have been drawn yet."
+        },
+        {
+          "q": "What will happen if a winner is not on the terrace when the name is called?",
+          "opts": [
+            "Someone else will get the chance to win instead.",
+            "The prize will be kept at the front table for collection.",
+            "The winner's name will be called again after the music.",
+            "The prize will be given to a friend of the winner."
+          ],
+          "skill": "detail",
+          "why": "Winners must be there in person, and 'if your name's called and nobody answers, we'll simply draw another ticket', so another person will win. Prizes cannot be collected later."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "examinations",
+      "context": "Listen to an invigilator speaking to students before an exam.",
+      "voice": "uk_m1",
+      "text": "Good morning, everyone. Before I hand out the papers, please listen carefully, because there's a change to the rules this term. All watches, including ordinary ones that aren't smart watches, must now go into the clear bags under your desks, along with your phones. There's a clock at the front, and I'll announce when thirty minutes and five minutes remain. The only exception is for candidates with an approved accommodation letter. If that applies to you, raise your hand now so that I can check the letter before we begin. Also, nobody may leave during the first forty-five minutes or the last fifteen. If you finish in between, bring your paper to me and leave quietly.",
+      "questions": [
+        {
+          "q": "Who is allowed to keep a watch during the exam?",
+          "opts": [
+            "Students whose special arrangements have been approved",
+            "Students wearing ordinary watches that are not smart",
+            "Students sitting too far away to see the front clock",
+            "Students who have already put their phones in a bag"
+          ],
+          "skill": "detail",
+          "why": "The 'only exception' to the watch rule is for candidates 'with an approved accommodation letter'. The invigilator specifically includes ordinary watches in the ban, and distance from the clock is not mentioned."
+        },
+        {
+          "q": "A student finishes ten minutes before the end of the exam. What must she do?",
+          "opts": [
+            "Stay in her seat until the time is up",
+            "Bring her paper to the invigilator and go",
+            "Raise her hand so that her letter can be checked",
+            "Put her paper into the clear bag under the desk"
+          ],
+          "skill": "inference",
+          "why": "Nobody may leave 'during the last fifteen' minutes, so a student who finishes ten minutes before the end has to remain. Handing in the paper and leaving is allowed only between the first forty-five minutes and the last fifteen."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "conference",
+      "context": "Listen to an announcement made by an organizer at the opening session of a conference.",
+      "voice": "us_f2",
+      "text": "Good morning, and welcome to the Regional Conference on Coastal Ecology. A few practical notes before our first speaker. The east wing of this building, where the poster hall is, will be closed until about one o'clock today while the fire alarm system is tested. So the morning poster session will be held in the library atrium instead. That's across the courtyard. Just follow the green signs. Poster presenters, you can collect your display boards from the registration desk from half past nine. Coffee will be served in the atrium as well, so there's no need to come back here between sessions. From two o'clock, everything returns to the east wing as planned.",
+      "questions": [
+        {
+          "q": "Why is the east wing closed this morning?",
+          "opts": [
+            "Safety equipment there is being checked.",
+            "It is being set up for the afternoon session.",
+            "The posters have not been delivered yet.",
+            "The opening session is taking place there."
+          ],
+          "skill": "detail",
+          "why": "The wing is closed 'while the fire alarm system is tested', that is, while safety equipment is checked. The posters are not delayed; the session simply moves to the atrium."
+        },
+        {
+          "q": "Where will attendees most likely get coffee during the morning?",
+          "opts": [
+            "In a building on the other side of the courtyard",
+            "In the hall where the opening session is held",
+            "At the registration desk in the east wing",
+            "In the poster hall once it reopens at one"
+          ],
+          "skill": "inference",
+          "why": "Coffee 'will be served in the atrium as well', and the atrium is 'across the courtyard'. The speaker says there is no need to come back to the opening hall, and the east wing is closed."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "psychology", "title": "Decision Fatigue",
+      "context": "Listen to part of a talk in a psychology class.",
+      "voice": "us_f1",
+      "text": "OK, let's pick up where we left off on choice. Today's idea is what's called decision fatigue. The claim is pretty intuitive. Making decisions takes effort, and after a long string of them, the quality of our choices tends to slip. We get impulsive, or, more often, we just go with whatever's easiest, the default option. Now, the example everyone cites is a study of judges deciding whether prisoners should be released on parole. Favorable rulings were fairly common at the start of a session, became steadily rarer as the session wore on, and then jumped back up after a meal break. Striking, right? But I want to be careful here. Critics pointed out that the order of cases wasn't random. Prisoners without lawyers, for instance, tended to be heard later. So the pattern may not reflect fatigue at all. And more broadly, some of the lab experiments behind the idea haven't held up well when other researchers repeated them. So where does that leave us? I'd put it this way. Most of us have felt it, that point at the end of a long day when you can't even decide what to have for dinner. That experience is real. What's still open is how strong the effect is, and what's actually causing it. In the meantime, there's a practical lesson that doesn't depend on settling the debate. Make your important decisions early, before the small ones pile up.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "An appealing idea whose evidence is weaker than it first appears",
+            "A method for training people to make decisions more quickly",
+            "The reasons why judges' rulings differ from one court to another",
+            "A recent experiment that proved the existence of mental fatigue"
+          ],
+          "skill": "main_idea",
+          "why": "The professor presents decision fatigue and its famous example, then raises doubts about the study and about lab replications, concluding that the strength and cause of the effect are still open. Nothing has been proved."
+        },
+        {
+          "q": "According to the professor, what happened to favorable rulings after the judges took a meal break?",
+          "opts": [
+            "They suddenly became more common again.",
+            "They continued to decline at the same rate.",
+            "They stopped being affected by the order of cases.",
+            "They were limited to prisoners who had lawyers."
+          ],
+          "skill": "detail",
+          "why": "Favorable rulings grew rarer during a session 'and then jumped back up after a meal break'."
+        },
+        {
+          "q": "Why does the professor mention prisoners who did not have lawyers?",
+          "opts": [
+            "To point to a different possible explanation for the pattern",
+            "To show that the judges treated all prisoners equally",
+            "To argue that tired judges are less careful with legal details",
+            "To give an example of a decision that people make by default"
+          ],
+          "skill": "function",
+          "why": "Because these prisoners tended to be heard later, the drop in favorable rulings could reflect the order of cases rather than tiredness, so 'the pattern may not reflect fatigue at all'."
+        },
+        {
+          "q": "What is the professor's attitude toward the advice to make important decisions early?",
+          "opts": [
+            "She considers it sensible whether or not the theory is correct.",
+            "She doubts it, since the evidence for fatigue is so weak.",
+            "She believes it applies to judges but not to most people.",
+            "She thinks it is useful only once the debate is resolved."
+          ],
+          "skill": "attitude",
+          "why": "She calls it 'a practical lesson that doesn't depend on settling the debate', so she recommends it even though the research question remains open."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "music", "title": "The Guitar and the Problem of Volume",
+      "context": "Listen to part of a talk in a music history class.",
+      "voice": "uk_m1",
+      "text": "Right, today the guitar. And I want to tell its history as the story of one recurring problem, which is volume. Guitars are quiet. A plucked string doesn't produce much sound, and for most of its history the instrument struggled to be heard. Early guitars in sixteenth-century Spain were small, with four pairs of strings, and they were often used to accompany singing at home. Over the next two centuries a fifth pair was added, and by about eighteen hundred the pairs had given way to six single strings. But the big change came in the mid nineteenth century from a Spanish maker, Antonio de Torres. He enlarged the body, and he refined a pattern of thin wooden struts under the top, arranged like a fan. That let the top be thinner, so it vibrated more freely, which meant more sound. Essentially, the classical guitar you'd buy today follows his design. Now, jump ahead to American dance bands in the nineteen twenties and thirties. Guitarists were sitting next to trumpets and drums. Steel strings helped a bit, but frankly, you could barely hear them. So what's the solution? Stop relying on the wooden body altogether. Pick up the string's vibration electrically and send it through an amplifier. And there's an irony there. Once the body no longer had to make the sound, it could be solid, which is exactly what makers had spent centuries trying to avoid.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "Many changes to the guitar were driven by the need for more sound.",
+            "The guitar became popular only after it was played in dance bands.",
+            "Spanish makers resisted most attempts to modernize the guitar.",
+            "The electric guitar was a return to the earliest guitar designs."
+          ],
+          "skill": "main_idea",
+          "why": "The professor frames the whole history as 'the story of one recurring problem, which is volume', and each development he describes, from Torres's design to amplification, is presented as an answer to it."
+        },
+        {
+          "q": "According to the professor, how did Torres's changes make the guitar louder?",
+          "opts": [
+            "They allowed a thinner top that could vibrate more freely.",
+            "They replaced the pairs of strings with single steel ones.",
+            "They added a fifth pair of strings to the instrument.",
+            "They made the body smaller so that it was easier to hold."
+          ],
+          "skill": "detail",
+          "why": "Torres enlarged the body and used fan-shaped struts, which 'let the top be thinner, so it vibrated more freely, which meant more sound'. Single strings and the fifth pair came earlier, and steel strings belong to a later period."
+        },
+        {
+          "q": "What does the professor imply about guitarists in the dance bands of the nineteen twenties?",
+          "opts": [
+            "The instruments around them made them hard to hear.",
+            "They preferred classical guitars to steel-string ones.",
+            "They were the first to use guitars with solid bodies.",
+            "They often played trumpets and drums as well as guitar."
+          ],
+          "skill": "inference",
+          "why": "Sitting next to trumpets and drums, they could 'barely' be heard even with steel strings, which is why amplification became the solution."
+        },
+        {
+          "q": "Why does the professor describe the solid electric guitar as ironic?",
+          "opts": [
+            "It has a feature that earlier makers had deliberately worked against.",
+            "It is quieter than the acoustic guitars it was meant to replace.",
+            "It was invented by makers who disliked amplified music.",
+            "It made the dance bands that inspired it less popular."
+          ],
+          "skill": "function",
+          "why": "For centuries makers tried to make the body vibrate as freely as possible, so a solid body was 'exactly what makers had spent centuries trying to avoid'; once electricity produced the sound, that became acceptable."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus life",
+      "text": "Sorry, is this chair free, or are you saving it for a friend?",
+      "opts": ["It's all yours. Nobody's using it.", "I sat on it yesterday, too.", "Yes, my friend is very kind.", "The chairs are new this year."],
+      "skill": "purpose",
+      "why": "The speaker is asking whether the chair is available. 'It's all yours' tells her she can take it. The other replies respond to 'sat', 'friend' or 'chair' without answering the question."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus facilities",
+      "text": "Could you tell me where the nearest printer is?",
+      "opts": ["There's one just past the elevators.", "I printed mine yesterday afternoon.", "Yes, it's nearer to ten pages.", "I can tell you the time if you like."],
+      "skill": "purpose",
+      "why": "The question asks for a location, and only the first reply gives one. The others respond to 'printer', 'nearest' and 'tell' in unrelated ways."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "I'm so sorry I'm late. The train was held up.",
+      "opts": ["Don't worry. We've only just started.", "I'll hold it up so everyone can see.", "The train station is on Market Street.", "Yes, I took the train last week."],
+      "skill": "inference",
+      "why": "The speaker is apologizing for being late. Reassuring her is the polite response. 'Held up' means delayed here, not lifted."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "Have you finished the reading for Thursday yet?",
+      "opts": ["Almost. I've got one chapter left.", "I read on Thursdays at the library.", "Yes, I finished school last year.", "Thursday is usually quite busy."],
+      "skill": "purpose",
+      "why": "The question asks about progress on the reading. 'One chapter left' answers it. The other replies use 'reading', 'finished' and 'Thursday' in different ways."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "studying",
+      "text": "Why don't we meet at the library at four?",
+      "opts": ["Sounds good. See you there.", "Because the library was closed.", "I don't know why we met.", "It has four floors, I think."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a real question about reasons. Accepting it is the natural reply; giving a reason with 'because' misreads it."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "transport",
+      "text": "Do you know how much a monthly bus pass costs?",
+      "opts": ["I think it's about forty dollars.", "It passed us about a minute ago.", "Monthly, yes, on the first day.", "I don't know much about buses."],
+      "skill": "purpose",
+      "why": "The question asks for a price, and only the first reply gives one. The others misread 'pass' and 'monthly', or avoid the question without helping."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "daily life",
+      "text": "I've looked everywhere, and my bike lock key is just gone.",
+      "opts": ["Did you look in your backpack's front pocket?", "I'll lock the door when I leave.", "Everywhere was busy this morning.", "It's a very nice bike."],
+      "skill": "inference",
+      "why": "The speaker has lost her key and needs help. Suggesting a place to look is the helpful response. The other replies echo 'lock', 'everywhere' and 'bike'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "classes",
+      "text": "Would you like me to save you a seat at the lecture?",
+      "opts": ["That'd be great. I might be a few minutes late.", "I saved the lecture notes on my laptop.", "Yes, I like the lecture very much.", "The seats are at the back of the room."],
+      "skill": "purpose",
+      "why": "The speaker is offering to keep a seat. Accepting with thanks responds to the offer. The others react to 'save', 'like' and 'seat'."
+    },
+    {
+      "type": "conversation", "topic": "missing library book",
+      "context": "Listen to a conversation between a student and a librarian.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I got an email saying a book I reserved is ready. My name's Kenji Ito." },
+        { "voice": "au_f1", "text": "Let me check. Oh, I'm sorry. It was on the shelf this morning, but someone's just reported it missing." },
+        { "voice": "us_m1", "text": "Missing? But my essay's due on Friday." },
+        { "voice": "au_f1", "text": "I understand. We can order a copy from another library, but that usually takes about a week." },
+        { "voice": "us_m1", "text": "That's too late for me. Is there anything else I can do?" },
+        { "voice": "au_f1", "text": "Actually, yes. There's an online version of the same book. You can read it with your student login." },
+        { "voice": "us_m1", "text": "Oh, that's good news. Can I print pages from it?" },
+        { "voice": "au_f1", "text": "Up to twenty pages a day." },
+        { "voice": "us_m1", "text": "That should be enough. Thanks for your help." }
+      ],
+      "questions": [
+        {
+          "q": "What problem does the student have?",
+          "opts": [
+            "A book he reserved cannot be found.",
+            "He forgot to reserve the book he needs.",
+            "His essay is due earlier than he thought.",
+            "His student login is not working."
+          ],
+          "skill": "main_idea",
+          "why": "The librarian says the reserved book has 'just' been 'reported missing'. He knew his essay was due Friday, and his login is not a problem."
+        },
+        {
+          "q": "What will the student most likely do?",
+          "opts": [
+            "Read the book on the library's website",
+            "Order the book from another library",
+            "Request an extension on the essay",
+            "Buy his own copy of the book"
+          ],
+          "skill": "prediction",
+          "why": "Ordering from another library would take too long, so he welcomes the online version and asks about printing from it, saying 'That should be enough'."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "travel plans",
+      "context": "Listen to a conversation between two friends.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hey, Oliver, you went to Lisbon last summer, right? I'm going in April with my sister." },
+        { "voice": "uk_m1", "text": "I did. You'll love it. How long are you staying?" },
+        { "voice": "us_f2", "text": "Four days. I was thinking of renting a car." },
+        { "voice": "uk_m1", "text": "Honestly, I wouldn't. The streets are narrow, and parking's really hard. The trams and the metro are much easier." },
+        { "voice": "us_f2", "text": "Good to know. What about day trips?" },
+        { "voice": "uk_m1", "text": "Definitely go to Sintra. It's only about forty minutes by train, and the palaces are amazing." },
+        { "voice": "us_f2", "text": "Should we buy tickets ahead of time?" },
+        { "voice": "uk_m1", "text": "For the palaces, yes. The queues get really long, even in spring." },
+        { "voice": "us_f2", "text": "Thanks! I'll tell my sister tonight." }
+      ],
+      "questions": [
+        {
+          "q": "What does Oliver advise about getting around Lisbon?",
+          "opts": [
+            "Using public transport rather than a car",
+            "Renting a car only for the day trips",
+            "Walking instead of taking the trams",
+            "Parking outside the city center"
+          ],
+          "skill": "detail",
+          "why": "He says he would not rent a car because of narrow streets and difficult parking, and that 'the trams and the metro are much easier'. He recommends the train for Sintra."
+        },
+        {
+          "q": "What does Oliver recommend doing before visiting the palaces?",
+          "opts": [
+            "Buying tickets in advance",
+            "Arriving early in the morning",
+            "Checking the train times",
+            "Visiting in the summer instead"
+          ],
+          "skill": "detail",
+          "why": "When asked about buying tickets ahead of time, he says, 'For the palaces, yes,' because the queues get long."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student union market",
+      "context": "Listen to an announcement from the student union.",
+      "voice": "us_m1",
+      "text": "Hi everyone, this is a reminder from the Student Union. If your club wants a stall at the Spring Market on April twelfth, your application form must be in by this Friday at five p.m. You can find the form on the union website. Each club can have only one stall, and the fee is fifteen dollars. Please note that late forms won't be accepted, not even by one day, because we have to send the final map to the city on Monday. If your club misses the deadline, your members can still help out at the information tent, but you won't be able to sell anything. Thanks, and good luck with your plans.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To remind clubs about a deadline for an event",
+            "To ask students to help at the information tent",
+            "To explain why the market has been moved",
+            "To announce a new fee for club activities"
+          ],
+          "skill": "purpose",
+          "why": "The speaker reminds clubs that stall applications are due by Friday at five and explains what happens if they are late. Helping at the tent is only an option for clubs that miss the deadline."
+        },
+        {
+          "q": "What can a club do if it misses the deadline?",
+          "opts": [
+            "Volunteer at the event without selling anything",
+            "Pay an extra fee to get a stall",
+            "Share a stall with another club",
+            "Send the form to the city directly"
+          ],
+          "skill": "detail",
+          "why": "Late clubs 'can still help out at the information tent, but you won't be able to sell anything'. Late forms are not accepted, even with payment."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "laboratory",
+      "context": "Listen to an instructor speaking at the start of a lab class.",
+      "voice": "au_m1",
+      "text": "OK, before we start today's experiment, there's a problem you need to know about. The computer system that normally records your measurements isn't working this morning. The technicians are fixing it, but it could take a few hours. So, for today, please write all your results by hand on the paper sheets at the front of the room. Take two sheets each, in case you make a mistake. At the end of the class, give your sheets to me, and I'll enter the data for you later this week. Everything else in the lab is working normally, so the experiment itself won't change.",
+      "questions": [
+        {
+          "q": "What problem does the instructor describe?",
+          "opts": [
+            "The system for recording results is not working.",
+            "The equipment for the experiment has not arrived.",
+            "The technicians have canceled today's class.",
+            "There are not enough paper sheets for everyone."
+          ],
+          "skill": "detail",
+          "why": "The instructor says 'the computer system that normally records your measurements isn't working'. Everything else is normal, and there are enough sheets for two each."
+        },
+        {
+          "q": "What should students do with their sheets at the end of the class?",
+          "opts": [
+            "Hand them to the instructor",
+            "Enter the data into the computer",
+            "Take them home to finish later",
+            "Leave them at the front of the room"
+          ],
+          "skill": "detail",
+          "why": "He says, 'At the end of the class, give your sheets to me, and I'll enter the data for you.'"
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "presentations",
+      "text": "Well, that presentation could've gone better, to put it mildly.",
+      "opts": ["Was it really that bad? You seemed calm enough.", "I'm glad it went so smoothly for you.", "Mildly, yes, but I'd put it on the table.", "It could go on the shelf over there."],
+      "skill": "inference",
+      "why": "'To put it mildly' signals that the reality was worse than the words suggest: the presentation went badly. A sympathetic question responds to that. Saying it went smoothly misreads the understatement."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "campus facilities",
+      "text": "I'll believe the new printer works when I see it.",
+      "opts": ["Has it really broken down that often?", "I'm glad you've finally come round to it.", "Then you'll need your glasses first.", "It's by the window, if you want to look at it."],
+      "skill": "inference",
+      "why": "'I'll believe it when I see it' expresses strong doubt. The reply asks about the experience behind that doubt. The others treat the remark as agreement or as a literal comment about seeing."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "library",
+      "text": "I wouldn't hold your breath waiting for the library to extend its hours.",
+      "opts": ["So it's back to studying in my room, then.", "Great, so they'll be open later from next week.", "I can hold it for about a minute, actually.", "I've never had to wait at the library."],
+      "skill": "inference",
+      "why": "'Don't hold your breath' means it is unlikely to happen soon. Accepting that and making another plan fits. The reply expecting longer hours contradicts the speaker, and holding a breath takes the idiom literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "student organizations",
+      "text": "You could've knocked me over with a feather when Maya agreed to chair the panel.",
+      "opts": ["I know. She always turns that kind of thing down.", "Did you hurt yourself when you fell over?", "She'll need a feather pen to sign the forms.", "I'd have agreed to the chair as well."],
+      "skill": "inference",
+      "why": "'You could've knocked me over with a feather' means the speaker was very surprised. The reply shares the surprise and explains it. The others take 'knocked over', 'feather' and 'chair' literally."
+    },
+    {
+      "type": "conversation", "topic": "poster printing",
+      "context": "Listen to a conversation between a student and an employee at a print shop.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Hi. I need a poster printed for a conference on Thursday. It's the big size, about a meter tall." },
+        { "voice": "us_m2", "text": "Sure. You've got two options. Paper's twenty-five dollars and ready tomorrow. Fabric's forty-five, and it won't be ready until Wednesday afternoon." },
+        { "voice": "uk_f1", "text": "Fabric? I didn't know that was a thing." },
+        { "voice": "us_m2", "text": "It's caught on lately. You can fold it into a suitcase and it barely creases. Paper needs a tube, and those are a pain on a plane." },
+        { "voice": "uk_f1", "text": "I'm flying out Wednesday evening, though. That's cutting it fine." },
+        { "voice": "us_m2", "text": "It is. If anything's wrong with the file, there's no time to reprint." },
+        { "voice": "uk_f1", "text": "And the colors? My figures are mostly detailed maps." },
+        { "voice": "us_m2", "text": "Paper's sharper, honestly. Fabric softens fine lines a little." },
+        { "voice": "uk_f1", "text": "Then paper it is. I'll just put up with the tube." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the employee mention that fabric can be folded into a suitcase?",
+          "opts": [
+            "To point out an advantage for someone who is traveling",
+            "To explain why fabric posters cost more than paper ones",
+            "To warn that fabric posters tend to crease badly",
+            "To suggest that the student should take a later flight"
+          ],
+          "skill": "function",
+          "why": "He contrasts folding fabric with carrying paper in a tube, which is 'a pain on a plane', so he is presenting fabric's convenience for travel. He says it 'barely creases', and the price is not explained."
+        },
+        {
+          "q": "What leads the student to choose paper?",
+          "opts": [
+            "Doubts about both the timing and the clarity of the fabric",
+            "The fact that paper is cheaper and needs no carrying case",
+            "Advice from the employee that fabric is going out of style",
+            "A worry that the fabric would crease inside her suitcase"
+          ],
+          "skill": "inference",
+          "why": "Fabric would be ready only hours before her flight, leaving 'no time to reprint', and it 'softens fine lines', which matters for her detailed maps. She accepts the inconvenience of the tube, so paper does need a case."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "group project",
+      "context": "Listen to a conversation between two classmates after a lecture.",
+      "turns": [
+        { "voice": "us_m1", "text": "So when are we meeting to work on the group report? Pretty much every evening's out for me this week. I've got rehearsals." },
+        { "voice": "au_f1", "text": "And my mornings are gone. I tutor before nine, then I've got classes until two." },
+        { "voice": "us_m1", "text": "What about between two and six? Rehearsal doesn't start until six." },
+        { "voice": "au_f1", "text": "I've got a lab Wednesday afternoon, but Tuesday and Thursday are open." },
+        { "voice": "us_m1", "text": "Thursday's too close for comfort. It's due Friday morning." },
+        { "voice": "au_f1", "text": "Tuesday, then. But four hours in one go? We'll be brain-dead by the end." },
+        { "voice": "us_m1", "text": "Fair. Let's split it. We each draft our own sections, then meet Tuesday from three to five just to stitch them together." },
+        { "voice": "au_f1", "text": "That works, as long as the drafts are actually finished by then. No turning up with an outline." },
+        { "voice": "us_m1", "text": "Deal. I'll send you mine Monday night so you can look it over." }
+      ],
+      "questions": [
+        {
+          "q": "What do the speakers finally agree to do?",
+          "opts": [
+            "Write their parts separately and meet briefly to combine them",
+            "Spend a whole afternoon on Tuesday writing the report together",
+            "Meet on Thursday so that they have more time to prepare",
+            "Ask for the report deadline to be moved to the next week"
+          ],
+          "skill": "main_idea",
+          "why": "To avoid a four-hour session, they each draft their own sections and meet on Tuesday 'from three to five just to stitch them together'. The man rejects Thursday as too close to the deadline."
+        },
+        {
+          "q": "What does the woman imply when she says \"No turning up with an outline\"?",
+          "opts": [
+            "She expects his section to be fully written before they meet.",
+            "She wants him to bring an outline of the report on Tuesday.",
+            "She doubts that he will be able to come to the meeting.",
+            "She thinks the report should be shorter than planned."
+          ],
+          "skill": "inference",
+          "why": "She agrees on condition that 'the drafts are actually finished', so an outline alone would not be acceptable. His promise to send his draft on Monday night shows he understood."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "economics", "title": "Creative Destruction",
+      "context": "Listen to part of a talk in an economics class.",
+      "voice": "us_m2",
+      "text": "Today's term comes from the economist Joseph Schumpeter, writing in the early nineteen forties: creative destruction. Schumpeter argued that capitalism isn't mainly about competition on price, two shops undercutting each other on the same product. The competition that really matters, he said, comes from the new product, the new technology, the new way of organizing things, which doesn't just nibble at old firms' profits but threatens their very existence. Let me give you an example I find oddly charming. In the nineteenth century, there was a thriving business in cutting ice from frozen lakes in New England and shipping it, packed in sawdust, as far as the Caribbean and even India. Whole towns depended on it. Then mechanical refrigeration arrived, and within a few decades the ice trade simply melted away, so to speak. Now, notice the two halves of the phrase. The creative part is enormous. Cheap, reliable cooling transformed how people ate and how food and medicine were stored. But the destructive part is real too, and it isn't spread evenly. The gains go to almost everyone, a little at a time. The losses land hard on particular workers in particular places. So, is it worth it? Most economists would say yes, on balance. But I'd be wary of anyone who treats that as the end of the conversation. Whether the people who lose out get any help adjusting is a policy choice, not a law of nature.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How innovation drives economic change while spreading its costs unevenly",
+            "Why price competition between shops is the engine of capitalism",
+            "How the New England ice trade grew into a global industry",
+            "Why most economists oppose policies that protect old industries"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines creative destruction, illustrates it with the ice trade, and stresses that its gains are widely shared while its losses are concentrated. Price competition is what Schumpeter considered less important."
+        },
+        {
+          "q": "According to the professor, what kind of competition did Schumpeter consider most important?",
+          "opts": [
+            "Rivalry from new products and methods that can replace existing firms",
+            "Rivalry between shops that sell identical goods at different prices",
+            "Rivalry between regions that produce the same natural resources",
+            "Rivalry among workers who are looking for the same kinds of jobs"
+          ],
+          "skill": "detail",
+          "why": "The competition that 'really matters' comes from new products, technologies and ways of organizing that threaten old firms' 'very existence', rather than from price-cutting on the same product."
+        },
+        {
+          "q": "Why does the professor mention the ice trade?",
+          "opts": [
+            "To illustrate an industry wiped out by a new technology",
+            "To show how sawdust became a valuable trading good",
+            "To argue that old industries usually adapt to new inventions",
+            "To explain why refrigeration was slow to become popular"
+          ],
+          "skill": "function",
+          "why": "The ice trade was a thriving business on which 'whole towns depended', and it disappeared once mechanical refrigeration arrived, which makes it a concrete example of the destructive half of the process."
+        },
+        {
+          "q": "What is the professor's attitude toward the view that creative destruction is worth it overall?",
+          "opts": [
+            "He accepts it but thinks it leaves important questions unanswered.",
+            "He rejects it because the losses outweigh the gains.",
+            "He considers it a law of nature that no policy can change.",
+            "He believes it applies only to nineteenth-century industries."
+          ],
+          "skill": "attitude",
+          "why": "He reports that most economists say yes 'on balance' without disputing it, but warns against treating that as 'the end of the conversation', since helping those who lose out remains a policy choice."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "philosophy", "title": "The Ship of Theseus",
+      "context": "Listen to part of a talk in a philosophy class.",
+      "voice": "au_f1",
+      "text": "OK, the ship of Theseus. This puzzle goes back at least to Plutarch, who tells us the Athenians preserved the ship of their legendary hero by replacing its planks, one by one, as they rotted. And philosophers, he says, used it as an example in their arguments. Eventually, every original plank is gone. So is it still the same ship? Most people's instinct is yes. The change was gradual, the ship kept its shape and its purpose, and nobody ever stopped calling it Theseus's ship. Fine. But then Thomas Hobbes, in the seventeenth century, added a twist. Suppose someone had collected all the discarded planks and reassembled them in their original order. Now you've got two ships. Which one is Theseus's? The one with continuity of form, or the one made of the original material? You can't comfortably say both, because there was only ever one ship to begin with. Now, some philosophers say the puzzle shows that sameness is ambiguous. Well, let me put that more carefully. They say we actually have more than one notion of sameness, and in everyday life those notions never come apart, so we never notice the difference. The puzzle is simply a case where they do come apart. And this isn't just about boats. Think of a football club that has replaced every player and moved to a new stadium. Fans will still insist it's the same club. Or a museum restoring an old aircraft piece by piece. At what point is it a replica?",
+      "questions": [
+        {
+          "q": "What is the main purpose of the talk?",
+          "opts": [
+            "To present a puzzle that exposes competing ideas of what makes something the same",
+            "To argue that the ship rebuilt from the old planks is the real ship of Theseus",
+            "To explain how the Athenians managed to keep an ancient ship in good repair",
+            "To compare the methods Plutarch and Hobbes used to study ancient history"
+          ],
+          "skill": "main_idea",
+          "why": "The professor sets out the puzzle and Hobbes's version, then explains the view that we have 'more than one notion of sameness' which the puzzle pulls apart. She does not take a side on which ship is the real one."
+        },
+        {
+          "q": "What did Hobbes add to the original story?",
+          "opts": [
+            "A second ship put together from the discarded planks",
+            "A rule that the ship must keep its original shape",
+            "A claim that the Athenians never replaced the planks",
+            "A version in which the ship is rebuilt all at once"
+          ],
+          "skill": "detail",
+          "why": "Hobbes imagined someone collecting the discarded planks and reassembling them in order, producing two competing ships."
+        },
+        {
+          "q": "Why does the professor say \"let me put that more carefully\"?",
+          "opts": [
+            "To restate a point in more precise terms",
+            "To correct a factual error about Plutarch",
+            "To show that she disagrees with the philosophers",
+            "To signal that she is changing the subject"
+          ],
+          "skill": "function",
+          "why": "After saying loosely that sameness is 'ambiguous', she rephrases the idea more exactly: we have more than one notion of sameness, and they usually agree. She is refining, not rejecting, the view."
+        },
+        {
+          "q": "According to the view the professor describes, why do people rarely notice the puzzle in daily life?",
+          "opts": [
+            "The different kinds of sameness normally pick out the same thing.",
+            "Most objects are replaced all at once rather than piece by piece.",
+            "People care more about an object's purpose than its material.",
+            "Few everyday objects last long enough for their parts to change."
+          ],
+          "skill": "inference",
+          "why": "The professor explains that our notions of sameness 'never come apart' in everyday life, so there is normally no conflict to notice; the ship is a case where they diverge. The football club example shows that parts do change in everyday cases."
+        }
+      ]
+    }
+  ]
+}

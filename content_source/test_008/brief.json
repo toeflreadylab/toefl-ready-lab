@@ -1,0 +1,172 @@
+{
+ "number": 8,
+ "tier": "intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "education",
+     "topic": "apprenticeships"
+    },
+    {
+     "discipline": "business and marketing",
+     "topic": "cooperatives"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "exam or tutoring session times"
+    },
+    {
+     "format": "text_messages",
+     "subject": "friends rearranging a meeting"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "anthropology",
+     "topic": "hospitality customs"
+    },
+    {
+     "discipline": "psychology",
+     "topic": "classical conditioning"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "music",
+     "topic": "the human voice"
+    }
+   ],
+   "daily": [
+    {
+     "format": "menu",
+     "subject": "a cafe menu with special offers"
+    },
+    {
+     "format": "email",
+     "subject": "confirmation of a booking with one condition"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "economics",
+     "topic": "the tragedy of the commons"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "philosophy",
+     "topic": "virtue ethics"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and coach",
+     "situation": "a request that is first refused, then an alternative is offered"
+    },
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "student and exchange program coordinator",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a library public address system",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a campus shuttle driver",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "a temporary closure and an alternative"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "physics",
+     "topic": "pendulums"
+    },
+    {
+     "discipline": "environmental science",
+     "topic": "sustainable fishing"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two students in a study group",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "two students in a study group",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a voicemail from a department office",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "tenant and landlord",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "geography",
+     "topic": "land reclamation in the Netherlands"
+    },
+    {
+     "discipline": "literature",
+     "topic": "haiku"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "suggest to the student union that the study lounge stay open later during exams",
+  "discussion": {
+   "course": "Sociology of Education",
+   "question": "whether university should be free for all students"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a volunteer at an international students' welcome event listening to the organizer",
+  "interview_topic": "Sports and exercise"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

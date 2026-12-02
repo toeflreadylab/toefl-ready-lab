@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking part in a field ecology trip. Listen to your professor and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Keep your notebooks dry.",
+      "Stay on the marked path, please.",
+      "We'll count the frogs along the stream before lunch.",
+      "Don't touch any nests, even if they look empty.",
+      "If you spot a bird you can't identify, take a photo of it.",
+      "The plot that your group is surveying should be marked with orange tape.",
+      "Before we head back to the van, make sure every sample bag is labeled with the date and your initials."
+    ]
+  },
+  "interview": {
+    "topic": "Competition and cooperation",
+    "voice": "us_f2",
+    "intro": "Hello, and thanks for joining us. We're researching how students experience competition and teamwork. I'll ask you four questions, and you'll have about forty-five seconds to answer each one.",
+    "questions": [
+      {
+        "q": "To start with, do you usually prefer to work on assignments alone or with other people? Tell me a little about how you normally work.",
+        "function": "personal experience",
+        "model": "I usually prefer to work alone, at least at the beginning. I like to read the instructions carefully and plan my ideas without anyone interrupting me. Once I have a rough draft, though, I often ask a classmate to look at it, because they notice mistakes that I miss. For example, last term my friend pointed out that my essay introduction didn't match my conclusion. So I'd say I work alone for the main part of the job, but I still find other people very useful for checking and improving my work.",
+        "stronger": "I'd say I'm a solo worker who knows when to ask for help. In the early stages, I really need quiet time to read the brief and figure out what I actually think, and other people's ideas tend to pull me in different directions. But once I've got a rough draft, I'm happy to hand it to a friend. Last term, for instance, a classmate read my history essay and pointed out that my conclusion was arguing something slightly different from my introduction, which I'd completely missed. So my habit is basically independent work at the start, followed by a round of feedback, and I think that combination gives me better results than either approach on its own.",
+        "tips": [
+          "Answer the question directly in your first sentence, then describe your actual routine.",
+          "One short, real example makes a habit sound believable.",
+          "A balanced answer ('alone at first, then with others') is fine as long as it is clear."
+        ]
+      },
+      {
+        "q": "Think of a time you were part of a team, at school, at work or in a sport. What made that team work well, or not so well?",
+        "function": "explanation",
+        "model": "When I was in high school, I played on the volleyball team, and in my final year we worked really well together. I think the main reason was our coach. She gave everyone a clear role, so nobody felt ignored, and she made us talk about problems after each game instead of blaming one person. Because of that, we trusted each other on the court. We didn't win every match, but we improved a lot during the season, and we enjoyed playing. That experience taught me that good communication matters more than having the best players.",
+        "stronger": "The team that comes to mind is my high school volleyball team in my final year. On paper, we weren't especially talented, but we worked together far better than stronger teams. Looking back, I think it came down to two things our coach did. First, everyone had a clearly defined role, so even the substitutes felt they were contributing. Second, after every match, we sat down and talked through what had gone wrong without pointing fingers at anyone. That built a lot of trust, so on the court people took risks instead of playing it safe. We ended up finishing second in our league, and honestly, it showed me that clear roles and honest feedback can matter more than individual skill.",
+        "tips": [
+          "Choose one team and stay with it; do not list several experiences.",
+          "Give two specific reasons, signposted with 'first' and 'second'.",
+          "End with what you learned, which links your story back to the question."
+        ]
+      },
+      {
+        "q": "Some schools rank students publicly by their grades. Do you think this kind of competition motivates students, or does it do more harm than good?",
+        "function": "opinion",
+        "model": "In my opinion, public rankings do more harm than good. They might motivate the few students at the top, because they want to keep their position. But for most students, especially those in the middle or at the bottom, seeing their name on a list can be discouraging. Some of them may stop trying because they think they can never catch up. I think private feedback works better. A teacher can tell each student how much they have improved, which encourages everyone to keep working without making anyone feel embarrassed in front of their classmates.",
+        "stronger": "I think public rankings probably do more harm than good overall. They do work for a small group, mainly the students near the top, who are motivated to protect their position. But a ranking only tells you where you stand relative to others, not whether you're actually learning. For a student who's working hard and improving but still sits in the bottom third, a public list sends the message that the effort isn't worth it, and some will simply give up. My school tried posting rankings for one term and then quietly stopped, partly because of complaints like that. Personally, I'd replace them with private feedback that measures each student against their own earlier results, which keeps the motivation without the humiliation.",
+        "tips": [
+          "State your view clearly, then explain who benefits and who suffers.",
+          "Concede the strongest point on the other side before rejecting it.",
+          "Suggest a better alternative to make your answer more complete."
+        ]
+      },
+      {
+        "q": "Some people say that in the future, success will depend more on the ability to cooperate than on the ability to compete. How far do you agree, and why?",
+        "function": "prediction",
+        "model": "I mostly agree with this idea. Many modern problems, like climate change or developing new medicines, are too big for one person or even one company to solve. People with different skills have to work together and share information. Also, technology now makes it easy to work with people in other countries, so teamwork is becoming part of almost every job. However, I don't think competition will disappear. Companies will still compete for customers, and people will still compete for jobs. But I believe the people who succeed will be the ones who can cooperate well inside that competitive world.",
+        "stronger": "I agree to a large extent, although I don't think it's really an either-or choice. The biggest challenges we face, such as developing new energy sources or responding to climate change, simply can't be handled by one brilliant individual. They need engineers, scientists and policy makers pooling their knowledge, often across borders. And since so much routine work is being automated, the skills that remain valuable are things like negotiating, explaining ideas and building trust, which are all cooperative. That said, competition isn't going away. Firms will still fight for customers, and graduates will still compete for the best jobs. So my prediction is that the most successful people will be those who compete as members of strong teams, rather than people who compete alone.",
+        "tips": [
+          "'How far do you agree' invites a measured answer: 'mostly' or 'to a large extent', with one limit.",
+          "Support your prediction with a general trend, such as global problems or automation.",
+          "Finish with a sentence that combines both sides into your own clear position."
+        ]
+      }
+    ]
+  }
+}

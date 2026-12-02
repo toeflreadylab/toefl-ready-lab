@@ -1,0 +1,172 @@
+{
+ "number": 46,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "ecology",
+     "topic": "the edge effect in fragmented forests"
+    },
+    {
+     "discipline": "architecture",
+     "topic": "city grids"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a workshop or event"
+    },
+    {
+     "format": "notice",
+     "subject": "new rules for a shared space"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "education",
+     "topic": "standardized testing origins"
+    },
+    {
+     "discipline": "business and marketing",
+     "topic": "entrepreneurship"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "anthropology",
+     "topic": "the origins of cooking"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a room for rent near campus"
+    },
+    {
+     "format": "social_post",
+     "subject": "a lost-and-found post"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "psychology",
+     "topic": "cognitive dissonance"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "music",
+     "topic": "the piano's invention"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two members of a student club",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "student and librarian",
+     "situation": "a misunderstanding about a rule or deadline"
+    },
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a voicemail from a department office",
+     "content": "a correction of earlier information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "economics",
+     "topic": "microfinance"
+    },
+    {
+     "discipline": "philosophy",
+     "topic": "existentialism"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and librarian",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "two members of a student club",
+     "situation": "a plan must change because of unexpected news"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an orientation leader to new students",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a campus radio bulletin",
+     "content": "an opportunity with limited places"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two students in a study group",
+     "situation": "one speaker changes their mind after new information"
+    },
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "one speaker changes their mind after new information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "physics",
+     "topic": "the speed of light measurement"
+    },
+    {
+     "discipline": "environmental science",
+     "topic": "the carbon footprint of food"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "request a refund from the campus bookstore for a textbook bought by mistake",
+  "discussion": {
+   "course": "Linguistics",
+   "question": "whether a single global language would be good for the world"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a participant in a pottery class listening to the teacher",
+  "interview_topic": "The future of cities"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking part in a campus walking tour. Listen to the student guide and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Please stay close to the group.",
+      "This is the oldest building on campus.",
+      "The library on your left is open all night during exams.",
+      "We'll stop at the student center for a short break.",
+      "The garden you can see behind the fence is looked after by student volunteers.",
+      "If you've got questions about housing, I'm happy to answer them at the end.",
+      "Before we head back to the main gate, grab a map, since the campus can be quite confusing at first."
+    ]
+  },
+  "interview": {
+    "topic": "Giving presentations",
+    "voice": "uk_f1",
+    "intro": "Thanks for joining our study on how students communicate in academic settings. I'm going to ask you four questions about giving presentations. Just answer naturally.",
+    "questions": [
+      {
+        "q": "To start with, how often do you have to give presentations in your studies, and what are they usually about?",
+        "function": "personal experience",
+        "model": "I give presentations quite often, probably two or three times a term. Most of them are in my business courses, where we work in groups and present a case study about a real company. Usually each person speaks for about five minutes and we use slides. Sometimes I also present a short summary of an article in my seminar class, which is more informal. At first I found them stressful, but now I'm more used to them, and I actually like the group ones because we can share the work.",
+        "stronger": "Fairly regularly, actually. I'd say two or three times a term, mostly in my business courses. The typical format is a group case study, where we analyze a real company's problem, say, why a product launch failed, and each of us presents one part for about five minutes with slides. On top of that, in my seminar we take turns summarizing an article, which is much more relaxed, just notes and a discussion. When I started university I dreaded them, but I've come to quite enjoy the group ones, partly because dividing the work means I can focus on getting my own section really polished.",
+        "tips": [
+          "Answer both parts: how often AND what the presentations are about.",
+          "Give one concrete example of a typical presentation rather than a general description.",
+          "A short comment on how your feelings have changed adds natural development."
+        ]
+      },
+      {
+        "q": "Do you prefer giving a presentation on your own or as part of a group? Why?",
+        "function": "preference",
+        "model": "I prefer presenting as part of a group. The main reason is that I feel less nervous when I'm not the only person standing in front of everyone. If I forget something, my teammates can help me. Also, in a group we can practice together and give each other feedback before the real presentation, which usually makes it better. The disadvantage is that sometimes one person doesn't do their part well, and that affects everyone's grade. But overall, I think working in a group is less stressful and more enjoyable for me.",
+        "stronger": "On balance, I'd rather present in a group. Mainly it's a confidence thing. Knowing there are other people up there with me takes a lot of the pressure off, and if I lose my train of thought, someone can step in. Group rehearsals are useful too. Last term, a teammate pointed out that my slides were far too crowded, which I'd never have noticed by myself. That said, there's a real downside. If one member doesn't pull their weight, the whole group's grade suffers, and that's frustrating. So I'd say solo presentations give you more control, but for me, the support of a group outweighs that.",
+        "tips": [
+          "State your preference in the first sentence, then give the main reason.",
+          "Mention one disadvantage of your choice to show balanced thinking.",
+          "A short personal example, such as feedback from a teammate, makes the reason convincing."
+        ]
+      },
+      {
+        "q": "Some universities now require every student to take a public speaking course. Do you think that's a good idea, or should it be optional?",
+        "function": "opinion",
+        "model": "I think it's a good idea to require it. Almost every job today involves speaking in front of other people, for example in meetings or interviews. Many students are afraid of public speaking, and if the course is optional, those are exactly the students who will avoid it. In a required course, they get practice in a safe environment where everyone is learning. However, I think the course should be practical and not too long, maybe one term, so it doesn't take time away from students' main subjects.",
+        "stronger": "I'm in favor of making it compulsory, although with some conditions. The strongest argument, I think, is that the students who would benefit most are precisely the ones who'd never sign up voluntarily. If you're terrified of speaking, an optional course is easy to avoid, and you end up facing your first job interview with no practice at all. A required course gives everyone a low-risk place to make mistakes. My one reservation is about how it's run. If it's graded harshly, it could make anxious students even more anxious. So I'd make it a short, practical, pass-or-fail course focused on building confidence rather than on performance.",
+        "tips": [
+          "Take a clear side, then give the strongest reason first.",
+          "Think about who the rule affects most, for example nervous students.",
+          "Add a condition or reservation ('as long as ...', 'my one reservation is ...') to sound more nuanced."
+        ]
+      },
+      {
+        "q": "Some people say that with video calls and recorded lectures, presentation skills are becoming less important than they used to be. How far do you agree with that idea?",
+        "function": "evaluation",
+        "model": "I don't really agree with that idea. It's true that more communication happens online now, and recorded lectures mean some people present less often in person. But I think presentation skills are still very important, maybe even more important. On a video call it's harder to keep people's attention, so you need to be clear and organized. Also, when a presentation is recorded, people can watch it many times, so mistakes are more visible. In my opinion, the skills are changing, but they're not becoming less important.",
+        "stronger": "I'd mostly disagree. The format is definitely changing, since far fewer presentations now involve standing at the front of a lecture hall. But I'd argue the underlying skills matter just as much, if not more. On a video call, you've lost most of your body language, and your audience is one click away from checking their email, so structure and clarity become essential. I noticed this during an online group project: the presenter who kept things short and signposted every point held everyone's attention, while the others lost us within minutes. So I'd put it this way. What's becoming less important is the stage. What's becoming more important is being clear.",
+        "tips": [
+          "'How far do you agree' invites a measured answer: say how much you agree, then explain.",
+          "Separate what is changing (the format) from what is not (the core skills).",
+          "Finish with a memorable one-sentence conclusion that sums up your view."
+        ]
+      }
+    ]
+  }
+}

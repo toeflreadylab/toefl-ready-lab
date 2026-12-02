@@ -1,0 +1,172 @@
+{
+ "number": 15,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "astronomy",
+     "topic": "why Mars is red"
+    },
+    {
+     "discipline": "chemistry",
+     "topic": "crystallization"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a call for volunteers"
+    },
+    {
+     "format": "text_messages",
+     "subject": "roommates dividing chores"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "biology",
+     "topic": "pollination by bats and moths"
+    },
+    {
+     "discipline": "sociology",
+     "topic": "rites of passage"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "the Green Revolution"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a change to opening hours"
+    },
+    {
+     "format": "webpage",
+     "subject": "an FAQ about a campus service"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "ecology",
+     "topic": "peatlands and carbon storage"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "architecture",
+     "topic": "suspension bridges"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and academic advisor",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a misunderstanding about a rule or deadline"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus shuttle driver",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a campus gym announcement",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a student union event host",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "education",
+     "topic": "mentoring"
+    },
+    {
+     "discipline": "business and marketing",
+     "topic": "remote teams"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and bookstore clerk",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "a misunderstanding about a rule or deadline"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a cafeteria announcement",
+     "content": "a temporary closure and an alternative"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "tenant and landlord",
+     "situation": "a choice between two options with different advantages"
+    },
+    {
+     "speakers": "customer and bank clerk",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "anthropology",
+     "topic": "hunter-gatherer diets"
+    },
+    {
+     "discipline": "psychology",
+     "topic": "confirmation bias"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "propose a volunteer tutoring program to the director of a community center",
+  "discussion": {
+   "course": "Economics",
+   "question": "whether remote work should remain the norm for office jobs"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new employee at a campus print shop listening to the manager",
+  "interview_topic": "Online learning"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

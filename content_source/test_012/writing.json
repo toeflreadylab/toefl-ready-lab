@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Is the new cafe on Elm Street any good?",
+      "pre": "I", "chunks": ["haven't had", "a chance", "to try", "it"], "post": "yet.",
+      "sentence": "I haven't had a chance to try it yet.",
+      "focus": "present perfect negative with 'yet'; noun + infinitive",
+      "why": "'Have a chance' is followed by a to-infinitive (a chance to try). In a negative present perfect sentence, 'yet' goes at the end."
+    },
+    {
+      "prompt": "How come you walked to campus this morning?",
+      "pre": "The buses", "chunks": ["aren't running", "because", "the bridge", "is being", "repainted"], "post": ".",
+      "extra": ["repainting"],
+      "sentence": "The buses aren't running because the bridge is being repainted.",
+      "focus": "present continuous passive",
+      "why": "The bridge does not paint anything; workers paint it, so the passive 'is being' + past participle is needed. 'Repainting' would make the bridge the one doing the work."
+    },
+    {
+      "prompt": "How was the jazz band at the student center?",
+      "pre": "It was", "chunks": ["much", "better", "than", "I had", "expected"], "post": ".",
+      "extra": ["more"],
+      "sentence": "It was much better than I had expected.",
+      "focus": "comparative with 'much' and past perfect",
+      "why": "'Better' is already comparative, so 'more' cannot be added; 'much' strengthens it. The expectation came before the concert, so the past perfect 'had expected' follows 'than'."
+    },
+    {
+      "prompt": "Can I go for a swim before my eight o'clock class?",
+      "pre": "I'm not certain", "chunks": ["whether", "the pool", "opens", "that", "early"], "post": ".",
+      "extra": ["does"],
+      "sentence": "I'm not certain whether the pool opens that early.",
+      "focus": "embedded yes/no question with 'whether'",
+      "why": "A yes/no question becomes an embedded clause introduced by 'whether', with normal word order: subject + verb (the pool opens). The auxiliary 'does' is not used inside an embedded question."
+    },
+    {
+      "prompt": "What made you apply to this school?",
+      "pre": "It's", "chunks": ["the only one", "that offers", "the program", "I wanted"], "post": ".",
+      "sentence": "It's the only one that offers the program I wanted.",
+      "focus": "relative clauses (with and without a pronoun)",
+      "why": "'That offers' describes 'the only one' and needs a pronoun because it is the subject. In 'the program I wanted', the relative pronoun is the object, so it can be left out."
+    },
+    {
+      "prompt": "Have you finished the reading for tomorrow?",
+      "pre": "I've been", "chunks": ["too busy", "to look at", "it", "properly"], "post": ".",
+      "sentence": "I've been too busy to look at it properly.",
+      "focus": "too + adjective + to-infinitive",
+      "why": "'Too + adjective' is followed by a to-infinitive showing what was not possible. The object 'it' follows 'look at', and the adverb 'properly' comes at the end."
+    },
+    {
+      "prompt": "Should I leave now for the station?",
+      "pre": "Unless you", "chunks": ["leave", "in the next", "ten minutes,", "you'll", "miss", "the train"], "post": ".",
+      "sentence": "Unless you leave in the next ten minutes, you'll miss the train.",
+      "focus": "conditional with 'unless'",
+      "why": "'Unless' means 'if ... not' and takes a present verb (leave) even though the meaning is future. The main clause uses 'will' for the result."
+    },
+    {
+      "prompt": "Is your group still working on the poster?",
+      "pre": "If we", "chunks": ["had started", "earlier,", "we would", "be finished", "by now"], "post": ".",
+      "sentence": "If we had started earlier, we would be finished by now.",
+      "focus": "mixed conditional (past condition, present result)",
+      "why": "The 'if' clause refers to the past, so it uses the past perfect (had started). The result is about the present, so it uses 'would' + base verb (would be finished) with 'by now'."
+    },
+    {
+      "prompt": "Why is Professor Yilmaz so strict about citations?",
+      "pre": "What she", "chunks": ["cares about", "most", "is that", "we credit", "our sources", "properly"], "post": ".",
+      "sentence": "What she cares about most is that we credit our sources properly.",
+      "alt": [["most", "cares about", "is that", "we credit", "our sources", "properly"]],
+      "focus": "wh-cleft sentence for emphasis",
+      "why": "A clause beginning with 'What' acts as the subject and is followed by 'is'. The focus of the sentence comes after 'is', here a 'that' clause with normal word order."
+    },
+    {
+      "prompt": "Is the library going to stay open late during exams?",
+      "pre": "It", "chunks": ["has been", "announced", "that", "it will", "stay open", "around the clock"], "post": "during exams.",
+      "sentence": "It has been announced that it will stay open around the clock during exams.",
+      "focus": "impersonal passive with 'It has been announced that'",
+      "why": "When the speaker does not say who made the announcement, 'It' + passive reporting verb + 'that' clause is used. 'Around the clock' means all day and all night and follows the verb 'stay open'."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking Introduction to Statistics with Professor Haddad. Yesterday your graded midterm exams were returned in class. When you added up the points written on each page of your exam, the total was ten points higher than the grade that appears in the course's online gradebook. Write an email to Professor Haddad.",
+    "to": "Professor Haddad",
+    "subject_hint": "Possible error in my midterm grade",
+    "bullets": [
+      "Explain what you think the error is",
+      "Ask the professor to review your grade",
+      "Suggest how you can show the professor your exam"
+    ],
+    "keywords": [
+      ["error", "mistake", "added up", "total", "points", "gradebook", "recorded", "different"],
+      ["review", "check", "look at", "correct", "could you", "would you", "reconsider"],
+      ["bring", "office hours", "copy", "scan", "show", "meet", "drop off", "attach"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Possible error in my midterm grade\n\nDear Professor Haddad,\n\nMy name is Amara Nwosu, and I am in your Tuesday and Thursday section of Introduction to Statistics. I am writing because I think there may be a mistake in my midterm grade.\n\nWhen I added up the points written on each page of my exam, the total came to 78 out of 100. However, the online gradebook shows 68. I may have overlooked something, but it seems possible that ten points were lost when the score was entered.\n\nWould you be able to check my grade when you have a moment? I would be happy to bring the exam to your office hours on Wednesday afternoon, or I could send you a scan of the pages if that is more convenient.\n\nThank you very much for your time.\n\nBest regards,\nAmara Nwosu",
+    "why_effective": [
+      "It identifies the writer and the course section at once, so the professor can find the right record quickly.",
+      "The problem is explained with exact figures (78 on the paper, 68 online), which makes it easy to check.",
+      "The writer stays polite and modest ('I may have overlooked something') instead of accusing the professor of a mistake.",
+      "The request is a clear, direct question, followed by two practical ways to show the exam.",
+      "It is short and well organized: one paragraph each for who, what and what next."
+    ],
+    "phrases": [
+      "I am writing because I think there may be a mistake in ...",
+      "When I added up ..., the total came to ...",
+      "However, ... shows ...",
+      "I may have overlooked something, but ...",
+      "Would you be able to ... when you have a moment?",
+      "I would be happy to ..., or I could ... if that is more convenient.",
+      "Thank you very much for your time."
+    ],
+    "pitfalls": [
+      "Sounding angry or demanding, for example 'You gave me the wrong grade'",
+      "Saying only that the grade 'seems wrong' without giving the numbers",
+      "Forgetting to offer a way for the professor to see the exam paper"
+    ]
+  },
+  "discussion": {
+    "course": "Environmental Economics",
+    "professor": "Doctor Ferreira",
+    "prof_post": "This week we have been looking at how to value natural resources that benefit the whole planet. Tropical forests store huge amounts of carbon and are home to a large share of the world's wildlife, yet the countries that own them often need the land for farming and income. One proposal is for wealthy countries to pay poorer ones to keep their forests standing. Is this a fair and effective way to protect forests? Why or why not?",
+    "students": [
+      {
+        "name": "Ingrid",
+        "post": "Yes, I think it is. Rich countries became rich partly by clearing their own forests and burning fossil fuels, so it seems fair that they share the cost now. If a farmer can earn as much by protecting trees as by cutting them down, the forest becomes worth more standing than cleared."
+      },
+      {
+        "name": "Rafael",
+        "post": "I'm doubtful. Paying for forests sounds good, but it is very hard to check where the money goes. It might end up with officials instead of the communities who actually live in the forest. Also, if one area is protected, logging companies may simply move to the next valley."
+      }
+    ],
+    "keywords": ["forest", "deforestation", "payment", "wealthy countries", "fair", "monitoring", "local communities", "carbon", "results", "logging"],
+    "sample": "In my view, rich countries should pay to protect forests, but only if the payments are tied to results. I agree with Ingrid that this is fair, since wealthy nations have already cleared much of their own land. However, Rafael raises a real concern about money disappearing before it reaches the forest. One solution is to pay for results rather than promises. Satellite images can now show each year how much forest a region has lost, so funding could be released only when the tree cover stays the same or grows. Payments could also go straight to local communities, for example as a yearly sum for every village that keeps its forest intact. That way, the people who protect the trees are the ones who benefit. Money alone will not save the forests, but if it is linked to clear results, I believe it is one of the most practical tools we have.",
+    "why_effective": [
+      "The opening sentence takes a clear position with a condition, which shows careful thinking rather than a simple yes or no.",
+      "It refers to both classmates by name, agreeing with Ingrid on fairness and taking Rafael's concern seriously.",
+      "It adds a new idea that neither student mentioned: paying only for results that can be checked by satellite.",
+      "A concrete example (a yearly payment to each village that keeps its forest) makes the proposal easy to picture.",
+      "The conclusion admits a limit ('Money alone will not save the forests') while restating the writer's view."
+    ],
+    "vocab": [
+      { "term": "tied to results", "meaning": "given only when a specific outcome is achieved" },
+      { "term": "tree cover", "meaning": "the amount of land that is covered by trees" },
+      { "term": "intact", "meaning": "complete and not damaged" },
+      { "term": "raise a concern", "meaning": "mention a possible problem that worries you" },
+      { "term": "share the cost", "meaning": "each pay part of the money that something requires" },
+      { "term": "worth more standing than cleared", "meaning": "more valuable as a living forest than as cut timber or farmland" },
+      { "term": "end up with someone", "meaning": "finally be received or kept by someone, often unexpectedly" }
+    ],
+    "structure_tip": "State a conditional position → agree with one classmate on a key point → take the other classmate's objection seriously → propose a new solution with a concrete example → conclude with a balanced final sentence.",
+    "pitfalls": [
+      "Writing generally about why forests are important instead of discussing whether payments are fair and effective",
+      "Repeating Ingrid's or Rafael's argument in different words without adding a new idea",
+      "Using statistics you cannot be sure of; a clear example works better than an invented number"
+    ]
+  }
+}

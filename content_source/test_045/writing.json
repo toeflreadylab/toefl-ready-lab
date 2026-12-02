@@ -1,0 +1,152 @@
+{
+  "build": [
+    {
+      "prompt": "Have you heard back about the bookstore job?",
+      "pre": "They said", "chunks": ["they would", "let me know", "by the end", "of the week"], "post": ".",
+      "sentence": "They said they would let me know by the end of the week.",
+      "focus": "reported speech with 'would'",
+      "why": "After a past reporting verb, 'will' becomes 'would', followed by the base verb 'let'. The time phrase 'by the end of the week' comes at the end of the clause."
+    },
+    {
+      "prompt": "How come you're not cycling in this week?",
+      "pre": "My bike", "chunks": ["is", "being repaired", "at the shop", "near campus"], "post": ".",
+      "extra": ["repairing"],
+      "sentence": "My bike is being repaired at the shop near campus.",
+      "focus": "present continuous passive",
+      "why": "The bike does not repair anything itself, so the passive 'is being' + past participle is needed. 'Repairing' would make the bike the one doing the work."
+    },
+    {
+      "prompt": "Do you know where the seminar is this week?",
+      "pre": "I'm not sure", "chunks": ["which room", "it has", "been moved", "to"], "post": ".",
+      "sentence": "I'm not sure which room it has been moved to.",
+      "focus": "embedded question with a final preposition",
+      "why": "In an embedded question the subject comes before the verb ('which room it has been moved'), with no inversion. The preposition 'to' stays at the end of the clause."
+    },
+    {
+      "prompt": "Is the new printing system any better?",
+      "pre": "It's", "chunks": ["much faster", "than", "the one", "we used", "last year"], "post": ".",
+      "sentence": "It's much faster than the one we used last year.",
+      "focus": "intensified comparative with a contact relative clause",
+      "why": "'Much' strengthens the comparative 'faster', and 'than' introduces what is compared. 'We used last year' describes 'the one' without a relative pronoun, because 'the one' is the object of 'used'."
+    },
+    {
+      "prompt": "What did the librarian tell you about your overdue books?",
+      "pre": "She recommended", "chunks": ["that I", "renew them", "online", "instead of", "waiting in line"], "post": ".",
+      "sentence": "She recommended that I renew them online instead of waiting in line.",
+      "focus": "'recommend that' + base verb; gerund after a preposition",
+      "why": "'Recommend that' is followed by the base form of the verb ('that I renew'). After the preposition 'instead of', a gerund is required: 'waiting'."
+    },
+    {
+      "prompt": "Why was the field trip cancelled?",
+      "pre": "Had", "chunks": ["the forecast", "been", "any better,", "we would", "have gone"], "post": ".",
+      "extra": ["was"],
+      "sentence": "Had the forecast been any better, we would have gone.",
+      "focus": "inverted third conditional",
+      "why": "'Had' + subject + past participle replaces 'If the forecast had been'. The result clause uses 'would have' + past participle. 'Was' cannot follow 'had' in this structure."
+    },
+    {
+      "prompt": "Why is the chemistry lab still closed?",
+      "pre": "The equipment", "chunks": ["damaged", "in last night's", "storm", "is still", "being inspected"], "post": ".",
+      "sentence": "The equipment damaged in last night's storm is still being inspected.",
+      "focus": "reduced relative clause; continuous passive",
+      "why": "'Damaged in last night's storm' is a reduced form of 'which was damaged', placed directly after the noun. The main verb, 'is still being inspected', follows the whole subject."
+    },
+    {
+      "prompt": "Was the guest lecture worth going to?",
+      "pre": "Rarely", "chunks": ["have I", "heard", "a speaker", "explain", "such a", "complex topic", "so clearly"], "post": ".",
+      "extra": ["explained"],
+      "sentence": "Rarely have I heard a speaker explain such a complex topic so clearly.",
+      "focus": "negative inversion after 'rarely'; 'hear someone do'",
+      "why": "When 'rarely' begins a sentence, the auxiliary comes before the subject: 'have I heard'. After 'hear someone', the base verb 'explain' is used, not 'explained'."
+    },
+    {
+      "prompt": "Did the committee like your research proposal?",
+      "pre": "Not only", "chunks": ["did they", "approve it,", "but they", "also offered", "extra funding"], "post": ".",
+      "sentence": "Not only did they approve it, but they also offered extra funding.",
+      "focus": "inversion after 'not only'",
+      "why": "'Not only' at the start of a sentence triggers inversion with 'did' + subject + base verb. The second clause, introduced by 'but', keeps normal word order, with 'also' before the main verb."
+    },
+    {
+      "prompt": "What convinced you that the study was reliable?",
+      "pre": "The fact", "chunks": ["that", "its findings", "had been", "replicated by", "three independent", "teams"], "post": "was what persuaded me.",
+      "sentence": "The fact that its findings had been replicated by three independent teams was what persuaded me.",
+      "focus": "complex noun phrase with an appositive 'that' clause",
+      "why": "'The fact that...' is a long subject in which the that-clause explains what the fact is; the clause uses the past perfect passive. The main verb 'was' only follows once the whole noun phrase is complete."
+    }
+  ],
+  "email": {
+    "scenario": "You are a second-year student. On the campus bookstore's website you have seen a notice saying that the store is looking for a part-time sales assistant, but it gives very few details. Write an email to the bookstore manager, Mr. Haddad.",
+    "to": "Mr. Haddad",
+    "subject_hint": "Part-time sales assistant position",
+    "bullets": [
+      "Explain how you heard about the job and why you are interested",
+      "Ask about the working hours and whether they can fit around your classes",
+      "Ask what you need to do to apply"
+    ],
+    "keywords": [
+      ["notice", "website", "saw", "interested", "experience", "customers", "enjoy"],
+      ["hours", "shifts", "schedule", "timetable", "classes", "afternoons", "weekends", "available"],
+      ["apply", "application", "cv", "resume", "cover letter", "form", "interview", "send"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Part-time sales assistant position\n\nDear Mr. Haddad,\n\nI am a second-year history student, and I saw the notice on the bookstore's website about a part-time sales assistant position. I am very interested in the job, as I worked in a stationery shop last summer and really enjoyed helping customers find what they needed.\n\nBefore applying, I would be grateful if you could tell me a little more about the working hours. In particular, are shifts arranged around students' timetables? I have classes most mornings, but I am free on weekday afternoons and on Saturdays.\n\nI would also like to know what the application process involves. Should I send a CV and cover letter by email, or is there an online form to complete?\n\nThank you for your time. I look forward to hearing from you.\n\nYours sincerely,\nNadia Ferreira",
+    "why_effective": [
+      "The first paragraph states who the writer is, where she saw the notice and why she is a good fit, all in two sentences.",
+      "The questions about hours are specific and come with her own availability, so the manager can answer usefully.",
+      "Each bullet has its own short paragraph, which makes the email easy to scan.",
+      "The tone is polite and formal without being stiff, which suits a first contact with a possible employer."
+    ],
+    "phrases": [
+      "I saw the notice on ... about ...",
+      "I am very interested in the job, as ...",
+      "I would be grateful if you could tell me ...",
+      "In particular, ...",
+      "I would also like to know ...",
+      "Thank you for your time. I look forward to hearing from you."
+    ],
+    "pitfalls": [
+      "Writing a full job application instead of asking for the information you need",
+      "Asking about hours without saying when you are actually available",
+      "Using an informal greeting or closing such as 'Hey' or 'Cheers' with a manager you have never met"
+    ]
+  },
+  "discussion": {
+    "course": "Library Science",
+    "professor": "Doctor Arsenault",
+    "prof_post": "Libraries everywhere are rethinking how they use their shelf space and budgets as e-books, online journals and digital archives continue to grow. Some librarians argue that printed books are becoming an expensive luxury, while others insist that print still offers something digital formats cannot. Before next week's seminar, I'd like your view: should libraries keep investing in printed books, or should most of that money now go to digital collections? Explain your reasoning.",
+    "students": [
+      {
+        "name": "Yuki",
+        "post": "I think printed books still matter a great deal. In my experience, I remember much more of what I read on paper. On a screen I tend to skim, and notifications keep pulling me away. Libraries are one of the few places left that offer quiet rooms full of physical books, and losing that would hurt serious readers."
+      },
+      {
+        "name": "Omar",
+        "post": "I see it differently. Digital collections reach far more people. A part-time student studying from home late at night, or a reader with poor eyesight who needs to enlarge the text, gets much more from an e-book than from a volume sitting on a shelf across town. Money spent on print simply serves fewer readers."
+      }
+    ],
+    "keywords": ["print", "digital", "e-book", "access", "license", "ownership", "preservation", "budget", "readers", "collection"],
+    "sample": "In my view, libraries should keep investing in print, although more selectively than in the past. Omar makes a fair point about access, and for textbooks and journals, digital copies clearly serve more students. However, there is an issue that neither post mentions: ownership. When a library buys a printed book, it owns that copy for decades. With many e-books, it only pays for a license, and if the contract ends or the publisher withdraws a title, the book can simply vanish from the catalog. Last year my local library lost access to dozens of e-books when a subscription changed, while the paper copies on its shelves were unaffected. Yuki's argument about concentration matters too, but for me the stronger reason is long-term preservation. A sensible approach would be to buy digital versions of high-demand material and print copies of works that need to last.",
+    "why_effective": [
+      "The first sentence takes a clear but qualified position rather than a simple yes or no.",
+      "It concedes a point to Omar before introducing a new idea, ownership versus licensing, that neither classmate raised.",
+      "A short personal example makes the abstract point about licenses concrete.",
+      "It refers to Yuki as well and explains why the writer finds a different reason more important.",
+      "The final sentence turns the position into a practical recommendation."
+    ],
+    "vocab": [
+      { "term": "invest in something", "meaning": "spend money on something because it will be useful in the future" },
+      { "term": "selectively", "meaning": "carefully choosing only some things rather than all of them" },
+      { "term": "a license", "meaning": "official permission to use something, often for a limited time" },
+      { "term": "withdraw a title", "meaning": "stop making a book available" },
+      { "term": "long-term preservation", "meaning": "keeping something safe and usable for many years" },
+      { "term": "high-demand material", "meaning": "books or resources that many people want to use" },
+      { "term": "make a fair point", "meaning": "say something reasonable that others should accept" }
+    ],
+    "structure_tip": "State a qualified position → concede a point to one classmate → add a new idea that neither classmate raised → support it with a concrete example → end with a practical recommendation.",
+    "pitfalls": [
+      "Simply repeating Yuki's point about reading on paper without adding a new reason",
+      "Arguing that print is good and digital is bad without addressing access at all",
+      "Giving a long list of advantages instead of developing one idea with an example"
+    ]
+  }
+}

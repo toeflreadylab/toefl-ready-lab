@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Have you decided where to live next year?",
+      "pre": "I'm", "chunks": ["thinking of", "moving", "closer to", "campus"], "post": ".",
+      "extra": ["move"],
+      "sentence": "I'm thinking of moving closer to campus.",
+      "focus": "gerund after a preposition",
+      "why": "'Think of' ends in a preposition, so the following verb takes the -ing form: 'thinking of moving'. The base form 'move' cannot follow 'of'."
+    },
+    {
+      "prompt": "Why was the seminar moved online?",
+      "pre": "Apparently", "chunks": ["the room", "we usually use", "is being", "repainted"], "post": ".",
+      "sentence": "Apparently the room we usually use is being repainted.",
+      "focus": "contact relative clause; present continuous passive",
+      "why": "'We usually use' is a relative clause without 'that', placed directly after 'the room'. The main verb is the present continuous passive 'is being repainted'."
+    },
+    {
+      "prompt": "Any idea when we'll find out our grades for the midterm?",
+      "pre": "I", "chunks": ["have no idea", "when", "they'll", "be posted"], "post": ".",
+      "extra": ["will they"],
+      "sentence": "I have no idea when they'll be posted.",
+      "focus": "embedded question",
+      "why": "Inside an embedded question the word order is that of a statement, subject before verb: 'when they'll be posted', not 'when will they'."
+    },
+    {
+      "prompt": "What did the woman at the library desk want to know?",
+      "pre": "She asked", "chunks": ["whether", "I had", "renewed", "the books", "online"], "post": ".",
+      "sentence": "She asked whether I had renewed the books online.",
+      "focus": "reported yes/no question with past perfect",
+      "why": "A reported yes/no question is introduced by 'whether' and uses statement order. The tense moves back to the past perfect, and the adverb 'online' follows the object."
+    },
+    {
+      "prompt": "Is the new bus route any faster?",
+      "pre": "It's", "chunks": ["nowhere near", "as quick", "as", "they", "made it", "sound"], "post": ".",
+      "sentence": "It's nowhere near as quick as they made it sound.",
+      "focus": "'nowhere near as ... as'; causative 'make' + object + base verb",
+      "why": "'Nowhere near' strengthens the negative comparison 'as quick as'. After 'make' + object, the bare infinitive follows: 'made it sound'."
+    },
+    {
+      "prompt": "Why did you drop the chemistry course?",
+      "pre": "Had I", "chunks": ["known", "how much", "lab work", "it involved,", "I'd have", "chosen differently"], "post": ".",
+      "sentence": "Had I known how much lab work it involved, I'd have chosen differently.",
+      "focus": "inverted third conditional with an embedded clause",
+      "why": "'Had I known' replaces 'If I had known' in a formal third conditional. The object is the embedded clause 'how much lab work it involved', and the result clause uses 'would have' + past participle."
+    },
+    {
+      "prompt": "Did the weather spoil the field trip?",
+      "pre": "It was", "chunks": ["only", "when we", "reached the coast", "that", "the weather", "cleared"], "post": ".",
+      "sentence": "It was only when we reached the coast that the weather cleared.",
+      "focus": "it-cleft emphasizing a time clause",
+      "why": "The pattern 'It was ... that ...' puts the time clause 'only when we reached the coast' in focus; the rest of the sentence follows 'that' in normal order."
+    },
+    {
+      "prompt": "How did the committee react to the proposal?",
+      "pre": "Rarely", "chunks": ["have I", "seen", "a room", "so", "evenly divided"], "post": ".",
+      "extra": ["I have"],
+      "sentence": "Rarely have I seen a room so evenly divided.",
+      "focus": "negative inversion after 'rarely'",
+      "why": "When a negative adverb such as 'rarely' begins the sentence, the auxiliary comes before the subject: 'have I seen'. 'So evenly divided' describes the room and follows it."
+    },
+    {
+      "prompt": "Why is the old observatory closed?",
+      "pre": "The building,", "chunks": ["badly damaged", "in last winter's", "storms,", "is awaiting", "repairs"], "post": ".",
+      "sentence": "The building, badly damaged in last winter's storms, is awaiting repairs.",
+      "focus": "reduced participle clause between subject and verb",
+      "why": "'Badly damaged in last winter's storms' is a reduced clause meaning 'which was badly damaged'; it sits between commas after the subject, and the main verb 'is awaiting' follows."
+    },
+    {
+      "prompt": "Who's going to lead the project now?",
+      "pre": "The person", "chunks": ["most likely", "to be", "put in charge", "is", "whoever", "volunteers first"], "post": ".",
+      "sentence": "The person most likely to be put in charge is whoever volunteers first.",
+      "focus": "complex noun phrase with a passive infinitive; nominal relative 'whoever'",
+      "why": "The subject is a long noun phrase, 'the person most likely to be put in charge', with a passive infinitive after the adjective. The complement 'whoever volunteers first' means 'the person who volunteers first'."
+    }
+  ],
+  "email": {
+    "scenario": "Five weeks ago you applied online for a summer internship as a data analyst at Lumentra Analytics. The job posting said that applicants would hear back within three weeks, but you have received no news. Meanwhile, another company has offered you an internship and wants your answer soon. Write an email to Ms. Halvorsen, the recruitment coordinator at Lumentra.",
+    "to": "Ms. Halvorsen",
+    "subject_hint": "Status of my internship application",
+    "bullets": [
+      "Remind her of your application and when you submitted it",
+      "Ask about the current status of your application and the timeline for decisions",
+      "Explain why you need to know soon"
+    ],
+    "keywords": [
+      ["applied", "application", "submitted", "internship", "data analyst", "portal", "weeks ago"],
+      ["status", "update", "under consideration", "decision", "timeline", "when", "hear back"],
+      ["offer", "another company", "deadline", "respond", "first choice", "soon", "decide"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Status of my application for the Summer Data Analyst Internship\n\nDear Ms. Halvorsen,\n\nI am writing to follow up on my application for the Summer Data Analyst Internship, which I submitted through your careers portal on March 3. The posting indicated that applicants would hear back within three weeks, and I have not yet received an update.\n\nI would be grateful if you could tell me whether my application is still under consideration and when final decisions are expected.\n\nI ask because I have received another internship offer, and that company would like my answer by April 15. Your position remains my first choice, as it fits both my statistics coursework and my interest in environmental data, so I would very much like to know where I stand before I reply.\n\nThank you for your time.\n\nKind regards,\nAmara Osei",
+    "why_effective": [
+      "The first sentence states the purpose and identifies the exact position and submission date, so the reader can find the application quickly.",
+      "It mentions the three-week timeline politely as a fact, without sounding impatient or accusing.",
+      "The request is clear and specific: whether the application is still being considered and when decisions will be made.",
+      "It explains the other offer honestly, gives its deadline, and makes clear that Lumentra is the first choice, which gives the company a reason to reply.",
+      "The tone is formal and courteous throughout, and the email is short enough to read in under a minute."
+    ],
+    "phrases": [
+      "I am writing to follow up on my application for ...",
+      "The posting indicated that ...",
+      "I would be grateful if you could tell me whether ...",
+      "I ask because ...",
+      "Your position remains my first choice.",
+      "I would very much like to know where I stand."
+    ],
+    "pitfalls": [
+      "Sounding demanding or annoyed about the delay instead of politely asking for an update",
+      "Forgetting to give the position title and date of application, so the company cannot identify you",
+      "Mentioning the other offer as a threat rather than as a reason why you need to know"
+    ]
+  },
+  "discussion": {
+    "course": "Sociology of Work",
+    "professor": "Doctor Ferreira",
+    "prof_post": "Several companies and countries have recently experimented with a four-day working week, usually without any cut in pay. Supporters say it improves well-being and productivity, while skeptics argue that it is unworkable in many sectors and could widen the gap between different kinds of workers. Would moving to a four-day week benefit society as a whole? Explain your position, and think about who might gain or lose from such a change.",
+    "students": [
+      {
+        "name": "Yuki",
+        "post": "I strongly support the idea. With a three-day weekend, people have time to rest, look after their families and pursue their own interests, so they return to work more focused. I suspect many office workers already spend part of Friday doing very little, so the change would mostly make official what is already true."
+      },
+      {
+        "name": "Mateo",
+        "post": "I'm more doubtful. A four-day week sounds great for office employees, but what about nurses, bus drivers or shop staff? Those services have to run every day, so employers would need to hire more people or ask existing staff to work longer shifts. The benefits could end up going mainly to people who already have comfortable jobs."
+      }
+    ],
+    "keywords": ["four-day week", "productivity", "well-being", "shift workers", "unpaid work", "community", "sector", "pay", "volunteering", "inequality"],
+    "sample": "I believe a four-day week would benefit society, but only if it is introduced gradually and sector by sector. Mateo is right that hospitals and buses cannot simply stop on Fridays, yet that is an argument for careful design, not for rejecting the idea. One benefit neither classmate mentioned is the effect on unpaid work. Much of what keeps communities running, such as looking after children, helping elderly parents or coaching a youth football team, happens outside paid jobs and gets squeezed into tired evenings. My uncle, for example, runs a neighborhood food bank on his day off, and without that day it would struggle to open at all. An extra free day would give many more people time for this kind of contribution. For shift workers, the same goal could be reached through shorter shifts rather than fewer days. So the real question is not whether to change, but how.",
+    "why_effective": [
+      "The opening sentence gives a clear but qualified position: yes, if introduced gradually and by sector.",
+      "It engages directly with Mateo by accepting his point and then turning it into an argument for careful planning rather than rejection.",
+      "It adds a genuinely new idea, the value of unpaid and voluntary work, which neither classmate raised.",
+      "The uncle's food bank is a concrete, believable example that makes the abstract point easy to picture.",
+      "It ends with a short sentence that reframes the debate instead of simply repeating the opening."
+    ],
+    "vocab": [
+      { "term": "sector by sector", "meaning": "one area of the economy at a time" },
+      { "term": "unpaid work", "meaning": "useful work such as caring or volunteering that people do without a salary" },
+      { "term": "squeezed into", "meaning": "fitted with difficulty into a short amount of time" },
+      { "term": "shift workers", "meaning": "people whose working hours change or cover times outside the normal day" },
+      { "term": "well-being", "meaning": "the state of being healthy, comfortable and happy" },
+      { "term": "widen the gap", "meaning": "make the difference between two groups larger" },
+      { "term": "make official", "meaning": "formally accept something that already happens informally" }
+    ],
+    "structure_tip": "Give a qualified position → accept a classmate's point and show why it does not defeat yours → add a new idea with a personal example → suggest how the problem raised could be solved → close with a sentence that reframes the question.",
+    "pitfalls": [
+      "Simply repeating Yuki's point about rest and focus without adding anything new",
+      "Ignoring workers in essential services, which makes the argument look one-sided",
+      "Making up statistics about trials instead of using reasoning and a believable example"
+    ]
+  }
+}

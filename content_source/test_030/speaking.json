@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just joined the campus gym. Listen to the fitness trainer and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Welcome to the fitness center.",
+      "The lockers are next to the showers.",
+      "Please wipe down each machine after you've used it.",
+      "Water bottles are fine, but no glass on the gym floor.",
+      "If you're not sure how a machine works, just ask someone at the front desk.",
+      "The free weights area, which gets really busy after five, has a thirty-minute limit.",
+      "Before you start lifting heavy weights, book a session with a trainer so we can check your technique."
+    ]
+  },
+  "interview": {
+    "topic": "Handling stress",
+    "voice": "us_f2",
+    "intro": "Hi, and thanks for taking part in our study on how students deal with pressure. I'll ask you four questions. Just answer honestly. There are no right or wrong answers.",
+    "questions": [
+      {
+        "q": "To start with, when you're feeling stressed, what's one thing you usually do to help yourself relax?",
+        "function": "personal experience",
+        "model": "When I'm stressed, I usually go for a long walk, normally in the park near my apartment. I leave my phone in my pocket and just walk for about half an hour. I started doing this in my first year, when I had a lot of exams at the same time and couldn't concentrate. Walking helps me clear my head, and I often come back with a better idea of what to do first. It's also free and easy, so I can do it almost every day. For me, it works much better than watching videos, which only distract me for a while.",
+        "stronger": "My go-to strategy is a long walk, ideally somewhere green, like the park near my apartment. The key thing is that I leave my phone alone, because otherwise I just end up reading messages and getting more wound up. I got into the habit during my first exam period, when I had four tests in one week and kept staring at the same page without taking anything in. After thirty minutes outside, the problem usually looks more manageable, and I often know exactly what to tackle first. What I like is that it costs nothing and doesn't need any planning. Scrolling through videos feels relaxing at the time, but honestly, walking is the only thing that actually lowers my stress.",
+        "tips": [
+          "Describe ONE activity in detail rather than listing several.",
+          "Explain when you started and why it works for you.",
+          "A brief contrast with something that does not work adds depth."
+        ]
+      },
+      {
+        "q": "When you have a big assignment due, do you prefer to work on it a little every day, or in a few long sessions? Why?",
+        "function": "preference",
+        "model": "I prefer working a little every day. The main reason is that it reduces my stress. If I leave everything for a few long sessions, I worry about it the whole time, and I usually end up rushing at the last minute. When I do an hour a day, I can see my progress, and I have time to ask my professor questions if I get stuck. For example, last semester I wrote my history essay this way, and it was the first time I finished early. Long sessions also make me tired, so the quality of my work goes down.",
+        "stronger": "I definitely prefer short, regular sessions, and the main reason is that they keep my stress under control. When I save a project for a couple of marathon sessions, it sits at the back of my mind for weeks and I end up working late the night before, which never produces my best writing. Doing about an hour a day means I can actually see the project taking shape, and if I hit a problem, there's still time to go to office hours. Last semester I tried this with a long history essay, and for once I submitted it two days early. Long sessions have their place, maybe for final editing, but after three hours my concentration really starts to slip.",
+        "tips": [
+          "State your preference in the first sentence, then give the main reason.",
+          "Use a real example, such as a specific assignment, to support your choice.",
+          "Mentioning a limit of the other option shows balanced thinking."
+        ]
+      },
+      {
+        "q": "Some universities now offer free relaxation classes, like yoga or meditation, and quiet rooms for students. Do you think this is a good use of university money?",
+        "function": "opinion",
+        "model": "Yes, I think it's a good use of money, as long as it isn't too expensive. Many students feel a lot of pressure from exams, part-time jobs and living away from home. If they have a quiet place to rest or a free class, they can deal with stress before it becomes a bigger problem. At my university, the meditation sessions are always full, so students clearly want them. However, I think the university should also look at the causes of stress, such as having too many deadlines in the same week. Classes help, but they can't solve everything.",
+        "stronger": "On the whole, yes, I think it's money well spent. A lot of students are juggling coursework, part-time jobs and, for many of us, living away from home for the first time, so stress builds up quickly. A quiet room or a free meditation class gives people a way to cope before things get out of hand, and it's relatively cheap compared with, say, a new sports building. At my university, the lunchtime meditation sessions fill up within minutes, which suggests real demand. That said, I don't think these services should be an excuse to ignore the causes of stress. If every course schedules its midterm in the same week, no amount of yoga will fix that.",
+        "tips": [
+          "Give a clear yes or no first, then support it with a reason and an example.",
+          "Evidence you have seen, such as full classes, makes your opinion more convincing.",
+          "Add one condition or limitation to show you have considered both sides."
+        ]
+      },
+      {
+        "q": "Some people say that a certain amount of stress is actually good for us, because it pushes us to perform better. Do you think there's some truth in that?",
+        "function": "evaluation",
+        "model": "I agree with this idea up to a point. A little stress can be helpful. For example, before a presentation, I feel nervous, but that feeling makes me prepare carefully and focus while I'm speaking. Without any pressure, I might not try as hard. However, I think too much stress has the opposite effect. When I have several deadlines at once, I can't sleep well, and my work gets worse, not better. So I think the important thing is the amount and the length of time. Short-term stress can push us, but long-term stress mostly harms us.",
+        "stronger": "I'd agree, but only up to a point. In small doses, stress can sharpen you. Before I give a presentation, for instance, I always feel nervous, and that energy pushes me to rehearse properly and stay focused once I'm in front of the class. If I felt completely relaxed, I suspect I'd be more careless. The problem is that this only works when the pressure is short-lived. During weeks when I've had several deadlines piling up, I've slept badly, struggled to concentrate and produced work I wasn't proud of. So I'd say the real question isn't whether stress is good or bad, but how much of it there is and how long it lasts. A short burst can help, while constant pressure wears you down.",
+        "tips": [
+          "Answer 'how far' with a measured position such as 'up to a point'.",
+          "Give one example where stress helped and one where it did not.",
+          "End with a clear summary that shows the conditions for your view."
+        ]
+      }
+    ]
+  }
+}

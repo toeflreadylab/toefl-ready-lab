@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "medicine and health",
+      "text": "Vitamins are organic compounds that the body needs in small amounts to function properly. Unlike proteins [or] fats, they do [not] supply energy directly; [instead], many of them help enzymes carry [out] essential chemical reactions. Most vitamins [cannot] be produced by the body, [so] they must come from food. Some, [such] as vitamin C, dissolve in water [and] are not stored for long, while [others], including vitamin A, are kept in fatty [tissue] and the liver. A varied diet usually supplies enough of each.",
+      "why": [
+        "Conjunction joining two nouns in a pair: 'proteins or fats'.",
+        "Negative after 'do' followed by a base verb: they 'do not supply' energy.",
+        "Adverb after a semicolon introducing what vitamins do in place of supplying energy.",
+        "Phrasal verb 'carry out' a reaction, meaning perform it.",
+        "Negative modal before 'be produced'; this explains why vitamins must come from food.",
+        "Conjunction introducing a result: the body cannot make them, so food must supply them.",
+        "Fixed expression 'such as' introducing an example.",
+        "Conjunction joining two verbs with the same subject: 'dissolve ... and are not stored'.",
+        "Pronoun contrasting with 'Some': 'some ... while others'.",
+        "Collocation 'fatty tissue', the place where fat-soluble vitamins are stored."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "astronomy",
+      "text": "A solar eclipse occurs when the Moon passes directly between Earth and the Sun. During a total eclipse, the Moon [covers] the whole disc of the Sun, [and] the sky darkens for a [few] minutes. Such events [are] possible because the Sun [is] about four hundred times wider [than] the Moon but also roughly four hundred times [farther] away. As a result, [both] appear almost the same size [from] Earth. A total eclipse can be seen only [along] a narrow path, while a much wider region sees a partial one.",
+      "why": [
+        "Present simple verb for 'the Moon'; the Moon covers the Sun's disc.",
+        "Conjunction joining two clauses that describe the same event.",
+        "Fixed expression 'for a few minutes', describing a short period.",
+        "Plural verb for 'such events' before the adjective 'possible'.",
+        "Singular verb for 'the Sun' before 'about four hundred times wider'.",
+        "Comparative 'wider' must be followed by 'than'.",
+        "Comparative of distance matching 'away': 'farther away'.",
+        "Pronoun referring to the two bodies, the Sun and the Moon.",
+        "Preposition of viewpoint: they look the same size when seen 'from Earth'.",
+        "Preposition used with a path or line: visible 'along a narrow path'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "group project",
+      "title": "Group chat: ENVS 210 poster team",
+      "body": "Priya: Quick check before Thursday. Has everyone finished their section of the poster?\nTomás: Mine's done. I'll send the graphs tonight.\nWen: Almost. I still need photos of the river site, but my phone died while I was down there on Saturday.\nKwame: I've got a few from our first visit. Not great quality, but they show the drainage pipe clearly.\nWen: Perfect, that's exactly the part I'm writing about. Can you put them in the shared folder?\nKwame: Will do after my shift, so around 9.\nPriya: Great. The print shop needs the final file by noon Wednesday, so let's all check the draft together Tuesday at 7. If you can't make it, leave comments in the document instead.\nTomás: I've got football practice Tuesday, so comments it is.",
+      "questions": [
+        {
+          "q": "Why does Kwame offer to share his photos?",
+          "opts": [
+            "Wen was unable to take the pictures she needed.",
+            "Wen's own photos of the site were poor quality.",
+            "Tomás needs pictures to go with his graphs.",
+            "The print shop asked the group for clearer images."
+          ],
+          "skill": "inference",
+          "why": "Wen still needs photos of the river site because her phone 'died' while she was there. It is Kwame's own photos that are 'not great quality', and nothing links them to Tomás's graphs or the print shop."
+        },
+        {
+          "q": "What will Tomás most likely do about the draft?",
+          "opts": [
+            "Add his comments to the shared document",
+            "Join the group check on Tuesday evening",
+            "Take the final file to the print shop",
+            "Send his graphs to Priya on Wednesday"
+          ],
+          "skill": "prediction",
+          "why": "Priya says anyone who cannot come on Tuesday should leave comments in the document, and Tomás replies that he has practice, so 'comments it is'. He will send his graphs tonight, not on Wednesday."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "student clubs",
+      "title": "Riverside Outdoor Club: weekly timetable",
+      "body": "# Riverside Outdoor Club: Spring Term Activities\nDay | Activity | Time | Meeting point\nMon | Indoor climbing (beginners welcome) | 6:00–8:00 p.m. | Sports Centre wall\nWed | Trail running | 7:00–8:00 a.m. | Main gate\nThu | Kayak skills | 5:30–7:30 p.m. | Lakeside boathouse\nSat | Day hike (destination varies) | 8:30 a.m.–4:00 p.m. | Main gate\n- Climbing shoes and harnesses can be borrowed free. Please reserve them by Sunday night.\n- Before joining kayak sessions, members must pass a short swimming test, held on the first Thursday of term at the campus pool.\n- Each Saturday hike is announced on Wednesday. Sign up by Thursday noon so that we can book enough minibus seats ($5 per person).\n- All outdoor sessions are cancelled when the campus weather alert is orange or red.",
+      "questions": [
+        {
+          "q": "A new member has never been kayaking and wants to join the Thursday sessions. What must she do first?",
+          "opts": [
+            "Show that she can swim at the campus pool",
+            "Reserve kayak equipment by Sunday night",
+            "Pay five dollars for a seat on the minibus",
+            "Attend a beginners' session at the climbing wall"
+          ],
+          "skill": "detail",
+          "why": "Members 'must pass a short swimming test' before joining kayak sessions. Reserving equipment by Sunday applies to climbing gear, and the minibus fee is for hikes."
+        },
+        {
+          "q": "What can be inferred about the Saturday hikes?",
+          "opts": [
+            "Members do not know the destination until midweek.",
+            "They go to the same place every weekend of term.",
+            "They are open only to members who run on Wednesdays.",
+            "They take place even when there is a red weather alert."
+          ],
+          "skill": "inference",
+          "why": "The destination 'varies', and each hike is 'announced on Wednesday', so members learn where they are going only in the middle of the week. All outdoor sessions are cancelled during a red alert."
+        },
+        {
+          "q": "Why are members asked to sign up for a hike by Thursday noon?",
+          "opts": [
+            "So that the club can arrange transport",
+            "So that the leaders can choose a destination",
+            "So that the club can lend out climbing shoes",
+            "So that the weather alert can be checked first"
+          ],
+          "skill": "purpose",
+          "why": "The timetable says to sign up by Thursday noon 'so that we can book enough minibus seats'. The destination has already been announced on Wednesday."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "chemistry",
+      "title": "Why Iron Rusts",
+      "text": "Rust is so common that it can seem the unavoidable fate of anything made of iron or steel. It is a form of iron oxide that also contains water, and it forms only when iron is exposed to both oxygen and moisture. A nail kept in perfectly dry air, or sealed in water from which the oxygen has been removed, stays bright for years.\n\nRusting is an electrochemical process, much like the reactions inside a battery. At one spot on the metal, iron atoms give up electrons and pass into the surrounding water. The electrons travel through the metal to another spot, where they are taken up by oxygen and water, and the products of these two reactions combine to form rust. Because electric charge must move through the water, anything that makes water a better conductor speeds the process up. This is why cars corrode faster where salt is spread on winter roads.\n\nRust is also destructive because of its texture. Aluminum reacts with oxygen too, but it forms a thin, tightly bonded oxide layer that seals the metal beneath. Rust, by contrast, is crumbly and porous, so it flakes away and exposes fresh iron to attack. Steel is therefore protected by keeping air and water away from it with paint or oil, or by coating it with zinc, which corrodes first and spares the iron.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, why does a nail sealed in water without oxygen stay bright?",
+          "opts": [
+            "One of the two conditions that rusting requires is missing.",
+            "Water on its own forms a protective coating over the iron.",
+            "The water prevents the iron from losing its own oxygen.",
+            "Moisture slows rusting more than completely dry air does."
+          ],
+          "skill": "relationship",
+          "why": "Rust forms 'only when iron is exposed to both oxygen and moisture'. Without oxygen, one requirement is absent, so no rust forms. The passage does not say water protects iron on its own."
+        },
+        {
+          "q": "What can be inferred about salt from paragraph 2?",
+          "opts": [
+            "It helps electric charge move through water.",
+            "It reacts with iron to produce a type of rust.",
+            "It removes the oxygen dissolved in water.",
+            "It is spread on roads to keep cars dry."
+          ],
+          "skill": "inference",
+          "why": "The author says that anything making water 'a better conductor' speeds up rusting, and then gives salted roads as the example. This implies that salt makes water conduct electricity better. The passage never says salt itself becomes rust."
+        },
+        {
+          "q": "Why does the author mention aluminum?",
+          "opts": [
+            "To contrast an oxide that protects metal with one that does not",
+            "To give an example of a metal that does not react with oxygen",
+            "To show that aluminum rusts in the same way as iron does",
+            "To suggest that aluminum should replace steel in cars"
+          ],
+          "skill": "function",
+          "why": "Aluminum does react with oxygen, but its oxide 'seals the metal beneath', whereas crumbly rust 'exposes fresh iron to attack'. The comparison explains why rust is so destructive."
+        },
+        {
+          "q": "The word \"spares\" in the passage is closest in meaning to",
+          "opts": [
+            "protects",
+            "weakens",
+            "replaces",
+            "exposes"
+          ],
+          "skill": "vocabulary",
+          "why": "Zinc 'corrodes first', so the iron underneath is saved from damage. To spare something here is to protect it from harm."
+        },
+        {
+          "q": "According to paragraph 3, how does a coating of zinc help steel?",
+          "opts": [
+            "The zinc is attacked in place of the iron.",
+            "The zinc makes any rust that forms less porous.",
+            "The zinc removes salt from the surface.",
+            "The zinc keeps electrons inside the iron."
+          ],
+          "skill": "detail",
+          "why": "The passage says zinc 'corrodes first and spares the iron', meaning the zinc is consumed instead of the steel. Nothing is said about zinc changing the texture of rust or removing salt."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "biology",
+      "title": "Switching to Low Power",
+      "text": "Keeping a body warm is expensive. A small mammal or bird must burn food almost constantly to hold its temperature steady, and when food is scarce or nights are cold, that cost can become impossible to meet. Many species deal with the problem by entering torpor, a controlled state in which body temperature, heart rate and metabolism all fall sharply.\n\nTorpor varies greatly in length. Some hummingbirds enter it on cold nights, when their heartbeat can slow to a small fraction of its daytime pace; by morning they have warmed up and are feeding again. Hibernation is essentially torpor stretched across a season. A hibernating ground squirrel may remain cold and nearly motionless for a week or more at a time, its body temperature falling close to that of its burrow.\n\nSurprisingly, hibernators do not stay torpid all winter. Every so often they rewarm to their normal temperature for several hours before cooling down again. These arousals use up a large share of the energy spent during hibernation, so biologists assume they must serve an important purpose, yet there is still no agreement about what that purpose is. One proposal is that the animals need to restore functions, such as immune defenses, that work poorly at low temperatures.",
+      "questions": [
+        {
+          "q": "Why does the author begin the passage by saying that keeping a body warm is expensive?",
+          "opts": [
+            "To introduce the problem that torpor helps animals solve",
+            "To argue that small animals need more food than large ones",
+            "To explain why birds have higher temperatures than mammals",
+            "To suggest that torpor is a costly process for most animals"
+          ],
+          "skill": "function",
+          "why": "The opening describes the high cost of staying warm when food is scarce, and the paragraph then presents torpor as the way many species 'deal with the problem'. No comparison of sizes or of birds and mammals is made."
+        },
+        {
+          "q": "The word \"scarce\" in the passage is closest in meaning to",
+          "opts": [
+            "in short supply",
+            "difficult to digest",
+            "low in quality",
+            "hidden away"
+          ],
+          "skill": "vocabulary",
+          "why": "When food is scarce, an animal cannot find enough to pay the cost of staying warm. Scarce means there is not enough of it: in short supply."
+        },
+        {
+          "q": "What can be inferred about hummingbirds in torpor on a cold night?",
+          "opts": [
+            "They do not feed until they have warmed up.",
+            "They stay inactive for several days at a time.",
+            "They lower their body temperature to that of a burrow.",
+            "They wake up briefly every hour to feed."
+          ],
+          "skill": "inference",
+          "why": "The author says that 'by morning they have warmed up and are feeding again', which implies that they stop feeding during the night's torpor. Several days of inactivity and burrow temperatures are associated with the ground squirrel."
+        },
+        {
+          "q": "According to paragraph 2, how does hibernation differ from the torpor of hummingbirds?",
+          "opts": [
+            "It continues over a much longer period.",
+            "It does not reduce the animal's heart rate.",
+            "It happens only in animals that live in burrows.",
+            "It keeps body temperature close to normal."
+          ],
+          "skill": "detail",
+          "why": "Hibernation is 'torpor stretched across a season', with bouts of a week or more, whereas the hummingbirds' torpor lasts a single night. Hibernators' temperatures fall close to that of the burrow, not stay normal."
+        },
+        {
+          "q": "According to paragraph 3, what do biologists still disagree about?",
+          "opts": [
+            "Why hibernating animals rewarm from time to time",
+            "Whether arousals use much of a hibernator's energy",
+            "How long a ground squirrel can remain in torpor",
+            "Whether immune defenses work at low temperatures"
+          ],
+          "skill": "detail",
+          "why": "The arousals clearly use a large share of the energy, and biologists assume they have a purpose, 'yet there is still no agreement about what that purpose is'. The immune explanation is only one proposal for that purpose."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "sociology",
+      "text": "Social institutions are lasting patterns of behavior that meet the basic needs of a society. The family, [for] example, cares for children [and] teaches them the [rules] of everyday life. Schools [pass] on knowledge and skills, [while] courts help people [settle] their disputes peacefully. [Most] institutions change only [slowly], because they [are] supported by habits and beliefs [shared] across many generations.",
+      "why": [
+        "Fixed expression 'for example'.",
+        "Conjunction joining two verbs with the same subject, 'cares ... and teaches'.",
+        "Plural noun after 'the'; children learn 'the rules of everyday life'.",
+        "Phrasal verb 'pass on', meaning give to the next group of people.",
+        "Conjunction comparing two different institutions in one sentence.",
+        "Collocation 'settle a dispute', meaning end a disagreement.",
+        "Determiner before the plural noun 'institutions'.",
+        "Adverb describing how institutions change; it explains the 'because' clause.",
+        "Plural verb in the passive 'are supported by'.",
+        "Past participle after 'beliefs': habits and beliefs that are shared by many generations."
+      ],
+      "alt": { "10": ["shaped"] }
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "campus services",
+      "title": "Webpage: Writing Centre FAQ",
+      "body": "# Writing Centre: Frequently Asked Questions\n**Do I need an appointment?** Yes. Book online up to one week ahead. Drop-in visits are possible only on Friday afternoons.\n**How long is a session?** Each session lasts 30 minutes. You may book two sessions per week.\n**Will a tutor correct my essay?** No. Tutors help you find problems and fix them yourself, but they do not edit your work.\n**What should I bring?** Your assignment instructions and a printed or digital copy of your draft.",
+      "questions": [
+        {
+          "q": "A student wants help but does not want to book ahead. When should she go to the Writing Centre?",
+          "opts": [
+            "On a Friday afternoon",
+            "One week before her deadline",
+            "Any weekday morning",
+            "Twice in the same week"
+          ],
+          "skill": "detail",
+          "why": "The page says that drop-in visits are possible 'only on Friday afternoons'. Booking up to one week ahead is the rule for appointments."
+        },
+        {
+          "q": "What will a tutor most likely do in a session?",
+          "opts": [
+            "Help the student see what needs improving",
+            "Fix the grammar errors in her paper",
+            "Write a short report for the student's teacher",
+            "Print a clean copy of the finished essay"
+          ],
+          "skill": "inference",
+          "why": "Tutors 'help you find problems and fix them yourself' but 'do not edit your work', so they will guide the student rather than correct the draft for her."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "sports facilities",
+      "title": "Notice at the entrance of a public swimming pool",
+      "body": "# New Pool Hours from 1 October\nStarting Monday 1 October, the Hadley Park Aquatic Centre will open later on weekdays.\n- Weekdays: 9:00 a.m. to 9:00 p.m. (was 6:30 a.m. to 9:00 p.m.)\n- Weekends: 8:00 a.m. to 6:00 p.m. (no change)\n**Why?** Fewer than ten people used the pool before 9 a.m. each day, and the early hours were expensive to staff and heat.\n**Early swimmers:** Northgate Pool, a ten-minute bus ride away, opens at 6:00 a.m. on weekdays. Your Hadley Park membership card works there at no extra cost.\nQuestions? Our reception staff will be happy to help.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the notice?",
+          "opts": [
+            "To tell swimmers that the weekday opening time is changing",
+            "To announce that the pool will close earlier at weekends",
+            "To ask members to renew their cards before 1 October",
+            "To explain that Northgate Pool is replacing Hadley Park"
+          ],
+          "skill": "purpose",
+          "why": "The notice announces that the centre 'will open later on weekdays' from 1 October. Weekend hours do not change, and Northgate is only suggested for early swimmers."
+        },
+        {
+          "q": "Why are the hours being changed?",
+          "opts": [
+            "Very few people swam early, and it cost a lot.",
+            "The staff asked to start work at a later time.",
+            "The pool needs repairs every weekday morning.",
+            "Too many people used the pool in the evenings."
+          ],
+          "skill": "detail",
+          "why": "Fewer than ten people used the pool before 9 a.m., and the early hours 'were expensive to staff and heat'."
+        },
+        {
+          "q": "What can be inferred about a member who usually swims at 7 a.m. on weekdays?",
+          "opts": [
+            "She can keep swimming early without paying more.",
+            "She will need to buy a separate card for Northgate.",
+            "She can swim at Hadley Park only at weekends.",
+            "She must wait until 8 a.m. on weekday mornings."
+          ],
+          "skill": "inference",
+          "why": "Northgate Pool opens at 6 a.m. on weekdays, and the Hadley Park card 'works there at no extra cost', so she can still swim early. She can also use Hadley Park on weekdays after 9 a.m."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "agriculture and food science",
+      "text": "Cocoa beans are the seeds of the cacao tree, which grows only in hot, humid regions within about twenty degrees of the equator. The trees [flourish] beneath taller species [that] shelter them from strong [sunlight], and their tiny flowers [depend] almost entirely on midges [for] pollination. Each ripe pod [holds] dozens of seeds embedded [in] a sweet pulp. After [harvest], the seeds are fermented for several days, a step that [generates] much of chocolate's flavor. Most cocoa is grown by small farmers rather than on large [plantations].",
+      "why": [
+        "Verb meaning 'grow well', present tense for the plural subject 'the trees'.",
+        "Relative pronoun introducing a clause about the taller species.",
+        "Compound noun: the trees are sheltered from strong light from the sun.",
+        "'Depend on' something: the flowers need midges.",
+        "Preposition of purpose after 'depend on midges': they need them for pollination.",
+        "Verb meaning 'contains', agreeing with the singular subject 'each ripe pod'.",
+        "'Embedded in' something: the seeds sit inside the pulp.",
+        "Noun after 'After': the stage when the pods are collected.",
+        "Present tense verb for 'a step'; fermentation produces the flavor.",
+        "Contrast with 'small farmers': large farms that grow a single crop."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "ecology",
+      "title": "More Than a Honeybee Problem",
+      "text": "Public concern about pollinators tends to center on the honeybee, yet the honeybee is in some ways the least typical case. It is a managed animal, kept in hives that beekeepers can move, medicate and replace, and the number of managed hives worldwide has actually grown over recent decades. The more troubling declines involve wild species: thousands of kinds of bumblebees and solitary bees, along with hoverflies and moths, whose populations nobody tends.\n\nTheir losses rarely have a single cause. Converting hedgerows and meadows into farmland removes nesting sites as well as the succession of flowers that insects rely on through the season. Some pesticides, even at doses too low to kill, impair a bee's ability to find its way home. Parasites and diseases circulate between managed and wild insects, and a warming climate can shift flowering dates out of step with the emergence of the insects that visit them. These pressures also compound one another; a poorly nourished bee, for instance, is less able to resist infection.\n\nIt might seem that the remedy is simply to keep more honeybees. Yet honeybees pollinate some crops poorly. Tomato flowers release their pollen most readily when vibrated, a technique bumblebees use and honeybees lack. More broadly, research across many crops has found that visits from wild insects improve harvests even where honeybees are plentiful.",
+      "questions": [
+        {
+          "q": "Why does the author mention that the number of managed hives has grown?",
+          "opts": [
+            "To support the claim that honeybees are not representative of the problem",
+            "To show that public concern about pollinators has led to real progress",
+            "To suggest that beekeepers are responsible for declines in wild bees",
+            "To explain why honeybees are better pollinators than wild insects"
+          ],
+          "skill": "function",
+          "why": "The author calls the honeybee 'the least typical case' because it is managed, and the rise in hive numbers supports that claim. The real declines are said to involve wild species."
+        },
+        {
+          "q": "According to paragraph 2, what effect can some pesticides have even when they do not kill bees?",
+          "opts": [
+            "They can disrupt a bee's navigation.",
+            "They can shift the dates when flowers open.",
+            "They can spread parasites between species.",
+            "They can make bees avoid nesting sites."
+          ],
+          "skill": "detail",
+          "why": "Some pesticides, 'even at doses too low to kill, impair a bee's ability to find its way home'. Shifting flowering dates is attributed to the climate, and spreading parasites to contact between managed and wild insects."
+        },
+        {
+          "q": "The word \"compound\" in the passage is closest in meaning to",
+          "opts": [
+            "intensify",
+            "counteract",
+            "resemble",
+            "follow"
+          ],
+          "skill": "vocabulary",
+          "why": "The example shows one pressure making another worse: a poorly fed bee resists infection less well. To compound a problem is to make it more serious, or intensify it."
+        },
+        {
+          "q": "What can be inferred about tomato crops in an area where bumblebees have disappeared?",
+          "opts": [
+            "They may be poorly pollinated even if honeybees are present.",
+            "They will produce no fruit unless pesticides are reduced.",
+            "They will attract more honeybees than other crops do.",
+            "They will need to be planted later in the season."
+          ],
+          "skill": "inference",
+          "why": "Tomato flowers release pollen best when vibrated, which bumblebees do and honeybees cannot. Without bumblebees, honeybees would not make up for the loss. Saying the plants would produce no fruit at all goes beyond the passage."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Wild pollinators are the main concern, and honeybees cannot fully replace them.",
+            "Honeybee losses are caused mainly by pesticides combined with a warming climate.",
+            "Farmers should use bumblebees instead of honeybees to pollinate all of their crops.",
+            "Wild pollinators are recovering now that fewer hedgerows are turned into farmland."
+          ],
+          "skill": "main_idea",
+          "why": "The passage argues that the troubling declines are among wild species, explains their many causes, and shows that adding honeybees is not a full remedy. The causes listed concern wild insects, and nothing suggests a recovery."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just joined the campus film society. Listen to the projectionist and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Welcome to the projection booth.",
+      "Please don't touch the lens.",
+      "We show two films every Friday night this term.",
+      "Always check the sound levels before the doors open.",
+      "If the picture looks blurry, tell me straight away so I can fix it.",
+      "The old film reels, which we still use sometimes, have to be handled very carefully.",
+      "By the end of the month, you'll be able to run a whole screening without anyone looking over your shoulder."
+    ]
+  },
+  "interview": {
+    "topic": "Health and sleep",
+    "voice": "us_f2",
+    "intro": "Hello, and thanks for taking part in our study on students' sleep habits. I'll ask you four questions. There are no right or wrong answers, so just speak naturally.",
+    "questions": [
+      {
+        "q": "Let's start with your routine. What time do you usually go to bed on a weeknight, and do you find it easy to fall asleep?",
+        "function": "personal experience",
+        "model": "On weeknights I usually go to bed at around midnight. I'd like to sleep earlier, but I often study or chat with friends in the evening. Most of the time I fall asleep quite easily, maybe in fifteen minutes or so. The only problem is when I use my phone in bed. If I start watching videos, I can easily stay awake for another hour without noticing. So recently I've started leaving my phone on my desk, and that has helped a lot. I fall asleep faster, and I feel less tired in the morning.",
+        "stronger": "I'm usually in bed by around midnight on weeknights, although I'd honestly like to make that a bit earlier. Falling asleep isn't normally a problem for me, provided I stay away from my phone. If I start scrolling in bed, though, it's a different story. One video leads to another, and suddenly it's one thirty and I'm wide awake. A few weeks ago I started charging my phone on the other side of the room, mainly so I'd have to get up to switch off the alarm. The side effect has been great. I drop off within ten or fifteen minutes now, and I don't wake up feeling as if I've been hit by a truck.",
+        "tips": [
+          "Answer both parts: the time you go to bed and how easily you fall asleep.",
+          "Add one habit that affects your sleep, such as using a phone, to make the answer personal.",
+          "Use approximate expressions like 'around midnight' or 'fifteen minutes or so'."
+        ]
+      },
+      {
+        "q": "Some people like to sleep in on weekends to catch up on rest, while others keep the same schedule every day. Which approach suits you better, and why?",
+        "function": "preference",
+        "model": "I prefer to keep roughly the same schedule every day, even on weekends. I used to sleep until eleven on Saturdays, but then I couldn't fall asleep on Sunday night, and Monday morning was terrible. Now I let myself sleep about one hour longer on weekends, but not more. That way I still feel rested, and my body doesn't get confused. Another reason is that I have more time in the day. If I get up at a normal time, I can go to the market or meet friends for breakfast, and the weekend feels longer.",
+        "stronger": "These days I'd say I prefer a fairly steady schedule, though I didn't always. In my first year I used to sleep until noon on Saturdays, and it felt wonderful at the time. The trouble was that by Sunday night I'd be lying awake, and Monday mornings were a disaster. So now I give myself about an extra hour at weekends and no more. It's enough to feel like a treat without throwing my body clock off. There's a practical benefit, too. Getting up at a reasonable hour means the weekend actually feels like a weekend. I can go for a run, do my shopping before the crowds arrive, and still have the whole afternoon free.",
+        "tips": [
+          "State your preference clearly in your first sentence.",
+          "A short story about what happened when you tried the other option is a strong reason.",
+          "Give a second, different kind of reason, such as having more free time."
+        ]
+      },
+      {
+        "q": "A lot of students stay up very late, or even all night, to study before an exam. Do you think giving up sleep to study more is a good idea?",
+        "function": "opinion",
+        "model": "No, I don't think it's a good idea. When you're very tired, it's hard to concentrate, so the extra hours aren't really useful. Also, I've read that sleep helps the brain store what you learned during the day. So if you skip sleep, you might forget things you studied. I tried studying all night once before a chemistry exam, and during the test my mind went completely blank. I made silly mistakes in simple questions. Since then, I plan my revision earlier and make sure I sleep at least seven hours before an exam.",
+        "stronger": "In my opinion, it's usually a false economy. You gain a few hours of study, but you lose the ability to use what you've studied. Exhausted, you read the same paragraph three times and nothing goes in. And as far as I understand it, sleep plays a part in fixing new information in memory, so cutting it short undermines the very thing you were trying to achieve. I learned this the hard way in my first year. I stayed up all night before a statistics exam, and halfway through the paper I couldn't remember a formula I'd known perfectly the day before. Now I'd much rather stop at a sensible hour and walk into the exam with a clear head.",
+        "tips": [
+          "Give a clear yes or no near the start, then explain it.",
+          "Use cautious language such as 'as far as I understand it' when you mention general facts.",
+          "A short personal example makes your opinion more convincing."
+        ]
+      },
+      {
+        "q": "Some people say that schools and workplaces should start later in the morning so that people can get more sleep. What would be the benefits and the drawbacks of a change like that?",
+        "function": "evaluation",
+        "model": "I think there would be clear benefits. Many teenagers and young adults naturally go to sleep late, so an early start means they're tired all morning. If classes started at ten instead of eight, people could sleep longer and probably learn better. However, there would also be problems. Parents who work early might find it hard to take their children to school. And if work finished later in the evening, people would have less free time. So I think a later start is a good idea, but it would need careful planning.",
+        "stronger": "On the plus side, I think the benefits could be significant, especially for teenagers, whose body clocks seem to shift later during adolescence. Forcing them into a classroom at eight means many of them spend the first lesson half asleep, so a later start could improve both their mood and their learning. The drawbacks are mostly practical. Family schedules are built around school hours, and a parent who starts work at seven can't easily drop a child off at ten. Afternoon activities, like sports or part-time jobs, would also be squeezed. So, on balance, I'd support a modest change, say starting an hour later, rather than a dramatic one, because it would capture most of the benefit without turning everyone's routine upside down.",
+        "tips": [
+          "The question asks for both sides, so organize your answer into benefits and drawbacks.",
+          "Signal each part clearly with phrases like 'On the plus side' and 'The drawbacks are...'.",
+          "End with your overall judgment so the answer does not just stop after a list."
+        ]
+      }
+    ]
+  }
+}

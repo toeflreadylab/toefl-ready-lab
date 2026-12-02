@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Will you make it to the review session this evening?",
+      "pre": "I", "chunks": ["can't", "unless", "my shift", "ends", "early"], "post": ".",
+      "sentence": "I can't unless my shift ends early.",
+      "focus": "condition with 'unless'; ellipsis after a modal",
+      "why": "'Unless' introduces a condition and takes the present simple for a future event. 'I can't' stands for 'I can't come', so no main verb is repeated."
+    },
+    {
+      "prompt": "Who ended up with the keys to the equipment cupboard?",
+      "pre": "I", "chunks": ["gave them", "to the", "technician", "who", "works", "on Fridays"], "post": ".",
+      "extra": ["which"],
+      "sentence": "I gave them to the technician who works on Fridays.",
+      "focus": "defining relative clause with 'who'",
+      "why": "The relative clause follows the noun it identifies. A person takes 'who', not 'which'."
+    },
+    {
+      "prompt": "Why is the bookstore so crowded today?",
+      "pre": "Most of", "chunks": ["the textbooks", "for next term", "have just", "been", "put"], "post": "on sale.",
+      "sentence": "Most of the textbooks for next term have just been put on sale.",
+      "focus": "present perfect passive with 'just'",
+      "why": "The subject phrase 'the textbooks for next term' comes first. The passive is 'have been' + past participle, and 'just' goes after the first auxiliary."
+    },
+    {
+      "prompt": "Any idea when they'll release our final grades?",
+      "pre": "I have", "chunks": ["no idea", "when", "they're", "going to", "be posted"], "post": ".",
+      "sentence": "I have no idea when they're going to be posted.",
+      "focus": "embedded question with a passive",
+      "why": "After 'I have no idea', the embedded question keeps statement word order: 'when' + subject + verb. 'Going to' is followed by the passive infinitive 'be posted'."
+    },
+    {
+      "prompt": "How was the field trip to the coast?",
+      "pre": "It was", "chunks": ["far", "more", "tiring", "than", "I'd", "expected"], "post": ".",
+      "sentence": "It was far more tiring than I'd expected.",
+      "focus": "comparative with 'far'; past perfect after 'than'",
+      "why": "'Far' strengthens the comparative 'more tiring'. The past perfect 'I'd expected' refers to expectations formed before the trip."
+    },
+    {
+      "prompt": "Should I bring my own laptop to the workshop?",
+      "pre": "You", "chunks": ["won't need to,", "since", "computers", "will be", "provided"], "post": ".",
+      "sentence": "You won't need to, since computers will be provided.",
+      "focus": "ellipsis with 'need to'; reason clause with a future passive",
+      "why": "'Won't need to' leaves out the repeated verb 'bring'. 'Since' introduces the reason, and 'will be provided' is a future passive."
+    },
+    {
+      "prompt": "What did the landlord say about the broken heating?",
+      "pre": "He", "chunks": ["promised", "to have", "it", "repaired"], "post": "by the weekend.",
+      "extra": ["repairing"],
+      "sentence": "He promised to have it repaired by the weekend.",
+      "focus": "promise + infinitive; causative 'have something done'",
+      "why": "'Promise' is followed by a to-infinitive. In the causative, 'have' is followed by the object and a past participle, so 'repairing' is wrong."
+    },
+    {
+      "prompt": "Did you finish the reading before class?",
+      "pre": "I", "chunks": ["would have", "if", "I hadn't", "been asked", "to cover", "a shift"], "post": ".",
+      "sentence": "I would have if I hadn't been asked to cover a shift.",
+      "focus": "third conditional with ellipsis and a passive",
+      "why": "'I would have' stands for 'I would have finished it'. The if-clause uses the past perfect passive 'hadn't been asked', followed by a to-infinitive."
+    },
+    {
+      "prompt": "Is the new science building finished yet?",
+      "pre": "The building", "chunks": ["currently being constructed", "next to", "the library", "won't open"], "post": "until spring.",
+      "alt": [["next to", "the library", "currently being constructed", "won't open"]],
+      "sentence": "The building currently being constructed next to the library won't open until spring.",
+      "focus": "reduced relative clause (passive participle)",
+      "why": "'Currently being constructed' replaces 'which is currently being constructed' and follows the noun. The main verb 'won't open' comes only after the whole subject phrase."
+    },
+    {
+      "prompt": "Was the professor strict about the late submissions?",
+      "pre": "Rarely", "chunks": ["have I", "seen", "her", "so", "unwilling", "to compromise"], "post": ".",
+      "extra": ["I have"],
+      "sentence": "Rarely have I seen her so unwilling to compromise.",
+      "focus": "negative inversion after 'Rarely'",
+      "why": "When a negative adverb such as 'rarely' begins the sentence, the auxiliary comes before the subject ('have I'), so 'I have' is incorrect. 'Unwilling' is followed by a to-infinitive."
+    }
+  ],
+  "email": {
+    "scenario": "You are a graduate student in environmental engineering. A three-day conference on water management will take place in your region next May, and several sessions are closely related to your thesis. However, the standard registration fee is $350, which you cannot afford. Write an email to the conference organizers.",
+    "to": "Conference Organizing Committee",
+    "subject_hint": "Student rates or volunteer places",
+    "bullets": [
+      "Introduce yourself and explain why you want to attend",
+      "Ask whether a student rate or volunteer places are available",
+      "Ask how to apply and by what date"
+    ],
+    "keywords": [
+      ["student", "thesis", "research", "master's", "graduate", "sessions", "relevant", "interested"],
+      ["discount", "reduced", "student rate", "volunteer", "fee", "afford", "free entry", "budget"],
+      ["apply", "application", "deadline", "by when", "how to", "date", "form", "register"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Student rates or volunteer places for the May conference\n\nDear Organizing Committee,\n\nI am a second-year master's student in environmental engineering at Westfield University, and I am writing about your water management conference in May. My thesis examines groundwater use in small farming communities, so the sessions on rural water supply are directly relevant to my research.\n\nUnfortunately, the standard registration fee of $350 is beyond my budget. I would therefore like to ask whether you offer a reduced rate for students, or whether there are volunteer positions that include free entry to the sessions.\n\nIf either option is available, could you tell me how to apply and what the deadline is? I would be happy to help with registration, room setup or any other tasks.\n\nThank you for your time. I look forward to hearing from you.\n\nKind regards,\nDaniela Ortiz",
+    "why_effective": [
+      "The opening paragraph says who the writer is and links the conference directly to her thesis, which makes the request credible.",
+      "The money problem is stated honestly and briefly, without long explanations or complaints.",
+      "Both possibilities, a student rate and volunteering, are asked about in one clear sentence, so the organizers can answer either.",
+      "Offering specific kinds of help shows that the writer is serious about volunteering, not just looking for a free ticket.",
+      "The tone is polite and formal throughout, with a standard closing."
+    ],
+    "phrases": [
+      "I am writing about ...",
+      "... is directly relevant to my research.",
+      "Unfortunately, ... is beyond my budget.",
+      "I would therefore like to ask whether ...",
+      "Could you tell me how to apply and what the deadline is?",
+      "I would be happy to help with ...",
+      "I look forward to hearing from you."
+    ],
+    "pitfalls": [
+      "Asking for free entry without explaining why the conference matters to you",
+      "Forgetting the third bullet: not asking how or when to apply",
+      "Sounding demanding ('You should give students a discount') instead of making a polite request"
+    ]
+  },
+  "discussion": {
+    "course": "Environmental Policy",
+    "professor": "Doctor Haddad",
+    "prof_post": "This week we have been looking at household and packaging waste, which continues to grow in many countries despite decades of recycling campaigns. Some people argue that the real change has to come from individuals: what we buy, reuse and throw away. Others say that individuals have little control, and that governments must set the rules for producers and cities. Who do you think bears more responsibility for reducing waste, individuals or governments? Why?",
+    "students": [
+      {
+        "name": "Sofia",
+        "post": "I think individuals bear more responsibility. Governments can pass laws, but in the end it is people who decide what to buy and what to throw away. If everyone brought their own bags and containers and repaired things instead of replacing them, the amount of waste would fall without any new rules."
+      },
+      {
+        "name": "Kwame",
+        "post": "In my view, governments are more responsible. Most waste is packaging that consumers never chose. When I go to the supermarket, almost every vegetable is wrapped in plastic, so even careful shoppers cannot avoid it. Only governments have the power to make companies change how they package their products."
+      }
+    ],
+    "keywords": ["waste", "packaging", "recycling", "regulation", "deposit", "consumers", "producers", "responsibility", "habits", "reuse"],
+    "sample": "I agree with Kwame that governments carry more responsibility, but I would add a reason he does not mention: good rules also change individual behavior. Sofia is right that our daily choices matter, yet people rarely change their habits just because they are asked to. When I lived in Germany for a year, almost everyone returned their plastic bottles to the supermarket, not because they were especially green, but because each bottle carried a small deposit that they got back. The same students who threw cans away at home suddenly collected them carefully. In other words, the government did not replace individual action; it made the responsible choice the easy and sensible one. Recycling campaigns that only ask people to try harder have had decades to work. I think that is clear evidence that the main responsibility lies with the people who design the system.",
+    "why_effective": [
+      "The first sentence takes a clear side and announces a new reason that neither classmate gave.",
+      "It engages with both Kwame and Sofia by name, accepting part of Sofia's point before explaining its limits.",
+      "One concrete personal example, the bottle deposit, shows how a rule changes everyday behavior.",
+      "'In other words' links the example back to the argument instead of leaving it as a story.",
+      "The conclusion refers back to the professor's point about decades of recycling campaigns."
+    ],
+    "vocab": [
+      { "term": "bear responsibility", "meaning": "be the one who must deal with a problem or its results" },
+      { "term": "a deposit", "meaning": "a small extra payment that you get back when you return something" },
+      { "term": "packaging", "meaning": "the boxes, plastic and other materials that products are sold in" },
+      { "term": "change one's habits", "meaning": "start doing everyday things in a different way" },
+      { "term": "make something the easy choice", "meaning": "arrange things so that the desired action is also the simplest one" },
+      { "term": "a recycling campaign", "meaning": "an organized effort to persuade people to recycle" },
+      { "term": "producers", "meaning": "companies that make and sell goods" }
+    ],
+    "structure_tip": "Take a side and announce a new reason → acknowledge what one classmate gets right → give one concrete example that shows your reason at work → explain what the example proves → close by answering the question directly.",
+    "pitfalls": [
+      "Repeating Kwame's point about plastic-wrapped vegetables without adding anything new",
+      "Saying 'both are responsible' and never deciding which bears more responsibility",
+      "Writing about pollution or climate change in general instead of waste"
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+ "number": 2,
+ "tier": "intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "climate and weather",
+     "topic": "microclimates in valleys"
+    },
+    {
+     "discipline": "zoology",
+     "topic": "whale songs"
+    }
+   ],
+   "daily": [
+    {
+     "format": "webpage",
+     "subject": "an FAQ about a campus service"
+    },
+    {
+     "format": "memo",
+     "subject": "a new procedure for staff or volunteers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "medicine and health",
+     "topic": "the history of vaccination"
+    },
+    {
+     "discipline": "astronomy",
+     "topic": "the life cycle of the Sun"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "chemistry",
+     "topic": "water's unusual properties"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a change to opening hours"
+    },
+    {
+     "format": "menu",
+     "subject": "a catering order form with conditions"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "biology",
+     "topic": "how vaccines train the immune system"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "sociology",
+     "topic": "time use across cultures"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two lab partners",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "two roommates",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "one speaker changes their mind after new information"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus radio bulletin",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "a correction of earlier information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "the domestication of rice"
+    },
+    {
+     "discipline": "ecology",
+     "topic": "ecological succession after fire"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two roommates",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "two friends planning a trip",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an orientation leader to new students",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "a choice between two options with different advantages"
+    },
+    {
+     "speakers": "student and housing officer",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "architecture",
+     "topic": "Gothic cathedrals and flying buttresses"
+    },
+    {
+     "discipline": "education",
+     "topic": "vocational training"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "tell a landlord about a broken appliance and ask when it will be fixed",
+  "discussion": {
+   "course": "Film Studies",
+   "question": "whether streaming services have been good for cinema"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a visitor on a guided tour of a science museum listening to the guide",
+  "interview_topic": "Food and cooking"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

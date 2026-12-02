@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Where did you leave your keys?",
+      "pre": "I think", "chunks": ["they're", "on the shelf", "by", "the door"], "post": ".",
+      "sentence": "I think they're on the shelf by the door.",
+      "focus": "prepositional phrases of place",
+      "why": "The subject and verb 'they're' come first, followed by the main place 'on the shelf' and then the more exact position 'by the door'."
+    },
+    {
+      "prompt": "Have you ever been to Vancouver?",
+      "pre": "No, but", "chunks": ["I've", "always", "wanted", "to go"], "post": ".",
+      "extra": ["want"],
+      "sentence": "No, but I've always wanted to go.",
+      "focus": "present perfect with 'always' + infinitive",
+      "why": "'Always' goes between 'have' and the past participle 'wanted', which is followed by an infinitive. 'Want' cannot follow 'I've'."
+    },
+    {
+      "prompt": "Why are you taking the bus today?",
+      "pre": "My car", "chunks": ["was", "borrowed", "by", "my sister"], "post": "for the weekend.",
+      "sentence": "My car was borrowed by my sister for the weekend.",
+      "focus": "past simple passive",
+      "why": "The past passive is 'was' + past participle; the person who did the action follows 'by'."
+    },
+    {
+      "prompt": "Do you know where the science museum is?",
+      "pre": "Sorry, I", "chunks": ["don't know", "where", "it", "is"], "post": "exactly.",
+      "sentence": "Sorry, I don't know where it is exactly.",
+      "focus": "embedded question",
+      "why": "Inside a statement such as 'I don't know', a question uses statement word order: 'where it is', not 'where is it'."
+    },
+    {
+      "prompt": "Is the new cafe better than the old one?",
+      "pre": "It's", "chunks": ["not as", "cheap", "as", "the old one"], "post": ", but the coffee is better.",
+      "sentence": "It's not as cheap as the old one, but the coffee is better.",
+      "focus": "comparison with 'not as ... as'",
+      "why": "The pattern is 'not as' + adjective + 'as' + the thing being compared."
+    },
+    {
+      "prompt": "How was your trip to Peru?",
+      "pre": "It was", "chunks": ["so", "beautiful", "that", "I didn't", "want to leave"], "post": ".",
+      "sentence": "It was so beautiful that I didn't want to leave.",
+      "focus": "so + adjective + that (result)",
+      "why": "'So' comes before the adjective, and 'that' introduces the result clause with its own subject and verb."
+    },
+    {
+      "prompt": "What do you usually do to relax?",
+      "pre": "I", "chunks": ["enjoy", "going", "for long walks", "when", "I feel stressed"], "post": ".",
+      "extra": ["to go"],
+      "sentence": "I enjoy going for long walks when I feel stressed.",
+      "focus": "verb + gerund",
+      "why": "'Enjoy' is followed by a gerund ('going'), not an infinitive, so 'to go' is not used. The time clause with 'when' comes at the end."
+    },
+    {
+      "prompt": "What's the novel you're reading about?",
+      "pre": "It's about a woman", "chunks": ["whose", "brother", "disappeared", "at sea"], "post": ".",
+      "sentence": "It's about a woman whose brother disappeared at sea.",
+      "focus": "relative clause with 'whose'",
+      "why": "'Whose' shows possession and is followed directly by the noun it owns ('brother') and then the verb of the relative clause."
+    },
+    {
+      "prompt": "What did the guide tell you before the hike?",
+      "pre": "She told us", "chunks": ["to stay", "on the path", "and", "not to", "feed the birds"], "post": ".",
+      "alt": [["not to", "feed the birds", "and", "to stay", "on the path"]],
+      "sentence": "She told us to stay on the path and not to feed the birds.",
+      "focus": "reported instructions with (not) + infinitive",
+      "why": "Reported commands use 'tell someone' + infinitive; for a negative command, 'not' goes before 'to'."
+    },
+    {
+      "prompt": "Why didn't you come to the party on Saturday?",
+      "pre": "If I", "chunks": ["had", "known", "about it,", "I would", "have come"], "post": ".",
+      "extra": ["knew"],
+      "sentence": "If I had known about it, I would have come.",
+      "focus": "third conditional",
+      "why": "For an unreal past situation, the if-clause uses 'had' + past participle and the main clause uses 'would have' + past participle. 'Knew' cannot follow 'had'."
+    }
+  ],
+  "email": {
+    "scenario": "You are the student representative for a first-year history course. Your professor would like the class to visit the new exhibition on ancient trade routes at the City Museum next month, and she has asked you to organize the visit. Write an email to the museum's education officer, Ms. Ingrid Solberg.",
+    "to": "Ms. Ingrid Solberg",
+    "subject_hint": "Group visit for a university history class",
+    "bullets": [
+      "Explain who you are and describe your group",
+      "Ask whether a guided tour is possible on one of two dates",
+      "Ask about the cost and any discount for students"
+    ],
+    "keywords": [
+      ["student representative", "history", "course", "class", "students", "group", "professor", "university"],
+      ["guided tour", "tour", "guide", "date", "available", "possible", "march", "friday", "morning"],
+      ["cost", "price", "fee", "discount", "student rate", "reduced", "how much", "charge"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Group visit for a university history class\n\nDear Ms. Solberg,\n\nMy name is Arash Karimi, and I am the student representative for Introduction to World History at Lakeview University. Our professor, Doctor Ruiz, would like our class of twenty-eight students to visit your new exhibition on ancient trade routes.\n\nI am writing to ask whether a guided tour would be possible on either Thursday, March 12, or Friday, March 13, ideally in the morning. If neither date is available, we would be happy to consider another day that week.\n\nI would also be grateful if you could tell me how much a group visit costs and whether you offer a reduced rate for university students.\n\nThank you very much for your help. I look forward to hearing from you.\n\nYours sincerely,\nArash Karimi",
+    "why_effective": [
+      "The first paragraph introduces the writer, the course and the size of the group, so the officer immediately understands the request.",
+      "It gives two specific dates and a preferred time, which makes it easy for the museum to reply.",
+      "The questions about cost and discounts are polite and indirect ('I would be grateful if you could...').",
+      "Each required point has its own short paragraph, and the formal greeting and closing suit an email to a professional."
+    ],
+    "phrases": [
+      "I am the student representative for ...",
+      "I am writing to ask whether ... would be possible",
+      "If neither date is available, we would be happy to ...",
+      "I would also be grateful if you could tell me ...",
+      "whether you offer a reduced rate for ...",
+      "I look forward to hearing from you."
+    ],
+    "pitfalls": [
+      "Forgetting to say how many students are coming, which the museum needs in order to plan",
+      "Asking 'Can we come next month?' without giving specific dates",
+      "Writing in a casual tone ('Hi there!') to someone you have never met"
+    ]
+  },
+  "discussion": {
+    "course": "Economics of Culture",
+    "professor": "Doctor Mensah",
+    "prof_post": "This week we are looking at how cultural institutions are paid for. In some countries, governments provide most of the money for museums, theaters and orchestras. In others, these institutions depend mainly on ticket sales and private donors. Supporters of public funding say the arts benefit everyone, while critics argue that tax money should go to more urgent needs. Should governments fund museums and the arts? Why or why not?",
+    "students": [
+      {
+        "name": "Aiko",
+        "post": "I believe governments should fund the arts. Without public money, museums would have to charge high ticket prices, and only wealthy people could afford to visit. Culture belongs to everyone, so everyone should be able to enjoy it. Public funding keeps prices low or even free."
+      },
+      {
+        "name": "Rafael",
+        "post": "I don't agree. Governments have limited budgets, and hospitals, schools and roads are more important than paintings or concerts. Popular museums can survive on tickets and donations from companies. If an art form cannot attract enough visitors or sponsors, maybe the public is not very interested in it."
+      }
+    ],
+    "keywords": ["funding", "museums", "arts", "tax", "tourism", "budget", "donors", "access", "economy", "jobs"],
+    "sample": "I think governments should fund museums and the arts, although not without limits. Rafael is right that hospitals and schools come first, but I don't see arts funding only as a cost. In many cities, museums and festivals attract tourists, who then spend money in hotels, restaurants and shops. For example, when my hometown opened a small art museum in an old factory, new cafes appeared around it, and the area became much livelier. That kind of benefit would not show up in the museum's own ticket sales, so private donors might never pay for it. However, I also agree with part of Rafael's point. Public money should come with clear goals, such as free entry for school groups or programs in poorer neighborhoods. In this way, funding the arts can support both the economy and the community.",
+    "why_effective": [
+      "The position is clear in the first sentence and includes a sensible limit.",
+      "It engages with Rafael by name, accepting part of his argument before answering it.",
+      "It adds a new idea that neither classmate mentioned: the wider economic effect of museums on tourism and local businesses.",
+      "A short personal example from the writer's hometown makes the argument concrete.",
+      "It ends with a practical condition that connects both sides and closes the response neatly."
+    ],
+    "vocab": [
+      { "term": "public funding", "meaning": "money that comes from the government, paid for by taxes" },
+      { "term": "come first", "meaning": "be more important than other things" },
+      { "term": "attract tourists", "meaning": "make visitors want to come to a place" },
+      { "term": "show up in", "meaning": "appear or be visible in figures or results" },
+      { "term": "come with clear goals", "meaning": "be given only together with specific aims or conditions" },
+      { "term": "lively", "meaning": "full of activity and energy" },
+      { "term": "a sponsor", "meaning": "a company or person that gives money to support an event or organization" }
+    ],
+    "structure_tip": "State your position with a limit → respond to one classmate → add a new reason (economic or social) with a short example → accept part of the other view and add a condition → finish with a one-sentence conclusion.",
+    "pitfalls": [
+      "Repeating Aiko's point about ticket prices without adding anything new",
+      "Listing many arts (opera, ballet, painting) instead of developing one clear reason",
+      "Ignoring the cost argument completely, which makes the response seem one-sided"
+    ]
+  }
+}

@@ -1,0 +1,801 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus life",
+      "text": "Do you know if the library is open this late?",
+      "opts": ["It closes at midnight, I think.", "Yes, I borrowed it yesterday.", "It's on the second floor.", "No, I'm usually early."],
+      "skill": "inference",
+      "why": "The speaker wants to know about opening hours. Only the reply about closing at midnight gives that information; the others respond to 'library' or 'late' without answering."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "campus life",
+      "text": "I can't find my student card anywhere.",
+      "opts": ["Have you checked at the front desk?", "It costs ten dollars a year.", "Yes, I found it very useful.", "The students are in the hall."],
+      "skill": "inference",
+      "why": "The speaker has lost something, so a helpful suggestion about where to look is the natural reply. The other replies only repeat words such as 'find' or 'student'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "everyday requests",
+      "text": "Would you mind if I opened the window?",
+      "opts": ["Not at all, go ahead.", "Yes, it's the one on the left.", "I don't mind the weather.", "It was opened last year."],
+      "skill": "purpose",
+      "why": "'Would you mind if...' asks for permission. 'Not at all, go ahead' gives permission. The other replies treat it as a question about which window or about the weather."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "How did your presentation go this morning?",
+      "opts": ["Pretty well, actually.", "I'm going there by bus.", "It starts at nine.", "About twenty minutes ago."],
+      "skill": "inference",
+      "why": "'How did it go?' asks whether something was successful. 'Better than I expected' evaluates it. The others answer questions about transport or time."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "studying",
+      "text": "Why don't we study together for the chemistry test?",
+      "opts": ["Sure. How about tomorrow?", "Because the test was too hard.", "I don't know why they did.", "Chemistry is in building four."],
+      "skill": "purpose",
+      "why": "'Why don't we...' is a suggestion, not a real question about reasons. The appropriate reply accepts and proposes a time; 'Because...' wrongly treats it as a request for a reason."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus facilities",
+      "text": "This is the third time the printer has broken down this week.",
+      "opts": ["Maybe someone should report it.", "Three copies, please.", "I'll break it into three parts.", "It was last week, I think."],
+      "skill": "inference",
+      "why": "The speaker is complaining about a repeated problem. Suggesting that it be reported responds to the complaint. The others only pick up 'three', 'broken' or 'week'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "everyday requests",
+      "text": "Are you free to help me move on Saturday?",
+      "opts": ["Only after noon. I work that morning.", "It's free for students.", "Yes, I moved here from Toronto last year.", "Saturday is the sixth."],
+      "skill": "inference",
+      "why": "The speaker is asking for help on a particular day. The correct reply explains when the person can and cannot help. 'Free' in the question means 'available', not 'without cost'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "directions",
+      "text": "Could you tell me where the registrar's office is?",
+      "opts": ["Just past the bookstore.", "It opens at half past eight.", "Yes, I registered last week.", "She's the registrar."],
+      "skill": "purpose",
+      "why": "The speaker is asking for directions. Only the first reply gives a location; the others give a time, talk about registering, or identify a person."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "classes",
+      "text": "I heard Professor Kim cancelled today's lecture.",
+      "opts": ["Really? Then I'll go to the lab early.", "Yes, it was a very long lecture.", "I can't hear you very well.", "The class meets on Tuesdays and Thursdays."],
+      "skill": "inference",
+      "why": "The speaker shares news. A natural reply shows surprise and says how the news changes the listener's plans. The lecture has not happened, so it cannot have been 'long'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "making plans",
+      "text": "Do you want to grab lunch now or after the seminar?",
+      "opts": ["Let's wait. I'm not hungry yet.", "Yes, I do.", "The seminar is about nutrition.", "I grabbed it this morning."],
+      "skill": "inference",
+      "why": "The question offers two choices, so 'Yes, I do' does not answer it. 'Let's wait' means eating after the seminar, and the speaker gives a reason."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus life",
+      "text": "You look exhausted. Were you up late again?",
+      "opts": ["Yeah, finishing my lab report.", "No, I'm looking for the exit.", "The late bus leaves at eleven thirty.", "I usually get up at seven."],
+      "skill": "inference",
+      "why": "'Were you up late?' asks whether the person stayed awake late at night. Saying they were finishing a report confirms it indirectly. The others confuse 'look', 'late' and 'get up'."
+    },
+    {
+      "type": "conversation", "topic": "library services",
+      "context": "Listen to a conversation between a student and a librarian.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I'm looking for a book for my history class, but the computer says it's checked out." },
+        { "voice": "uk_f1", "text": "Let me have a look. Yes, it's due back in three weeks, I'm afraid." },
+        { "voice": "us_m1", "text": "Three weeks? My essay is due in ten days." },
+        { "voice": "uk_f1", "text": "Well, you could request it from another university. That usually takes about four days." },
+        { "voice": "us_m1", "text": "Oh, that would work. Is there a fee?" },
+        { "voice": "uk_f1", "text": "No, it's free for students. You just fill in a form online, and we'll email you when it arrives." },
+        { "voice": "us_m1", "text": "Great. And how long can I keep it?" },
+        { "voice": "uk_f1", "text": "Two weeks, but you can't renew it, so plan your time." },
+        { "voice": "us_m1", "text": "Got it. I'll fill in the form right now." }
+      ],
+      "questions": [
+        {
+          "q": "What is the student's problem?",
+          "opts": [
+            "The book he needs will not be returned before his deadline.",
+            "He cannot afford the fee for borrowing from another university.",
+            "He has lost a library book that he borrowed for a class.",
+            "The library does not own the book his professor recommended."
+          ],
+          "skill": "main_idea",
+          "why": "The book is due back in three weeks but his essay is due in ten days. The library owns the book (it is checked out), and the loan from another university is free."
+        },
+        {
+          "q": "What will the student probably do next?",
+          "opts": [
+            "Complete an online request",
+            "Ask his professor for more time",
+            "Wait for the book to be returned",
+            "Travel to another university"
+          ],
+          "skill": "prediction",
+          "why": "He says, 'I'll fill in the form right now,' referring to the online form for requesting the book from another university."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "group work",
+      "context": "Listen to a conversation between two students.",
+      "turns": [
+        { "voice": "us_f1", "text": "So, when can we all meet to plan the marketing project?" },
+        { "voice": "us_m2", "text": "I was thinking Friday afternoon, in the library." },
+        { "voice": "us_f1", "text": "Friday's tough for me. I work at the cafe until six." },
+        { "voice": "us_m2", "text": "Hmm. What about Saturday morning?" },
+        { "voice": "us_f1", "text": "Dana said she's away all Saturday for a volleyball game." },
+        { "voice": "us_m2", "text": "Right, I forgot. Well, we don't really have to meet in person, do we?" },
+        { "voice": "us_f1", "text": "Good point. We could do a video call on Sunday evening. Everyone should be home by then." },
+        { "voice": "us_m2", "text": "Sunday at seven? I'll send the link to the group." },
+        { "voice": "us_f1", "text": "Perfect. And I'll share the outline before then, so we don't waste time." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the group meet on Saturday morning?",
+          "opts": [
+            "One member will be at a sports event.",
+            "The woman has to work at a cafe.",
+            "The library is closed on weekends.",
+            "The man has another project to finish."
+          ],
+          "skill": "detail",
+          "why": "The woman says Dana is 'away all Saturday for a volleyball game'. The cafe job is the reason Friday is difficult, not Saturday."
+        },
+        {
+          "q": "What does the man imply when he says, \"we don't really have to meet in person, do we?\"",
+          "opts": [
+            "Meeting online would make scheduling easier.",
+            "The project is too simple to need a meeting.",
+            "Dana does not need to take part in the planning.",
+            "He would rather work on the project by himself."
+          ],
+          "skill": "inference",
+          "why": "After two times fail, he questions the need to be in the same place. The woman understands this as a suggestion to meet online and proposes a video call, which he accepts."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "research paper",
+      "context": "Listen to a conversation between a student and her professor.",
+      "turns": [
+        { "voice": "us_f2", "text": "Professor Grant, do you have a minute? It's about my research paper." },
+        { "voice": "us_m1", "text": "Of course. Come in. What's on your mind?" },
+        { "voice": "us_f2", "text": "I chose the topic of ocean pollution, but I'm finding too much information. I don't know where to start." },
+        { "voice": "us_m1", "text": "That's a common problem. The topic is too broad. Could you focus on one type of pollution, or one place?" },
+        { "voice": "us_f2", "text": "Well, I did find some interesting articles about plastic in the Great Lakes." },
+        { "voice": "us_m1", "text": "That sounds much more manageable. And it's close to home, so local data should be easy to get." },
+        { "voice": "us_f2", "text": "So I can change my topic? The proposal was due last week." },
+        { "voice": "us_m1", "text": "That's fine. Just email me a new one-paragraph proposal by Friday." },
+        { "voice": "us_f2", "text": "Thank you. I'll send it tomorrow." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student go to see the professor?",
+          "opts": [
+            "Her paper topic covers too much to handle.",
+            "She cannot find enough sources for her paper.",
+            "She missed the deadline for her proposal.",
+            "She wants to work on the paper with a partner."
+          ],
+          "skill": "main_idea",
+          "why": "She is 'finding too much information' and does not know where to start; the professor confirms that 'the topic is too broad'. Her problem is too many sources, not too few."
+        },
+        {
+          "q": "What does the professor ask the student to do?",
+          "opts": [
+            "Send him a short description of her new topic",
+            "Collect data from the Great Lakes herself",
+            "Hand in the complete paper by Friday",
+            "Read more articles before choosing a topic"
+          ],
+          "skill": "detail",
+          "why": "He says, 'Just email me a new one-paragraph proposal by Friday.' Only the proposal, not the paper, is due on Friday."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "library",
+      "context": "Listen to an announcement in a university library.",
+      "voice": "uk_f1",
+      "text": "Attention, please. The library will close in thirty minutes, at ten p.m. If you would like to borrow books, please take them to the self-service machines on the ground floor now, as the main desk has already closed. Students using the computer lab should save their work, because all computers will shut down automatically at nine fifty. Please remember that from next Monday, the library will stay open until midnight for the exam period. Thank you.",
+      "questions": [
+        {
+          "q": "What should students do if they want to borrow books tonight?",
+          "opts": [
+            "Use the machines on the ground floor",
+            "Go to the main desk before ten",
+            "Come back when the library opens tomorrow",
+            "Ask a staff member in the computer lab"
+          ],
+          "skill": "detail",
+          "why": "The speaker tells borrowers to take books to 'the self-service machines on the ground floor', because 'the main desk has already closed'."
+        },
+        {
+          "q": "What will change next week?",
+          "opts": [
+            "The library will close later at night.",
+            "The computer lab will be closed for exams.",
+            "The main desk will move to the ground floor.",
+            "Students will need to book computers ahead of time."
+          ],
+          "skill": "detail",
+          "why": "From next Monday the library 'will stay open until midnight for the exam period', two hours later than the current ten p.m."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trip",
+      "context": "Listen to an announcement at the beginning of a class.",
+      "voice": "us_m2",
+      "text": "Before we start, a quick announcement about Thursday's field trip to the science museum. The bus will now leave at eight fifteen, not nine, because the museum has given us an earlier tour time. We'll meet in front of the gym, not at the main gate. Bring your student card to get in for free, and bring a notebook, because you'll complete a worksheet during the visit. If you can't come, tell me by tomorrow, so I can give you a different assignment.",
+      "questions": [
+        {
+          "q": "Why has the departure time changed?",
+          "opts": [
+            "The museum moved the group's tour to an earlier time.",
+            "The bus company could not provide a bus at nine.",
+            "The trip to the museum takes longer than expected.",
+            "The gym is not available as a meeting place at nine."
+          ],
+          "skill": "detail",
+          "why": "The professor says the bus leaves earlier 'because the museum has given us an earlier tour time'."
+        },
+        {
+          "q": "What can be inferred about students who do not go on the trip?",
+          "opts": [
+            "They will still have work to complete.",
+            "They will lose points for the course.",
+            "They will have to pay for a museum ticket later.",
+            "They will be able to join another class's trip."
+          ],
+          "skill": "inference",
+          "why": "Students who cannot come must tell the professor 'so I can give you a different assignment', which means missing the trip does not excuse them from the work."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student residence",
+      "context": "Listen to an announcement in a student residence.",
+      "voice": "au_f1",
+      "text": "Good evening, residents. This is a reminder that the water in Maple Hall will be turned off tomorrow from nine a.m. until about one p.m., while workers repair a pipe on the second floor. You won't be able to use the showers or the kitchen sinks during that time, so please plan ahead. The washrooms in the dining hall next door will be open if you need them. If the work finishes early, we'll put a notice in the lobby.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To warn residents that they will be without water for a few hours",
+            "To ask residents to report problems with water pipes",
+            "To tell residents that the dining hall will be closed",
+            "To explain why the second floor has been damaged"
+          ],
+          "skill": "purpose",
+          "why": "The speaker reminds residents that the water 'will be turned off tomorrow from nine a.m. until about one p.m.' and advises them to plan ahead."
+        },
+        {
+          "q": "According to the speaker, where can residents go during the repair?",
+          "opts": [
+            "To the building beside Maple Hall",
+            "To the lobby of Maple Hall",
+            "To the second floor of Maple Hall",
+            "To the campus sports center"
+          ],
+          "skill": "detail",
+          "why": "'The washrooms in the dining hall next door will be open.' The lobby is only where a notice may be posted."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "psychology", "title": "The Spacing Effect",
+      "context": "Listen to part of a talk in a psychology class.",
+      "voice": "us_f2",
+      "text": "OK, let's get started. Today I want to talk about something that affects every one of you: how to study so that you actually remember things. Imagine two students preparing for the same test. The first student studies for five hours the night before. The second studies for one hour a day, over five days. Same total time, right? But when psychologists test students like these, the second one almost always remembers more, especially a few weeks later. We call this the spacing effect. So why does it work? Well, one explanation is that when you come back to material after a break, you've forgotten a little. Your brain has to work to bring the information back, and that effort makes the memory stronger. It's a bit like exercise. A muscle grows when it's challenged, not when the task is easy. Now, here's the interesting part. Students who study everything in one night often feel more confident, because the material seems familiar right away. But that feeling is misleading. Familiar is not the same as learned. So, for the next quiz, try spreading your review over several days, and see what happens.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why dividing study time across several days improves memory",
+            "Why some students need more study time than others",
+            "How psychologists design tests of memory",
+            "How physical exercise helps students learn"
+          ],
+          "skill": "main_idea",
+          "why": "The professor introduces the spacing effect — studying one hour a day over five days beats five hours in one night — and explains why it works. Exercise is only a comparison."
+        },
+        {
+          "q": "According to the professor, why does returning to material after a break help?",
+          "opts": [
+            "The effort of recalling it strengthens the memory.",
+            "The brain is less tired after a period of rest.",
+            "Students have more time to ask questions.",
+            "The material seems more familiar the second time."
+          ],
+          "skill": "detail",
+          "why": "She says that after a break 'your brain has to work to bring the information back, and that effort makes the memory stronger'. Familiarity is described later as misleading."
+        },
+        {
+          "q": "Why does the professor mention a muscle?",
+          "opts": [
+            "To compare how difficulty leads to improvement",
+            "To explain what happens in the brain during sleep",
+            "To show that students should exercise before studying",
+            "To describe an experiment carried out by psychologists"
+          ],
+          "skill": "function",
+          "why": "The muscle comparison ('grows when it's challenged, not when the task is easy') illustrates that effortful recall, like exercise, is what produces strength."
+        },
+        {
+          "q": "What does the professor imply about students who study everything the night before a test?",
+          "opts": [
+            "Their confidence may not match what they will remember.",
+            "They usually spend more total time studying.",
+            "They tend to do better on tests than on quizzes.",
+            "They are aware that the method does not work."
+          ],
+          "skill": "inference",
+          "why": "She says such students 'often feel more confident' but 'that feeling is misleading. Familiar is not the same as learned.' The total study time in her example is the same."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "earth science", "title": "Why the Sea Is Salty",
+      "context": "Listen to part of a talk in an earth science class.",
+      "voice": "us_m1",
+      "text": "Here's a question that sounds simple: why is the ocean salty, when the rivers flowing into it are fresh? Well, the truth is, river water isn't completely free of salt. Rain is slightly acidic, and as it runs over the land, it slowly breaks down rocks and picks up tiny amounts of minerals. Rivers carry these minerals to the sea. The amount is so small that you can't taste it. But think about what happens next. The sun heats the ocean, and water evaporates. The water leaves, but the minerals stay behind. Then the rain falls, the rivers bring a little more, and the process repeats. Over millions of years, those tiny amounts have added up. Now, you might ask, is the ocean getting saltier every year? Actually, no. Today, the salt level is fairly stable, because some minerals are removed. They sink and become part of the rock on the sea floor, and sea animals use some to build their shells. So what comes in is roughly balanced by what goes out. A lake with no river flowing out of it, on the other hand, has no such balance, which is why a few lakes are far saltier than the ocean.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the talk?",
+          "opts": [
+            "To explain how the ocean became salty and why its salt level stays steady",
+            "To compare the animals that live in rivers with those in the ocean",
+            "To describe how scientists measure the salt in seawater",
+            "To warn that the ocean is slowly becoming too salty for sea life"
+          ],
+          "skill": "main_idea",
+          "why": "The professor first explains where the salt comes from and how it built up, then explains why the level is now 'fairly stable'. He explicitly says the ocean is not getting saltier."
+        },
+        {
+          "q": "According to the professor, where do the minerals in the ocean originally come from?",
+          "opts": [
+            "Rocks on land that are worn down by rainwater",
+            "Shells left behind by sea animals",
+            "Rock that forms on the sea floor",
+            "Salt lakes that are connected to the sea"
+          ],
+          "skill": "detail",
+          "why": "Slightly acidic rain 'slowly breaks down rocks and picks up tiny amounts of minerals', which rivers carry to the sea. Shells and sea-floor rock are where minerals end up, not where they come from."
+        },
+        {
+          "q": "Why is the ocean NOT becoming saltier each year?",
+          "opts": [
+            "Minerals leave the water about as fast as they arrive.",
+            "Rivers now carry fewer minerals than in the past.",
+            "Rain adds enough fresh water to keep the level low.",
+            "Less water evaporates from the ocean than before."
+          ],
+          "skill": "detail",
+          "why": "Some minerals sink into sea-floor rock or are used for shells, 'so what comes in is roughly balanced by what goes out'."
+        },
+        {
+          "q": "Why does the professor mention lakes with no river flowing out of them?",
+          "opts": [
+            "To show what happens when salt keeps arriving but cannot leave",
+            "To argue that lake water is older than ocean water",
+            "To give an example of water that contains no minerals",
+            "To explain where most of the ocean's salt is removed"
+          ],
+          "skill": "function",
+          "why": "Such lakes have 'no such balance', so salt keeps building up and they become 'far saltier than the ocean' — a contrast that supports his point about balance in the sea."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus life",
+      "text": "What time does the cafeteria close?",
+      "opts": ["At eight, I think.", "It's next to the gym.", "Yes, it's very close.", "I had pasta."],
+      "skill": "purpose",
+      "why": "'What time...?' asks for a time. Only 'At eight' gives one. 'Close' in the question is a verb meaning 'shut', not 'near'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "everyday requests",
+      "text": "Is this seat taken?",
+      "opts": ["No, go ahead.", "I took it yesterday.", "It takes ten minutes.", "Yes, I'd love some."],
+      "skill": "purpose",
+      "why": "The speaker wants to know whether they may sit there. 'No, go ahead' says the seat is free and invites them to sit."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "small talk",
+      "text": "How was your weekend?",
+      "opts": ["Pretty quiet, really.", "It's on Saturday.", "At the end of the week.", "I'm fine with that."],
+      "skill": "inference",
+      "why": "'How was...?' asks for a description of a past experience. 'Pretty quiet' describes the weekend; the others give a day, a time, or agreement."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "everyday requests",
+      "text": "Can I borrow your pen for a second?",
+      "opts": ["Sure, here you are.", "It's a second-hand one.", "No, it's blue.", "I borrowed two books."],
+      "skill": "purpose",
+      "why": "This is a request. 'Sure, here you are' agrees and hands over the pen. 'For a second' means 'for a moment'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "administration",
+      "text": "Where should I hand in this form?",
+      "opts": ["At the main office.", "By Friday at noon.", "You should use black ink.", "My hands are full."],
+      "skill": "purpose",
+      "why": "'Where...?' asks for a place. Only the first reply names one; the others give a deadline or instructions."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "small talk",
+      "text": "Thanks for helping me with my homework.",
+      "opts": ["No problem. Anytime.", "Yes, please help me.", "I haven't done it yet.", "It's at home."],
+      "skill": "purpose",
+      "why": "The speaker is thanking someone. 'No problem. Anytime' is a natural way to accept thanks."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "offers",
+      "text": "Would you like some coffee?",
+      "opts": ["Not right now, thanks.", "Yes, I like him.", "It's a coffee shop near here.", "With my friends."],
+      "skill": "purpose",
+      "why": "'Would you like...?' is an offer. The correct reply politely refuses the offer."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "everyday questions",
+      "text": "Whose umbrella is this?",
+      "opts": ["I think it's Anna's.", "It's raining outside.", "It's a black one.", "Yes, it is."],
+      "skill": "purpose",
+      "why": "'Whose...?' asks who owns something. Only 'It's Anna's' names an owner."
+    },
+    {
+      "type": "conversation", "topic": "bookstore",
+      "context": "Listen to a conversation between a student and a bookstore employee.",
+      "turns": [
+        { "voice": "us_f2", "text": "Excuse me, do you have any used copies of this biology textbook?" },
+        { "voice": "us_m1", "text": "Let me check. No, sorry. We only have new ones right now." },
+        { "voice": "us_f2", "text": "How much is a new one?" },
+        { "voice": "us_m1", "text": "Ninety dollars." },
+        { "voice": "us_f2", "text": "Oh, that's a lot. A used one is fifty, right?" },
+        { "voice": "us_m1", "text": "That's right. We're getting more used books on Thursday. I can keep one for you." },
+        { "voice": "us_f2", "text": "Yes, please. My first class isn't until next Monday anyway." },
+        { "voice": "us_m1", "text": "OK. What's your name?" },
+        { "voice": "us_f2", "text": "Elena Park." },
+        { "voice": "us_m1", "text": "All right, Elena. Come back on Thursday afternoon and ask at this desk." }
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't the student buy the textbook today?",
+          "opts": [
+            "The cheaper kind is not in the store yet.",
+            "She forgot to bring enough money.",
+            "She is not sure which book she needs.",
+            "The store has no copies of the book."
+          ],
+          "skill": "detail",
+          "why": "The store has only new copies for ninety dollars; she wants a used one for fifty, and those arrive on Thursday."
+        },
+        {
+          "q": "What will the student do on Thursday?",
+          "opts": [
+            "Return to the store to get her book",
+            "Go to her first biology class",
+            "Sell her old textbook to the store",
+            "Call the store to ask about prices"
+          ],
+          "skill": "prediction",
+          "why": "The employee will keep a used copy for her and tells her to 'come back on Thursday afternoon and ask at this desk'. Her first class is on Monday."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "making plans",
+      "context": "Listen to a conversation between two friends.",
+      "turns": [
+        { "voice": "us_m2", "text": "Are you coming to the movie tonight? It starts at seven." },
+        { "voice": "au_f1", "text": "I want to, but I have to finish my math homework first." },
+        { "voice": "us_m2", "text": "How long will it take?" },
+        { "voice": "au_f1", "text": "Maybe two hours. I only started this afternoon." },
+        { "voice": "us_m2", "text": "There's another show at nine thirty. We could go to that one." },
+        { "voice": "au_f1", "text": "That's better. I'll be done by then." },
+        { "voice": "us_m2", "text": "Great. Should I buy the tickets now?" },
+        { "voice": "au_f1", "text": "Yes, please. I'll pay you back at the theater." },
+        { "voice": "us_m2", "text": "No problem. I'll meet you at the entrance at nine fifteen." },
+        { "voice": "au_f1", "text": "See you there. Thanks for waiting for me." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's problem?",
+          "opts": [
+            "She has schoolwork to complete before she can go out.",
+            "She does not have enough money for a ticket.",
+            "She has already seen the movie.",
+            "She does not know where the theater is."
+          ],
+          "skill": "main_idea",
+          "why": "She says, 'I have to finish my math homework first,' which will take about two hours."
+        },
+        {
+          "q": "What do the speakers decide to do?",
+          "opts": [
+            "See the movie at a later time",
+            "Watch a different movie",
+            "Go to the movie tomorrow",
+            "Do the homework together"
+          ],
+          "skill": "detail",
+          "why": "The man suggests 'another show at nine thirty', and the woman agrees: 'That's better. I'll be done by then.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus store",
+      "context": "Listen to an announcement in a campus store.",
+      "voice": "us_f1",
+      "text": "Hello, shoppers. The campus store will close in fifteen minutes. Today is the last day of our notebook sale. All notebooks are half price until we close. Please bring your items to the cash desk now. Remember, you need to show your student card to get the sale price. We also have new university sweatshirts near the entrance. The store will open again tomorrow at nine in the morning. Thank you for shopping with us.",
+      "questions": [
+        {
+          "q": "What does the speaker ask shoppers to do now?",
+          "opts": [
+            "Take the things they want to buy to the cash desk",
+            "Come back tomorrow morning for the sale",
+            "Try on the new sweatshirts",
+            "Leave the store by the back entrance"
+          ],
+          "skill": "detail",
+          "why": "Because the store closes in fifteen minutes, the speaker says, 'Please bring your items to the cash desk now.' The sale ends today."
+        },
+        {
+          "q": "What do students need in order to pay the lower price?",
+          "opts": [
+            "A student card",
+            "A sale coupon",
+            "A store receipt",
+            "A university sweatshirt"
+          ],
+          "skill": "detail",
+          "why": "'You need to show your student card to get the sale price.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "transport",
+      "context": "Listen to an announcement on a campus bus.",
+      "voice": "uk_m1",
+      "text": "Good morning, everyone. This is your driver speaking. Because of road work on College Street, this bus will not stop at the library today. If you are going to the library, please get off at the next stop, the sports center, and walk for about five minutes. The bus will then continue to the train station as usual. We are sorry for the trouble, and we hope the road will be open again next week.",
+      "questions": [
+        {
+          "q": "Why will the bus not stop at the library today?",
+          "opts": [
+            "A street is being repaired.",
+            "The library is closed today.",
+            "The bus is running late.",
+            "There are too many passengers."
+          ],
+          "skill": "detail",
+          "why": "The driver says the change is 'because of road work on College Street'."
+        },
+        {
+          "q": "What should passengers who are going to the library do?",
+          "opts": [
+            "Leave the bus at the sports center and walk",
+            "Stay on the bus until the train station",
+            "Wait for the next bus on College Street",
+            "Ask the driver to stop near the library"
+          ],
+          "skill": "detail",
+          "why": "They should 'get off at the next stop, the sports center, and walk for about five minutes'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "making plans",
+      "text": "I was going to ask you for a ride, but I see your car's in the shop.",
+      "opts": ["Sorry. It'll be there till Friday.", "The shop closes at five.", "Sure, I'll pick you up at eight tomorrow.", "I rode my bike to the store once."],
+      "skill": "inference",
+      "why": "'In the shop' means the car is being repaired, so the listener cannot give a ride. The correct reply apologizes and says when the car will be back. Agreeing to pick the speaker up ignores that the car is unavailable."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "You wouldn't happen to have the notes from Tuesday, would you?",
+      "opts": ["I do. I'll send them tonight.", "No, it didn't happen on Tuesday.", "Yes, I wouldn't.", "I noted that it was Tuesday."],
+      "skill": "purpose",
+      "why": "'You wouldn't happen to have...?' is a polite, indirect request. The correct reply confirms and offers to share. The others misuse 'happen', 'wouldn't' and 'note'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "coursework",
+      "text": "I can't believe they moved the deadline up a whole week.",
+      "opts": ["I know. I've barely started mine.", "Good, now we have more time.", "They moved to a new building.", "I believe it's on the upper floor."],
+      "skill": "inference",
+      "why": "To 'move a deadline up' means to make it earlier, so the speaker is unhappy. The correct reply shares that worry. 'Now we have more time' would fit only if the deadline had been moved back."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus facilities",
+      "text": "Not to complain, but it's freezing in this lecture hall.",
+      "opts": ["I'll ask them to turn up the heat.", "Yes, the lecture was really cool.", "I froze it yesterday.", "You're right, nobody is complaining."],
+      "skill": "inference",
+      "why": "'Not to complain, but...' introduces a polite complaint about the cold. Offering to have the heating turned up responds to the real message."
+    },
+    {
+      "type": "conversation", "topic": "academic advising",
+      "context": "Listen to a conversation between a student and an academic advisor.",
+      "turns": [
+        { "voice": "us_m2", "text": "Thanks for seeing me. I'm thinking about dropping statistics. I failed the first quiz, and I'm already behind." },
+        { "voice": "us_f1", "text": "I understand. Before you decide, though, how many courses are you taking?" },
+        { "voice": "us_m2", "text": "Four, including statistics." },
+        { "voice": "us_f1", "text": "Then dropping it would make you a part-time student, and your scholarship requires full-time status." },
+        { "voice": "us_m2", "text": "Oh. I hadn't thought of that." },
+        { "voice": "us_f1", "text": "One quiz is a small part of the grade. Have you tried the tutoring center? It's free, and there's a statistics tutor every afternoon." },
+        { "voice": "us_m2", "text": "Not yet. I guess I assumed it was for students who were really struggling." },
+        { "voice": "us_f1", "text": "Plenty of strong students use it. The drop deadline isn't until the twentieth, so you have time to see if it helps." },
+        { "voice": "us_m2", "text": "All right. I'll go this week and then decide." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the advisor mention the student's scholarship?",
+          "opts": [
+            "To point out a result of dropping the course that he had not considered",
+            "To explain why he did poorly on the first quiz",
+            "To suggest that he apply for more financial support",
+            "To remind him that tutoring is paid for by the scholarship"
+          ],
+          "skill": "function",
+          "why": "Dropping to three courses would make him part-time, and 'your scholarship requires full-time status'. His reply, 'I hadn't thought of that,' confirms it was a new consideration."
+        },
+        {
+          "q": "What can be inferred about the student's earlier view of the tutoring center?",
+          "opts": [
+            "He believed that using it was a sign of being a weak student.",
+            "He thought it was too expensive for him.",
+            "He did not know that it offered help with statistics.",
+            "He had tried it once and found it unhelpful."
+          ],
+          "skill": "inference",
+          "why": "He says he 'assumed it was for students who were really struggling', implying he did not see himself as that kind of student. The advisor corrects this: 'Plenty of strong students use it.'"
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between two students.",
+      "turns": [
+        { "voice": "us_f2", "text": "Did you hand in your application for the exchange program in Lisbon?" },
+        { "voice": "uk_m1", "text": "Not yet. To be honest, I'm having second thoughts." },
+        { "voice": "us_f2", "text": "Really? You were so excited about it last month." },
+        { "voice": "uk_m1", "text": "I still am. But someone told me the courses there might not count toward my degree, and I can't afford to graduate late." },
+        { "voice": "us_f2", "text": "That's only if you don't get them approved first. My cousin went last year. She had her department sign off on every course before she left, and all her credits transferred." },
+        { "voice": "uk_m1", "text": "So I should be talking to my department, not just the exchange office." },
+        { "voice": "us_f2", "text": "Exactly. And do it soon. The application's due at the end of the month." },
+        { "voice": "uk_m1", "text": "I'll email the department head this afternoon." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the man unsure about applying to the exchange program?",
+          "opts": [
+            "He is worried that it could delay his graduation.",
+            "He is no longer interested in living in Lisbon.",
+            "He has already missed the application deadline.",
+            "He cannot afford the cost of traveling abroad."
+          ],
+          "skill": "detail",
+          "why": "He heard the courses 'might not count toward my degree, and I can't afford to graduate late'. He says he is still excited, and 'afford' here is about time, not travel costs."
+        },
+        {
+          "q": "Why does the woman mention her cousin?",
+          "opts": [
+            "To show that the man's concern can be avoided with early planning",
+            "To warn the man that exchange programs often cause problems",
+            "To suggest that the man ask her cousin to approve his courses",
+            "To explain why she decided not to study abroad herself"
+          ],
+          "skill": "function",
+          "why": "Her cousin had every course approved 'before she left, and all her credits transferred' — evidence that credits count if they are approved in advance."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "economics", "title": "Opportunity Cost",
+      "context": "Listen to part of a talk in an economics class.",
+      "voice": "uk_f1",
+      "text": "Let's turn to an idea that economists use all the time, and that you use too, even if you've never heard the term: opportunity cost. The opportunity cost of a choice is the value of the best alternative you gave up. Not all the alternatives. Just the best one. Let me give you an example. Suppose a friend gives you a free ticket to a concert tonight. Is going to the concert free? Most people say yes. An economist would say, it depends. If you'd otherwise have worked a shift and earned eighty dollars, then the concert costs you eighty dollars, even though no money leaves your pocket. This is why economists like to say there's no such thing as a free lunch. Now, the idea matters well beyond concerts. Think about university. The cost isn't only tuition and books. It's also the salary you could've earned by working full time for those years. For many students, that hidden cost is actually larger than the tuition itself. Does that mean university is a bad choice? Not at all. It just means that when we compare options, we need to count what we give up, not only what we pay.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The idea that the real cost of a choice includes what is given up",
+            "The reasons that university tuition has become more expensive",
+            "The ways students can earn money while they study",
+            "The difference between how economists and students spend money"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines opportunity cost as 'the value of the best alternative you gave up' and applies it to a concert and to university."
+        },
+        {
+          "q": "According to the professor, what does opportunity cost measure?",
+          "opts": [
+            "The value of the single best option that was not chosen",
+            "The total value of every option that was not chosen",
+            "The amount of money actually paid for the chosen option",
+            "The difference in price between the two cheapest options"
+          ],
+          "skill": "detail",
+          "why": "She stresses, 'Not all the alternatives. Just the best one.'"
+        },
+        {
+          "q": "Why does the professor talk about a concert ticket?",
+          "opts": [
+            "To show that something with no price can still have a cost",
+            "To show that students often waste money on entertainment",
+            "To explain how ticket prices are decided",
+            "To compare the cost of a concert with the cost of tuition"
+          ],
+          "skill": "function",
+          "why": "The ticket is free, yet going 'costs you eighty dollars' in lost wages 'even though no money leaves your pocket' — the example makes the hidden cost visible."
+        },
+        {
+          "q": "What does the professor imply about attending university?",
+          "opts": [
+            "It can be a good decision even though it costs more than the fees suggest.",
+            "It is a poor decision for students who could find full-time work.",
+            "It costs less than most students believe once salaries are considered.",
+            "It should be free so that students do not lose income."
+          ],
+          "skill": "inference",
+          "why": "She says the lost salary is a hidden cost often larger than tuition, then asks whether that makes university a bad choice and answers, 'Not at all' — the cost should be counted, not that the choice is wrong."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "art history", "title": "Painting on Wet Plaster",
+      "context": "Listen to part of a talk in an art history class.",
+      "voice": "us_m2",
+      "text": "Today we're looking at fresco, the technique behind some of the most famous wall paintings in Europe. The word comes from the Italian for fresh, and that tells you the key idea. The artist paints on fresh, wet plaster. As the plaster dries, a chemical reaction locks the color into the wall itself. So the painting isn't a layer sitting on the surface. It's part of the wall. That's why frescoes can survive for centuries. But there's a catch. Plaster dries in a matter of hours, so the painter could only cover as much wall as could be finished in one day. In fact, if you look closely at a large fresco, you can sometimes see faint lines where one day's work ends and the next begins. Art historians actually count those sections to work out how long a painting took. And mistakes were a serious problem. With oil paint, you simply paint over an error. With fresco, once the plaster has set, the only real solution is to cut that section out and start again. So fresco painters had to plan everything in advance, usually with full-size drawings, which they transferred onto the wall before they began.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How the fresco technique works and the demands it made on painters",
+            "Why oil paint replaced fresco in European art",
+            "How art historians repair damaged wall paintings",
+            "Which European frescoes are considered the most valuable"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains painting on wet plaster, why frescoes last, and the resulting limits: one day's section at a time, no easy corrections, and careful planning."
+        },
+        {
+          "q": "According to the professor, why do frescoes last so long?",
+          "opts": [
+            "The color becomes part of the plaster as it dries.",
+            "The plaster is covered with a protective layer.",
+            "The paintings are kept inside buildings.",
+            "The painters used several layers of paint."
+          ],
+          "skill": "detail",
+          "why": "'A chemical reaction locks the color into the wall itself. So the painting isn't a layer sitting on the surface. It's part of the wall.'"
+        },
+        {
+          "q": "How can art historians estimate how long a fresco took to paint?",
+          "opts": [
+            "By counting the sections painted on different days",
+            "By measuring the thickness of the plaster",
+            "By studying the full-size drawings that survive",
+            "By comparing it with oil paintings from the same period"
+          ],
+          "skill": "detail",
+          "why": "Faint lines show 'where one day's work ends and the next begins', and historians 'count those sections to work out how long a painting took'."
+        },
+        {
+          "q": "What can be inferred about painters who worked with oil paint?",
+          "opts": [
+            "They had more freedom to change their work as they painted.",
+            "They needed more assistants than fresco painters did.",
+            "They finished their paintings in a single day.",
+            "They prepared more detailed drawings before they began."
+          ],
+          "skill": "inference",
+          "why": "With oil 'you simply paint over an error', whereas fresco errors mean cutting out the plaster, so fresco painters 'had to plan everything in advance'. Oil painters therefore could revise as they went."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "Are you coming to the review session tonight?",
+      "pre": "I", "chunks": ["can't,", "because", "I have", "to work"], "post": "late.",
+      "sentence": "I can't, because I have to work late.",
+      "focus": "reason clause with 'because'",
+      "why": "The short answer 'I can't' comes first, and 'because' introduces the reason: subject + 'have to' + base verb."
+    },
+    {
+      "prompt": "Did you finish reading the novel?",
+      "pre": "Not yet. I've", "chunks": ["only", "read", "half", "of it"], "post": "so far.",
+      "extra": ["reading"],
+      "alt": [["read", "only", "half", "of it"]],
+      "sentence": "Not yet. I've only read half of it so far.",
+      "focus": "present perfect with 'only'",
+      "why": "After 'I've' we need the past participle 'read', not 'reading'. 'Only' usually comes before the main verb, although 'read only half of it' is also correct."
+    },
+    {
+      "prompt": "Who is that woman by the door?",
+      "pre": "She's the", "chunks": ["librarian", "who", "helped me", "find", "my sources"], "post": ".",
+      "sentence": "She's the librarian who helped me find my sources.",
+      "focus": "relative clause",
+      "why": "The relative clause 'who helped me find my sources' follows the noun it describes. 'Help someone' is followed by a base verb: 'helped me find'."
+    },
+    {
+      "prompt": "Do you know where the meeting is?",
+      "pre": "Sorry, I", "chunks": ["have no idea", "where", "it's", "being held"], "post": ".",
+      "extra": ["is it"],
+      "sentence": "Sorry, I have no idea where it's being held.",
+      "focus": "embedded question",
+      "why": "In an embedded question the subject comes before the verb ('where it's being held'), so the question order 'is it' is not used."
+    },
+    {
+      "prompt": "What happened to the old student center?",
+      "pre": "It", "chunks": ["was", "torn down", "to make room", "for"], "post": "a new library.",
+      "sentence": "It was torn down to make room for a new library.",
+      "focus": "past passive + infinitive of purpose",
+      "why": "The past passive is 'was' + past participle ('torn down'); the infinitive 'to make room for' then explains the purpose."
+    },
+    {
+      "prompt": "How is your new apartment?",
+      "pre": "It's", "chunks": ["a lot", "quieter", "than", "the one", "I had"], "post": "before.",
+      "sentence": "It's a lot quieter than the one I had before.",
+      "focus": "comparative with intensifier",
+      "why": "'A lot' strengthens the comparative 'quieter', and 'than' introduces the comparison: 'the one (that) I had before'."
+    },
+    {
+      "prompt": "What are you planning to do this summer?",
+      "pre": "I'm", "chunks": ["thinking about", "taking", "a course", "in"], "post": "graphic design.",
+      "extra": ["to take"],
+      "sentence": "I'm thinking about taking a course in graphic design.",
+      "focus": "preposition + gerund",
+      "why": "After a preposition such as 'about', the verb takes the -ing form ('taking'), not the infinitive 'to take'."
+    },
+    {
+      "prompt": "Would you accept the job in Vancouver?",
+      "pre": "If", "chunks": ["they", "offered", "me", "more money,", "I would"], "post": "accept it.",
+      "sentence": "If they offered me more money, I would accept it.",
+      "focus": "second conditional",
+      "why": "For an unreal or unlikely situation, the 'if' clause uses the past simple ('offered') and the main clause uses 'would' + base verb."
+    },
+    {
+      "prompt": "Did your advisor give you any course suggestions?",
+      "pre": "She", "chunks": ["told me", "that", "I should", "take", "statistics"], "post": "next year.",
+      "sentence": "She told me that I should take statistics next year.",
+      "focus": "reported advice with 'should'",
+      "why": "'Tell' takes a person as its object ('told me'), followed by a 'that' clause; 'should' + base verb reports the advice."
+    },
+    {
+      "prompt": "Why weren't you at practice yesterday?",
+      "pre": "I", "chunks": ["was", "getting", "my bike", "repaired"], "post": "at the shop.",
+      "extra": ["repair"],
+      "sentence": "I was getting my bike repaired at the shop.",
+      "focus": "causative 'get something done'",
+      "why": "The causative pattern is 'get' + object + past participle ('my bike repaired'): someone else did the repair. The base form 'repair' would not fit after the object here."
+    }
+  ],
+  "email": {
+    "scenario": "You are a second-year student majoring in business. This semester you took an introductory course in environmental science, and you are now thinking about changing your major. The deadline for changing majors is at the end of the month. Write an email to your academic advisor, Dr. Ingrid Halvorsen.",
+    "to": "Dr. Ingrid Halvorsen",
+    "subject_hint": "Appointment to discuss changing my major",
+    "bullets": [
+      "Explain why you are thinking about changing your major",
+      "Ask for an appointment and suggest when you are available",
+      "Ask one question about how the change might affect your studies"
+    ],
+    "keywords": [
+      ["change", "major", "interested", "enjoyed", "course", "environmental science", "considering", "passion"],
+      ["appointment", "meeting", "meet", "available", "free", "monday", "tuesday", "wednesday", "thursday", "friday", "afternoon"],
+      ["credits", "graduate", "graduation", "delay", "requirements", "count", "affect", "transfer"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request for an appointment about changing my major\n\nDear Dr. Halvorsen,\n\nMy name is Mateo Ruiz, and I am a second-year business student. I am writing because I am seriously considering changing my major to environmental science. I took an introductory course in the subject this semester, and I have enjoyed it far more than any of my business classes.\n\nBefore I make a decision, I would appreciate the chance to discuss it with you. Would you be available for a short meeting next week? I am free on Tuesday and Thursday afternoons, but I can adjust my schedule if necessary.\n\nI am also worried that changing majors might delay my graduation. Could you tell me whether any of my business credits would count toward the new degree?\n\nThank you for your time.\n\nSincerely,\nMateo Ruiz",
+    "why_effective": [
+      "The writer introduces himself and states the purpose of the email in the first paragraph.",
+      "The reason for the change is specific (an introductory course he enjoyed), not just 'I want something different'.",
+      "The request for a meeting is polite and gives two concrete times plus flexibility.",
+      "The question about credits shows that the writer has thought about practical consequences, and it is easy for the advisor to answer.",
+      "The tone is formal and respectful throughout, with a clear greeting and closing."
+    ],
+    "phrases": [
+      "I am writing because I am seriously considering ...",
+      "I would appreciate the chance to discuss it with you.",
+      "Would you be available for a short meeting ...?",
+      "I can adjust my schedule if necessary.",
+      "I am also worried that ...",
+      "Could you tell me whether ...?",
+      "Thank you for your time."
+    ],
+    "pitfalls": [
+      "Asking for a meeting without saying when you are available",
+      "Explaining the reasons in so much detail that there is no time left for the request and the question",
+      "Writing 'Can we meet?' or 'Hi' instead of using polite, formal language with an advisor"
+    ]
+  },
+  "discussion": {
+    "course": "Nutrition Science",
+    "professor": "Doctor Lindgren",
+    "prof_post": "This week we have been looking at how eating habits are formed in childhood. Many young people leave home without knowing how to prepare a simple, healthy meal, and they rely on fast food or ready-made dishes. Some experts argue that cooking should be a required subject in every school, just like math or science. Others think it belongs at home. Should schools make cooking a required subject? Why or why not?",
+    "students": [
+      {
+        "name": "Haruto",
+        "post": "I think it should be required. In my dormitory, a lot of students live on instant noodles because nobody ever showed them how to cook. If every student learned a few basic recipes at school, they would eat better and save money when they moved out. Not every family has time to teach these skills."
+      },
+      {
+        "name": "Bianca",
+        "post": "I don't agree. School timetables are already full, and adding cooking would mean less time for academic subjects that students need for university. Cooking is something families can teach, and there are plenty of free videos online. Schools should offer it as an optional club, not force everyone to take it."
+      }
+    ],
+    "keywords": ["cooking", "required", "nutrition", "healthy", "skills", "budget", "family", "timetable", "optional", "fast food"],
+    "sample": "I agree with Haruto that cooking should be a required subject, but I would argue for it for a slightly different reason. Cooking is not just about recipes; it also teaches students how to plan a budget, read food labels, and use basic math. For example, when I first moved into my apartment, I had no idea how much a week of groceries should cost, and I wasted a lot of money on food that went bad. A cooking class could have taught me to compare prices and plan meals in advance. I understand Bianca's concern about crowded timetables, but a course like this could actually support other subjects, since measuring ingredients and calculating costs are practical math. Online videos are useful, but most teenagers will not watch them unless someone guides them. For these reasons, I believe a short required course would have long-term benefits for students' health and finances.",
+    "why_effective": [
+      "The writer takes a clear position in the first sentence and connects it to a classmate.",
+      "It adds a new idea that neither student mentioned: cooking also teaches budgeting, reading labels and math.",
+      "A short personal example (wasting money on groceries) makes the argument concrete.",
+      "It responds directly to Bianca's objection about the timetable instead of ignoring it.",
+      "The final sentence sums up the position without repeating earlier sentences word for word."
+    ],
+    "vocab": [
+      { "term": "a required subject", "meaning": "a course that every student must take" },
+      { "term": "live on something", "meaning": "eat mainly one kind of food" },
+      { "term": "plan meals in advance", "meaning": "decide what to eat before shopping or cooking" },
+      { "term": "go bad", "meaning": "become too old to eat" },
+      { "term": "a crowded timetable", "meaning": "a school schedule with little free time" },
+      { "term": "long-term benefits", "meaning": "good effects that last for many years" },
+      { "term": "ready-made dishes", "meaning": "food that is already prepared and only needs heating" }
+    ],
+    "structure_tip": "State your position and link it to a classmate → add a new reason → support it with a short example → answer the other classmate's objection → finish with a one-sentence conclusion.",
+    "pitfalls": [
+      "Repeating Haruto's point about instant noodles without adding a new reason",
+      "Ignoring Bianca's argument about the timetable when you disagree with her",
+      "Writing only general statements such as 'healthy food is important' with no example"
+    ]
+  }
+}

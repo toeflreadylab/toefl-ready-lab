@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "Did you manage to get hold of the reading list?",
+      "pre": "It", "chunks": ["was supposed", "to have", "been posted", "by now"], "post": ".",
+      "extra": ["being"],
+      "sentence": "It was supposed to have been posted by now.",
+      "focus": "perfect passive infinitive after 'be supposed to'",
+      "why": "'Be supposed to' is followed by an infinitive; for an action that should already be complete, we use the perfect passive infinitive 'to have been' + past participle. 'Being' cannot follow 'to have'."
+    },
+    {
+      "prompt": "So were you all happy with your team's talk in the end?",
+      "pre": "It went", "chunks": ["far better", "than", "any of us", "had dared", "to hope"], "post": ".",
+      "sentence": "It went far better than any of us had dared to hope.",
+      "focus": "intensified comparative with a past perfect clause",
+      "why": "'Far' strengthens the comparative 'better', and 'than' introduces the clause of comparison. 'Dare' is followed by a to-infinitive, and the past perfect shows that the hoping came before the presentation."
+    },
+    {
+      "prompt": "Why weren't you at the lab safety briefing?",
+      "pre": "Nobody", "chunks": ["had told me", "that it", "was being held", "a day", "early"], "post": ".",
+      "sentence": "Nobody had told me that it was being held a day early.",
+      "focus": "past continuous passive in a reported clause",
+      "why": "After 'told me', the reported clause begins with 'that' + subject. 'Was being held' is the past continuous passive, and the measure phrase 'a day' comes before the adverb 'early' that it modifies."
+    },
+    {
+      "prompt": "What did the advisor say about adding a minor?",
+      "pre": "She suggested", "chunks": ["that I", "sit in on", "a few lectures", "before", "deciding"], "post": ".",
+      "extra": ["to sit"],
+      "sentence": "She suggested that I sit in on a few lectures before deciding.",
+      "focus": "'suggest that' + base verb; reduced time clause",
+      "why": "'Suggest' is not followed by 'someone to do'; it takes a that-clause with the base form of the verb ('that I sit'). 'Before deciding' is a reduced clause meaning 'before I decide'."
+    },
+    {
+      "prompt": "Is the new library as good as people say?",
+      "pre": "What", "chunks": ["impressed me", "most", "was", "how quiet", "it is"], "post": ".",
+      "alt": [["most", "impressed me", "was", "how quiet", "it is"]],
+      "sentence": "What impressed me most was how quiet it is.",
+      "focus": "cleft sentence with 'what' and an embedded 'how' clause",
+      "why": "The what-clause ('What impressed me most') acts as the subject of 'was'. In the embedded clause the order is 'how' + adjective + subject + verb, with no inversion. 'What most impressed me' is also possible."
+    },
+    {
+      "prompt": "Do you know why the lab results were delayed?",
+      "pre": "The samples,", "chunks": ["having been", "stored incorrectly,", "had to be", "collected", "again"], "post": ".",
+      "sentence": "The samples, having been stored incorrectly, had to be collected again.",
+      "focus": "perfect passive participle clause",
+      "why": "'Having been' + past participle is a reduced clause meaning 'because they had been stored incorrectly'; it sits between commas after the subject. The main verb is the passive 'had to be collected', followed by the adverb 'again'."
+    },
+    {
+      "prompt": "Why are so few students signing up for the field course?",
+      "pre": "The sheer", "chunks": ["amount of", "fieldwork", "required", "seems to be", "putting", "people off"], "post": ".",
+      "alt": [["amount of", "required", "fieldwork", "seems to be", "putting", "people off"]],
+      "sentence": "The sheer amount of fieldwork required seems to be putting people off.",
+      "focus": "complex noun phrase with a reduced relative clause; phrasal verb",
+      "why": "The subject is a long noun phrase: 'the sheer amount of fieldwork' followed by the reduced relative 'required' (which is required). The singular verb 'seems' agrees with 'amount', and the object 'people' goes between 'putting' and 'off'."
+    },
+    {
+      "prompt": "Is Professor Lindqvist strict about deadlines?",
+      "pre": "Not once", "chunks": ["has", "she", "accepted", "a paper", "handed in", "late"], "post": ".",
+      "extra": ["did"],
+      "sentence": "Not once has she accepted a paper handed in late.",
+      "focus": "negative inversion; reduced relative clause",
+      "why": "When a negative expression such as 'not once' begins the sentence, the auxiliary comes before the subject: 'has she accepted'. 'Handed in late' is a reduced relative clause describing 'a paper'. 'Did' cannot be followed by the participle 'accepted'."
+    },
+    {
+      "prompt": "Did you get any feedback on your thesis proposal?",
+      "pre": "Only after", "chunks": ["I had", "emailed twice", "did", "my supervisor", "reply"], "post": ".",
+      "extra": ["replied"],
+      "sentence": "Only after I had emailed twice did my supervisor reply.",
+      "focus": "inversion after 'only after'",
+      "why": "'Only after' + clause at the start of a sentence causes inversion in the main clause, not in the time clause: 'did my supervisor reply'. After 'did' the verb is in the base form, so 'replied' is not possible."
+    },
+    {
+      "prompt": "Should I take the statistics course this term or next?",
+      "pre": "Were", "chunks": ["I in", "your position,", "I would", "get it", "out of", "the way"], "post": ".",
+      "sentence": "Were I in your position, I would get it out of the way.",
+      "focus": "inverted second conditional; idiom",
+      "why": "In formal conditionals 'if I were' can be replaced by the inverted 'were I'. The result clause uses 'would' + base verb, and 'get something out of the way' is a fixed expression in which the pronoun follows 'get'."
+    }
+  ],
+  "email": {
+    "scenario": "You share a two-bedroom apartment with your roommate, Dario. Over the past few weeks he has often had friends over until late on weeknights, and the noise has made it hard for you to sleep before your early classes. You get along well and want to keep it that way. Write an email to Dario.",
+    "to": "Dario",
+    "subject_hint": "Noise and guests on weeknights",
+    "bullets": [
+      "Describe the problem and how it is affecting you",
+      "Propose specific rules about noise and guests",
+      "Suggest a time to talk it over"
+    ],
+    "keywords": [
+      ["noise", "late", "midnight", "sleep", "early classes", "weeknights", "tired", "friends"],
+      ["rule", "agree", "quiet", "after eleven", "guests", "let each other know", "message", "weekends"],
+      ["talk", "discuss", "free", "saturday", "sunday", "this weekend", "evening", "time"]
+    ],
+    "register": "informal",
+    "sample": "Subject: Weeknight noise and guests\n\nHi Dario,\n\nI hope your week is going well. I wanted to bring something up before it turns into a bigger issue. Lately your friends have been staying until after midnight on weeknights, and since I have eight o'clock classes on Tuesdays and Thursdays, I have been getting very little sleep.\n\nI really don't want to stop you from having people over. Could we agree on a couple of simple rules, though? I was thinking quiet after eleven from Sunday to Thursday, and a quick message to each other whenever one of us plans to have more than two guests. Weekends could stay flexible, of course.\n\nAre you free on Saturday morning to talk it over? I'll make the coffee. If you have other ideas, I'm happy to hear them.\n\nThanks for understanding,\nMina",
+    "why_effective": [
+      "It raises the problem early and calmly ('before it turns into a bigger issue') and describes facts rather than blaming Dario.",
+      "The effect on the writer is concrete: early classes on named days and too little sleep.",
+      "The proposed rules are specific and fair, apply to both roommates, and leave weekends flexible, which makes them easy to accept.",
+      "It ends with a definite time to talk and an invitation for Dario to suggest his own ideas, so the email opens a conversation instead of issuing demands.",
+      "The tone is friendly and informal but still polite, which suits a roommate the writer wants to stay on good terms with."
+    ],
+    "phrases": [
+      "I wanted to bring something up before it turns into a bigger issue.",
+      "I really don't want to stop you from ...",
+      "Could we agree on a couple of simple rules?",
+      "I was thinking ...",
+      "Are you free on ... to talk it over?",
+      "If you have other ideas, I'm happy to hear them."
+    ],
+    "pitfalls": [
+      "Sounding accusing ('You are so inconsiderate') instead of describing the situation and its effect on you",
+      "Asking Dario to 'be quieter' without proposing any specific rule about times or guests",
+      "Forgetting to suggest when the two of you can talk"
+    ]
+  },
+  "discussion": {
+    "course": "Cultural Anthropology",
+    "professor": "Doctor Tanabe",
+    "prof_post": "This week's readings disagree about the cultural effects of globalization. One view is that the worldwide spread of the same brands, films and platforms is steadily erasing local differences. Another is that communities adapt what arrives from outside and turn it into something of their own, so that diversity is transformed rather than lost. Where do you stand? Is globalization making the world's cultures more alike? Support your view with a specific example.",
+    "students": [
+      {
+        "name": "Lucía",
+        "post": "I think the argument that cultures are becoming the same is hard to deny. Walk through a shopping district in almost any big city and you see the same coffee chains, the same clothing stores and the same songs playing. Even more worrying, minority languages are disappearing as young people switch to English or another dominant language to get ahead."
+      },
+      {
+        "name": "Kwame",
+        "post": "I'm not convinced. Things that look identical on the surface are used very differently. Fast-food chains change their menus from country to country, and hip-hop has been remade by local artists who rap in their own languages about their own neighborhoods. People are not passive consumers. They select what suits them and reshape it."
+      }
+    ],
+    "keywords": ["globalization", "local", "identity", "language", "tradition", "adapt", "diversity", "brands", "surface", "values"],
+    "sample": "I would argue that globalization makes cultures look more alike on the surface while leaving deeper differences largely intact. Lucía is right that the same shops and songs now appear everywhere, but what people do with them still varies enormously. Consider the smartphone. The device is identical in Seoul, Lagos and São Paulo, yet in my family's group chat we use it to share proverbs, plan family celebrations and send voice messages to grandparents who never learned to type. The tool is global; the habits are ours. Where I part company with Kwame is on language. A menu can be adapted, but once a language loses its last fluent speakers, the knowledge carried in it cannot simply be remade. So I think the real question is not whether cultures are converging, but which parts of a culture can bend and which ones break.",
+    "why_effective": [
+      "The position is stated in the first sentence and is more precise than a simple yes or no: similarity on the surface, difference underneath.",
+      "It engages with both classmates by name, agreeing with part of each post and disagreeing with part, instead of just picking a side.",
+      "It adds a new example, the smartphone used in a family group chat, which neither student mentioned and which makes the abstract claim concrete.",
+      "The distinction between what can 'bend' and what can 'break' gives the response a clear closing idea rather than a repeated summary.",
+      "Short sentences ('Consider the smartphone.' 'The tool is global; the habits are ours.') vary the rhythm and keep the argument easy to follow."
+    ],
+    "vocab": [
+      { "term": "on the surface", "meaning": "in the way something appears, which may differ from what it really is" },
+      { "term": "largely intact", "meaning": "mostly undamaged and unchanged" },
+      { "term": "vary enormously", "meaning": "differ a great deal from one case to another" },
+      { "term": "part company with someone", "meaning": "stop agreeing with someone at a certain point" },
+      { "term": "a dominant language", "meaning": "a language that is more powerful or more widely used than others" },
+      { "term": "converge", "meaning": "become more and more similar" },
+      { "term": "passive consumers", "meaning": "people who simply accept what they are given without changing it" }
+    ],
+    "structure_tip": "State a precise position → concede a point to one classmate → give a new concrete example → say where you disagree with the other classmate and why → end with one sentence that reframes the question.",
+    "pitfalls": [
+      "Listing global brands as evidence without explaining what their presence shows about culture",
+      "Agreeing with both classmates so completely that your own position disappears",
+      "Using 'culture' to mean only food and clothing and ignoring language, values and habits"
+    ]
+  }
+}

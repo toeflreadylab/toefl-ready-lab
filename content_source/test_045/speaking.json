@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are attending an orientation session in a campus computer lab. Listen to the technician and repeat what he says.",
+    "voice": "us_m2",
+    "sentences": [
+      "Please log in with your student number.",
+      "Save your work to the shared drive.",
+      "Don't eat or drink anywhere near the keyboards.",
+      "The printers on the left only print in black and white.",
+      "If a machine freezes, hold down the power button until it switches off.",
+      "Anything you leave on the desktop is deleted automatically when you log out.",
+      "If you need a program that isn't already installed, fill in a request form at least a week in advance."
+    ]
+  },
+  "interview": {
+    "topic": "Consumer choices and ethics",
+    "voice": "au_f1",
+    "intro": "Thanks for taking part in our study on how people make decisions as shoppers. I'm going to ask you a few questions about what you buy and why. There are no right or wrong answers, so just tell me what you really think.",
+    "questions": [
+      {
+        "q": "To start with, could you tell me how you usually decide what to buy when you're shopping for everyday things like food or clothes?",
+        "function": "personal experience",
+        "model": "When I shop for everyday things, the main thing I look at is price, because I'm a student and my budget is quite tight. For food, I usually go to the same supermarket and buy whatever is on offer that week. I also check the labels sometimes, especially for sugar. With clothes, I'm a bit more careful. I try to buy things that will last, even if they cost a little more, because cheap clothes often fall apart after a few washes. So overall, I'd say I balance price and quality, but price usually wins.",
+        "stronger": "Honestly, it depends on what I'm buying. For groceries, I'm fairly practical. I plan meals for the week, write a list and stick to it, mostly so I don't waste food or money, and I'll pick the store's own brand unless there's a real difference in quality. Clothes are where I've changed the most. A couple of years ago I bought a lot of cheap fashion, and most of it looked worn out within months. Now I buy less, check what something is made of, and ask myself whether I'll still want to wear it next year. It takes longer, but I actually end up spending less, and I like what's in my wardrobe much more.",
+        "tips": [
+          "Mention both food and clothes, since the question names both.",
+          "Describe a real habit, such as making a list or checking labels, rather than speaking in general terms.",
+          "Finish with a one-sentence summary of how you usually decide."
+        ]
+      },
+      {
+        "q": "If you had the choice, would you rather pay a bit more for something made locally, or save money by buying a cheaper product from far away? Why?",
+        "function": "preference",
+        "model": "I would usually choose the local product, if the difference in price isn't too big. One reason is that it supports businesses in my own community, which helps local jobs. Another reason is transport. If something comes from far away, it has to travel a long distance by ship or plane, and that creates pollution. For example, I buy honey from a small farm near my town. It costs a bit more than supermarket honey, but I know where it comes from, and it tastes better. Of course, if the local option were twice as expensive, I would probably buy the cheaper one.",
+        "stronger": "I'd lean toward the local product, but not automatically. If the price gap is small, I'm happy to pay a bit extra, partly because the money stays in the community and partly because I can see how the thing was made. There's a bakery near my apartment that uses flour from a mill about an hour away, and I'd much rather spend my money there than on factory bread. That said, I'm a little wary of assuming that local always means greener. Food grown in a warm climate and shipped in bulk can sometimes have a smaller footprint than food grown nearby in a heated greenhouse. So for me it's a case-by-case decision, with a general preference for local.",
+        "tips": [
+          "Choose one side clearly, then add a condition such as 'if the price gap is small'.",
+          "Give one concrete local example, like a farm, a market or a bakery.",
+          "Showing a limit to your preference makes the answer sound thoughtful rather than one-sided."
+        ]
+      },
+      {
+        "q": "These days, lots of companies advertise how ethical or environmentally friendly they are. Do you think shoppers should trust those claims? Why or why not?",
+        "function": "opinion",
+        "model": "I think shoppers should be careful with these claims. Some companies really do try to reduce their impact, but others use words like 'green' or 'natural' mainly to sell more, and these words often don't have a clear meaning. For example, a bottle might say it is eco-friendly just because the label is made of recycled paper, while the bottle itself can't be recycled. So I don't think we should trust claims automatically. It's better to look for certification from an independent organization, or to read a little about the company first. That way, we reward the companies that are honest.",
+        "stronger": "I'd say a healthy amount of skepticism is sensible. Not because every company is dishonest, but because the language of advertising is so vague. Terms like 'sustainable' or 'responsibly sourced' sound reassuring, yet they often aren't defined anywhere, so a firm can use them for a very small improvement. There's even a word for it: greenwashing. What I find more convincing is something that can be checked, such as independent certification or specific information a company publishes about its suppliers. If a brand tells me exactly which factories it uses, that's worth far more than a picture of leaves on the packaging. So I wouldn't dismiss these claims, but I'd want evidence before I let them influence what I buy.",
+        "tips": [
+          "Avoid an extreme answer; explain when a claim deserves trust and when it does not.",
+          "Use an example of a vague or misleading claim to support your view.",
+          "Suggest what shoppers can do instead, such as checking for independent certification."
+        ]
+      },
+      {
+        "q": "Some people argue that individual shopping choices make very little difference, and that only government regulation can really change the way products are made. How far would you agree with that?",
+        "function": "evaluation",
+        "model": "I partly agree. It's true that one person changing their shopping habits will not change a big company. Laws can affect a whole industry at once, for example by banning harmful chemicals or setting rules for working conditions. However, I don't think individual choices are useless. When many people stop buying a product, companies notice, because their profits fall. Also, pressure from consumers can push governments to make new laws in the first place. So I believe we need both. Regulation is more powerful, but individual choices still matter, especially when lots of people make them together.",
+        "stronger": "I think there's some truth in it, but it sets up a false choice. On its own, my decision to skip one brand of coffee is a drop in the ocean, and regulation clearly works on a different scale. A single law on plastic packaging, say, changes what every manufacturer does at once. But regulations don't appear from nowhere. They usually follow a shift in public attitudes, and buying habits are one of the most visible signs of that shift. When enough people start choosing fair-trade products, for instance, companies adjust their supply chains to keep those customers, and politicians notice that voters care. So I'd see individual choices less as a solution in themselves and more as the pressure that makes regulation possible.",
+        "tips": [
+          "Say how far you agree at the start: completely, partly or not at all.",
+          "Show how the two sides are connected instead of treating them as separate.",
+          "Use linking phrases such as 'on its own', 'but' and 'so I'd see...' to guide the listener through a balanced answer."
+        ]
+      }
+    ]
+  }
+}

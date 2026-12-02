@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "It is move-in day at your residence hall. Listen to your residence assistant and repeat what he says.",
+    "voice": "us_m2",
+    "sentences": [
+      "Welcome to Maple Hall, everyone.",
+      "Your room keys are in these envelopes.",
+      "Please check your name before you take one.",
+      "The elevators are only for heavy boxes this morning.",
+      "If anything in your room is broken, note it on the form by Friday.",
+      "The laundry room, which is down in the basement, opens at seven every morning.",
+      "Once you've unpacked, come down to the lounge, where we'll go over the house rules and order some pizza."
+    ]
+  },
+  "interview": {
+    "topic": "Shopping habits",
+    "voice": "au_f1",
+    "intro": "Hi, and thanks for taking part in our study on how people shop. I'll ask you four questions about your own shopping habits. Just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "Let's start with something simple. Where do you usually buy everyday things like food and toiletries, and how often do you go shopping for them?",
+        "function": "personal experience",
+        "model": "I usually buy everyday things at a supermarket about ten minutes from my apartment. I go there once a week, normally on Saturday morning, because it's less crowded then and I have more time. I make a list before I go, so I don't forget anything or buy things I don't need. If I run out of something small during the week, like milk or bread, I just pick it up at the convenience store near my university. It's more expensive, but it's very convenient. So most of my shopping happens in one big trip every weekend.",
+        "stronger": "For groceries and toiletries, I mostly rely on one big supermarket trip a week. I go on Saturday mornings, partly because the store is quieter then and partly because it gives the week a bit of structure. I always shop with a list on my phone, which stops me from wandering the aisles and coming home with three kinds of cookies I never meant to buy. During the week, if I run out of something basic like milk or coffee, I grab it from the corner shop by the bus stop. It costs a little more, admittedly, but it saves me a special trip. On the whole, I'd say I'm a fairly organized shopper, at least when it comes to food.",
+        "tips": [
+          "Answer both parts: where you shop and how often.",
+          "Mention one small routine, such as making a list or shopping on a certain day, to make the answer personal.",
+          "Contrast your main habit with an exception ('If I run out of something...') to fill the time naturally."
+        ]
+      },
+      {
+        "q": "Some people love browsing in real shops, while others would rather buy almost everything online. Which way of shopping do you like more, and why is that?",
+        "function": "preference",
+        "model": "I prefer shopping online for most things, mainly because it saves time. I'm a student, so my schedule is pretty busy, and I don't want to spend a whole afternoon going from store to store. Online, I can compare prices in a few minutes and read reviews from other customers, which helps me avoid bad products. However, for clothes and shoes, I still like going to a real shop, because I need to try them on. Returning things that don't fit is annoying. So, in general, I'd choose online shopping, except when the size or feel of something really matters.",
+        "stronger": "Honestly, it depends on what I'm buying, but if I had to choose, I'd go with real shops. Online shopping is quick, I'll admit that. The trouble is that a photo can't tell you much. Last year I ordered a jacket that looked perfect on the website, and when it arrived, the material felt thin and cheap, so I had to package it up and send it back. In a store, I can feel the fabric, check the stitching and ask someone for advice. Besides, browsing with a friend on a Saturday is something I actually enjoy, whereas scrolling through hundreds of products on my phone mostly leaves me tired. So for anything I care about, I'd rather see it with my own eyes.",
+        "tips": [
+          "Say which you prefer in the first sentence, then give your main reason.",
+          "A short personal story, such as an online order that went wrong, is more convincing than a general claim.",
+          "Mentioning one exception shows balance, but finish by returning clearly to your preference."
+        ]
+      },
+      {
+        "q": "Many stores now offer loyalty cards or apps that give customers discounts in return for tracking what they buy. Do you think that's a good deal for shoppers?",
+        "function": "opinion",
+        "model": "I think it's a fair deal for most people, but shoppers should understand what they're giving away. The discounts can be quite useful, especially for students or families on a tight budget. For example, my local supermarket app gives me coupons for things I buy every week, like rice and eggs. On the other hand, the store learns a lot about my habits, and it uses that information to make me spend more. Some people might not like that at all. So I'd say loyalty programs are fine, as long as customers know how their data is used and can choose to say no.",
+        "stronger": "I'm a bit torn. On the surface, it looks like a good deal. You get a few dollars off, and the store gets to know you better. But I think the store usually gets the better side of the bargain. The whole point of tracking purchases is to predict what you'll want and nudge you into buying it. I noticed this with my own pharmacy app. After I bought sunscreen once, it kept sending me offers for skincare products I'd never considered, and a couple of times I gave in. So the discount ends up encouraging extra spending. I still use these cards, but I treat them with some caution, and I'd like stores to be clearer about what happens to the information they collect.",
+        "tips": [
+          "Consider both sides of the 'deal': what the shopper gets and what the store gets.",
+          "Give a concrete example from your own experience with a store card or app.",
+          "End with a condition or a recommendation ('as long as...', 'I'd like stores to...') to make your position clear."
+        ]
+      },
+      {
+        "q": "Some people say that the easier shopping becomes, the more people buy things they don't really need. Do you agree, and is there anything that should be done about it?",
+        "function": "evaluation",
+        "model": "Yes, I mostly agree. When you can buy something with one click and it arrives the next day, there's no time to think about whether you really need it. I've done this myself with things like phone cases and gadgets that I hardly used. However, I don't think governments should control how people shop. I think it's more about personal habits. For example, some people wait twenty-four hours before buying anything online, and that simple rule stops a lot of impulse buying. Schools could also teach young people more about managing money. That would probably help more than any new law.",
+        "stronger": "Largely, yes. Shopping used to involve a bit of effort: you had to travel to a store, carry things home, maybe wait until payday. That effort acted as a natural filter. Now, with saved card details and next-day delivery, the gap between wanting something and owning it has almost disappeared, and I think that fuels a lot of impulse buying. I'm not sure banning anything is the answer, though. A more realistic step would be to put a little friction back in. My own banking app lets me set a monthly limit for online shopping, and I've found that really useful. Beyond that, I'd like stores to make repairs easier, so the things we buy last longer.",
+        "tips": [
+          "Answer both questions: whether you agree, and what (if anything) should be done.",
+          "Explain the cause before the solution: why does easy shopping lead to more buying?",
+          "Suggest a realistic, specific measure rather than a vague call for people to 'buy less'."
+        ]
+      }
+    ]
+  }
+}

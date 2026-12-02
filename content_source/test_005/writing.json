@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Where did you leave the keys to the lab?",
+      "pre": "I put them", "chunks": ["in", "the top", "drawer", "of my desk"], "post": ".",
+      "sentence": "I put them in the top drawer of my desk.",
+      "focus": "prepositional phrases of place",
+      "why": "'Put' is followed by the object and then a place phrase: 'in' + article + adjective + noun, with 'of my desk' saying which drawer."
+    },
+    {
+      "prompt": "Have you ever been to the campus art gallery?",
+      "pre": "No, I", "chunks": ["haven't", "had", "a chance", "to visit", "it"], "post": "yet.",
+      "sentence": "No, I haven't had a chance to visit it yet.",
+      "focus": "present perfect negative with 'yet'; noun + infinitive",
+      "why": "The present perfect negative is 'haven't' + past participle. 'A chance' is followed by an infinitive, and 'yet' comes at the end of a negative present perfect sentence."
+    },
+    {
+      "prompt": "What did the librarian tell you?",
+      "pre": "She told me", "chunks": ["to return", "the books", "before", "the end of", "the month"], "post": ".",
+      "sentence": "She told me to return the books before the end of the month.",
+      "focus": "reported instruction (tell + object + infinitive)",
+      "why": "An instruction is reported with 'tell someone to do something'; the object 'the books' follows the verb, and the time phrase comes last."
+    },
+    {
+      "prompt": "Who is the woman talking to the dean?",
+      "pre": "She's the", "chunks": ["professor", "who", "won", "the teaching", "award"], "post": ".",
+      "sentence": "She's the professor who won the teaching award.",
+      "focus": "defining relative clause",
+      "why": "The relative pronoun 'who' comes directly after the noun it describes, 'professor', and is followed by the verb of the clause."
+    },
+    {
+      "prompt": "Should I start the assignment this weekend?",
+      "pre": "Yes. The", "chunks": ["sooner", "you", "start,", "the", "easier"], "post": "it will be.",
+      "sentence": "Yes. The sooner you start, the easier it will be.",
+      "focus": "double comparative (the ... , the ...)",
+      "why": "In this pattern, 'the' + comparative + clause is followed by a comma and a second 'the' + comparative + clause, showing that one change causes another."
+    },
+    {
+      "prompt": "Do you have any plans for the summer break?",
+      "pre": "I'm", "chunks": ["looking forward", "to", "spending", "some time", "with my family"], "post": ".",
+      "extra": ["spend"],
+      "sentence": "I'm looking forward to spending some time with my family.",
+      "focus": "look forward to + gerund",
+      "why": "In 'look forward to', 'to' is a preposition, so it is followed by a gerund ('spending'), not the base form 'spend'."
+    },
+    {
+      "prompt": "I can't remember where the meeting is.",
+      "pre": "Let's ask Ana", "chunks": ["which", "room", "it's", "being held", "in"], "post": ".",
+      "extra": ["is it"],
+      "sentence": "Let's ask Ana which room it's being held in.",
+      "focus": "embedded question with a passive verb",
+      "why": "An embedded question uses statement word order (subject 'it' before the verb), so 'is it' is wrong. The preposition 'in' stays at the end of the clause."
+    },
+    {
+      "prompt": "Why didn't you come on the hiking trip?",
+      "pre": "I would have gone", "chunks": ["if", "I", "hadn't had", "so much", "work"], "post": ".",
+      "sentence": "I would have gone if I hadn't had so much work.",
+      "focus": "third conditional",
+      "why": "For an imagined past situation, 'would have' + past participle is paired with 'if' + past perfect ('hadn't had')."
+    },
+    {
+      "prompt": "How did the microscope get damaged?",
+      "pre": "It", "chunks": ["must", "have been", "dropped", "during", "the move"], "post": ".",
+      "extra": ["dropping"],
+      "sentence": "It must have been dropped during the move.",
+      "focus": "modal perfect passive for deduction",
+      "why": "'Must have been' + past participle expresses a confident guess about something done to the subject in the past. 'Dropping' would make the microscope the one doing the action."
+    },
+    {
+      "prompt": "What do you think of the new class schedule?",
+      "pre": "What I like most", "chunks": ["is", "that", "we", "don't have", "classes", "on Fridays"], "post": ".",
+      "sentence": "What I like most is that we don't have classes on Fridays.",
+      "focus": "what-cleft sentence with a that-clause",
+      "why": "A clause beginning with 'what' can be the subject; it is followed by 'is' and a that-clause in normal statement order."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking a course in environmental studies with Professor Nakamura. Your research essay was due at midnight last night on the course website. You finished it on time, but when you tried to upload it, your laptop froze and the file was damaged. You recovered an earlier copy, finished it again and uploaded it at 2:30 a.m., so the system marked it as late. Write an email to Professor Nakamura.",
+    "to": "Professor Nakamura",
+    "subject_hint": "Late essay submission",
+    "bullets": [
+      "Explain the technical problem that made your essay late",
+      "Apologize and describe what you have done since",
+      "Ask what you should do now"
+    ],
+    "keywords": [
+      ["laptop", "computer", "froze", "crashed", "file", "damaged", "upload", "technical"],
+      ["apologize", "sorry", "recovered", "submitted", "uploaded", "backup", "screenshot", "copy"],
+      ["what should i do", "penalty", "accept", "advise", "let me know", "next step", "would it be possible", "deadline"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Late submission of my research essay\n\nDear Professor Nakamura,\n\nI am writing about my research essay, which was due at midnight last night. I had finished it on time, but when I tried to upload it, my laptop froze and the file was damaged.\n\nI am very sorry for the delay. I managed to recover an earlier copy, completed the missing sections again and uploaded the essay at 2:30 a.m. I also took a screenshot of the error message, which I have attached in case it is useful.\n\nCould you please let me know whether the late submission can be accepted, or whether there is anything else I should do? If you would prefer me to send the file by email as well, I would be happy to do so.\n\nThank you for your time and understanding.\n\nSincerely,\nSofia Mendes",
+    "why_effective": [
+      "The first paragraph states the topic and the problem in two clear sentences.",
+      "The apology is short and is followed by concrete actions, which shows responsibility rather than excuses.",
+      "Attaching evidence of the error makes the explanation more believable without sounding defensive.",
+      "The request is polite and open ('Could you please let me know whether...') and offers a practical extra step.",
+      "The tone is consistently formal, with an appropriate greeting and closing."
+    ],
+    "phrases": [
+      "I am writing about ...",
+      "I had finished it on time, but ...",
+      "I managed to recover ...",
+      "I have attached ... in case it is useful.",
+      "Could you please let me know whether ...",
+      "I would be happy to do so.",
+      "Thank you for your time and understanding."
+    ],
+    "pitfalls": [
+      "Writing a long, emotional story about the computer problem and forgetting to ask what to do",
+      "Demanding that the essay be accepted instead of asking politely",
+      "Not saying when the essay was finally submitted"
+    ]
+  },
+  "discussion": {
+    "course": "Developmental Psychology",
+    "professor": "Doctor Haddad",
+    "prof_post": "This week we are looking at how children develop through play and organized activities. Many parents sign their children up for competitive sports, with scores, rankings and trophies, from as young as five or six. Some experts believe competition teaches valuable lessons early. Others worry that it puts too much pressure on young children. What is your view? Are competitive sports good for children under ten? Why or why not?",
+    "students": [
+      {
+        "name": "Amara",
+        "post": "I think they are good for young children. In a competitive team, kids learn that effort leads to improvement, and they learn to lose without giving up. These are lessons they will need at school and later at work. It is better to learn them early, when losing a game does not really matter."
+      },
+      {
+        "name": "Lucas",
+        "post": "I am not convinced. At that age, children should play mainly for fun. When adults focus on winning, coaches often give the best players more time on the field, and the weaker children sit on the bench. Many of them quit sports completely before they are teenagers, which is the opposite of what we want."
+      }
+    ],
+    "keywords": ["competition", "pressure", "winning", "losing", "teamwork", "confidence", "coach", "parents", "fun", "skills"],
+    "sample": "I partly agree with both of my classmates, but I think the key factor is how the adults behave. Amara is right that learning to lose is valuable, and Lucas makes a fair point about children who never get to play. In my opinion, the problem is not competition itself but the pressure that parents and coaches add to it. When I was eight, I played in a basketball league where every child had to play the same number of minutes, and the coaches praised effort more than the score. We still wanted to win, and we were upset when we lost, but nobody quit. A friend of mine was in a league that published rankings of individual players, and she stopped playing within a year. So I believe competitive sports can be good for young children, as long as leagues set rules that keep the focus on participation and improvement.",
+    "why_effective": [
+      "It takes a clear, balanced position and names both classmates fairly.",
+      "It adds a new idea that neither student mentioned: the behavior of adults and the rules of the league matter more than competition itself.",
+      "Two short, specific examples (equal playing time versus published rankings) show the difference in a concrete way.",
+      "The conclusion returns to the professor's question and adds a condition, which makes the position precise."
+    ],
+    "vocab": [
+      { "term": "the key factor", "meaning": "the most important thing that affects a result" },
+      { "term": "make a fair point", "meaning": "say something reasonable that others should accept" },
+      { "term": "put pressure on someone", "meaning": "make someone feel they must do something or succeed" },
+      { "term": "praise effort", "meaning": "say good things about how hard someone tries, not only about results" },
+      { "term": "participation", "meaning": "taking part in an activity" },
+      { "term": "sit on the bench", "meaning": "stay at the side of the field instead of playing in a game" },
+      { "term": "as long as", "meaning": "only if a certain condition is true" }
+    ],
+    "structure_tip": "State your position → acknowledge both classmates briefly → add your own new idea → support it with a specific example → finish with a clear conclusion or condition.",
+    "pitfalls": [
+      "Repeating Amara's point about learning to lose without adding anything new",
+      "Discussing professional or teenage sports instead of children under ten",
+      "Giving only general opinions with no example from experience or observation"
+    ]
+  }
+}

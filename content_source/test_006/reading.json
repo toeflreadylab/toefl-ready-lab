@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "philosophy of science",
+      "text": "Science is more than a collection of facts; it is a method for testing ideas. A scientist [begins] with a question and [proposes] a possible answer, called a [hypothesis]. The [next] step is to design an experiment [that] could show the idea to be [wrong]. The philosopher Karl Popper argued that a good theory must make [predictions] that can be checked against the world. If a theory [cannot] be tested in [any] way, it is not [really] scientific.",
+      "why": [
+        "Third-person singular verb for 'a scientist'; the process starts with a question.",
+        "Second verb joined by 'and' to 'begins', in the same present tense; a scientist proposes, or suggests, an answer.",
+        "Noun after 'called a'; the technical name for a possible answer that will be tested is a hypothesis.",
+        "Adjective before 'step'; this is the step that follows the hypothesis.",
+        "Relative pronoun introducing a clause that describes 'an experiment'.",
+        "Adjective after 'show the idea to be'; a test is designed so that it could prove the idea false.",
+        "Plural noun after 'make'; a theory makes predictions that can be checked.",
+        "Negative modal before 'be tested'; the sentence describes a theory that is not testable.",
+        "Determiner before the singular noun 'way'; 'in any way' means by no method at all.",
+        "Adverb before 'scientific', adding emphasis: such a theory is not truly scientific."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "physics",
+      "text": "Sunlight looks white, but it is really a mixture of all the colors of the rainbow. When this light [enters] the atmosphere, it [hits] tiny molecules of gas. These molecules scatter [short] blue waves much [more] strongly than long red [ones]. The blue light is [spread] in every direction, so [it] seems to come from the [whole] sky. At sunset, light must [travel] through much more air, and most of the blue is scattered away [before] it reaches our eyes.",
+      "why": [
+        "Verb for 'this light' after 'when'; light comes into the atmosphere.",
+        "Verb for 'it' (the light) with an object; light strikes, or hits, gas molecules.",
+        "Adjective contrasting with 'long red'; blue light has shorter waves.",
+        "Comparative with 'much' and 'than': blue is scattered more strongly.",
+        "Pronoun replacing 'waves' to avoid repeating the noun after 'long red'.",
+        "Past participle in the passive after 'is'; the light is sent out, or spread, in all directions.",
+        "Subject pronoun referring to 'the blue light'.",
+        "Adjective before 'sky'; because blue light comes from all directions, the entire sky looks blue.",
+        "Base verb after 'must'; light travels through more air when the sun is low.",
+        "Conjunction of time; the blue is lost earlier than the moment the light reaches us."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "community",
+      "title": "Posts in an online neighborhood group",
+      "body": "# Harbor Street Neighbors\n**Daniela R.:** Can anyone recommend a quiet place to study near Harbor Street in the evenings? The public library closes at 8 on weekdays, and my exams start next week.\n**Kofi A.:** The Bean Counter cafe is open until 11. Good coffee, but it gets loud after the dinner crowd arrives.\n**Ines M.:** Try the community center on Alder Road. Its study room stays open until 10 on weekdays. You need a free membership card first, so bring something that shows your address, like a phone bill.\n**Daniela R.:** Thank you both! I'll go to Alder Road tomorrow with my lease.",
+      "questions": [
+        {
+          "q": "What must Daniela do before she can use the study room?",
+          "opts": [
+            "Prove where she lives to get a card",
+            "Pay a small fee for a membership card",
+            "Book the room before the library closes",
+            "Show that she is preparing for exams"
+          ],
+          "skill": "detail",
+          "why": "Ines says that a free membership card is needed and that Daniela should bring something that shows her address. The card is free, so no fee is involved."
+        },
+        {
+          "q": "Why does Daniela most likely choose the community center rather than the cafe?",
+          "opts": [
+            "She expects it to be quieter in the evening.",
+            "It stays open later than the cafe does.",
+            "It is much closer to her own apartment.",
+            "She does not want to spend money on coffee."
+          ],
+          "skill": "inference",
+          "why": "Daniela asks for a quiet place, and Kofi warns that the cafe 'gets loud' in the evening. The cafe actually stays open later (until 11), so later hours cannot be the reason."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "group project",
+      "title": "Group chat between three classmates",
+      "body": "Arjun: Quick update: the print shop needs our poster file 24 hours before we pick it up.\nSofia: We present on Thursday at 10, so they need it by Wednesday morning?\nArjun: Yes, but they're closed on Wednesday mornings. Let's send it Tuesday before 5.\nKenji: My charts won't be finished until Tuesday afternoon. Is that OK?\nArjun: Fine, as long as you send them to me by 2. I'll put everything together.\nSofia: Can we practice on Wednesday evening? I work until 6 that day.\nKenji: I'll book a group room at the library for 7.\nSofia: Perfect. I'll bring snacks!",
+      "questions": [
+        {
+          "q": "Why does the group plan to send the poster file on Tuesday?",
+          "opts": [
+            "The shop will not be open early enough the next day.",
+            "Their presentation has been moved to Wednesday morning.",
+            "Kenji has finished his charts sooner than he expected.",
+            "The shop charges less for orders that arrive early."
+          ],
+          "skill": "inference",
+          "why": "The shop needs the file a full day before pickup on Thursday, which would mean Wednesday morning, but it is closed then. The presentation is still on Thursday, and Kenji's charts are not early."
+        },
+        {
+          "q": "What is Arjun's role in preparing the poster?",
+          "opts": [
+            "Combining the group's work into one file",
+            "Drawing the charts that go on the poster",
+            "Reserving a room where the group can meet",
+            "Picking up snacks for the practice session"
+          ],
+          "skill": "detail",
+          "why": "Arjun asks Kenji to send the charts to him and says, 'I'll put everything together.' Kenji makes the charts and books the room, and Sofia brings snacks."
+        },
+        {
+          "q": "What will the group do on Wednesday evening?",
+          "opts": [
+            "Rehearse together after Sofia finishes work",
+            "Collect the printed poster from the shop",
+            "Give their presentation at the library",
+            "Finish the charts in a library group room"
+          ],
+          "skill": "detail",
+          "why": "Sofia asks to practice on Wednesday evening because she works until 6, and Kenji books a library room for 7. The presentation is on Thursday."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "environmental science",
+      "title": "The Long Life of Ocean Plastic",
+      "text": "Plastic is useful precisely because it is strong, light, and long-lasting. Unfortunately, these same qualities make it a serious problem once it reaches the sea. Most ocean plastic is thought to come not from ships but from land, where bags, bottles, and packaging are dropped or poorly managed, and it is then carried to the coast by rivers and wind.\n\nUnlike wood or paper, most plastic is broken down by living organisms only extremely slowly, if at all. Instead, sunlight makes it brittle, and waves gradually break it into smaller and smaller fragments. Pieces less than five millimeters across are called microplastics. Because ocean currents move in huge circular systems, floating fragments tend to collect in certain regions. The best known of these, in the North Pacific, is sometimes imagined as an island of trash. In reality, most of its pieces are tiny particles, thinly scattered and often hard to see even from a boat.\n\nPlastic harms marine life in several ways. Sea turtles may swallow bags that look like jellyfish, and seabirds feed bright fragments to their chicks. Because microplastics are so small, removing them from the open ocean is nearly impossible. For this reason, many scientists argue that the most effective solution is to stop plastic from entering the water in the first place.",
+      "questions": [
+        {
+          "q": "According to the passage, where does most of the plastic in the ocean come from?",
+          "opts": [
+            "Waste on land that is carried to the sea",
+            "Garbage that is thrown overboard from ships",
+            "Large objects that wash away from islands",
+            "Fishing equipment that boats lose at sea"
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 states that most ocean plastic is thought to come 'not from ships but from land' and is carried to the coast by rivers and wind. Fishing equipment and islands are not mentioned as sources."
+        },
+        {
+          "q": "The word \"brittle\" in the passage is closest in meaning to",
+          "opts": [
+            "easily broken",
+            "brightly colored",
+            "very heavy",
+            "less visible"
+          ],
+          "skill": "vocabulary",
+          "why": "Sunlight makes plastic brittle, and as a result waves can 'break it into smaller and smaller fragments', so 'brittle' means easily broken."
+        },
+        {
+          "q": "Why does floating plastic gather in particular areas of the ocean?",
+          "opts": [
+            "Currents moving in large circles carry it there.",
+            "Sunlight is weaker there, so it breaks down less.",
+            "Rivers in those areas carry more waste to the sea.",
+            "Ships often travel along those routes and drop it."
+          ],
+          "skill": "relationship",
+          "why": "The passage explains that 'because ocean currents move in huge circular systems, floating fragments tend to collect in certain regions'. Sunlight and rivers are mentioned for other reasons."
+        },
+        {
+          "q": "What can be inferred about the area of plastic in the North Pacific?",
+          "opts": [
+            "It is less visible than many people imagine.",
+            "It is made up mainly of whole bags and bottles.",
+            "It is solid enough for people to stand on.",
+            "It could be cleared away easily by boats."
+          ],
+          "skill": "inference",
+          "why": "It is 'sometimes imagined as an island of trash', but most of its pieces are really tiny, 'thinly scattered' particles that are often hard to see even from a boat, so it does not match the popular image. The passage also says removing microplastics is nearly impossible."
+        },
+        {
+          "q": "Why does the author mention jellyfish?",
+          "opts": [
+            "To explain why turtles might eat plastic bags",
+            "To give an example of animals that eat microplastics",
+            "To show which sea animals are most often harmed",
+            "To describe what the North Pacific trash area contains"
+          ],
+          "skill": "function",
+          "why": "Turtles may swallow bags 'that look like jellyfish', so the comparison explains how the animals mistake plastic for food. The passage does not say jellyfish themselves eat plastic or are harmed most."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geography",
+      "title": "Nations Made of Islands",
+      "text": "An archipelago is a group of islands, and several countries consist entirely of one. The Philippines, for example, is made up of more than seven thousand islands, while Japan has four main islands and thousands of smaller ones. In such countries, the sea is not simply a border. It runs through the middle of the nation itself.\n\nThis geography creates practical challenges. Roads and railways cannot connect the whole country, so people and goods depend on ferries, small boats, and airplanes. Services that are fairly easy to provide on a single piece of land, such as hospitals, schools, and electricity networks, become much more expensive when the population is spread across many separate islands. Storms can also cut off remote communities for days at a time. Partly because islands developed in relative isolation, archipelago nations are often home to many languages and local traditions.\n\nThe sea also brings advantages. Under international law, an archipelagic state may draw boundary lines around its outermost islands and claim authority over the waters inside them, although ships from other countries keep the right to pass through. Together with fishing zones that extend far beyond the coast, this can give an island nation control over an ocean area much larger than its land. Fish, undersea resources, and shipping routes can therefore become important sources of income.",
+      "questions": [
+        {
+          "q": "What is the passage mainly about?",
+          "opts": [
+            "How being spread across many islands affects a country, both negatively and positively",
+            "Why the Philippines and Japan have more islands than other countries in the world",
+            "How international law decides which islands belong to which nation",
+            "Why people who live on small islands often prefer to travel by sea"
+          ],
+          "skill": "main_idea",
+          "why": "Paragraph 1 introduces archipelago nations, paragraph 2 describes the challenges of their geography, and paragraph 3 describes the advantages the sea brings. The law and the two example countries are only parts of this discussion."
+        },
+        {
+          "q": "What does the author mean by saying that in archipelago nations the sea \"runs through the middle of the nation itself\"?",
+          "opts": [
+            "Water separates different parts of the country from one another.",
+            "Most of the population lives close to the center of the country.",
+            "The country's borders with its neighbors are drawn across the sea.",
+            "Ships must pass through the country to reach other nations."
+          ],
+          "skill": "inference",
+          "why": "Because the country is made of many islands, the sea lies between its own parts rather than only around its edges. The author contrasts this with the sea being 'simply a border'."
+        },
+        {
+          "q": "According to paragraph 2, why are services such as schools expensive to provide in archipelago nations?",
+          "opts": [
+            "People live on many islands that are separate from one another.",
+            "Storms often damage hospitals and schools on smaller islands.",
+            "Roads and railways must be built to reach every community.",
+            "Many different languages are spoken in each local community."
+          ],
+          "skill": "detail",
+          "why": "Services 'become much more expensive when the population is spread across many separate islands'. The passage says roads and railways cannot connect the country, not that they must be built everywhere."
+        },
+        {
+          "q": "The word \"remote\" in the passage is closest in meaning to",
+          "opts": [
+            "far from other places",
+            "very crowded",
+            "newly built",
+            "poorly protected"
+          ],
+          "skill": "vocabulary",
+          "why": "Storms 'cut off' remote communities, which suggests places that are far away and difficult to reach."
+        },
+        {
+          "q": "Why does the author mention fishing zones in paragraph 3?",
+          "opts": [
+            "To help explain how island nations can control very large areas of sea",
+            "To show that fishing is the main source of income in every island nation",
+            "To explain why ships from other countries may pass through island waters",
+            "To give an example of a resource that is found under the ocean floor"
+          ],
+          "skill": "function",
+          "why": "Together with the waters inside the boundary lines, fishing zones give an island nation 'control over an ocean area much larger than its land'. The passage lists fish as one of several possible sources of income, not the main one everywhere."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "literature",
+      "text": "An allegory is a story with two levels of meaning. On the [surface], it tells a simple tale [about] people or animals. Underneath, [each] character and event [stands] for an idea, such [as] greed, courage, or hope. For [example], a long and difficult journey [may] represent a person's whole life. Readers [enjoy] the story itself, but they [also] learn a lesson [from] it. Writers have used this form for centuries to teach and to entertain at the same time.",
+      "why": [
+        "Fixed expression 'on the surface', contrasting with 'underneath' in the next sentence.",
+        "Preposition after 'a tale'; the tale is about people or animals.",
+        "Determiner before the singular nouns 'character and event'; every one of them has a meaning.",
+        "Singular verb followed by 'for'; 'stand for' means to represent.",
+        "Fixed expression 'such as', introducing examples.",
+        "Fixed expression 'for example'.",
+        "Modal verb before the base verb 'represent', showing possibility.",
+        "Plural verb for 'readers'; people enjoy a story.",
+        "Adverb after 'but they', adding a second benefit.",
+        "'Learn a lesson from something' is the usual pattern."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "student housing",
+      "title": "Notice in a student residence",
+      "body": "# Second-Floor Kitchen Closed\nThe kitchen on the second floor of Juniper House will be closed from Tuesday, February 11, to Friday, February 14. Workers will replace a leaking pipe under the sink and repair the floor.\n- Please use the kitchen on the third floor during this time.\n- Take all your food out of the second-floor fridge by Monday night. Anything left inside will be thrown away.\nSorry for the trouble!\nJuniper House Office",
+      "questions": [
+        {
+          "q": "Why will the kitchen be closed?",
+          "opts": [
+            "Some parts of the room need to be fixed.",
+            "The office is cleaning all the fridges.",
+            "A new kitchen is being built upstairs.",
+            "Residents left the kitchen very dirty."
+          ],
+          "skill": "detail",
+          "why": "Workers will replace a leaking pipe and repair the floor. The third-floor kitchen already exists; it is not new."
+        },
+        {
+          "q": "What should residents do before Tuesday?",
+          "opts": [
+            "Remove their food from the fridge",
+            "Move their pots to the third floor",
+            "Tell the office about any leaks",
+            "Sign up to use another kitchen"
+          ],
+          "skill": "detail",
+          "why": "Residents must take their food out of the second-floor fridge by Monday night, the night before the closure begins, or it will be thrown away."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "campus events",
+      "title": "Post in a campus events group",
+      "body": "**Mariam K.:** Went to International Night at the Student Union yesterday, and it was great! There were food stalls from about twenty countries. My favorite was the Ethiopian stall, but the line was really long, so go early. Every plate was $3. The dance shows started at 8 and were amazing. If you missed it, don't worry. They're doing it again next Saturday. Tip: bring cash, because most stalls didn't take cards.\n**Tom B.:** Thanks! Do we need tickets to get in?\n**Mariam K.:** No, entry is free. You only pay for the food.",
+      "questions": [
+        {
+          "q": "What is the main purpose of Mariam's post?",
+          "opts": [
+            "To recommend an event that she enjoyed",
+            "To ask people to cook food for an event",
+            "To complain about the long lines at an event",
+            "To sell tickets for a dance show"
+          ],
+          "skill": "purpose",
+          "why": "Mariam says the event was great, describes the best parts and tells readers it will happen again next Saturday. She mentions the long line only as a reason to go early."
+        },
+        {
+          "q": "Why does Mariam tell people to arrive early?",
+          "opts": [
+            "A popular stall had a lot of people waiting.",
+            "The dance shows began earlier than planned.",
+            "The food was sold out by eight o'clock.",
+            "Only the first visitors could get in free."
+          ],
+          "skill": "detail",
+          "why": "Her favorite stall was the Ethiopian one, 'but the line was really long, so go early'. Entry is free for everyone."
+        },
+        {
+          "q": "What should someone bring to the next International Night?",
+          "opts": [
+            "Money in notes and coins",
+            "A ticket from the Student Union",
+            "A bank card for the food stalls",
+            "A plate for the food"
+          ],
+          "skill": "detail",
+          "why": "Mariam advises people to 'bring cash, because most stalls didn't take cards'. No ticket is needed."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "linguistics",
+      "text": "The alphabet is a surprisingly recent invention in the long history of writing. Earlier systems, such as Egyptian hieroglyphs, [used] hundreds of signs, and [only] trained scribes could [master] them. Nearly four thousand years ago, workers [who] spoke a Semitic language [borrowed] a small number of these signs to [represent] single sounds rather [than] whole words. This [simple] idea proved remarkably powerful. The Phoenicians [later] passed their version to the Greeks, who [added] letters for vowels.",
+      "why": [
+        "Past-tense verb for 'earlier systems', matching 'could master'.",
+        "Adverb limiting 'trained scribes'; no one else could learn the system.",
+        "Base verb after 'could'; to master a skill is to learn it completely.",
+        "Relative pronoun for people, introducing a clause that describes 'workers'.",
+        "Past-tense verb with an object; the workers took signs from an existing system.",
+        "Base verb after 'to'; the signs now stood for, or represented, single sounds.",
+        "Fixed expression 'rather than'.",
+        "Adjective before 'idea'; the idea of one sign per sound was simple yet powerful.",
+        "Adverb of time; the Phoenicians came after the first alphabet users.",
+        "Past-tense verb with 'letters'; the Greeks introduced vowel letters that the earlier alphabet lacked."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geology",
+      "title": "Reading the Ice",
+      "text": "The great ice sheets of Greenland and Antarctica are, in effect, archives of past climate. Each year's snowfall is buried by the next, and over centuries the weight of the snow above compresses the lower layers into solid ice. Where snowfall is heavy, these annual layers remain distinct enough to be counted, much like the rings of a tree, which allows scientists to date the ice with considerable precision.\n\nTwo features make the ice especially valuable. First, as snow turns into ice, it seals in tiny bubbles of air, so a core drilled from the ice contains genuine samples of the ancient atmosphere, including its carbon dioxide. Second, the chemical makeup of the frozen water itself reflects temperature. Water molecules that contain a heavier form of oxygen are less common in snow that fell during colder periods, so by measuring this proportion, researchers can estimate how warm or cold it was when the snow fell.\n\nThe longest records from Antarctica reach back roughly eight hundred thousand years. They show that carbon dioxide and temperature have risen and fallen together through a series of ice ages, and that today's carbon dioxide levels are higher than at any point in that record. The deepest layers, however, have been squeezed so thin by pressure that their ages must be estimated with models rather than counted directly.",
+      "questions": [
+        {
+          "q": "The word \"distinct\" in the passage is closest in meaning to",
+          "opts": [
+            "clearly separate",
+            "extremely old",
+            "unusually thick",
+            "partly melted"
+          ],
+          "skill": "vocabulary",
+          "why": "Layers that can be counted one by one, like tree rings, must be clearly separate from each other."
+        },
+        {
+          "q": "Why does the author mention the rings of a tree?",
+          "opts": [
+            "To illustrate how yearly layers make it possible to date the ice",
+            "To suggest that trees and ice sheets grow at about the same rate",
+            "To show that scientists first learned about climate from forests",
+            "To explain why snowfall is heavier in some places than in others"
+          ],
+          "skill": "function",
+          "why": "Annual ice layers can be counted 'much like the rings of a tree', which lets scientists date the ice. The comparison is about counting yearly layers, not growth rates or the history of climate science."
+        },
+        {
+          "q": "According to paragraph 2, what do the air bubbles in ice cores provide?",
+          "opts": [
+            "Actual samples of the air from the time the ice formed",
+            "A record of how much snow fell in each separate year",
+            "Evidence of the heavier oxygen found in cold periods",
+            "Information about the pressure on the deepest layers"
+          ],
+          "skill": "detail",
+          "why": "As snow becomes ice, it 'seals in tiny bubbles of air', which are 'genuine samples of the ancient atmosphere'. The oxygen measurement comes from the frozen water itself, not from the bubbles."
+        },
+        {
+          "q": "What can be inferred about a layer of ice that contains a relatively high proportion of heavy oxygen?",
+          "opts": [
+            "It probably formed from snow that fell in a fairly warm period.",
+            "It probably contains more carbon dioxide than the layers around it.",
+            "It probably lies deeper in the ice sheet than most other layers.",
+            "It probably formed in a place where snowfall was especially heavy."
+          ],
+          "skill": "inference",
+          "why": "Heavy oxygen is 'less common in snow that fell during colder periods', so a layer with more of it is likely to come from warmer conditions. The passage does not link heavy oxygen to depth or snowfall amounts."
+        },
+        {
+          "q": "Why are the ages of the deepest layers less certain than those of the upper layers?",
+          "opts": [
+            "Pressure has made them too thin to count one by one.",
+            "They contain too few air bubbles to be measured.",
+            "They formed before the oldest ice ages began.",
+            "Melting has mixed the layers from different years."
+          ],
+          "skill": "relationship",
+          "why": "The deepest layers 'have been squeezed so thin by pressure' that their ages must be estimated with models 'rather than counted directly'. Melting and missing bubbles are not mentioned."
+        }
+      ]
+    }
+  ]
+}

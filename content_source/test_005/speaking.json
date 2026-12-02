@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are attending a safety induction in the campus woodworking shop. Listen to the technician and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Welcome to the woodworking shop.",
+      "Safety glasses are always required here.",
+      "Tie back long hair before you use any machine.",
+      "Every tool goes back on its hook when you're finished.",
+      "If a blade looks damaged, stop working and tell me straight away.",
+      "The saw on the left is the only one that beginners are allowed to use.",
+      "Before you leave, sweep up the sawdust around your bench and switch off the main power at the wall."
+    ]
+  },
+  "interview": {
+    "topic": "Friendship",
+    "voice": "au_f1",
+    "intro": "Hello, and thanks for taking part in our study about friendship among university students. I'm going to ask you a few questions. Please answer as naturally and fully as you can.",
+    "questions": [
+      {
+        "q": "To begin with, could you tell me about one of your closest friends and how the two of you first met?",
+        "function": "personal experience",
+        "model": "One of my closest friends is a girl called Nadia. We met in our first week at high school, when we were put in the same group for a science project. At first we didn't talk much, but we had to stay after class to finish the project, and we found out that we liked the same music and the same TV shows. After that, we started walking home together every day. Now we study at different universities, but we still call each other every weekend and meet during the holidays.",
+        "stronger": "One of my closest friends is Nadia, and funnily enough, we met because of a science project that went badly. In our first week of high school, the teacher put us in the same group, and our experiment completely failed, so we had to stay behind after class to redo it. While we were waiting for things to dry, we started chatting and realized we had almost identical taste in music. From then on, we walked home together nearly every day. These days we're at universities in different cities, but we still have a long phone call every Sunday, and the first thing I do when I go home for the holidays is meet her for coffee.",
+        "tips": [
+          "Name the friend and give one clear detail about where and when you met.",
+          "Tell it as a short story with a beginning and an end, using past tenses correctly.",
+          "Finish by saying what the friendship is like now."
+        ]
+      },
+      {
+        "q": "Some people like to have a large group of friends, while others prefer a few close ones. Which kind of friendship suits you better, and what's your reason?",
+        "function": "preference",
+        "model": "I prefer having a few close friends. With a small group, I can really trust the people I spend time with, and I don't have to pretend to be someone else. For example, when I was worried about my exams last year, I could talk honestly with my two best friends, and they really helped me. In a large group, conversations are often more general, and it's hard to know everyone well. Of course, it's nice to meet new people sometimes, but for me, quality is more important than quantity.",
+        "stronger": "I'd definitely choose a few close friends over a big circle. For me, the main thing a friendship offers is trust, and that takes time to build. You can't really have deep conversations with twenty people. Last year, for instance, when I was seriously stressed about my exams, the people I turned to were my two closest friends. They didn't just listen; they knew me well enough to tell me I was being too hard on myself. In a large group, conversations tend to stay on the surface, and it's easy to feel lonely even when you're surrounded by people. That said, I do enjoy meeting new people at events. I just don't confuse that with real friendship.",
+        "tips": [
+          "Give your choice in the first sentence so the listener knows your position.",
+          "Support it with a specific moment when your preference mattered.",
+          "A short concession ('Of course...', 'That said...') shows balance, but end with your own view."
+        ]
+      },
+      {
+        "q": "Many people now stay in touch with friends mainly through social media and messaging apps. Do you think this makes friendships stronger or weaker? Why?",
+        "function": "opinion",
+        "model": "I think it can make friendships stronger, but only if people also meet in person. Messaging apps are great for keeping in touch with friends who live far away. For example, I have a friend who moved to Canada, and we send each other voice messages almost every day, so I still feel close to her. However, I think some people use social media instead of real conversations. They just like each other's photos and never really talk. So, in my opinion, technology helps friendships, but it can't replace spending time together.",
+        "stronger": "On balance, I'd say it strengthens friendships that already exist but doesn't do much to create new ones. Messaging apps are brilliant for distance. A friend of mine moved to Canada two years ago, and because we send each other voice notes almost daily, I honestly feel I still know what's going on in her life. Without that, I think we would have drifted apart. The risk, though, is that clicking 'like' on someone's photos starts to feel like a conversation when it really isn't. You can follow someone's life online and still have no idea how they're actually feeling. So I see social media as a useful tool for maintaining a friendship, but not as a substitute for real contact.",
+        "tips": [
+          "Choose a side, even if you mention both; phrases like 'on balance' help.",
+          "Use one personal example to show the positive effect and one general point to show the risk.",
+          "End by summarizing your position in one sentence."
+        ]
+      },
+      {
+        "q": "Some people say that friendships made at university last longer than friendships made at school. Why might that be true, or do you disagree?",
+        "function": "evaluation",
+        "model": "I think there is some truth in this idea. At university, students usually choose their subject and their clubs, so they meet people with similar interests and goals. Those friendships are based on real common ground, not just on living in the same area. Also, university students are older, so they know themselves better. However, I don't fully agree, because many school friendships last for life too. My parents' best friends are people they met at school. So I think it depends more on the effort people make than on where they meet.",
+        "stronger": "I can see why people say that, but I'm not fully convinced. The argument for it is reasonable. At university, you choose your course and your activities, so the people you meet tend to share your interests and plans, whereas at school, you're often friends simply because you live nearby. Students are also older and more sure of who they are, so the friendships they form may suit their adult selves better. On the other hand, school friends know where you come from and have seen you grow up, and that shared history is hard to replace. My parents, for example, are still close to friends they made at fourteen. So in the end, effort matters more than the place you meet.",
+        "tips": [
+          "Explain the reasons someone might hold this view before you give your own evaluation.",
+          "Use contrast language such as 'whereas' and 'on the other hand' to compare the two kinds of friendship.",
+          "Finish with a clear judgement instead of leaving both sides open."
+        ]
+      }
+    ]
+  }
+}

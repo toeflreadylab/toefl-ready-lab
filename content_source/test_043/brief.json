@@ -1,0 +1,172 @@
+{
+ "number": 43,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "astronomy",
+     "topic": "black holes and event horizons"
+    },
+    {
+     "discipline": "chemistry",
+     "topic": "carbon's forms"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "safety or care instructions"
+    },
+    {
+     "format": "instructions",
+     "subject": "steps to register or apply for something"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "biology",
+     "topic": "why leaves change color in autumn"
+    },
+    {
+     "discipline": "sociology",
+     "topic": "social norms"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "seed banks"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a room for rent near campus"
+    },
+    {
+     "format": "webpage",
+     "subject": "a product or service comparison"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "ecology",
+     "topic": "the role of scavengers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "architecture",
+     "topic": "the Roman arch"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "a procedure that listeners must follow step by step"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "education",
+     "topic": "learning styles debate"
+    },
+    {
+     "discipline": "business and marketing",
+     "topic": "supply chains"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "a surprise opportunity"
+    },
+    {
+     "speakers": "student and librarian",
+     "situation": "a problem with a payment or fee"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an orientation leader to new students",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a cafeteria announcement",
+     "content": "a new rule with an exception"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "student and registrar's assistant",
+     "situation": "an appointment that has to be rearranged"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "anthropology",
+     "topic": "the domestication of dogs"
+    },
+    {
+     "discipline": "psychology",
+     "topic": "how habits form"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a lab supervisor for permission to use equipment outside normal hours",
+  "discussion": {
+   "course": "Higher Education",
+   "question": "whether first-year students should be required to live on campus"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a helper at a student art exhibition listening to the curator",
+  "interview_topic": "Globalization and culture"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

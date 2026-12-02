@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "anthropology",
+      "text": "Every language has words for relatives, but languages do not divide the family in the same way. English uses a [single] term, uncle, for the [brothers] of both parents, [whereas] many languages have [separate] words for relatives on the mother's [side] and on the father's. Anthropologists [study] such systems [because] they often reflect [social] rules, such as who [inherits] property or whom a [person] is expected to marry.",
+      "why": [
+        "Adjective before 'term': one word covers both kinds of uncle, in contrast with the 'separate words' mentioned later.",
+        "An uncle is a parent's brother; a plural noun is needed before 'of both parents'.",
+        "Conjunction marking a contrast between English and many other languages.",
+        "Adjective contrasting with 'a single term': different words for different relatives.",
+        "Fixed expression 'on the mother's side' (of the family).",
+        "Plural verb for 'anthropologists'; researchers study systems.",
+        "Conjunction introducing the reason why these systems are studied.",
+        "Adjective before 'rules'; inheritance and marriage are matters of society.",
+        "Third-person singular verb after 'who'; property is passed on to an heir, who inherits it.",
+        "Singular noun after 'a'; the individual who 'is expected to marry' someone."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "psychology",
+      "text": "Emotional intelligence is the ability to recognize and manage feelings, both one's own and those of others. People who score [high] on measures of this [ability] tend to notice [small] changes in a speaker's [tone] or facial expression. They can [also] calm themselves when they [feel] angry or anxious, [which] helps them think clearly [under] pressure. Some psychologists [argue], however, that the concept is too [broad] to be measured reliably.",
+      "why": [
+        "Collocation 'score high on' a test or measure.",
+        "Noun after 'this', referring back to 'the ability' in the first sentence.",
+        "Adjective before 'changes': the changes are slight and easy to miss, so noticing them shows skill.",
+        "'A speaker's tone' (of voice) is paired with 'facial expression' as a sign of feeling.",
+        "Adverb adding a second thing these people can do.",
+        "Verb linking 'they' to the adjectives 'angry or anxious'.",
+        "Relative pronoun after a comma referring to the whole previous clause.",
+        "Fixed expression 'under pressure'.",
+        "Plural verb followed by a that-clause, reporting a position in a debate.",
+        "Adjective after 'too': a concept that covers too much is hard to measure."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "library services",
+      "title": "Notice at the entrance to a university library",
+      "body": "# Whitlock Science Library: Basement Level Closed March 3-14\nThe basement will be closed to all users while leaking pipes are replaced.\n- **Basement collections** (bound journals and maps) can be requested at the Level 1 desk. Requests received before 3 p.m. are delivered to the desk the next working day; later requests are treated as received the following morning.\n- **Study carrels:** anything left in a basement carrel after March 2 will be taken to the Security Office.\n- **Silent study** moves to Room 210 for the duration, though it seats far fewer people and closes at 8 p.m. rather than 11.\nBasement items may be returned at any return box as usual.",
+      "questions": [
+        {
+          "q": "During the closure, a student hands in a request for a bound journal at 4 p.m. on a Tuesday. When should she expect to collect it?",
+          "opts": [
+            "On Thursday",
+            "On Wednesday",
+            "Later on Tuesday",
+            "After March 14"
+          ],
+          "skill": "inference",
+          "why": "A request made after 3 p.m. is 'treated as received the following morning', that is, on Wednesday, and delivery is 'the next working day' after that, which is Thursday. Wednesday would be right only for a request made before 3 p.m."
+        },
+        {
+          "q": "What can be inferred about students who normally use the basement for silent study late in the evening?",
+          "opts": [
+            "They will be without a silent study area for some of those hours.",
+            "They can keep their carrels if they register at the Level 1 desk.",
+            "They will find Room 210 quieter and less crowded than the basement.",
+            "They should collect their belongings from Room 210 after March 2."
+          ],
+          "skill": "inference",
+          "why": "The replacement room 'closes at 8 p.m. rather than 11', so the hours between 8 and 11 are no longer covered. The room also 'seats far fewer people', so it is unlikely to be less crowded, and belongings go to the Security Office, not Room 210."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "student housing",
+      "title": "Notice on the door of a shared kitchen in a student residence",
+      "body": "# Fourth-Floor Kitchen: Changes from November 1\nAfter repeated complaints, and two visits from pest control this term, the Residents' Committee has agreed the following.\n- Label everything in the fridge with your name and the date. Unlabeled food, and anything labeled more than seven days ago, will be thrown out each Friday at 6 p.m.\n- Wash up before you leave the kitchen. Pans left \"soaking\" overnight will be put in the gray bin under the sink; unclaimed items go to the charity shop at the end of the month.\n- Guests may use the kitchen only when the resident who invited them is present.\nThese rules will be reviewed in January. Until then, the cleaning staff's duties remain limited to floors and counters.",
+      "questions": [
+        {
+          "q": "Why does the notice mention pest control?",
+          "opts": [
+            "To indicate how bad conditions in the kitchen had become",
+            "To warn residents that the kitchen will be closed for treatment",
+            "To explain why the cleaning staff have been given extra duties",
+            "To announce that inspections will take place every Friday evening"
+          ],
+          "skill": "function",
+          "why": "The two visits from pest control are given, together with the complaints, as the background to the new rules: they show that the state of the kitchen had become a real problem. No closure or further inspection is announced, and the cleaners' duties are unchanged."
+        },
+        {
+          "q": "A resident puts a correctly labeled container in the fridge on a Wednesday and then forgets about it. When will it most likely be thrown out?",
+          "opts": [
+            "On the Friday of the following week",
+            "On the Friday of the same week",
+            "On the next Wednesday, seven days later",
+            "On the last day of the month"
+          ],
+          "skill": "inference",
+          "why": "Food is removed only on Fridays, and only if it was labeled more than seven days earlier. On the first Friday the container is two days old, so it stays; on the second it is nine days old and is discarded. The end of the month applies to unclaimed pans, not food."
+        },
+        {
+          "q": "What does the last sentence of the notice imply?",
+          "opts": [
+            "Residents cannot expect the cleaners to deal with dishes or old food.",
+            "The cleaners will begin enforcing the new rules once January arrives.",
+            "The committee intends to reduce the amount of cleaning in the kitchen.",
+            "Residents must now clean the floors and counters themselves each week."
+          ],
+          "skill": "inference",
+          "why": "Saying that the cleaners' duties 'remain limited to floors and counters' reminds residents that fridges and washing-up are their own responsibility. Nothing suggests that the cleaners will enforce rules, that cleaning will be cut, or that residents must take over the floors."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "music",
+      "title": "The Compromise Inside the Keyboard",
+      "text": "A modern piano looks like a triumph of order: twelve keys to the octave, each a step of identical size. That regularity, however, is a negotiated settlement rather than a fact of nature.\n\nThe difficulty begins with the intervals the ear finds most restful. Two strings sound an octave apart when their frequencies stand in the ratio two to one, and a fifth apart when the ratio is three to two. It seems reasonable to build a scale by stacking such pure fifths, as tuners in the Pythagorean tradition did. Yet twelve pure fifths do not land exactly on the note seven octaves above the starting point; they overshoot it slightly. Somewhere the surplus has to be absorbed.\n\nEarlier keyboard tunings concentrated the error in a few intervals that composers then avoided. Music in the favored keys sounded sweet, but a piece that wandered into a remote key could turn sour. Equal temperament, the system now standard, spreads the discrepancy evenly instead: every fifth is narrowed by an amount few listeners detect, and no key is better or worse than another. The price is that, apart from the octave, no interval is perfectly pure. What musicians gained was not accuracy but freedom of movement.",
+      "questions": [
+        {
+          "q": "Why does the author call the regularity of the piano keyboard \"a negotiated settlement\"?",
+          "opts": [
+            "To suggest that its even steps are the product of a trade-off",
+            "To indicate that instrument makers long disagreed about how many keys to use",
+            "To argue that pianos are tuned less carefully than earlier keyboards",
+            "To show that listeners naturally prefer steps of identical size"
+          ],
+          "skill": "function",
+          "why": "The phrase is set against 'a fact of nature' and prepares the reader for the rest of the passage, which shows that equal steps were adopted as a compromise between competing demands. The number of keys and the care taken in tuning are not at issue."
+        },
+        {
+          "q": "According to the second paragraph, what goes wrong when a scale is built entirely from pure fifths?",
+          "opts": [
+            "The series of fifths fails to meet up exactly with the octaves.",
+            "The fifths gradually come to sound less restful than the octaves do.",
+            "The strings cannot hold the ratio of three to two for very long.",
+            "The resulting scale has more than twelve notes within each octave."
+          ],
+          "skill": "detail",
+          "why": "Twelve pure fifths 'do not land exactly on the note seven octaves above the starting point; they overshoot it slightly'. The passage says nothing about fifths losing their restful quality, strings drifting, or extra notes."
+        },
+        {
+          "q": "The word \"surplus\" in the passage is closest in meaning to",
+          "opts": [
+            "excess",
+            "shortage",
+            "tension",
+            "pattern"
+          ],
+          "skill": "vocabulary",
+          "why": "The fifths 'overshoot' the target note, so there is a small amount left over, an excess, that must be absorbed somewhere in the scale. 'Shortage' is the opposite."
+        },
+        {
+          "q": "What can be inferred about composers who wrote for keyboards tuned in the earlier way?",
+          "opts": [
+            "Their choice of keys was partly dictated by the tuning of the instrument.",
+            "They generally wrote pieces that remained in one key from start to finish.",
+            "They regarded the sour intervals as an attractive feature of the sound.",
+            "They pressed instrument makers to adopt equal temperament instead."
+          ],
+          "skill": "inference",
+          "why": "The error lay in 'a few intervals that composers then avoided', and remote keys 'could turn sour', so the tuning limited where the music could comfortably go. Staying in a single key throughout is too extreme, and no campaign for equal temperament is mentioned."
+        },
+        {
+          "q": "The final sentence implies that equal temperament is best understood as",
+          "opts": [
+            "a practical bargain rather than an acoustic improvement",
+            "a correction of the error that older systems had hidden",
+            "a more exact tuning than one based on pure fifths",
+            "a benefit to listeners more than to performers"
+          ],
+          "skill": "inference",
+          "why": "Musicians gained 'not accuracy but freedom of movement': the system gives up purity ('no interval is perfectly pure') in exchange for the ability to play in any key. The error is spread out, not corrected, and the tuning is less exact than pure fifths, not more."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "economics",
+      "title": "When More Is Less",
+      "text": "Standard economic reasoning holds that additional options can only help a consumer: anyone who dislikes the new alternatives is free to ignore them. On this view, a shop that stocks thirty varieties of a product serves its customers at least as well as one that stocks six.\n\nResearch on what is called the paradox of choice challenges that assumption. In a much-cited field experiment, shoppers who encountered a large display of jams were more likely to stop and sample than those shown a small one, yet far less likely to buy. Two mechanisms have been proposed. Comparing many alternatives is laborious, so some people postpone the decision indefinitely. And those who do choose may be less content, because every rejected option becomes a possible source of regret.\n\nThe claim should not be overstated, however. Attempts to reproduce the effect have yielded mixed results, and analyses pooling many studies suggest that, on average, the number of options makes little difference. Abundance seems to become a burden mainly under particular conditions: when the alternatives are hard to compare, when shoppers lack clear preferences, or when time is short. The paradox, in other words, is less a law of behavior than a tendency that circumstances may or may not bring out.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, why does standard economic reasoning treat extra options as harmless?",
+          "opts": [
+            "Alternatives that a buyer does not want can simply be disregarded.",
+            "Shops that carry a wider range are able to charge lower prices.",
+            "Most consumers take pleasure in comparing a variety of products.",
+            "Buyers seldom notice how many varieties a shop has on its shelves."
+          ],
+          "skill": "detail",
+          "why": "The reasoning is that 'anyone who dislikes the new alternatives is free to ignore them', so more options cannot leave a consumer worse off. Prices, enjoyment and what buyers notice are not part of the argument."
+        },
+        {
+          "q": "What does the jam experiment suggest about the large display?",
+          "opts": [
+            "Its power to draw people in did not carry over into purchases.",
+            "It discouraged shoppers from approaching the table in the first place.",
+            "It led the shoppers who bought to take several jars instead of one.",
+            "It made shoppers suspicious about the quality of the jams on offer."
+          ],
+          "skill": "inference",
+          "why": "Shoppers at the large display were 'more likely to stop and sample' but 'far less likely to buy': attraction and purchase came apart. The display drew more people, not fewer, and nothing is said about quantities bought or doubts about quality."
+        },
+        {
+          "q": "The word \"laborious\" in the passage is closest in meaning to",
+          "opts": [
+            "demanding",
+            "pointless",
+            "unfamiliar",
+            "risky"
+          ],
+          "skill": "vocabulary",
+          "why": "Comparing many alternatives takes a great deal of effort, which is why some people put the decision off. The text does not say the comparison is useless, strange or dangerous."
+        },
+        {
+          "q": "Why does the author begin the third paragraph with the statement that the claim \"should not be overstated\"?",
+          "opts": [
+            "To signal that the evidence supports only a limited version of the idea",
+            "To introduce further experiments that confirm what the jam study found",
+            "To argue that the original experiment was carried out carelessly",
+            "To return to the view of the first paragraph and endorse it fully"
+          ],
+          "skill": "function",
+          "why": "The sentence marks a turn toward qualification: the paragraph goes on to report mixed replications and to restrict the effect to 'particular conditions'. The author neither attacks the original study nor simply returns to the standard view, since the effect is still said to occur in some circumstances."
+        },
+        {
+          "q": "In which situation would the passage predict that a wide range of options is most likely to cause difficulty?",
+          "opts": [
+            "A hurried traveler choosing among unfamiliar insurance plans",
+            "An enthusiast picking a favorite brand from a long shelf",
+            "A shopper comparing prices for one item at leisure",
+            "A regular customer reordering the usual dish from a long menu"
+          ],
+          "skill": "inference",
+          "why": "The passage names three conditions: options that are hard to compare, no clear preferences, and little time. The hurried traveler facing unfamiliar plans meets all three, whereas the other people have clear preferences, plenty of time, or options that are easy to compare."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "philosophy",
+      "text": "Philosophers have long asked what makes someone the same person over time. Your body [changes] constantly, and many of [its] cells are replaced as the [years] pass. Some thinkers therefore [claim] that identity depends on [memory] rather than on physical [matter]. According to this [view], you are the person [whose] past experiences you can [remember]. Critics point out, [however], that people forget a great deal and yet remain themselves.",
+      "why": [
+        "Third-person singular verb for 'your body'; the next clause describes cells being replaced.",
+        "Possessive referring to 'your body'.",
+        "Plural noun in the expression 'as the years pass'.",
+        "Plural verb followed by a that-clause, reporting a philosophical position.",
+        "The next sentence explains the idea in terms of what you can remember, so identity depends on memory.",
+        "'Physical matter' is the material the body is made of, contrasted with memory.",
+        "Fixed expression 'according to this view'.",
+        "Possessive relative pronoun linking 'the person' and 'past experiences'.",
+        "Base verb after 'can'; past experiences are things you remember.",
+        "Connector between commas introducing the critics' objection."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "student clubs",
+      "title": "Card attached to a camping stove borrowed from a student club",
+      "body": "# Outdoor Club Loan Stove: Read Before Use\n- Use the stove outdoors only, on flat ground, at least two meters from any tent.\n- Check that the gas canister is screwed on tightly before lighting. If you smell gas, turn the valve off and do not light the stove.\n- Never leave a lit stove unattended.\n- Wait fifteen minutes after cooking before you pack the stove away.\n- Return it clean. Empty canisters go back to the club office, not into ordinary trash cans.",
+      "questions": [
+        {
+          "q": "Why are borrowers most likely told to wait before packing the stove?",
+          "opts": [
+            "It stays hot for some time after it has been used.",
+            "The gas canister needs time to empty completely.",
+            "The club office has to inspect it before it is packed.",
+            "The ground around the stove has to be cleaned first."
+          ],
+          "skill": "inference",
+          "why": "The wait comes 'after cooking', when the metal is still hot, so the purpose is clearly to let it cool before it touches a bag or hands. Nothing says the canister must empty or that the office inspects the stove at the campsite."
+        },
+        {
+          "q": "What must borrowers do with a canister that has run out of gas?",
+          "opts": [
+            "Hand it in at the club's office",
+            "Put it out with the ordinary trash",
+            "Refill it before returning the stove",
+            "Leave it at least two meters from the tent"
+          ],
+          "skill": "detail",
+          "why": "'Empty canisters go back to the club office, not into ordinary trash cans.' Refilling is not mentioned, and the two-meter rule concerns where the stove is used."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "research participation",
+      "title": "Subject: Your follow-up session has moved: please rebook",
+      "body": "From: Ingrid Solberg, Psychology Research Office\nTo: Memory study volunteers\n\nDear volunteers,\n\nBecause of unexpected building work, the follow-up sessions for the memory study can no longer take place in the Lindqvist Building. They will now be held in Room 14 of the Health Sciences Library, and all the original time slots have been cancelled.\n\nPlease choose a new slot using the booking link in the email you received after your first session. Sessions last forty minutes and run from December 10 to 13. Slots are filled in the order that bookings arrive, so the most convenient times may go quickly.\n\nAs promised, everyone who completes both sessions will receive a gift card.\n\nThank you for your patience.\n\nBest wishes,\nIngrid",
+      "questions": [
+        {
+          "q": "Why did Ingrid Solberg send this email?",
+          "opts": [
+            "To ask volunteers to arrange a new time for their second session",
+            "To invite students to take part in a new study on memory",
+            "To tell volunteers that the memory study has been cancelled",
+            "To remind volunteers that their first session is next week"
+          ],
+          "skill": "purpose",
+          "why": "The follow-up sessions have moved and 'all the original time slots have been cancelled', so volunteers must book again. Only the time slots are cancelled, not the study, and the readers have already completed their first session."
+        },
+        {
+          "q": "How should volunteers choose their new slot?",
+          "opts": [
+            "By following a link in a message sent to them earlier",
+            "By replying directly to this email from Ingrid",
+            "By visiting Room 14 of the Health Sciences Library",
+            "By calling the Psychology Research Office"
+          ],
+          "skill": "detail",
+          "why": "Volunteers should use 'the booking link in the email you received after your first session'. Room 14 is where the sessions will be held, not where they are booked."
+        },
+        {
+          "q": "What will probably happen to a volunteer who waits several days before booking?",
+          "opts": [
+            "The times that suit the volunteer best may already be taken.",
+            "The volunteer will be removed from the memory study.",
+            "The volunteer will have to attend in the Lindqvist Building.",
+            "The volunteer will receive a smaller gift card than others."
+          ],
+          "skill": "inference",
+          "why": "Slots 'are filled in the order that bookings arrive, so the most convenient times may go quickly'. Nothing says that late bookers are excluded or paid less, and the Lindqvist Building is no longer used."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "physics",
+      "text": "A convex lens is thicker at its center than at its edges. Light [travels] more slowly in glass than in [air], so rays bend as they [enter] and leave the curved [surface]. Parallel rays are [brought] together at a single point [known] as the focus, and the [distance] from the lens to that point is called the focal [length]. A more strongly curved lens bends light more [sharply] and therefore has a [shorter] focal length.",
+      "why": [
+        "Third-person singular verb for 'light', modified by 'more slowly'.",
+        "The medium contrasted with glass, through which light reaches the lens.",
+        "Verb paired with 'and leave': rays go into the glass and come out again.",
+        "Noun after 'the curved': bending takes place at the surface of the lens.",
+        "Past participle in the passive 'are brought together'.",
+        "Fixed expression 'known as', introducing a technical name.",
+        "Noun measured 'from the lens to that point'.",
+        "'Focal length' is the technical term, repeated in the last sentence.",
+        "Adverb describing how strongly the light is bent by greater curvature.",
+        "Comparative adjective: stronger bending makes the rays meet closer to the lens."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "environmental science",
+      "title": "The Forest as a Rainmaker",
+      "text": "Deforestation is usually reckoned in terms of what is removed: timber, habitat, and the carbon that standing trees would otherwise have held. A less conspicuous loss concerns what a forest does rather than what it contains.\n\nIn large tropical basins, much of the rain that falls is not delivered once and drained away. Trees draw water from the soil and release it through their leaves, returning moisture to the air, where it condenses and falls again further downwind. A single parcel of water may be recycled in this fashion several times as air masses cross the continent, so that forests deep in the interior depend partly on rainfall that forests nearer the coast have, in effect, passed along. Pasture and cropland, with shallower roots and less leaf area, return considerably less.\n\nThe implication is unsettling. Clearing one district may dry out another hundreds of kilometers away, and the farmers who cleared the land may find that the rain their crops require has diminished too. Some researchers go further, warning that beyond a certain extent of clearing the remaining forest could no longer sustain the humidity it needs and would give way to more open vegetation. Where that threshold lies remains contested, yet the mere possibility alters the calculation: the damage done by felling may not rise in proportion to the area felled.",
+      "questions": [
+        {
+          "q": "How does the first paragraph prepare for the rest of the passage?",
+          "opts": [
+            "It sets aside the usual way of counting forest loss to introduce a neglected one.",
+            "It lists the three consequences of clearing that the passage then examines in turn.",
+            "It questions whether standing forests really hold significant amounts of carbon.",
+            "It argues that the economic value of tropical timber has been underestimated."
+          ],
+          "skill": "function",
+          "why": "The paragraph first names what is 'usually reckoned' (timber, habitat, carbon) and then turns to 'a less conspicuous loss', what a forest does, which is the subject of everything that follows. Timber, habitat and carbon are not examined further, and their importance is not disputed."
+        },
+        {
+          "q": "According to the second paragraph, why do forests in the interior depend on forests nearer the coast?",
+          "opts": [
+            "Moisture given off by coastal trees later falls as rain farther inland.",
+            "Coastal forests shelter the interior from dry winds blowing off the sea.",
+            "Rivers that rise in coastal forests carry water into the interior.",
+            "Coastal trees have deeper roots and store water through dry seasons."
+          ],
+          "skill": "relationship",
+          "why": "Trees return moisture to the air, 'where it condenses and falls again further downwind', so interior forests receive rain that coastal forests have 'passed along'. Winds, rivers and water storage are not the mechanism described."
+        },
+        {
+          "q": "The word \"conspicuous\" in the passage is closest in meaning to",
+          "opts": [
+            "noticeable",
+            "damaging",
+            "permanent",
+            "predictable"
+          ],
+          "skill": "vocabulary",
+          "why": "The loss of what a forest does is contrasted with the losses that are 'usually reckoned'; it is less obvious, less easily noticed. The passage does not claim that it is less harmful or less lasting."
+        },
+        {
+          "q": "What does the passage imply about farmers who replace forest with cropland?",
+          "opts": [
+            "They may be weakening a condition on which their own harvests rely.",
+            "They usually abandon the land as soon as rainfall starts to decline.",
+            "They obtain more reliable rain than farmers in districts far away.",
+            "They are less exposed to drying than people living downwind."
+          ],
+          "skill": "inference",
+          "why": "Cropland returns less moisture to the air, and the farmers 'may find that the rain their crops require has diminished too': by clearing, they can reduce the rainfall they themselves need. The passage does not say they abandon the land or that they suffer less than others."
+        },
+        {
+          "q": "What does the author suggest by saying that the damage \"may not rise in proportion to the area felled\"?",
+          "opts": [
+            "A further loss of forest could do far more harm than an earlier loss of equal size.",
+            "The harm done by clearing has generally been exaggerated in earlier estimates.",
+            "Small clearings are responsible for most of the damage done to large basins.",
+            "Replanting an area restores rainfall as quickly as felling reduced it."
+          ],
+          "skill": "inference",
+          "why": "If there is a threshold beyond which the remaining forest cannot sustain itself, then clearing near that point would trigger much greater loss than the same amount of clearing earlier. The sentence warns that damage may be larger than a simple proportion suggests, not smaller, and replanting is not discussed."
+        }
+      ]
+    }
+  ]
+}

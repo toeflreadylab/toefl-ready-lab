@@ -1,0 +1,172 @@
+{
+ "number": 44,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "music",
+     "topic": "how string instruments make sound"
+    },
+    {
+     "discipline": "economics",
+     "topic": "minimum wage debates"
+    }
+   ],
+   "daily": [
+    {
+     "format": "memo",
+     "subject": "a new procedure for staff or volunteers"
+    },
+    {
+     "format": "advertisement",
+     "subject": "a part-time job opening"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "philosophy",
+     "topic": "the veil of ignorance"
+    },
+    {
+     "discipline": "physics",
+     "topic": "buoyancy"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "environmental science",
+     "topic": "reforestation"
+    }
+   ],
+   "daily": [
+    {
+     "format": "menu",
+     "subject": "a catering order form with conditions"
+    },
+    {
+     "format": "email",
+     "subject": "confirmation of a booking with one condition"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "geography",
+     "topic": "coastal fog deserts"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "literature",
+     "topic": "detective fiction"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a career center workshop leader",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "an orientation leader to new students",
+     "content": "a deadline reminder with consequences"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "linguistics",
+     "topic": "language revitalization"
+    },
+    {
+     "discipline": "geology",
+     "topic": "soil formation"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "student and housing officer",
+     "situation": "a scheduling conflict that needs a compromise"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a campus radio bulletin",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "student and coach",
+     "situation": "a disagreement about how to divide work"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "computer science",
+     "topic": "open-source software"
+    },
+    {
+     "discipline": "archaeology",
+     "topic": "bog preservation"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a company about the status of your internship application",
+  "discussion": {
+   "course": "Sociology of Work",
+   "question": "whether a four-day working week would benefit society"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student at a career fair briefing listening to the event coordinator",
+  "interview_topic": "Artificial intelligence in daily life"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

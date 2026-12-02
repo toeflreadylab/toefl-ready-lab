@@ -1,0 +1,172 @@
+{
+ "number": 31,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "business and marketing",
+     "topic": "negotiation basics"
+    },
+    {
+     "discipline": "anthropology",
+     "topic": "markets and bargaining"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "a reminder about a deadline or renewal"
+    },
+    {
+     "format": "email",
+     "subject": "confirmation of a booking with one condition"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "psychology",
+     "topic": "attention and multitasking"
+    },
+    {
+     "discipline": "music",
+     "topic": "the phonograph"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "economics",
+     "topic": "economies of scale"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a room for rent near campus"
+    },
+    {
+     "format": "notice",
+     "subject": "a policy about fees or fines"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "philosophy",
+     "topic": "the Socratic method"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "physics",
+     "topic": "superconductors"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two friends planning a trip",
+     "situation": "a surprise opportunity"
+    },
+    {
+     "speakers": "student and exchange program coordinator",
+     "situation": "one speaker changes their mind after new information"
+    },
+    {
+     "speakers": "two roommates",
+     "situation": "a scheduling conflict that needs a compromise"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a train station announcement",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a department secretary over an intercom",
+     "content": "a change of time or place with a reason"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "environmental science",
+     "topic": "acid rain"
+    },
+    {
+     "discipline": "geography",
+     "topic": "fjords"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and department secretary",
+     "situation": "a problem with a payment or fee"
+    },
+    {
+     "speakers": "student and campus security officer",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a train station announcement",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "a surprise opportunity"
+    },
+    {
+     "speakers": "customer and bank clerk",
+     "situation": "a request that is first refused, then an alternative is offered"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "literature",
+     "topic": "serialized fiction"
+    },
+    {
+     "discipline": "linguistics",
+     "topic": "tone languages"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the library to reconsider an overdue fine you think is a mistake",
+  "discussion": {
+   "course": "Sports Science",
+   "question": "whether professional athletes are overpaid"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a participant in a cooking class listening to the chef",
+  "interview_topic": "Making decisions"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

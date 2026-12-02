@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "computer science",
+      "text": "In 1950, the mathematician Alan Turing proposed a practical substitute for the question of whether machines can think. In [his] imitation game, a human judge [exchanges] typed messages with two hidden [partners], one a person and the [other] a machine. If the judge [cannot] reliably tell which is [which], the machine is said to [have] passed. Critics [object], however, that fooling a judge [shows] skill at imitation, [not] genuine understanding.",
+      "why": [
+        "Possessive referring back to Alan Turing, who proposed the game.",
+        "Third-person singular verb for 'a human judge', followed by its object 'typed messages'.",
+        "Plural noun after 'two hidden'; the person and the machine are the judge's partners in the conversation.",
+        "Fixed pairing 'one ... and the other' for two items.",
+        "Negative modal: the machine passes only if the judge is unable to tell them apart.",
+        "Fixed expression 'tell which is which', meaning distinguish between two things.",
+        "Perfect infinitive after 'is said to': the machine is said to have passed.",
+        "Plural verb for 'critics'; to object is to raise an argument against something.",
+        "Third-person singular verb for the gerund subject 'fooling a judge'; it demonstrates a skill.",
+        "Negation contrasting 'skill at imitation' with 'genuine understanding'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "archaeology",
+      "text": "The Rosetta Stone is a broken slab of dark stone found in Egypt in 1799. It [bears] the same official decree in [three] scripts: hieroglyphs, Demotic, [and] ancient Greek. Because scholars [could] already read Greek, the [stone] offered a key to the [two] Egyptian scripts. The [breakthrough] came in 1822, [when] Jean-François Champollion showed that [many] hieroglyphs stood for [sounds] rather than only for ideas.",
+      "why": [
+        "Verb meaning 'carries' an inscription; a stone bears a text.",
+        "Number word matching the list of scripts that follows the colon.",
+        "Conjunction joining the last item of the list.",
+        "Modal of past ability: scholars were already able to read Greek.",
+        "Noun referring back to the Rosetta Stone itself.",
+        "Number word: hieroglyphs and Demotic are the two Egyptian scripts, Greek is not.",
+        "Noun for a sudden important discovery; 'the breakthrough came' is a common collocation.",
+        "Relative adverb after a year, introducing what happened at that time.",
+        "Quantifier before a plural noun; not all hieroglyphs, but a large number, were phonetic.",
+        "Plural noun contrasted with 'ideas': signs that represent pronunciation."
+      ],
+      "alt": { "2": ["these"] }
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "campus services",
+      "title": "Subject: Your Makerspace membership expires October 15",
+      "body": "From: Tomasz Wróbel, Membership Coordinator, Hollis Makerspace\nTo: Ama Boateng\n\nHi Ama,\n\nYour annual membership expires on October 15. Members who renew before October 1 pay the reduced rate of $30; after that, the standard rate of $45 applies.\n\nPlease note that renewing does not extend your laser-cutter certification, which lasts two years. Our records show that you were certified in October two years ago, so you will need a refresher session to keep using the cutter. These sessions tend to fill up quickly at this time of year.\n\nIf your membership lapses, any equipment bookings you have made for dates after October 15 will be released to other members.\n\nBest,\nTomasz",
+      "questions": [
+        {
+          "q": "What can be inferred about Ama's laser-cutter certification?",
+          "opts": [
+            "It will run out at about the same time as her membership.",
+            "It will be extended automatically once she pays to renew.",
+            "It was awarded at the start of her current membership year.",
+            "It can be renewed only after her membership has expired."
+          ],
+          "skill": "inference",
+          "why": "The certification lasts two years and Ama was certified in October two years ago, so it is about to expire in the same month as her membership. The email states that renewing 'does not extend' the certification."
+        },
+        {
+          "q": "What would happen if Ama renewed her membership on October 10?",
+          "opts": [
+            "She would pay more than members who renewed in September.",
+            "Her bookings after October 15 would be given to other members.",
+            "She would still be charged the reduced rate of thirty dollars.",
+            "She would have to repeat her laser-cutter training before renewing."
+          ],
+          "skill": "inference",
+          "why": "The reduced rate applies only before October 1, so on October 10 she would pay the standard $45. Her bookings would be released only if her membership lapsed, which it would not if she renewed before October 15."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "workplace procedures",
+      "title": "Memo to student tour guides in a university admissions office",
+      "body": "# MEMO\nTo: All student tour guides, Admissions Office\nFrom: Rafael Ortiz, Visitor Programs Coordinator\nRe: Tour route during library construction, from April 7\n\nThe path between the library and the science quad is now fenced off, and last week several groups had to turn back and retrace their steps, adding twenty minutes to their tours. Until further notice:\n- Start at the Welcome Center as usual, but visit the science quad first and finish at the library.\n- Show visitors the library from outside only. The builders do not allow groups inside.\n- Split any group of more than fifteen; the second half sets off ten minutes after the first.\n- Offer visitors who use a wheelchair the shuttle between the quad and the library.\nNever lead a group through the fenced area, even if the gate is open.",
+      "questions": [
+        {
+          "q": "Why is the tour route being changed?",
+          "opts": [
+            "Groups have been losing time because a path is blocked.",
+            "Visitors have complained that the library is closed to them.",
+            "The Welcome Center has moved to the science quad.",
+            "Tour groups have become too large for guides to manage."
+          ],
+          "skill": "detail",
+          "why": "The path is 'fenced off', and groups 'had to turn back and retrace their steps, adding twenty minutes to their tours'. Splitting large groups is one of the new rules, not the reason for the change."
+        },
+        {
+          "q": "A guide is about to take a group of twenty-two visitors on a tour. What should the guide do?",
+          "opts": [
+            "Divide the group and send the two halves off at different times",
+            "Take the whole group to see the library before the science quad",
+            "Arrange for the shuttle to carry the visitors beyond the first fifteen",
+            "Lead the group through the fenced area to save twenty minutes"
+          ],
+          "skill": "inference",
+          "why": "Twenty-two is more than fifteen, so the group must be split, with 'the second half' setting off 'ten minutes after the first'. The shuttle is for wheelchair users, and the library now comes last."
+        },
+        {
+          "q": "What does the final sentence of the memo suggest about the fenced area?",
+          "opts": [
+            "Guides must avoid it even when it looks possible to get through.",
+            "It will reopen to tour groups shortly after April 7.",
+            "It is the route that the wheelchair shuttle normally takes.",
+            "Small groups may pass through it if the builders agree."
+          ],
+          "skill": "inference",
+          "why": "'Never lead a group through the fenced area, even if the gate is open' means that an open gate is no excuse: the area is off limits. Nothing is said about when it will reopen or about the shuttle's route."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "technology",
+      "title": "A Network Without a Center",
+      "text": "A popular story holds that the internet was designed to survive a nuclear war. The story is not baseless, but it compresses two separate histories into one. In the early 1960s, Paul Baran, a researcher at the RAND Corporation, did study how a communications network might keep functioning if parts of it were destroyed. His answer was to abandon central switching stations and to break each message into small blocks that could travel independently along whatever routes remained open, to be reassembled at their destination.\n\nThe ARPANET, which linked its first computers in 1969 and is usually regarded as the internet's ancestor, adopted a similar technique, now called packet switching. Its sponsors, however, were motivated less by military survival than by economy: computers were scarce and expensive, and a network would allow researchers at distant universities to share them.\n\nWhat eventually turned one network into an internet was a common set of rules, known as TCP/IP, which allowed networks built in quite different ways to exchange data. Because these rules said little about what the data contained, the system could later carry applications that its designers had never imagined, the World Wide Web among them.",
+      "questions": [
+        {
+          "q": "Why does the author begin with the story that the internet was designed to survive a nuclear war?",
+          "opts": [
+            "To present a common belief that the passage goes on to qualify",
+            "To explain why the military paid for the construction of the ARPANET",
+            "To show that the early networks were built mainly by RAND researchers",
+            "To argue that the idea of packet switching was never put into practice"
+          ],
+          "skill": "function",
+          "why": "The author says the story 'is not baseless' but 'compresses two separate histories', and then separates Baran's survival research from the ARPANET's economic motives. The passage refines the story rather than accepting or dismissing it."
+        },
+        {
+          "q": "According to paragraph 1, how did Baran's design avoid depending on any single part of the network?",
+          "opts": [
+            "Messages were split into pieces that could take any available route.",
+            "Each message was sent several times along the same protected line.",
+            "Central stations were made strong enough to withstand an attack.",
+            "Messages were held at their destination until damaged lines reopened."
+          ],
+          "skill": "detail",
+          "why": "Baran proposed to 'abandon central switching stations' and to break messages into blocks that 'could travel independently along whatever routes remained open'. He did away with central stations rather than protecting them."
+        },
+        {
+          "q": "The word \"scarce\" in the passage is closest in meaning to",
+          "opts": [
+            "in short supply",
+            "difficult to operate",
+            "easily damaged",
+            "recently invented"
+          ],
+          "skill": "vocabulary",
+          "why": "Computers were few and costly, so it made sense to share them among distant researchers. 'Scarce' means that there were not enough of them."
+        },
+        {
+          "q": "What can be inferred about the relationship between the ARPANET and Baran's work?",
+          "opts": [
+            "The ARPANET used a comparable method, but for largely different reasons.",
+            "The ARPANET was built by Baran himself to test his ideas about warfare.",
+            "The ARPANET rejected his approach in favor of central switching stations.",
+            "The ARPANET was already in operation before Baran began his research."
+          ],
+          "skill": "inference",
+          "why": "The ARPANET 'adopted a similar technique', yet its sponsors were driven 'less by military survival than by economy'. The method was shared, but the motive was not. Baran's study came in the early 1960s, before 1969."
+        },
+        {
+          "q": "What does the final paragraph suggest about the rules known as TCP/IP?",
+          "opts": [
+            "Their neutrality about content left room for later uses.",
+            "They were designed specifically to support the World Wide Web.",
+            "They required every connected network to be built in the same way.",
+            "They limited the kinds of data that the network was able to carry."
+          ],
+          "skill": "inference",
+          "why": "Because the rules 'said little about what the data contained', the network could carry applications nobody had planned, such as the Web. The rules connected networks 'built in quite different ways', so uniform construction was not required."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "history",
+      "title": "More Than Pictures",
+      "text": "Egyptian hieroglyphs look like a gallery of small pictures (birds, reeds, eyes, coiled ropes), and for centuries European scholars assumed that each sign stood for an idea. The system was in fact a mixture. Some signs did represent whole words, but many stood for sounds, usually consonants, since vowels were not written at all. A word might therefore be spelled with several sound signs and then followed by a sign that was not pronounced, known as a determinative, which indicated its general category of meaning, such as movement or water.\n\nDeterminatives were not mere decoration. Because vowels were omitted, words with quite different meanings could share the same consonants, and the final sign helped readers tell them apart. In this respect it worked rather like the silent letter in English \"knight\", which distinguishes the word on the page from \"night\" although the two sound the same.\n\nHieroglyphs were also far from the only script in use. Carving them was slow, and scribes handling letters, accounts and legal records wrote instead in hieratic, a rapid, joined-up form drawn with a reed brush on papyrus. Hieroglyphs remained the script of temples and tombs, where permanence and visual effect mattered more than speed.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what was true of the hieroglyphs that stood for sounds?",
+          "opts": [
+            "They generally recorded consonants and left out vowels.",
+            "They were used mainly for words borrowed from abroad.",
+            "They eventually replaced the signs for whole words entirely.",
+            "They were placed after a word to show its category of meaning."
+          ],
+          "skill": "detail",
+          "why": "Many signs 'stood for sounds, usually consonants, since vowels were not written at all'. The sign placed after a word to show its category is the determinative, which was not pronounced."
+        },
+        {
+          "q": "The word \"omitted\" in the passage is closest in meaning to",
+          "opts": [
+            "left out",
+            "pronounced",
+            "shortened",
+            "repeated"
+          ],
+          "skill": "vocabulary",
+          "why": "The first paragraph says that vowels 'were not written at all'; they were left out of the spelling, which is why different words could look alike."
+        },
+        {
+          "q": "Why does the author mention the English words \"knight\" and \"night\"?",
+          "opts": [
+            "To compare determinatives to spellings that separate words of the same sound",
+            "To suggest that English spelling was influenced by Egyptian hieroglyphs",
+            "To show that hieroglyphs also contained letters that represented vowels",
+            "To illustrate how two similar words came to be pronounced differently"
+          ],
+          "skill": "function",
+          "why": "Like the silent 'k', which is not pronounced but distinguishes 'knight' from 'night' in writing, the unpronounced determinative told apart words that shared the same consonants. No historical connection between the two writing systems is claimed."
+        },
+        {
+          "q": "What can be inferred about an Egyptian reader who saw a word written without its determinative?",
+          "opts": [
+            "The reader might be unsure which of several words was meant.",
+            "The reader would be unable to pronounce any part of the word.",
+            "The reader would take it to be a picture of a single object.",
+            "The reader would assume that the scribe had written in hieratic."
+          ],
+          "skill": "inference",
+          "why": "The determinative 'helped readers tell them apart' when words shared consonants, so without it the meaning could be ambiguous. The sound signs would still show how to pronounce the consonants."
+        },
+        {
+          "q": "What does the passage imply about the choice between hieroglyphs and hieratic?",
+          "opts": [
+            "It depended on whether speed or lasting display mattered more.",
+            "It reflected the social rank of the scribe who was writing the text.",
+            "It was based on whether the text was meant to be read aloud or not.",
+            "It changed once papyrus had replaced stone as the main surface."
+          ],
+          "skill": "inference",
+          "why": "Hieratic was used for everyday records because it was rapid, while hieroglyphs were kept for temples and tombs, 'where permanence and visual effect mattered more than speed'. The purpose of the text, not the writer's rank, decided the script."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "art history",
+      "text": "For centuries, blue was one of the most expensive colors a European painter could use. The [finest] blue, called ultramarine, [was] made by grinding a stone [called] lapis lazuli, [which] was mined mainly in [what] is now Afghanistan. Because it [cost] so much, artists often [saved] it for the most [important] figures in a picture. Only in the nineteenth century [did] chemists find a [cheaper] way to make it.",
+      "why": [
+        "Superlative adjective after 'the': ultramarine was the best and most valued blue.",
+        "Past form of 'be' in the passive 'was made'.",
+        "Past participle meaning 'named', introducing the name of the stone.",
+        "Relative pronoun after a comma, referring to the stone lapis lazuli.",
+        "Fixed expression 'in what is now', used with modern place names.",
+        "Past-tense verb about price: the pigment was expensive.",
+        "Plural past verb: artists kept the costly color for special uses.",
+        "Adjective before 'figures': the main, most significant people in a picture.",
+        "Auxiliary needed for inversion after 'Only in the nineteenth century'.",
+        "Comparative adjective: chemists found a less expensive way to produce it."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "student clubs",
+      "title": "Weekly timetable posted by a student club",
+      "body": "# Chess and Board Games Society: Week of March 9\nDay | Time | Activity | Room\nMon | 6:00–8:00 p.m. | Open play (all levels) | Student Union 112\nTue | 7:00–8:30 p.m. | Beginners' chess lesson | Library Seminar Room B\nThu | 6:30–9:00 p.m. | Strategy games night | Student Union 112\nSat | 1:00–5:00 p.m. | Rapid chess tournament (sign up by Thursday) | Student Union Hall\n- Please bring your own board on Monday. Ours are being repaired.\n- There is no meeting on Wednesday this week because of the Student Union's general meeting.\n**Tournament entry: $3 for members, $5 for non-members.**",
+      "questions": [
+        {
+          "q": "Which activity takes place outside the Student Union building?",
+          "opts": [
+            "The class for new players",
+            "The strategy games evening",
+            "The rapid chess tournament",
+            "The open play session"
+          ],
+          "skill": "detail",
+          "why": "The beginners' chess lesson is held in Library Seminar Room B. All the other activities are in rooms of the Student Union."
+        },
+        {
+          "q": "What should someone who wants to play on Monday do?",
+          "opts": [
+            "Bring a chess set from home",
+            "Sign up before Thursday evening",
+            "Pay three dollars at the door",
+            "Go to Library Seminar Room B"
+          ],
+          "skill": "detail",
+          "why": "The note says 'Please bring your own board on Monday' because the club's boards are being repaired. Signing up and paying apply to Saturday's tournament."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "housing",
+      "title": "Group chat between three roommates",
+      "body": "Leila: Hi both, can we sort out chores before the inspection on Friday?\nMarcus: Sure. I'll do the bathroom, since I'm home on Wednesday anyway.\nLeila: Great. I can do the kitchen, but not until Thursday night. I've got two late shifts before then.\nDaniyar: Then I'll vacuum the living room and take out the recycling on Friday morning.\nMarcus: Recycling goes out on Thursday morning, remember. Not Friday.\nDaniyar: Oh, right. I'll put it out the night before, then.\nLeila: Perfect. And whoever's at the store first, please buy dish soap. We're out.",
+      "questions": [
+        {
+          "q": "Why are the roommates dividing up the chores?",
+          "opts": [
+            "Their apartment is going to be checked soon.",
+            "Leila has complained that nobody ever cleans.",
+            "Marcus is planning to move out on Friday.",
+            "The recycling was not collected last week."
+          ],
+          "skill": "purpose",
+          "why": "Leila wants to sort out chores 'before the inspection on Friday'. Nobody complains, moves out, or mentions missed collections."
+        },
+        {
+          "q": "Why will Leila clean the kitchen on Thursday night?",
+          "opts": [
+            "She is working late on the evenings before then.",
+            "Marcus needs to use the kitchen on Wednesday.",
+            "She has to buy dish soap at the store first.",
+            "The inspection has been moved to Thursday."
+          ],
+          "skill": "detail",
+          "why": "She says, 'I've got two late shifts before then', meaning she works late until Thursday. Marcus will be home on Wednesday, but to clean the bathroom."
+        },
+        {
+          "q": "When will Daniyar most likely put out the recycling?",
+          "opts": [
+            "On Wednesday night",
+            "On Thursday morning",
+            "On Thursday night",
+            "On Friday morning"
+          ],
+          "skill": "inference",
+          "why": "Marcus reminds him that recycling is collected on Thursday morning, and Daniyar says he will put it out 'the night before', which is Wednesday night."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "climate and weather",
+      "text": "Large cities do not merely sit beneath the weather; they can alter it. Because concrete and asphalt [absorb] heat during the day, air [over] a city tends to be [warmer] than the air around [it]. This warm air [rises], and as it cools, [its] moisture may condense into clouds. Tall buildings also [slow] passing winds, forcing air [upward]. As a [result], several studies have found [more] rainfall downwind of large cities than upwind.",
+      "why": [
+        "Plural verb for 'concrete and asphalt'; these surfaces take in heat.",
+        "Preposition of position: the air above the city.",
+        "Comparative adjective before 'than'; city air is heated by the surfaces below it.",
+        "Pronoun referring back to 'a city'.",
+        "Third-person singular verb: warm air moves upward.",
+        "Possessive referring to the warm air and the water vapor it carries.",
+        "Verb taking 'passing winds' as its object; buildings act as obstacles.",
+        "Adverb of direction: air that is blocked is pushed up, which helps clouds to form.",
+        "Fixed expression 'as a result', introducing a consequence.",
+        "Comparative needed before 'than upwind'."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "zoology",
+      "title": "Hunting by Tradition",
+      "text": "Orcas are often described simply as top predators, but the label conceals how differently their populations make a living. Off Antarctica, groups have been filmed swimming side by side toward a small ice floe, creating a wave that washes a resting seal into the water. In Norwegian fjords, orcas instead circle a school of herring, driving it into a tight ball near the surface before stunning the fish with blows of their tails. Neither technique could be performed by a lone animal, and each requires individuals to time their movements to those of others.\n\nWhat is perhaps more striking is that such methods are not shared across the species. Neighboring populations in the northeastern Pacific may overlap in range yet specialize in entirely different prey, one feeding largely on salmon and another on seals and porpoises, and they are rarely seen to switch. Since these differences cannot be explained by what prey happen to be available, many researchers attribute them to learning: calves acquire the methods of the group in which they grow up.\n\nSome caution that \"culture\" may be too generous a word for behavior whose transmission is hard to observe directly. Yet if specialized skills are passed down rather than reinvented, a population that loses its experienced members may lose more than numbers.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what do the hunting methods used off Antarctica and in Norway have in common?",
+          "opts": [
+            "Each depends on several animals acting in concert.",
+            "Each involves driving the prey up toward the surface.",
+            "Each was first observed in waters partly covered by ice.",
+            "Each is used to capture prey while it is resting or asleep."
+          ],
+          "skill": "detail",
+          "why": "'Neither technique could be performed by a lone animal', and both require individuals to coordinate their movements. Only the herring are driven toward the surface; the seal is washed off the ice into the water."
+        },
+        {
+          "q": "The word \"conceals\" in the passage is closest in meaning to",
+          "opts": [
+            "hides",
+            "exaggerates",
+            "explains",
+            "reflects"
+          ],
+          "skill": "vocabulary",
+          "why": "Calling all orcas 'top predators' hides the differences between populations, which the passage then reveals with its examples."
+        },
+        {
+          "q": "Why does the author point out that the two Pacific populations overlap in range?",
+          "opts": [
+            "To rule out differences in available prey as the cause of their diets",
+            "To show that the two populations compete fiercely for the same food",
+            "To suggest that the two groups sometimes cooperate when they hunt",
+            "To explain why each population occasionally switches to the other's prey"
+          ],
+          "skill": "function",
+          "why": "Because the populations live in the same waters, they have access to the same prey, so their different diets 'cannot be explained by what prey happen to be available'. This supports the idea that the differences are learned."
+        },
+        {
+          "q": "What can be inferred about an orca calf that grows up in a salmon-eating group?",
+          "opts": [
+            "It will probably go on to hunt the prey its group already pursues.",
+            "It will learn to hunt seals once it becomes independent of its mother.",
+            "It will turn to other prey whenever salmon become hard to find nearby.",
+            "It will hunt alone until it is fully grown and can join in the chase."
+          ],
+          "skill": "inference",
+          "why": "Calves 'acquire the methods of the group in which they grow up', and populations 'are rarely seen to switch', so the calf will most likely specialize in salmon as well."
+        },
+        {
+          "q": "What does the final sentence of the passage imply?",
+          "opts": [
+            "Losing older animals could cost a group knowledge that is hard to regain.",
+            "Small populations tend to invent new hunting methods more readily.",
+            "Experienced orcas are less able to coordinate than younger ones.",
+            "The word \"culture\" should not be applied to orca behavior at all."
+          ],
+          "skill": "inference",
+          "why": "If skills are 'passed down rather than reinvented', the death of experienced members removes knowledge along with individuals. The reservation about the word 'culture' is attributed to 'some', and the author answers it with 'Yet'."
+        }
+      ]
+    }
+  ]
+}

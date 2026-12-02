@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a new volunteer at an animal shelter. Listen to the staff member and repeat what she says.",
+    "voice": "us_f2",
+    "sentences": [
+      "Please wash your hands first.",
+      "The leashes hang behind the door.",
+      "Check the water bowls in every kennel before lunch.",
+      "Keep the door to the cat room closed at all times.",
+      "The puppies that arrived on Monday need feeding every four hours.",
+      "If a dog seems nervous, let it come to you instead of reaching out.",
+      "Before you take a dog out for a walk, write its name and the time on the board by the desk."
+    ]
+  },
+  "interview": {
+    "topic": "Advertising",
+    "voice": "uk_m1",
+    "intro": "Hello, and thanks for taking part in our study on advertising and everyday decisions. I'll ask you four questions. Just answer naturally and tell me what you really think.",
+    "questions": [
+      {
+        "q": "Let's start with something simple. Where do you usually notice advertisements in your daily life?",
+        "function": "personal experience",
+        "model": "Most of the advertisements I notice are on my phone. When I scroll through social media, there's an ad after every few posts, and when I watch videos, there are short ads before them. I also see posters on the bus and at the station near my apartment, because I take the bus to campus every day. To be honest, I don't pay much attention to most of them. But sometimes an ad for food or a concert catches my eye, especially if it's something happening nearby.",
+        "stronger": "Mostly on my phone, I'd say. Whenever I scroll through social media, there's a sponsored post every few swipes, and video platforms make me sit through a short ad before almost anything I want to watch. Offline, it's mainly the bus, since I commute to campus every day and the shelters and the inside of the bus are covered in posters. I've become quite good at tuning most of it out. That said, the ads that do get through are usually the very local ones, like a new café opening near my building or a concert that weekend, probably because they feel relevant rather than random.",
+        "tips": [
+          "Name one or two specific places rather than listing everything.",
+          "Add a short comment on how much attention you pay, which makes the answer personal.",
+          "Simple present tense works best for describing habits."
+        ]
+      },
+      {
+        "q": "Can you think of an advertisement that actually persuaded you to buy something? Why do you think it worked on you?",
+        "function": "preference",
+        "model": "Yes, last year I bought a pair of running shoes after seeing an online video ad. The ad showed ordinary people, not famous athletes, running in the rain in a city like mine. I think it worked because I could imagine myself in the video. I had just started running, and my old shoes were uncomfortable. The ad also offered a discount for students, which made the decision easier. So it was a mix of good timing, a realistic message and a lower price.",
+        "stronger": "Yes, a pair of running shoes, about a year ago. It was a short video ad, and what struck me was that there were no famous athletes in it, just ordinary people jogging through the rain in a city that looked a lot like mine. I think it worked because the timing was perfect. I'd just taken up running, my old shoes were giving me blisters, and suddenly here was someone like me looking as if they were enjoying it. The student discount helped, of course, but honestly the real persuasion was that I could picture myself in it.",
+        "tips": [
+          "Describe one specific advertisement and product briefly.",
+          "Spend most of your time on WHY it worked; the question asks for a reason.",
+          "Mention your situation at the time, since timing often explains why an ad succeeds."
+        ]
+      },
+      {
+        "q": "Many popular influencers are paid to promote products in their posts. Do you think people should trust their recommendations? Why or why not?",
+        "function": "opinion",
+        "model": "I think people should be careful. Some influencers really use the products they promote, and their reviews can be useful. But when someone is paid, they have a reason to say only positive things. I think the most important thing is that influencers clearly say when a post is an advertisement. If they are honest about that, followers can decide for themselves. Personally, I trust influencers more when they also mention the disadvantages of a product, because then it feels like a real opinion.",
+        "stronger": "I'd say trust them, but with a healthy amount of caution. There are influencers who only promote things they genuinely use, and their reviews can be more practical than a traditional advert. The problem is that payment creates an obvious conflict of interest. It's hard to be critical of a product when the company is paying your rent. So for me, it comes down to transparency. If a post is clearly labeled as sponsored, followers can weigh it accordingly. And one thing I've noticed is that I tend to trust people who occasionally say, this product wasn't worth the money, because it shows their praise isn't automatic.",
+        "tips": [
+          "Avoid a simple yes or no; explain under what conditions people should trust them.",
+          "Use a key idea such as honesty, transparency or conflict of interest.",
+          "End with a personal observation to make your opinion convincing."
+        ]
+      },
+      {
+        "q": "Some people say advertising mainly creates desires that people didn't have before. Others say it simply gives useful information. Which view do you find more convincing, and why?",
+        "function": "evaluation",
+        "model": "I think both views are partly true, but the first one is more convincing to me. Some ads do give useful information, like the price of a new phone or the opening hours of a shop. However, many ads are not really about information. They show happy, attractive people and suggest that a product will make your life better. These ads make people want things they didn't need before. For example, I never wanted a smartwatch until I saw lots of ads for them. So I think advertising creates desires more often than it informs.",
+        "stronger": "I find the first view more convincing, although it depends on the type of advertising. A supermarket flyer telling me that rice is on sale is pure information, and that's genuinely useful. But most brand advertising barely mentions facts at all. It sells a feeling, the idea that the product will make you more successful or more relaxed. I noticed this with smartwatches. I'd never thought about owning one, but after months of ads showing people checking their fitness on a morning run, I started to feel slightly left out without one. So I'd argue advertising informs us about products we already want, but its real power lies in shaping what we want in the first place.",
+        "tips": [
+          "Choose one view clearly, but you can acknowledge where the other view is true.",
+          "Contrast two types of advertising to show careful thinking.",
+          "Finish with a one-sentence conclusion that answers 'which is more convincing'."
+        ]
+      }
+    ]
+  }
+}

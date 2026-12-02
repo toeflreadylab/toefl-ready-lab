@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "exam preparation",
+      "text": "I'm thinking of skipping the review session. It's optional, isn't it?",
+      "opts": ["Technically, but she tends to drop hints about the exam.", "Right, I reviewed that film for the student paper.", "It starts at two, in the usual lecture hall.", "Yes, I'd opt for the vegetarian meal as well."],
+      "skill": "inference",
+      "why": "The speaker wants confirmation that missing the session is harmless. The reply concedes that it is optional but implies that going would be wise. The others play on 'review', 'optional' and 'session' without addressing the plan."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "borrowing",
+      "text": "You wouldn't by any chance have an umbrella I could borrow till tomorrow?",
+      "opts": ["There's a small folding one in my locker, if that helps.", "It happened by chance, just as the rain started.", "No, they didn't charge me anything for borrowing it.", "I'm on my way over to the library, actually."],
+      "skill": "purpose",
+      "why": "The tentative question is a request to borrow an umbrella. The reply offers what the listener has. The distractors react to 'chance' and 'borrow' or say where the listener is going."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "studying",
+      "text": "I've been staring at this spreadsheet so long the numbers are starting to swim.",
+      "opts": ["Maybe it's time you stepped away from it for a while.", "The pool stays open until nine on weekdays, I think.", "The spreadsheets are on the shared drive, aren't they?", "You could ask the swimming coach for a timetable."],
+      "skill": "inference",
+      "why": "Saying the numbers 'swim' means the speaker is too tired to read them clearly. Suggesting a break responds to that tiredness. The other replies take 'swim' literally or simply mention spreadsheets."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "course selection",
+      "text": "I'd steer clear of the eight a.m. section if I were you.",
+      "opts": ["Is the instructor that bad, or is it just the early start?", "I'll steer the discussion back to that point later.", "Section eight meets in the east wing, doesn't it?", "If I were you, I'd take the bus there instead."],
+      "skill": "inference",
+      "why": "'Steer clear of' is advice to avoid something. The natural reply asks for the reason behind the warning. The others misuse 'steer', mishear 'eight' as a section number, or echo 'if I were you'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "presentations",
+      "text": "Your presentation's been bumped to next Tuesday, I'm afraid.",
+      "opts": ["Fine by me. I could use the extra few days.", "I bumped into him on Tuesday, as it happens.", "Don't worry, I'm not nervous about presenting.", "It was next to the seminar room on the left."],
+      "skill": "inference",
+      "why": "'Bumped to next Tuesday' means postponed, and 'I'm afraid' signals possibly unwelcome news. The listener welcomes the delay. 'Bumped into' means met by chance, and 'I'm afraid' here does not mean the speaker is frightened."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "office equipment",
+      "text": "Please don't say the photocopier's out of toner again.",
+      "opts": ["Afraid so. I've already asked the office to order more.", "I won't say a word about it to anyone.", "It copied sixty pages yesterday afternoon.", "Again? I thought you said it only once."],
+      "skill": "inference",
+      "why": "'Please don't say...' expresses frustration at a familiar problem, not a real request for silence. The reply confirms the bad news and says what has been done. The other replies take 'say' and 'again' literally or ignore the problem."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "moving house",
+      "text": "I could do with a hand shifting these boxes, if you're not tied up.",
+      "opts": ["Sure, just give me two minutes to send this email.", "They're tied with string, so they shouldn't open.", "The boxes were delivered early this morning.", "I shifted to the evening group last week."],
+      "skill": "purpose",
+      "why": "'I could do with a hand' is a request for help, and 'tied up' means busy. The reply agrees after a short delay. The distractors take 'tied' literally or reuse 'boxes' and 'shifting'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "deadlines",
+      "text": "Am I imagining things, or has the deadline been pushed back?",
+      "opts": ["Only for the group project, not the individual essay.", "I imagine it'll be quite hard to finish, yes.", "Yes, I pushed the door, but it was locked.", "No, I've never been very good at deadlines."],
+      "skill": "inference",
+      "why": "The speaker is checking a belief that the deadline was extended. The reply partly confirms it by limiting the extension to one assignment. The others misuse 'imagine' and 'pushed' or talk about the listener's habits."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classroom",
+      "text": "I wouldn't mind swapping seats, if the glare's bothering you.",
+      "opts": ["That's kind of you. I can hardly make out the slides.", "I don't mind where we eat, to be honest.", "The seats in here were replaced last summer.", "I swapped my old glasses for contact lenses."],
+      "skill": "purpose",
+      "why": "The speaker is offering to change places because sunlight may be making it hard to see. The reply accepts gratefully and confirms the problem. The distractors pick up 'mind', 'seats' and a sound-alike of 'glare'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "hospitality",
+      "text": "You've really outdone yourself with this dinner, Laila.",
+      "opts": ["Thanks, though I'll confess the dessert came from a shop.", "Sorry, I didn't mean to rush off without you.", "Dinner is usually served at seven in the hall.", "I've done it myself plenty of times before."],
+      "skill": "inference",
+      "why": "'You've outdone yourself' is generous praise. A modest thank-you that plays down part of the effort is a natural response. The other replies treat the remark as a complaint or a question about time."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "lectures",
+      "text": "Is it just me, or is she racing through the slides today?",
+      "opts": ["It's not just you. I've given up taking notes.", "Just you and me, I think, and possibly Sam.", "She raced to the station straight after class.", "I slipped on the icy steps this morning too."],
+      "skill": "inference",
+      "why": "'Is it just me, or...' asks whether the listener shares an impression. The reply agrees and shows the effect of the fast pace. The others take 'just me' literally, misuse 'racing', or confuse 'slides' with slipping."
+    },
+    {
+      "type": "conversation", "topic": "research project",
+      "context": "Listen to a conversation between two students in a study group.",
+      "turns": [
+        { "voice": "au_f1", "text": "Rafael, have you got the folder with the signed consent forms? I need to hand them in to the ethics office by Friday." },
+        { "voice": "us_m1", "text": "I thought you took it after Tuesday's session. I definitely didn't put it in my bag." },
+        { "voice": "au_f1", "text": "No, I left before you did, remember? I had my shift at the bookstore." },
+        { "voice": "us_m1", "text": "Right. So it was probably still on the table in the seminar room. Brilliant." },
+        { "voice": "au_f1", "text": "Well, the cleaners go through those rooms every night. It might have ended up at the front desk with the lost property." },
+        { "voice": "us_m1", "text": "I'll swing by after lunch. And hang on, I scanned every form on Monday, so at least they're not gone for good." },
+        { "voice": "au_f1", "text": "That's something. But the ethics office usually insists on originals." },
+        { "voice": "us_m1", "text": "Ask them anyway. If scans are acceptable, we're off the hook whatever happens." },
+        { "voice": "au_f1", "text": "Fair enough. I'll email them now." }
+      ],
+      "questions": [
+        {
+          "q": "What problem are the students discussing?",
+          "opts": [
+            "Papers they are required to submit cannot be found.",
+            "The ethics office has rejected their consent forms.",
+            "One of them forgot to scan the forms before Friday.",
+            "The front desk refuses to hand over lost property."
+          ],
+          "skill": "main_idea",
+          "why": "The woman needs the folder of signed forms for the ethics office, and neither student has it; it was probably left in the seminar room. Nothing has been rejected, and the man did scan the forms."
+        },
+        {
+          "q": "Why does the man mention that he scanned the forms?",
+          "opts": [
+            "To point out that their contents have not been lost entirely",
+            "To prove that he was the last person to handle the folder",
+            "To suggest that the originals are no longer needed at all",
+            "To explain why he did not put the folder in his bag"
+          ],
+          "skill": "function",
+          "why": "He says the forms are 'not gone for good', meaning copies still exist. He does not claim the originals are unnecessary; he only suggests asking whether scans would be acceptable."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "course scheduling",
+      "context": "Listen to a conversation between a student and her academic advisor.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, Mister Lindqvist. I've hit a snag with next term. Research Methods and Organic Chemistry Two are both on Tuesday and Thursday mornings." },
+        { "voice": "uk_m1", "text": "Ah, that clash comes up every year. Is either one offered in the evening?" },
+        { "voice": "us_f2", "text": "Organic is, on Wednesday nights. But I work at a pharmacy on Wednesday evenings." },
+        { "voice": "uk_m1", "text": "Could Research Methods wait until the fall? Strictly speaking, you only need it before your thesis." },
+        { "voice": "us_f2", "text": "I'd rather not. My supervisor wants me to have it done before the summer project starts." },
+        { "voice": "uk_m1", "text": "Then the evening section's your best bet. Any chance of swapping shifts with someone?" },
+        { "voice": "us_f2", "text": "Maybe. A coworker keeps asking for more weekend hours. I could offer her my Wednesday for her Saturday." },
+        { "voice": "uk_m1", "text": "That sounds workable. I'll hold a seat for you in the evening section until Friday, so talk to her before then." },
+        { "voice": "us_f2", "text": "Thanks. I'll ask her tonight." }
+      ],
+      "questions": [
+        {
+          "q": "How do the student and the advisor resolve the conflict?",
+          "opts": [
+            "She will take one course at night and rearrange her work hours.",
+            "She will postpone Research Methods until the following fall.",
+            "She will drop her pharmacy job for the rest of the term.",
+            "She will ask the chemistry department for a daytime section."
+          ],
+          "skill": "main_idea",
+          "why": "They settle on the Wednesday evening section of Organic Chemistry, and she plans to trade her Wednesday shift for a coworker's Saturday. She rejects postponing Research Methods and does not plan to quit."
+        },
+        {
+          "q": "Why does the student turn down the idea of delaying Research Methods?",
+          "opts": [
+            "Someone guiding her work expects her to finish it soon.",
+            "The course will not be offered again until her final year.",
+            "Her coworker has already agreed to swap shifts with her.",
+            "She needs it before she can register for organic chemistry."
+          ],
+          "skill": "inference",
+          "why": "She says her supervisor wants her to complete it before the summer project, so waiting until the fall would be too late. The shift swap has not been arranged yet."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "summer storage",
+      "context": "Listen to a conversation between two students in a residence kitchen.",
+      "turns": [
+        { "voice": "au_m1", "text": "Did you manage to get one of the summer storage spaces? I'm trying to work out where my stuff goes in May." },
+        { "voice": "uk_f1", "text": "No, they went in about an hour. I'm sixth on the waiting list." },
+        { "voice": "au_m1", "text": "Sixth? That doesn't sound hopeless." },
+        { "voice": "uk_f1", "text": "That's what I'm banking on. People drop out once they find somewhere cheaper off campus, and apparently last year they got down to about the tenth name." },
+        { "voice": "au_m1", "text": "I didn't even sign up. Is the list still open?" },
+        { "voice": "uk_f1", "text": "It is, but you'd be way down. Honestly, I'd look at the storage company on Mill Road too, as a backup." },
+        { "voice": "au_m1", "text": "Isn't that a bit pricey?" },
+        { "voice": "uk_f1", "text": "Not if you share a unit. If neither of us gets a space here, we could split one." },
+        { "voice": "au_m1", "text": "Deal. I'll still add my name tonight, though." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the woman fairly hopeful about getting a space?",
+          "opts": [
+            "Places usually open up as other students change their plans.",
+            "The residence has promised to add more storage spaces soon.",
+            "She was one of the first students to put her name down.",
+            "The company on Mill Road has offered her a reduced price."
+          ],
+          "skill": "inference",
+          "why": "She explains that people drop out when they find cheaper options, and last year the list reached about the tenth name, so sixth place has a good chance. She did not get a space originally, so she was not among the first."
+        },
+        {
+          "q": "What does the woman propose?",
+          "opts": [
+            "That they rent an off-campus unit together if necessary",
+            "That the man take her place on the waiting list",
+            "That they both cancel their names from the list",
+            "That the man store his belongings in her room"
+          ],
+          "skill": "detail",
+          "why": "She suggests that if neither of them gets a residence space, 'we could split one' at the storage company on Mill Road, which makes it affordable."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "building access",
+      "context": "Listen to an announcement made over the intercom in a university department.",
+      "voice": "us_f2",
+      "text": "Good afternoon, everyone. This is Marisol in the Earth Sciences office. New access cards for the Corwin Building are ready, and there are three steps to get yours working. First, find the email from campus security with your confirmation number, and bring that number, along with photo identification, to this office, Room one fourteen, any weekday before four. Second, once you've signed for the card, take it to the reader beside the loading dock door, not the main entrance, and hold it there until the light turns green. Third, test it on your lab door the same day. A card that hasn't been activated within two days is cancelled automatically, and a replacement takes a week. Old cards stop working on Monday.",
+      "questions": [
+        {
+          "q": "Where must the new cards be activated?",
+          "opts": [
+            "At a reader by the door used for deliveries",
+            "At the reader beside the building's main entrance",
+            "At the department office when the card is signed for",
+            "At the door of each person's own laboratory"
+          ],
+          "skill": "detail",
+          "why": "The card must be held at 'the reader beside the loading dock door, not the main entrance'. The lab door is only used afterward to test it."
+        },
+        {
+          "q": "What would happen to someone who collects a card on Tuesday but does nothing with it until Friday?",
+          "opts": [
+            "They would have to wait a week for another card.",
+            "They could still activate it before Monday.",
+            "They would need a new confirmation number.",
+            "Their old card would stop working on Friday."
+          ],
+          "skill": "inference",
+          "why": "Cards not activated within two days are cancelled automatically, and 'a replacement takes a week'. By Friday more than two days have passed. Old cards stop working on Monday, not Friday."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "library loans",
+      "context": "Listen to an announcement on the public address system in a university library.",
+      "voice": "uk_m1",
+      "text": "Attention, please. This is a reminder that all laptops and tablets borrowed from the Media Desk on term loan are due back by six o'clock this evening. They're being wiped and updated over the break, so I'm afraid we can't make any exceptions this time. Any device that hasn't been returned by closing will be marked as lost, and the replacement cost, around nine hundred dollars, will be added to your student account. That charge is removed once the device comes back, but your library borrowing will stay suspended until then, and that includes interlibrary loans. If you can't get here yourself, a friend can return it for you, as long as they bring the charger as well.",
+      "questions": [
+        {
+          "q": "Why can't the library extend the deadline?",
+          "opts": [
+            "The devices have to be prepared during the break.",
+            "The Media Desk is closing permanently tonight.",
+            "Other students have reserved the devices for tomorrow.",
+            "The devices must be sent away to be replaced."
+          ],
+          "skill": "detail",
+          "why": "The speaker says the devices are 'being wiped and updated over the break', which is why no exceptions are possible. Nothing is said about reservations or about the desk closing for good."
+        },
+        {
+          "q": "What can be inferred about a student who returns a laptop two days late?",
+          "opts": [
+            "They will not end up paying the replacement cost.",
+            "They will lose their borrowing rights permanently.",
+            "They will be allowed to keep it over the break.",
+            "They will be charged for the charger as well."
+          ],
+          "skill": "inference",
+          "why": "The charge is 'removed once the device comes back', and borrowing is suspended only 'until then'. So a late return still cancels the charge and restores borrowing."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "air travel",
+      "context": "Listen to an announcement at an airport departure gate.",
+      "voice": "au_f1",
+      "text": "Good morning, ladies and gentlemen, and welcome to gate twenty-three. This morning's flight to Halifax is completely full, so we'll be collecting some larger cabin bags here at the gate and placing them in the hold, free of charge. If your bag is tagged, please take out any spare batteries, power banks or electronic cigarettes before you hand it over. These must travel with you in the cabin, as they can't safely go in the hold. Laptops may stay in the bag, provided they're switched off completely, not just in sleep mode. Tagged bags will be handed back to you on the jet bridge when we land, not at the baggage carousel. Boarding will begin in about ten minutes.",
+      "questions": [
+        {
+          "q": "What must passengers do before handing over a tagged bag?",
+          "opts": [
+            "Remove any spare power sources and carry them aboard",
+            "Take out their laptops and keep them in the cabin",
+            "Pay a fee for the bag to be placed in the hold",
+            "Put their laptops into sleep mode before boarding"
+          ],
+          "skill": "detail",
+          "why": "Spare batteries, power banks and electronic cigarettes must be taken out and kept in the cabin. Laptops may stay in the bag if fully switched off; sleep mode is not enough, and there is no charge."
+        },
+        {
+          "q": "What can be inferred about passengers whose bags are tagged?",
+          "opts": [
+            "They will not need to wait at baggage claim for those bags.",
+            "They will be the last passengers allowed to board the plane.",
+            "They will have to collect their bags at the gate in Halifax.",
+            "They will be asked to switch off their phones during boarding."
+          ],
+          "skill": "inference",
+          "why": "Tagged bags are returned 'on the jet bridge when we land, not at the baggage carousel', so these passengers can skip baggage claim. Boarding order is not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "zoology", "title": "How Geckos Cling",
+      "context": "Listen to part of a talk in a zoology class.",
+      "voice": "us_m2",
+      "text": "OK, so today's animal is the gecko, and the question sounds simple. How does it run up a pane of glass, or hang from a ceiling by one foot? For a long time, people assumed suction, like those little rubber cups you press onto a window. But that idea fell apart when researchers showed that geckos stick just as well in a vacuum, where suction can't work. Glue's out too. Their feet are completely dry. There's no sticky secretion at all. So what's left? Well, look at a gecko's toe under a microscope and you'll see ridges covered in tiny hairs, thousands of them, actually, no, I should say hundreds of thousands on each foot. And each hair splits into hundreds of even smaller tips. Those tips get so close to the surface that very weak attractions between molecules, called van der Waals forces, start to matter. One tip on its own contributes next to nothing. But multiply it by billions, and you get far more grip than the animal needs to hold its weight. Now here's the clever part. If the grip is that strong, how does a gecko ever let go? It peels its toes away starting from the tip, a bit like pulling off a strip of tape, so the tiny contacts break a few at a time rather than all at once. Not surprisingly, engineers have been trying to copy this for years.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How structures on a gecko's feet create a grip and release it",
+            "Why early explanations of gecko climbing relied on glue",
+            "How engineers have copied the gecko's foot in new materials",
+            "Why geckos lose their grip on wet or dusty surfaces"
+          ],
+          "skill": "main_idea",
+          "why": "The professor rules out suction and glue, explains how tiny hairs and tips produce adhesion, and then describes how the gecko detaches. Engineers are mentioned only in the final sentence."
+        },
+        {
+          "q": "What evidence ruled out suction as the explanation?",
+          "opts": [
+            "Geckos cling just as firmly where there is no air.",
+            "Gecko feet leave no trace of any sticky substance.",
+            "Geckos can hang from a ceiling by a single foot.",
+            "Gecko toes have no cup-shaped parts under a microscope."
+          ],
+          "skill": "detail",
+          "why": "Geckos 'stick just as well in a vacuum, where suction can't work'. The dryness of their feet is the evidence against glue, not against suction."
+        },
+        {
+          "q": "What does the professor imply about the force produced by a single tip?",
+          "opts": [
+            "It matters only because it is repeated an enormous number of times.",
+            "It is strong enough on its own to support a small animal briefly.",
+            "It works only on very smooth surfaces such as window glass.",
+            "It becomes weaker the longer the toe stays on a surface."
+          ],
+          "skill": "inference",
+          "why": "He says one tip 'contributes next to nothing', but multiplied by billions it gives more grip than the animal needs. The strength comes from the sheer number of contacts."
+        },
+        {
+          "q": "Why does the professor mention pulling off a strip of tape?",
+          "opts": [
+            "To illustrate how a gecko detaches its foot gradually",
+            "To show that gecko feet are covered in a sticky layer",
+            "To compare the strength of tape with that of a gecko",
+            "To explain why suction was once a popular theory"
+          ],
+          "skill": "function",
+          "why": "The comparison explains how a gecko lets go: it peels its toes from the tip so the contacts 'break a few at a time rather than all at once'. He has already said the feet are dry."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "medicine and health", "title": "Sewers and the Wrong Theory",
+      "context": "Listen to part of a talk in a public health class.",
+      "voice": "uk_m1",
+      "text": "Let's pick up where we left off, with public health in the nineteenth century. Picture London in the eighteen fifties. Most people believed that diseases like cholera spread through miasma, which basically means bad air, the foul smell rising from rotting waste. And it wasn't a silly idea. The places that smelled worst were often the places where people got sick. In eighteen fifty-four, though, a physician named John Snow mapped the cholera deaths in one neighborhood and found they clustered around a single public water pump. He argued that the disease was carried in water polluted by sewage. The pump's handle was removed, but, and this is important, most officials still weren't convinced by his theory. Then, in the hot summer of eighteen fifty-eight, the River Thames smelled so dreadful that people called it the Great Stink. Parliament, which sits right beside the river, could hardly ignore it, and within weeks money was approved for a huge network of sewers to carry waste away from the city. Now here's the irony. The engineers were trying to get rid of the smell. What actually made the difference was that sewage stopped reaching the water people drank. Well, I should add that water companies were also required to filter their supply, so it wasn't the sewers alone. Still, it's a useful reminder. A policy can succeed even when the reasoning behind it is mistaken.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "A major health improvement succeeded for reasons its planners did not intend.",
+            "John Snow's map persuaded officials to build a new system of sewers.",
+            "The smell from the Thames was the main cause of cholera in London.",
+            "Filtering drinking water mattered more to London's health than sewers did."
+          ],
+          "skill": "main_idea",
+          "why": "The sewers were built to remove the smell, but they worked because they kept sewage out of drinking water, which is the 'irony' the professor stresses. Officials were not convinced by Snow, and the professor does not rank filtering above sewers."
+        },
+        {
+          "q": "What did John Snow's investigation suggest?",
+          "opts": [
+            "Deaths were concentrated around one source of drinking water.",
+            "The disease spread fastest in the areas that smelled worst.",
+            "The river was more dangerous in summer than in winter.",
+            "Sewers were carrying the disease from one district to another."
+          ],
+          "skill": "detail",
+          "why": "Snow mapped the deaths and found that they 'clustered around a single public water pump', leading him to argue that cholera was carried in polluted water."
+        },
+        {
+          "q": "What is the professor's attitude toward the miasma theory?",
+          "opts": [
+            "He thinks it was wrong but reasonable given what people observed.",
+            "He thinks it was correct in some cases but not in the case of cholera.",
+            "He considers it a foolish belief that delayed all progress in health.",
+            "He believes it was invented to avoid the cost of building sewers."
+          ],
+          "skill": "attitude",
+          "why": "He says 'it wasn't a silly idea', because the worst-smelling places were often where people got sick, yet he calls the reasoning behind the sewers 'mistaken'. He also shows that the theory did not block progress."
+        },
+        {
+          "q": "Why does the professor mention that water companies had to filter their supply?",
+          "opts": [
+            "To qualify his claim about what reduced the disease",
+            "To show that Snow's theory was eventually accepted",
+            "To explain why the Great Stink happened in summer",
+            "To suggest that the sewers had been a waste of money"
+          ],
+          "skill": "function",
+          "why": "Right after crediting the sewers, he adds that filtering also played a part, 'so it wasn't the sewers alone'. This limits his earlier statement rather than rejecting the sewers."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "directions",
+      "text": "Could you point me toward the registrar's office, please?",
+      "opts": ["It's on the second floor of Hardy Hall.", "It opens at nine on weekdays.", "Yes, I've pointed it out to her.", "I registered online last week."],
+      "skill": "purpose",
+      "why": "The speaker is asking for a location, so only the reply naming a place answers the question. The others give a time, take 'point' in another sense, or echo 'registrar'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "lectures",
+      "text": "Do you want me to save you a seat at the talk tonight?",
+      "opts": ["Please do. My lab might run a little over.", "I saved quite a lot of money last month.", "The talk was about volcanoes, I think.", "I sat through that talk last year, actually."],
+      "skill": "purpose",
+      "why": "The speaker offers to keep a seat. Accepting and explaining a possible late arrival fits. 'Saved money' uses 'save' in another sense, and the talk has not happened yet."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "office supplies",
+      "text": "Are you done with the hole punch? I just need it for a second.",
+      "opts": ["Here you go. I've finished with it.", "I was done with my report yesterday.", "It punches about ten sheets at a time.", "No, I don't need one today."],
+      "skill": "purpose",
+      "why": "The question is a request to use the hole punch. Handing it over is the appropriate response. The others react to 'done', 'punch' and 'need'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "campus events",
+      "text": "What did you think of the guest speaker this morning?",
+      "opts": ["Interesting, but she was a bit hard to hear.", "I think she's speaking again at three.", "I'm only a guest here myself.", "I spoke to her on the phone."],
+      "skill": "inference",
+      "why": "The speaker asks for an opinion. The reply gives one, with a small criticism. The distractors give a time or play on 'guest' and 'speaker'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus services",
+      "text": "Excuse me, is this the line for the bookstore?",
+      "opts": ["No, this one's for the cafeteria.", "Yes, I bought two books there.", "The line was drawn in pencil.", "It's a really good store."],
+      "skill": "inference",
+      "why": "The speaker wants to know whether they are in the right queue. The reply says no and explains what the line is for. The others misunderstand 'line' or simply mention the store."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "study plans",
+      "text": "Why don't we meet at the café instead of the library?",
+      "opts": ["Good idea. It's nearer to my flat anyway.", "Because the library closes at ten.", "I met him at the library once.", "Because I'm studying for a test."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' is a suggestion, not a real question about reasons. Agreeing to it is the natural reply. The distractors answer 'why' literally or echo 'meet' and 'library'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "lost items",
+      "text": "My student card isn't in any of my usual pockets.",
+      "opts": ["Could you have left it in the computer lab?", "I found a lovely card for her birthday.", "Students get a discount there.", "My pockets are full of receipts too."],
+      "skill": "inference",
+      "why": "The speaker has lost something, so suggesting where to look is helpful. The other replies use 'card', 'student' and 'pockets' in unrelated ways."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "Roughly how long's the bus ride out to the stadium?",
+      "opts": ["About twenty minutes, if the traffic's light.", "The bus stop is across the road.", "It's a very big stadium.", "I took it last Saturday."],
+      "skill": "purpose",
+      "why": "'How long' asks about time, and only the reply giving a duration answers it. The others give a location, a size, or an unrelated past event."
+    },
+    {
+      "type": "conversation", "topic": "career workshop",
+      "context": "Listen to a conversation between a student volunteer and a career counselor.",
+      "turns": [
+        { "voice": "us_m2", "text": "Nadia, about Thursday's résumé workshop. You've got me doing the sign-in table and the slides." },
+        { "voice": "uk_f1", "text": "Right. You know the slides better than anyone, since you helped write them." },
+        { "voice": "us_m2", "text": "Sure, but I was hoping to do some one-on-one résumé checks too. That's the part students actually like." },
+        { "voice": "uk_f1", "text": "I understand. The trouble is, I need someone at the door at the start. People always arrive late." },
+        { "voice": "us_m2", "text": "What if I do the door for the first twenty minutes and then switch to résumé checks?" },
+        { "voice": "uk_f1", "text": "And who presents the slides?" },
+        { "voice": "us_m2", "text": "You could. You're better at answering tricky questions anyway." },
+        { "voice": "uk_f1", "text": "Hmm, OK, that's fair. But stay at the door until the room fills up, even if it takes longer than twenty minutes." },
+        { "voice": "us_m2", "text": "Deal." }
+      ],
+      "questions": [
+        {
+          "q": "What does the student want to change?",
+          "opts": [
+            "His role, so that he can help students individually",
+            "The date of the workshop, so that more people can come",
+            "The slides, because they contain too many questions",
+            "The sign-in table, so that it is closer to the room"
+          ],
+          "skill": "main_idea",
+          "why": "He wants to do 'one-on-one résumé checks' instead of only the sign-in table and the slides. The date and the slides themselves are not in question."
+        },
+        {
+          "q": "What does the counselor agree to do?",
+          "opts": [
+            "Give the slide presentation herself",
+            "Stand at the door for the first twenty minutes",
+            "Find another volunteer to do the résumé checks",
+            "Move the workshop to a larger room"
+          ],
+          "skill": "detail",
+          "why": "The student suggests she present the slides, and she says 'that's fair'. The student, not the counselor, will stay at the door."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "graded exam",
+      "context": "Listen to a conversation between a student and a department secretary.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. I'm here to pick up my graded midterm for History two ten, but it isn't in the box with the others." },
+        { "voice": "au_m1", "text": "Let me have a look. What's your last name?" },
+        { "voice": "us_f1", "text": "Okonkwo." },
+        { "voice": "au_m1", "text": "Hmm, no, it's not here. Sometimes Professor Vance keeps a paper back if she wants to look at it again." },
+        { "voice": "us_f1", "text": "Oh. Does that mean something's wrong with it?" },
+        { "voice": "au_m1", "text": "Not necessarily. Often she just wants to check that the marks were added up properly. She has office hours tomorrow at ten." },
+        { "voice": "us_f1", "text": "I've got a lab then. Could I email her instead?" },
+        { "voice": "au_m1", "text": "Sure. Or leave a note here, and I'll put it in her mailbox this afternoon." },
+        { "voice": "us_f1", "text": "I'll do both, just to be safe." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the student's midterm probably not in the box?",
+          "opts": [
+            "The professor may have kept it to check it again.",
+            "The secretary gave it to another student by mistake.",
+            "The student's name was spelled wrongly on the paper.",
+            "The midterms have not been graded yet."
+          ],
+          "skill": "inference",
+          "why": "The secretary explains that the professor sometimes keeps a paper back to look at it again, for example to check the addition. The other graded papers are in the box."
+        },
+        {
+          "q": "What will the student probably do next?",
+          "opts": [
+            "Contact the professor in two different ways",
+            "Go to the professor's office hours tomorrow",
+            "Wait at the office until the professor arrives",
+            "Ask her lab instructor to speak to the professor"
+          ],
+          "skill": "prediction",
+          "why": "She cannot attend office hours because of her lab, so she says she will 'do both': email the professor and leave a note for her mailbox."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "theater",
+      "context": "Listen to an announcement by a house manager before a performance.",
+      "voice": "us_m1",
+      "text": "Good evening, and welcome to the Larkin Theater. Before tonight's performance begins, here are a few quick instructions. First, please switch your phones off completely. Our sound system can pick up signals even from phones on silent. Second, take a moment to find your nearest exit. There are two at the back and one on each side of the stage. Third, if you need to leave during the show, please wait for a scene change, when the lights go down, and use the side aisles. Latecomers will be seated at the interval. The performance lasts about two hours, with one fifteen-minute break. Enjoy the show.",
+      "questions": [
+        {
+          "q": "Why must phones be switched off completely?",
+          "opts": [
+            "Even silent phones can interfere with the sound.",
+            "The light from the screens disturbs the actors.",
+            "Recording the performance is not permitted.",
+            "Phones may ring during the scene changes."
+          ],
+          "skill": "detail",
+          "why": "The manager explains that the sound system 'can pick up signals even from phones on silent'. Screens and recording are not mentioned."
+        },
+        {
+          "q": "When should audience members leave their seats during the show?",
+          "opts": [
+            "While the scenery is being changed",
+            "Only during the fifteen-minute break",
+            "As soon as the house lights come on",
+            "Whenever they need to, using the main aisle"
+          ],
+          "skill": "detail",
+          "why": "People who must leave should 'wait for a scene change, when the lights go down, and use the side aisles', not the main aisle."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "train station",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "au_m1",
+      "text": "Good morning, passengers. As part of the town's heritage weekend, we're offering free rides on a restored steam train this Saturday. The train leaves from platform four at eleven and returns at one. There are only sixty places, and tickets will be given out at the information desk on a first-come, first-served basis, starting at nine tomorrow morning. Each person may take up to two tickets. Children under twelve must travel with an adult. Please note that tickets can't be reserved by phone or online. Thank you.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "A free train ride with a limited number of places",
+            "A change to the platform for Saturday's trains",
+            "A new ticket office opening at the station",
+            "A delay to the eleven o'clock service"
+          ],
+          "skill": "main_idea",
+          "why": "The speaker describes free steam train rides for the heritage weekend and explains how to get one of the sixty places."
+        },
+        {
+          "q": "How can passengers get tickets?",
+          "opts": [
+            "By going to the information desk in person",
+            "By booking online before nine tomorrow",
+            "By calling the station on Saturday morning",
+            "By asking on platform four at eleven"
+          ],
+          "skill": "detail",
+          "why": "Tickets are given out at the information desk from nine tomorrow, and they 'can't be reserved by phone or online'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "reading",
+      "text": "I'd take his glowing review with a pinch of salt. He's the author's cousin.",
+      "opts": ["That explains why it reads like an advertisement.", "I'll add the salt once the sauce has thickened.", "His cousin writes for a newspaper in Leeds, doesn't she?", "The screen was glowing in the dark, wasn't it?"],
+      "skill": "inference",
+      "why": "'Take something with a pinch of salt' means not believe it completely; the speaker hints that the review is biased. The reply accepts this and notes how uncritical it sounds. The others take 'salt', 'cousin' and 'glowing' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "committees",
+      "text": "Well, the committee didn't exactly jump at our proposal.",
+      "opts": ["So do we rework it or take it somewhere else?", "Was anyone hurt when they jumped down?", "The proposal was exactly ten pages long.", "Great, I knew they'd approve it straight away."],
+      "skill": "inference",
+      "why": "'Didn't exactly jump at' is an understatement meaning the committee was unenthusiastic. The fitting reply considers what to do next. Treating it as approval misreads the irony."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "paperwork",
+      "text": "I hate to be a stickler, but the form has to be filled in with blue ink.",
+      "opts": ["No worries. Have you got a pen I could borrow?", "I'll stick it on the noticeboard for you.", "Blue has always been my favorite color too.", "I can't stand filling in forms either."],
+      "skill": "purpose",
+      "why": "'A stickler' is someone who insists on exact rules; the speaker is politely pointing out a requirement. Accepting it and asking for a suitable pen fits. The others play on 'stick', 'blue' and 'hate'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "restaurants",
+      "text": "If it's all the same to you, I'd rather we just split the bill evenly.",
+      "opts": ["Suits me. It saves us working out who had what.", "They aren't the same, though they look alike.", "The bill was split down the middle of the page.", "I'd rather walk home than wait for the bus."],
+      "skill": "purpose",
+      "why": "'If it's all the same to you' introduces a polite preference. The reply agrees and gives a practical reason. The distractors misread 'the same' and 'split' or copy 'I'd rather'."
+    },
+    {
+      "type": "conversation", "topic": "lab report",
+      "context": "Listen to a conversation between two lab partners.",
+      "turns": [
+        { "voice": "au_f1", "text": "So I was rereading the syllabus, and you're not going to like this. The lab report isn't due on the twentieth." },
+        { "voice": "us_m2", "text": "Please tell me it's later." },
+        { "voice": "au_f1", "text": "No such luck. The twentieth is for the final version. A full draft is due on the thirteenth, for peer review." },
+        { "voice": "us_m2", "text": "The thirteenth? That's next Friday. We haven't even run the second trial." },
+        { "voice": "au_f1", "text": "Exactly. And the equipment room's booked solid on Monday." },
+        { "voice": "us_m2", "text": "OK, deep breath. What if we come in Tuesday at eight, before anyone else, and run it then?" },
+        { "voice": "au_f1", "text": "Fine, but then the analysis has to be done by Wednesday night. Can you live with splitting it? I'll take the graphs, you write up the method." },
+        { "voice": "us_m2", "text": "Done. Though a draft doesn't have to be polished, does it?" },
+        { "voice": "au_f1", "text": "Not polished, no. But every section has to be there. Apparently half-finished drafts lose marks." },
+        { "voice": "us_m2", "text": "Right. Tuesday at eight it is, then." }
+      ],
+      "questions": [
+        {
+          "q": "What has the woman discovered?",
+          "opts": [
+            "Something must be submitted earlier than they had assumed.",
+            "The final version of the report is now due on the thirteenth.",
+            "Their second trial has to be repeated on Monday morning.",
+            "Peer review has been cancelled for this lab assignment."
+          ],
+          "skill": "detail",
+          "why": "They thought the twentieth was their only deadline, but a complete draft is due on the thirteenth for peer review. The final version is still due on the twentieth, and the equipment room is unavailable on Monday."
+        },
+        {
+          "q": "What does the woman imply about the draft?",
+          "opts": [
+            "It can be rough, but no part of it can be missing.",
+            "It will be marked more strictly than the final version.",
+            "It should include only the graphs and the method.",
+            "It needs to be carefully polished before peer review."
+          ],
+          "skill": "inference",
+          "why": "She agrees it need not be polished, but says 'every section has to be there' because 'half-finished drafts lose marks'. Nothing suggests stricter marking than for the final version."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "museum tour",
+      "context": "Listen to a conversation between a student and a guide at a museum.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. I was hoping to join the two o'clock tour of the conservation lab. Is there any room left?" },
+        { "voice": "uk_f1", "text": "I'm afraid it's full. We cap it at twelve because the lab's tiny, and the places were snapped up online this morning." },
+        { "voice": "us_m1", "text": "Ah. I'm writing a paper on how textiles are restored, so I was really keen to see it." },
+        { "voice": "uk_f1", "text": "There's a waiting list for no-shows. You'd be third. People do drop out, though I wouldn't bet the farm on it." },
+        { "voice": "us_m1", "text": "Is there a later tour?" },
+        { "voice": "uk_f1", "text": "Not today. But if it's for research, you could email the conservators directly. They sometimes arrange visits for students, and you'd get far more than ten minutes behind a rope." },
+        { "voice": "us_m1", "text": "Oh, that might suit me even better. Put me on the list anyway, though." },
+        { "voice": "uk_f1", "text": "Will do. Be back here by five to two, or your spot goes to the next person." }
+      ],
+      "questions": [
+        {
+          "q": "What does the guide imply about the waiting list?",
+          "opts": [
+            "The student should not rely on getting a place from it.",
+            "The student is very likely to be offered a place from it.",
+            "It is used only for students doing academic research.",
+            "It will be closed once the tour reaches twelve people."
+          ],
+          "skill": "inference",
+          "why": "'I wouldn't bet the farm on it' means the chance is real but not something to count on. The list is for no-shows in general, not only researchers."
+        },
+        {
+          "q": "Why does the student think contacting the conservators might be better than the tour?",
+          "opts": [
+            "It could give him a fuller look suited to his paper.",
+            "It would let him visit the lab later the same day.",
+            "It would save him the cost of a tour ticket.",
+            "It would keep his place on the waiting list."
+          ],
+          "skill": "inference",
+          "why": "The guide says a visit arranged with the conservators would offer 'far more than ten minutes behind a rope', which matters for his research paper. There is no later visit today, and cost is never mentioned."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "astronomy", "title": "Saturn's Thin, Bright Rings",
+      "context": "Listen to part of a talk in an astronomy class.",
+      "voice": "us_m2",
+      "text": "So, Saturn's rings. Through a small telescope they look solid, almost like a brim on a hat. They're not, of course. They're made of countless separate pieces, mostly water ice, ranging from grains smaller than sand to chunks the size of a house, each one orbiting the planet on its own. What surprises people most is how thin they are. The main rings stretch hundreds of thousands of kilometers across, yet in most places they're only around ten meters thick. If you scaled them down, they'd be proportionally far thinner than a sheet of paper laid across a football field. Now, here's where it gets contentious. How old are they? You might assume they formed with the planet, some four and a half billion years ago. But the Cassini spacecraft, which orbited Saturn for thirteen years, found the rings to be remarkably clean and bright. And that's odd, because dust from space should have been darkening them the whole time, the way snow in a city goes gray. So a number of researchers argue that the rings are young, perhaps only a few hundred million years old, or even less. Others aren't persuaded. They suggest the rings might somehow clean themselves, or that we've misjudged how much dust falls on them. Personally, I find the young-ring case fairly convincing, but I'd stop short of calling it settled. What's not in dispute is that material is slowly falling from the rings into the planet, so they won't last forever either.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The structure of Saturn's rings and a debate about their age",
+            "The way Saturn's rings were first observed through telescopes",
+            "The reasons Saturn's rings are made mostly of water ice",
+            "The design of the spacecraft that studied Saturn's rings"
+          ],
+          "skill": "main_idea",
+          "why": "The professor describes what the rings are made of and how thin they are, then spends the second half on the disagreement over whether they are young. Telescopes and the spacecraft are mentioned only in passing."
+        },
+        {
+          "q": "Why does the professor mention a sheet of paper laid across a football field?",
+          "opts": [
+            "To help students picture how flat the rings are relative to their width",
+            "To show how fragile the pieces of ice in the rings really are",
+            "To compare the size of the rings with the size of the planet",
+            "To explain why the rings look solid through a small telescope"
+          ],
+          "skill": "function",
+          "why": "The comparison follows the point that the rings are hundreds of thousands of kilometers wide but only about ten meters thick. It conveys their thinness relative to their width."
+        },
+        {
+          "q": "Why does the brightness of the rings suggest that they may be young?",
+          "opts": [
+            "Old rings would have been dulled by dust collected over time.",
+            "Young ice is known to reflect more light than old ice does.",
+            "Bright material falls into the planet faster than dark material.",
+            "Fresh rings are made of larger chunks that shine more strongly."
+          ],
+          "skill": "detail",
+          "why": "Dust from space 'should have been darkening them the whole time', like city snow turning gray, so clean, bright rings point to a short exposure. The other explanations are not given in the talk."
+        },
+        {
+          "q": "What is the professor's position on the age of the rings?",
+          "opts": [
+            "He leans toward the young-ring view but treats the question as open.",
+            "He is certain the rings formed at the same time as Saturn itself.",
+            "He thinks the evidence is too weak to favor either side at all.",
+            "He believes the rings will disappear within the next few centuries."
+          ],
+          "skill": "attitude",
+          "why": "He finds the case for young rings 'fairly convincing' but would 'stop short of calling it settled'. He says the rings won't last forever, but gives no timescale of centuries."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "chemistry", "title": "Why Glue Sticks",
+      "context": "Listen to part of a talk in a chemistry class.",
+      "voice": "au_m1",
+      "text": "Right, let's talk about glue, a nice bit of chemistry. Any glue has two jobs, and they pull in opposite directions. First, it has to stick to the surfaces, which we call adhesion. Second, it has to hold itself together, which is cohesion. For the first job, a glue needs to be runny. Even a surface that looks smooth is, on a tiny scale, full of bumps and hollows, and a liquid can flow into them and get really close to the material. That closeness lets weak attractions between molecules add up. But a liquid is hopeless at the second job. You can pull a puddle apart with your finger. So every glue has to start as a liquid and then become a solid, and different glues do that differently. Ordinary white craft glue is mostly water with a dissolved polymer, and as the water evaporates, the polymer is left behind as a tough film. Superglue is cleverer. It hardens when it meets the tiny traces of moisture found on almost every surface, including your skin, which, yes, is why it's so good at gluing your fingers together. And that answers a question you might have wondered about. Why doesn't glue stick inside its own bottle? Well, the white glue can't dry out in a closed bottle, and the superglue is kept away from moisture. One last thing. Some plastics, like the coating on non-stick pans, are so hard to wet that glue just beads up on them, a bit like rain on a waxed car.",
+      "questions": [
+        {
+          "q": "According to the professor, why must a glue begin as a liquid?",
+          "opts": [
+            "It has to flow into tiny irregularities to get close to a surface.",
+            "It has to evaporate completely before it can grip anything.",
+            "It must react with the air before it touches the surface.",
+            "It needs to stay soft so that it can be pulled apart later."
+          ],
+          "skill": "detail",
+          "why": "Surfaces are full of microscopic bumps and hollows, and a runny glue 'can flow into them' so that molecular attractions add up. Evaporation describes how one type of glue hardens, not why glue starts as a liquid."
+        },
+        {
+          "q": "Why does the professor say that a liquid is \"hopeless at the second job\"?",
+          "opts": [
+            "To show why a glue must eventually become solid",
+            "To argue that liquids cannot stick to surfaces",
+            "To explain why white glue contains so much water",
+            "To suggest that most glues are poorly designed"
+          ],
+          "skill": "function",
+          "why": "The second job is cohesion, holding together, which a liquid cannot do. This leads directly to his point that 'every glue has to start as a liquid and then become a solid'."
+        },
+        {
+          "q": "What can be inferred about superglue left open in a very humid room?",
+          "opts": [
+            "It would probably start to harden in the container.",
+            "It would stay liquid because the water would dilute it.",
+            "It would harden only after all the water had evaporated.",
+            "It would lose its ability to stick to human skin."
+          ],
+          "skill": "inference",
+          "why": "Superglue hardens on contact with moisture and stays liquid in the bottle only because it is kept away from moisture. Exposure to humid air would therefore start the hardening. Evaporation applies to white glue."
+        },
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How a glue manages both to grip surfaces and to hold together",
+            "Why superglue is stronger than ordinary white craft glue",
+            "How non-stick coatings are applied to cooking pans",
+            "Why some glues are safer to use on skin than others"
+          ],
+          "skill": "main_idea",
+          "why": "The professor frames the talk around the two jobs of a glue, adhesion and cohesion, and explains how glues achieve both by changing from liquid to solid. Superglue and non-stick coatings are examples."
+        }
+      ]
+    }
+  ]
+}

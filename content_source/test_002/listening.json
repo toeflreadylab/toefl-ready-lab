@@ -1,0 +1,806 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "Have you had a chance to look over my draft yet?",
+      "opts": ["Not yet. I will tonight.", "Yes, I took a chance on it.", "It's quite drafty in here.", "I looked it up online."],
+      "skill": "inference",
+      "why": "The speaker wants to know whether the listener has read the draft. 'Not yet. I will tonight' answers that and promises to do it. The other replies only echo 'chance', 'draft' or 'look'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "student residence",
+      "text": "Excuse me, is anyone using this microwave?",
+      "opts": ["No, it's all yours.", "About two minutes on high.", "I used to live near there.", "It's in the kitchen downstairs."],
+      "skill": "purpose",
+      "why": "The speaker is really asking for permission to use the microwave. 'It's all yours' means it is free to use. The others give a cooking time, a location, or echo 'using'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "clubs",
+      "text": "I'm thinking of signing up for the photography club.",
+      "opts": ["Good idea. They meet on Thursdays.", "The sign is right next to the door.", "Yes, I think he took the photo.", "No, that camera isn't mine."],
+      "skill": "inference",
+      "why": "The speaker shares a plan, so encouragement with a useful fact about the club is a natural reply. The other replies pick up 'sign', 'think' or 'photo' without responding to the plan."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "studying",
+      "text": "How come you weren't at the study group last night?",
+      "opts": ["My shift at work ran late.", "I came by bus, as usual.", "It was in the group room.", "About eight people, I think."],
+      "skill": "inference",
+      "why": "'How come...?' means 'why', so the reply must give a reason for being absent. Working late is a reason; the others answer 'how', 'where' and 'how many'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "Would it be all right if I handed in the assignment tomorrow morning?",
+      "opts": ["As long as it's before ten.", "Yes, on the right-hand side.", "It was all right, thanks.", "No, I handed it to her."],
+      "skill": "purpose",
+      "why": "The speaker is asking for permission to submit work late. 'As long as it's before ten' gives permission with a condition. The others misuse 'right' and 'handed'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus facilities",
+      "text": "The elevator's out of order again, so we'll have to take the stairs.",
+      "opts": ["Well, it's only two floors.", "I ordered one again yesterday.", "Sure, I'll take it outside.", "They stare at me all the time."],
+      "skill": "inference",
+      "why": "The speaker announces a small inconvenience. Saying it is only two floors accepts the situation cheerfully. 'Out of order' means broken, not connected with ordering something."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "transport",
+      "text": "Do you happen to know when the next shuttle leaves?",
+      "opts": ["In ten minutes, I think.", "From the main gate, usually.", "No, it didn't happen to me.", "Yes, I know him quite well."],
+      "skill": "purpose",
+      "why": "'Do you happen to know when...?' is a polite way of asking for a time. Only 'In ten minutes' gives one; 'From the main gate' answers 'where'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "making plans",
+      "text": "I could really use a coffee before the next lecture.",
+      "opts": ["Let's stop at the cafe downstairs.", "I've never used that machine before.", "The lecture is about coffee farming.", "No, it's the next one on the left."],
+      "skill": "inference",
+      "why": "'I could use a coffee' means 'I would like a coffee', so suggesting a place to get one responds to the speaker's wish. 'Use' here has nothing to do with operating a machine."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "travel",
+      "text": "Didn't you say you were going home for the long weekend?",
+      "opts": ["I was, but flights cost too much.", "Yes, it turned out to be a long flight.", "My home is quite far from here.", "No, I said it last weekend."],
+      "skill": "inference",
+      "why": "The speaker is surprised to see that the listener has not left. 'I was, but...' confirms the earlier plan and explains why it changed. The trip has not happened, so the flight cannot have been long."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "student residence",
+      "text": "Could you keep it down a little? I have an exam at eight tomorrow.",
+      "opts": ["Oh, sorry. I'll put my headphones on.", "Sure, I'll keep it for you until then.", "The exam is down the hall, I think.", "I had eight of them last term."],
+      "skill": "purpose",
+      "why": "'Keep it down' is a request to be quieter. Apologizing and switching to headphones responds to that request. 'Keep it for you' misunderstands the phrase."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "Shall I save you a seat in the lecture hall?",
+      "opts": ["Please. Near the front, if you can.", "No, I haven't saved the file yet, sorry.", "I've already seen it, thanks.", "The hall seats about two hundred."],
+      "skill": "purpose",
+      "why": "'Shall I...?' is an offer. The correct reply accepts it and adds a preference. The others confuse saving a seat with saving a file, or 'seat' with 'seen'."
+    },
+    {
+      "type": "conversation", "topic": "lab work",
+      "context": "Listen to a conversation between two lab partners.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Nadia, about Wednesday. I'm afraid I can't make our two o'clock slot in the lab anymore." },
+        { "voice": "us_f1", "text": "Oh no. Why not? It took me a week to book that time with the technician." },
+        { "voice": "uk_m1", "text": "I know, I'm sorry. My seminar presentation got moved to Wednesday afternoon, and I can't miss it." },
+        { "voice": "us_f1", "text": "Well, I don't want to rerun the experiment alone. Could we do Thursday instead?" },
+        { "voice": "uk_m1", "text": "Thursday's fine for me. Isn't the technician only there in the mornings, though?" },
+        { "voice": "us_f1", "text": "Right, until noon. And I have statistics until eleven." },
+        { "voice": "uk_m1", "text": "So if we start at eleven fifteen, would that give us enough time?" },
+        { "voice": "us_f1", "text": "It should. The measurements only take about half an hour." },
+        { "voice": "uk_m1", "text": "Great. Since I'm the one who caused this, I'll email the technician and ask for the new time." },
+        { "voice": "us_f1", "text": "Thanks. Let me know as soon as she replies." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the man unable to come to the lab on Wednesday?",
+          "opts": [
+            "A presentation he must give was rescheduled.",
+            "He has a statistics class until eleven o'clock.",
+            "The technician cancelled the booking they had.",
+            "He needs another week to prepare the experiment."
+          ],
+          "skill": "detail",
+          "why": "He says, 'My seminar presentation got moved to Wednesday afternoon, and I can't miss it.' The statistics class is the woman's, and the technician cancelled nothing."
+        },
+        {
+          "q": "What will the man probably do next?",
+          "opts": [
+            "Write to the technician to request a new time",
+            "Rerun the experiment in the lab by himself",
+            "Ask his professor to move the seminar back",
+            "Meet the woman in the lab at two o'clock"
+          ],
+          "skill": "prediction",
+          "why": "At the end he says, 'I'll email the technician and ask for the new time.' Neither speaker wants to do the experiment alone, and the two o'clock slot is the one being given up."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "shared apartment",
+      "context": "Listen to a conversation between two roommates.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hye-jin, did you see the email from the landlord this morning?" },
+        { "voice": "us_f2", "text": "No, I've been in class. What does it say?" },
+        { "voice": "au_m1", "text": "They're replacing the living room windows on Saturday. The workers will be here all day." },
+        { "voice": "us_f2", "text": "This Saturday? But that's when we were going to paint in there." },
+        { "voice": "au_m1", "text": "I know. We can't have wet paint and workers in the same room." },
+        { "voice": "us_f2", "text": "And I've already bought the paint. Well, what about Sunday?" },
+        { "voice": "au_m1", "text": "I'm at my cousin's wedding on Sunday, remember? How about the following weekend?" },
+        { "voice": "us_f2", "text": "I suppose the paint will keep. Actually, it might be better. New window frames would need painting anyway." },
+        { "voice": "au_m1", "text": "Good point. We can do everything at once." },
+        { "voice": "us_f2", "text": "All right. I'll put the cans in the hall closet until then." }
+      ],
+      "questions": [
+        {
+          "q": "Why do the roommates have to change their plan?",
+          "opts": [
+            "Work will be done in the room they wanted to paint.",
+            "The landlord has not given them permission to paint.",
+            "The store sold them the wrong color of paint.",
+            "One of them has to attend a wedding on Saturday."
+          ],
+          "skill": "main_idea",
+          "why": "The landlord's email says the living room windows will be replaced on Saturday, the day they planned to paint that room. The wedding is on Sunday and only rules out the second date."
+        },
+        {
+          "q": "What does the woman imply about waiting until the following weekend?",
+          "opts": [
+            "It has an advantage she did not see at first.",
+            "It will cause the paint she bought to dry out.",
+            "It means the landlord should pay for the paint.",
+            "It gives her time to choose a different color."
+          ],
+          "skill": "inference",
+          "why": "After accepting the delay, she adds, 'Actually, it might be better. New window frames would need painting anyway,' so the delay lets them paint everything in one go. She says the paint 'will keep', meaning it will not go bad."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "course requirements",
+      "context": "Listen to a conversation between two classmates after a lecture.",
+      "turns": [
+        { "voice": "us_m2", "text": "So, Priya, are you doing the final project or the exam? We have to tell Professor Hale by Friday." },
+        { "voice": "uk_f1", "text": "The exam, definitely. A project sounds like weeks of work." },
+        { "voice": "us_m2", "text": "Really? Did you read the course outline? The exam covers all twelve chapters, even the ones we skipped in class." },
+        { "voice": "uk_f1", "text": "All twelve? I thought it was only the lecture material." },
+        { "voice": "us_m2", "text": "It's everything, I'm afraid. And the project can be done in pairs, so the work gets shared." },
+        { "voice": "uk_f1", "text": "Hmm. I didn't know that either. That changes things." },
+        { "voice": "us_m2", "text": "I'm looking for a partner, actually. I was thinking of doing something on local food markets." },
+        { "voice": "uk_f1", "text": "That sounds interesting. All right, count me in. I'd rather do that than memorize twelve chapters." },
+        { "voice": "us_m2", "text": "Great. Let's email the professor together tonight." }
+      ],
+      "questions": [
+        {
+          "q": "What can be inferred about the woman at the start of the conversation?",
+          "opts": [
+            "She had not read the course outline carefully.",
+            "She had already begun studying for the exam.",
+            "She had worked with the man on a project before.",
+            "She had missed several of the lectures this term."
+          ],
+          "skill": "inference",
+          "why": "She is surprised that the exam covers all twelve chapters and that the project can be done in pairs, both of which are in the outline the man asks about. Nothing suggests she missed lectures or had started studying."
+        },
+        {
+          "q": "What does the man say about the final project?",
+          "opts": [
+            "Two students are allowed to do it together.",
+            "It has to be about local food markets.",
+            "It must be handed in by this Friday.",
+            "It covers the chapters skipped in class."
+          ],
+          "skill": "detail",
+          "why": "He says, 'the project can be done in pairs'. Food markets are only his own idea for a topic, Friday is the deadline for choosing, and the skipped chapters are part of the exam."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus rules",
+      "context": "Listen to a news bulletin on a campus radio station.",
+      "voice": "au_f1",
+      "text": "Good morning. This is Campus Radio with today's bulletin. Starting next Monday, bicycles and electric scooters may no longer be ridden through the Central Quad between eight in the morning and six in the evening. Riders will need to get off and walk. The university introduced the rule after several near accidents this term. There is one exception. Riders with a mobility permit from Accessibility Services may continue to ride at walking speed, and the permit must be displayed on the handlebars. Outside those hours, the quad stays open to all riders. Stay tuned for the sports results.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the bulletin?",
+          "opts": [
+            "To explain a new limit on riding through part of the campus",
+            "To report an accident that happened in the Central Quad",
+            "To advertise permits offered by Accessibility Services",
+            "To announce that the quad will be closed for repairs"
+          ],
+          "skill": "purpose",
+          "why": "The bulletin announces that bicycles and scooters 'may no longer be ridden through the Central Quad' during the day, and gives the exception. The near accidents are only the reason for the rule."
+        },
+        {
+          "q": "Who will still be allowed to ride through the quad at midday?",
+          "opts": [
+            "Riders who display a special permit",
+            "Riders who use electric scooters",
+            "Riders who work for the university",
+            "Riders who are going to a sports event"
+          ],
+          "skill": "detail",
+          "why": "The one exception is for 'riders with a mobility permit from Accessibility Services', who must display it on the handlebars. Scooters are covered by the rule just as bicycles are."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports facilities",
+      "context": "Listen to an announcement by a lifeguard at a swimming pool.",
+      "voice": "us_m1",
+      "text": "Attention, swimmers. In ten minutes we'll be testing the emergency alarm, so please listen carefully. When you hear three long whistles, stop swimming and move to the nearest wall. Don't climb out over the side. Use the steps at the shallow end, and walk, don't run, to the benches beside the lifeguard office. Leave your things in the lockers for now. We'll count everyone, and that should take about five minutes. Please stay on the benches until you hear one short whistle. After that, you're free to get back in the water. Thanks for your cooperation.",
+      "questions": [
+        {
+          "q": "What should swimmers do first when they hear three long whistles?",
+          "opts": [
+            "Go to the closest edge of the pool",
+            "Collect their things from the lockers",
+            "Climb out wherever they happen to be",
+            "Walk straight to the lifeguard office"
+          ],
+          "skill": "detail",
+          "why": "The lifeguard says, 'stop swimming and move to the nearest wall'. Swimmers are told not to climb out over the side and to leave their things in the lockers."
+        },
+        {
+          "q": "What does one short whistle mean?",
+          "opts": [
+            "Swimmers may return to the pool.",
+            "Swimmers must line up to be counted.",
+            "The alarm test is about to begin.",
+            "The pool is closing for the day."
+          ],
+          "skill": "detail",
+          "why": "Swimmers must stay on the benches 'until you hear one short whistle. After that, you're free to get back in the water.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student conference",
+      "context": "Listen to an announcement at the opening session of a student conference.",
+      "voice": "uk_m1",
+      "text": "Good morning, and welcome to the Student Research Conference. Before our first speaker, I need to correct something in your printed programme. It says the poster session is in the Atrium at one o'clock. That's wrong, I'm afraid. The Atrium is being used for lunch, so the posters have moved to the second floor gallery, and the session starts at one thirty, not one. The online programme is already up to date, so please trust that version. Presenters, you can put your posters up from twelve fifteen onwards. Volunteers in green shirts will show you the way.",
+      "questions": [
+        {
+          "q": "Why does the speaker mention the printed programme?",
+          "opts": [
+            "It gives details that are no longer correct.",
+            "It lists the speakers in the wrong order.",
+            "It will be collected after the first talk.",
+            "It is available only to poster presenters."
+          ],
+          "skill": "purpose",
+          "why": "The speaker says, 'I need to correct something in your printed programme': both the place and the time of the poster session have changed."
+        },
+        {
+          "q": "What can be inferred about the Atrium at one o'clock?",
+          "opts": [
+            "People will be eating there.",
+            "Posters will be on display there.",
+            "The first speaker will be there.",
+            "Volunteers will be meeting there."
+          ],
+          "skill": "inference",
+          "why": "The posters were moved because 'the Atrium is being used for lunch', so at one o'clock, the time originally printed for the posters, the Atrium will be full of people having lunch."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "agriculture and food science", "title": "How Rice Became a Crop",
+      "context": "Listen to part of a talk in an agriculture class.",
+      "voice": "us_f1",
+      "text": "All right, let's move on to rice, which today feeds roughly half the people on the planet. So where does it come from? The rice most of us eat, Asian rice, was first domesticated in China, in the valley of the Yangtze River, around nine thousand years ago. People there had been gathering wild rice from swamps and lake edges for a long time before anyone planted it. And the change from gathering to farming wasn't quick. The evidence suggests it took a couple of thousand years. Now, here's something people often get wrong. We picture rice standing in flooded fields, so we assume the plant needs all that water. Actually, it doesn't. Rice can grow in ordinary wet soil. What's special about rice is that it can survive in standing water, and most weeds can't. So when farmers flood a field, they're really drowning the competition. If you've ever pulled weeds by hand, you'll appreciate how much work that saves. Of course, flooded fields need walls and canals, and a lot of cooperation between neighbors. One last point. Asia wasn't the only place this happened. In West Africa, farmers domesticated a different species of rice, quite independently, though much later.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Where rice was first farmed and why it is grown in water",
+            "Why rice replaced wheat as the main food crop in Asia",
+            "How farmers in West Africa learned to grow rice from China",
+            "How modern machines have changed the way rice is planted"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains where and when Asian rice was domesticated and then why rice fields are flooded. She says West African farmers domesticated rice 'quite independently', and wheat and machines are not mentioned."
+        },
+        {
+          "q": "According to the professor, how did people in the Yangtze valley get rice before they farmed it?",
+          "opts": [
+            "They collected it from wild plants in wet places.",
+            "They traded for it with people from other regions.",
+            "They grew small amounts of it in dry gardens.",
+            "They took it from fields that flooded each year."
+          ],
+          "skill": "detail",
+          "why": "She says people 'had been gathering wild rice from swamps and lake edges for a long time before anyone planted it'."
+        },
+        {
+          "q": "According to the professor, what is the real reason that farmers flood rice fields?",
+          "opts": [
+            "The water kills plants that would compete with the rice.",
+            "Rice is unable to take in food from soil that is only wet.",
+            "The water protects the young plants from cold nights.",
+            "Flooded fields are easier for neighbors to share fairly."
+          ],
+          "skill": "detail",
+          "why": "Rice 'can survive in standing water, and most weeds can't', so flooding means 'drowning the competition'. She says clearly that rice does not need all that water and can grow in ordinary wet soil."
+        },
+        {
+          "q": "Why does the professor mention West Africa?",
+          "opts": [
+            "To show that rice farming began separately in more than one place",
+            "To explain how Asian rice was carried to other parts of the world",
+            "To give an example of a region where fields are never flooded",
+            "To compare the way villages cooperate on two continents"
+          ],
+          "skill": "function",
+          "why": "She says 'Asia wasn't the only place this happened' and that West African farmers domesticated a different species 'quite independently' — a second, separate origin of rice farming."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "ecology", "title": "After the Fire",
+      "context": "Listen to part of a talk in an ecology class.",
+      "voice": "us_m2",
+      "text": "Picture a forest the week after a big fire. Black trunks, grey ash, no green anywhere. It looks dead, doesn't it? But ecologists see it differently. For them, a fire is the start of a process called succession, which simply means that communities of plants and animals replace one another in a fairly predictable order. Let me walk you through it. First, notice what the fire leaves behind. The soil is still there, and it's full of seeds and living roots. Ash adds nutrients, and with the tall trees gone, sunlight reaches the ground. So within weeks, grasses and wildflowers appear. We call these early arrivals pioneer species. They grow fast, but they need a lot of light. After a few years, shrubs and young trees move in, and they begin to shade the pioneers out. Eventually, slower growing trees that can tolerate shade take over, and you get a mature forest again. That can take a century or more. Now, one interesting detail. Some plants don't just survive fire. They depend on it. Certain pines have cones that are sealed with resin, and the cones open only when a fire heats them. So should we put out every forest fire? Well, that's a harder question than it sounds, and we'll come back to it on Thursday.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How plant life returns in stages after a forest burns",
+            "How firefighters decide which forest fires to put out",
+            "Why forest fires have become more common in recent years",
+            "Why pine trees grow faster than grasses after a fire"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines succession and describes the order in which plants return: pioneer grasses and flowers, then shrubs and young trees, then shade-tolerant trees."
+        },
+        {
+          "q": "According to the professor, why can grasses and wildflowers appear so soon after a fire?",
+          "opts": [
+            "Seeds are left in the soil, and light reaches the ground.",
+            "Animals bring in new seeds from forests far away.",
+            "Rain washes away the ash and uncovers fresh soil.",
+            "The soil stays warm for months after the fire."
+          ],
+          "skill": "detail",
+          "why": "He says the soil is 'full of seeds and living roots', ash adds nutrients, and 'with the tall trees gone, sunlight reaches the ground'. Ash is described as helpful, not as something to be washed away."
+        },
+        {
+          "q": "Why does the professor mention pine cones that are sealed with resin?",
+          "opts": [
+            "To show that some plants need fire in order to reproduce",
+            "To explain why pine forests burn more easily than others",
+            "To describe how seeds are protected from hungry animals",
+            "To prove that pioneer species cannot grow in the shade"
+          ],
+          "skill": "function",
+          "why": "The cones illustrate his claim that some plants 'depend on' fire: they 'open only when a fire heats them', so without fire the seeds are not released."
+        },
+        {
+          "q": "What does the professor imply about putting out every forest fire?",
+          "opts": [
+            "It may not always be the best thing to do.",
+            "It is the only way to protect pine trees.",
+            "It costs less than letting the fires burn.",
+            "It has allowed forests to mature faster."
+          ],
+          "skill": "inference",
+          "why": "Right after explaining that some plants depend on fire, he asks whether every fire should be put out and calls it 'a harder question than it sounds', implying that the answer is not simply yes."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "transport",
+      "text": "Where can I buy a bus pass?",
+      "opts": ["At the student center.", "About thirty dollars.", "Every ten minutes.", "Yes, I passed it."],
+      "skill": "purpose",
+      "why": "'Where...?' asks for a place. Only 'At the student center' names one; the others give a price or say how often something happens."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classes",
+      "text": "When does your class start?",
+      "opts": ["In half an hour.", "In room twelve.", "With Professor Diaz.", "Yes, it started well."],
+      "skill": "purpose",
+      "why": "'When...?' asks for a time. 'In half an hour' gives one; the others give a room or a teacher."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "everyday requests",
+      "text": "Could you pass me the salt, please?",
+      "opts": ["Sure. Here you go.", "No, I passed the test.", "It's too salty for me.", "Yes, I passed him earlier."],
+      "skill": "purpose",
+      "why": "This is a polite request at the table. 'Sure. Here you go' agrees and hands over the salt."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "sports and fitness",
+      "text": "How often do you go to the gym?",
+      "opts": ["Twice a week, usually.", "By bike, most days.", "It's near the pool.", "For about an hour."],
+      "skill": "purpose",
+      "why": "'How often...?' asks about frequency. 'Twice a week' answers that; 'For about an hour' would answer 'How long...?'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "small talk",
+      "text": "I like your new backpack.",
+      "opts": ["Thanks. I got it on sale.", "Yes, I'd like one, please.", "It's on your back.", "No, I didn't pack yet."],
+      "skill": "purpose",
+      "why": "The speaker is giving a compliment. The natural reply is to say thanks and perhaps add a comment about the backpack."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "classes",
+      "text": "Who is teaching the history course this term?",
+      "opts": ["Doctor Bennett, I believe.", "On Mondays and Wednesdays.", "In the old science building.", "It's about ancient Rome."],
+      "skill": "purpose",
+      "why": "'Who...?' asks for a person. Only the first reply names one; the others give days, a place, or the subject."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "studying",
+      "text": "Let's take a break for ten minutes.",
+      "opts": ["Good idea. I need some water.", "No, I didn't break it.", "It takes ten minutes by bus.", "Yes, I'll take ten of them."],
+      "skill": "purpose",
+      "why": "'Let's...' is a suggestion. 'Good idea' accepts it. 'Take a break' means to rest for a short time, not to break something."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "making plans",
+      "text": "Are you coming to the game on Friday?",
+      "opts": ["I can't. I have to work.", "Yes, it came on Friday.", "We won three to one.", "It's a board game."],
+      "skill": "inference",
+      "why": "The speaker is asking about a future plan. 'I can't. I have to work' answers no and gives the reason. The game has not been played yet, so nobody has won."
+    },
+    {
+      "type": "conversation", "topic": "daily routine",
+      "context": "Listen to a conversation between two roommates.",
+      "turns": [
+        { "voice": "us_m1", "text": "Rosa, can I ask you something? I keep waking up late for my eight o'clock class." },
+        { "voice": "us_f2", "text": "Again? What's the problem?" },
+        { "voice": "us_m1", "text": "I turn off my alarm and fall asleep again. Should I buy a louder clock?" },
+        { "voice": "us_f2", "text": "No, don't buy anything. Just put your phone on the desk, not next to your bed." },
+        { "voice": "us_m1", "text": "On the desk? Why?" },
+        { "voice": "us_f2", "text": "Then you have to get up and walk to turn it off. After that, you're already out of bed." },
+        { "voice": "us_m1", "text": "Oh, that's clever. I didn't think of that." },
+        { "voice": "us_f2", "text": "My sister does it. It works every time." },
+        { "voice": "us_m1", "text": "OK. I'll try it tonight." },
+        { "voice": "us_f2", "text": "Good. And go to bed before midnight!" }
+      ],
+      "questions": [
+        {
+          "q": "What is the man's problem?",
+          "opts": [
+            "He cannot get up in time for a class.",
+            "He cannot find his phone in his room.",
+            "His alarm clock is too loud for him.",
+            "His class begins earlier this term."
+          ],
+          "skill": "main_idea",
+          "why": "He says, 'I keep waking up late for my eight o'clock class,' because he turns off his alarm and falls asleep again."
+        },
+        {
+          "q": "What does the woman tell the man to do?",
+          "opts": [
+            "Keep his phone away from his bed",
+            "Buy a louder alarm clock",
+            "Ask her sister to wake him",
+            "Take a class later in the day"
+          ],
+          "skill": "detail",
+          "why": "She says, 'Just put your phone on the desk, not next to your bed,' so that he has to get up to turn off the alarm. She tells him not to buy anything."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "travel plans",
+      "context": "Listen to a conversation between two friends.",
+      "turns": [
+        { "voice": "au_f1", "text": "I'm trying to buy our train tickets to the lake, but the website isn't working." },
+        { "voice": "us_m2", "text": "What happens when you try?" },
+        { "voice": "au_f1", "text": "I choose the seats, and then the page just stops. I've tried three times." },
+        { "voice": "us_m2", "text": "Maybe it's your laptop. Do you want to use my phone?" },
+        { "voice": "au_f1", "text": "I tried my phone too. It's the same." },
+        { "voice": "us_m2", "text": "OK. Then let's buy them at the station. It's open until eight tonight." },
+        { "voice": "au_f1", "text": "Is the price the same there?" },
+        { "voice": "us_m2", "text": "I think so. And the station is only ten minutes from here." },
+        { "voice": "au_f1", "text": "All right. Let's go now, before the seats are gone." },
+        { "voice": "us_m2", "text": "Good idea. I'll get my jacket." }
+      ],
+      "questions": [
+        {
+          "q": "What problem does the woman have?",
+          "opts": [
+            "She cannot finish buying tickets online.",
+            "She cannot find her laptop or her phone.",
+            "The train to the lake has no seats left.",
+            "The tickets cost more than she expected."
+          ],
+          "skill": "main_idea",
+          "why": "She says 'the website isn't working': after she chooses the seats, 'the page just stops'. Seats are still available, which is why they hurry."
+        },
+        {
+          "q": "What will the speakers probably do next?",
+          "opts": [
+            "Go to the train station",
+            "Try the man's phone",
+            "Wait until tomorrow",
+            "Travel to the lake by bus"
+          ],
+          "skill": "prediction",
+          "why": "The man suggests buying the tickets at the station, the woman says, 'Let's go now,' and he goes to get his jacket."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "orientation",
+      "context": "Listen to an orientation leader talking to new students.",
+      "voice": "us_f1",
+      "text": "Hi, everyone. I hope you're enjoying your first week. I have some good news. This Saturday, there is a free bus tour of the city for new students. You will see the old town, the river, and the big market. The bus leaves from the main gate at ten in the morning and comes back at two. But there are only forty seats. If you want to come, write your name on the list at the welcome desk today. The list closes at five o'clock. Please bring some water and wear good shoes.",
+      "questions": [
+        {
+          "q": "What is the speaker telling the students about?",
+          "opts": [
+            "A trip around the city",
+            "A new bus to the campus",
+            "A sale at the big market",
+            "A job at the welcome desk"
+          ],
+          "skill": "main_idea",
+          "why": "The speaker announces 'a free bus tour of the city for new students' and explains when it leaves and how to join."
+        },
+        {
+          "q": "What should students do if they want to go?",
+          "opts": [
+            "Sign up at the welcome desk before five",
+            "Buy a ticket at the main gate on Saturday",
+            "Come to the bus stop at two o'clock",
+            "Bring forty dollars to the old town"
+          ],
+          "skill": "detail",
+          "why": "Students should 'write your name on the list at the welcome desk today', and 'the list closes at five o'clock'. The tour is free."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trip",
+      "context": "Listen to a trip leader talking to students on a bus.",
+      "voice": "uk_f1",
+      "text": "OK, everyone, listen, please. We will arrive at the farm in five minutes. When the bus stops, please stay in your seats. First, I will give each of you a name card. Put it on your jacket. Then get off the bus and wait by the red gate. Do not go into the farm alone. Our guide, Mister Hall, will meet us at the gate and take us in. Leave your bags on the bus. You only need your notebook and a pen. We will come back to the bus for lunch at twelve.",
+      "questions": [
+        {
+          "q": "What should the students do first when the bus stops?",
+          "opts": [
+            "Stay sitting and get a name card",
+            "Walk over to the red gate",
+            "Take their bags off the bus",
+            "Look for the guide in the farm"
+          ],
+          "skill": "detail",
+          "why": "The leader says, 'When the bus stops, please stay in your seats. First, I will give each of you a name card.' Going to the gate comes after that."
+        },
+        {
+          "q": "What should the students take with them to the farm?",
+          "opts": [
+            "Things for taking notes",
+            "Their bags and lunch",
+            "Money for the farm shop",
+            "A jacket for the guide"
+          ],
+          "skill": "detail",
+          "why": "'Leave your bags on the bus. You only need your notebook and a pen.' Lunch will be back at the bus at twelve."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "part-time work",
+      "text": "I don't suppose you could cover my shift on Saturday, could you?",
+      "opts": ["I wish I could, but I'm out of town.", "Yes, I left the cover on the top shelf.", "I suppose it shifted on Saturday.", "It's covered by my insurance."],
+      "skill": "purpose",
+      "why": "'I don't suppose you could...' is a polite, hesitant request, and 'cover my shift' means to work in my place. The correct reply refuses politely with a reason."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "exams",
+      "text": "That statistics midterm was a breeze compared to the last one.",
+      "opts": ["Speak for yourself. I ran out of time.", "Yes, it's been windy since early this morning.", "The last one was in March.", "I compared them both carefully."],
+      "skill": "inference",
+      "why": "'A breeze' means very easy. 'Speak for yourself' shows that the listener disagrees and found the exam hard. The reply about wind takes 'breeze' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "career plans",
+      "text": "I'm on the fence about taking that summer internship.",
+      "opts": ["What's holding you back?", "Be careful not to fall off.", "It was fixed last summer.", "Congratulations on getting hired!"],
+      "skill": "inference",
+      "why": "'On the fence' means undecided. Asking what is holding the speaker back responds to that doubt. Congratulations would be wrong because nothing has been decided."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "If I'd known the reading was optional, I wouldn't have stayed up all night.",
+      "opts": ["At least you'll be ready for the discussion.", "So you knew that it wasn't required.", "Yes, you should stay up tonight and finish it.", "I have the option of staying, too."],
+      "skill": "inference",
+      "why": "The speaker regrets losing sleep over reading that was not required, which means the reading is already done. The correct reply offers a consolation. 'If I'd known' shows that the speaker did not know."
+    },
+    {
+      "type": "conversation", "topic": "gym membership",
+      "context": "Listen to a conversation between a student and a receptionist at a campus gym.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I'd like to join the gym, but I'm not sure which option makes sense for me." },
+        { "voice": "au_f1", "text": "Sure. The semester membership is ninety dollars. That's unlimited visits, plus the pool and all the fitness classes." },
+        { "voice": "us_m1", "text": "And the other one?" },
+        { "voice": "au_f1", "text": "The ten visit pass, for thirty-five. It never expires, but it only covers the weight room and the track." },
+        { "voice": "us_m1", "text": "Hmm. I'd come twice a week, so the membership seems like the better deal. The thing is, I'm away on a teaching placement for six weeks from October." },
+        { "voice": "au_f1", "text": "Ah. We can't put a membership on hold, I'm afraid, so you'd be paying for weeks you can't use." },
+        { "voice": "us_m1", "text": "That settles it, then. I'm not much of a swimmer anyway." },
+        { "voice": "au_f1", "text": "The pass it is. And if your plans change, you can always upgrade, and we'll take off what you've already paid." },
+        { "voice": "us_m1", "text": "Perfect. Can I pay by card?" },
+        { "voice": "au_f1", "text": "Of course." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student decide against the semester membership?",
+          "opts": [
+            "He would be unable to use it for part of the term.",
+            "He thinks ninety dollars is too much for unlimited visits.",
+            "He wants to be able to use the pool and the classes.",
+            "He expects to visit the gym only about ten times."
+          ],
+          "skill": "inference",
+          "why": "He first calls the membership 'the better deal', but he will be away for six weeks and a membership cannot be put on hold, so he would be 'paying for weeks you can't use'. 'That settles it' shows this is the deciding point."
+        },
+        {
+          "q": "What does the receptionist imply about the ten visit pass?",
+          "opts": [
+            "Buying it does not stop him from switching later.",
+            "It is the option that most students come to regret.",
+            "It will lose some of its value while he is away.",
+            "It includes one fitness class as a free trial."
+          ],
+          "skill": "inference",
+          "why": "She says, 'if your plans change, you can always upgrade, and we'll take off what you've already paid,' so choosing the pass now keeps the membership open to him. The pass 'never expires', so it loses nothing while he is away."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "student housing",
+      "context": "Listen to a conversation between a student and a housing officer.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Hi. My key card stopped opening my room last night. The light just flashes red." },
+        { "voice": "us_m2", "text": "Does it still open the front entrance?" },
+        { "voice": "uk_f1", "text": "That's the odd part. It does. It's only my own door." },
+        { "voice": "us_m2", "text": "Then the card's fine. We updated the door software yesterday, and a few room locks lost their settings. Yours must be one of them." },
+        { "voice": "uk_f1", "text": "So a new card wouldn't help?" },
+        { "voice": "us_m2", "text": "No, the lock itself has to be reset, and the technician isn't in until tomorrow morning." },
+        { "voice": "uk_f1", "text": "Tomorrow? My roommate's away tonight, so I can't count on her to let me in." },
+        { "voice": "us_m2", "text": "Don't worry. I can lend you a master key for tonight. I just need your student card as a deposit." },
+        { "voice": "uk_f1", "text": "That's fine. I'll get it back when I return the key?" },
+        { "voice": "us_m2", "text": "Exactly. Bring it back by noon." }
+      ],
+      "questions": [
+        {
+          "q": "What does the housing officer conclude is causing the problem?",
+          "opts": [
+            "A software update disrupted the lock on her door.",
+            "The student's key card was damaged and needs replacing.",
+            "The technician reset the front entrance by mistake.",
+            "The roommate changed the settings on the room lock."
+          ],
+          "skill": "detail",
+          "why": "Because the card still opens the front entrance, he says 'the card's fine' and explains that after yesterday's software update 'a few room locks lost their settings'."
+        },
+        {
+          "q": "Why does the student mention her roommate?",
+          "opts": [
+            "To explain why waiting until tomorrow is a problem for her",
+            "To suggest that her roommate's card should be tested as well",
+            "To ask whether her roommate could borrow the master key",
+            "To point out that her roommate reported the fault earlier"
+          ],
+          "skill": "function",
+          "why": "On hearing that the lock cannot be reset until tomorrow, she says her roommate is away tonight, 'so I can't count on her to let me in' — she would have no way into her room."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "architecture", "title": "Holding Up a Wall of Glass",
+      "context": "Listen to part of a talk in an architecture class.",
+      "voice": "uk_m1",
+      "text": "Last week we looked at Romanesque churches, with their thick walls and small windows. Today, the question is, how did builders get from those dark, heavy buildings to the Gothic cathedrals of the twelfth and thirteenth centuries, which seem to be made mostly of glass? The answer has to do with where the weight goes. A stone ceiling, or vault, doesn't only press straight down. It also pushes outwards, against the tops of the walls. In a Romanesque church, the solution was simply mass. Make the walls thick enough, and they won't be pushed over. But a thick wall can't have big windows without being weakened. Gothic builders found a way round this. They moved the support outside the building. A flying buttress is essentially a stone arm. It reaches from a heavy pillar standing away from the building, over the roof of the side aisle, and meets the wall at just the point where the vault pushes outwards. So the wall itself no longer has to resist that push. And once the wall isn't doing that work, well, you can open it up and fill it with stained glass. I sometimes say the building wears its skeleton on the outside. Now, were buttresses purely practical? Not entirely. Builders soon began decorating them, which suggests they'd come to see them as part of the beauty of the building.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How an outside support let Gothic walls hold large windows",
+            "How stained glass was made and fitted in medieval workshops",
+            "Why Romanesque churches have lasted longer than Gothic ones",
+            "Why Gothic builders preferred pillars to stone ceilings"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the outward push of a stone vault and how the flying buttress carried it away from the wall, so that the wall could be opened up for glass."
+        },
+        {
+          "q": "According to the professor, how did Romanesque builders keep walls from being pushed over?",
+          "opts": [
+            "By making the walls very thick",
+            "By using lighter wooden ceilings",
+            "By placing pillars outside the church",
+            "By lowering the height of the roof"
+          ],
+          "skill": "detail",
+          "why": "'In a Romanesque church, the solution was simply mass. Make the walls thick enough, and they won't be pushed over.' Outside pillars belong to the later Gothic solution."
+        },
+        {
+          "q": "Why does the professor say that a Gothic cathedral wears its skeleton on the outside?",
+          "opts": [
+            "To give a picture of where the supporting structure is found",
+            "To criticize the way that Gothic cathedrals look from outside",
+            "To explain why the stone has turned darker over the centuries",
+            "To suggest that many of the buildings were left unfinished"
+          ],
+          "skill": "function",
+          "why": "The image sums up his point that Gothic builders 'moved the support outside the building': the buttresses that hold the building up are visible on its exterior, like an external skeleton."
+        },
+        {
+          "q": "What does the professor imply about the decoration on flying buttresses?",
+          "opts": [
+            "It shows they were valued for more than their function.",
+            "It was added to hide mistakes in the original stonework.",
+            "It made the buttresses too heavy to support the walls.",
+            "It was copied from the walls of Romanesque churches."
+          ],
+          "skill": "inference",
+          "why": "He asks whether buttresses were 'purely practical' and answers 'Not entirely': decorating them 'suggests they'd come to see them as part of the beauty of the building'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "education", "title": "Learning a Trade",
+      "context": "Listen to part of a talk in an education class.",
+      "voice": "us_f2",
+      "text": "So far we've talked mostly about academic routes through education. Today I want to look at the other route, vocational training, meaning education that prepares people for a specific occupation, say electrician, dental assistant, or software technician. In many countries, this kind of training has an image problem. It's seen as the option for students who couldn't get into university. But that view isn't universal. Take Germany, Switzerland, and Austria. They use what's called a dual system. A teenager signs a contract with a company and spends most of the week there, learning on the job and earning a modest wage, and the rest of the week in a vocational school. After about three years, they've got a nationally recognized qualification and, quite often, a job offer from the same employer. Why does this work? Partly because employers help design the training, so what students learn is what the labor market actually needs. Now, I don't want to oversell this. Critics point out that students have to choose a path quite young, sometimes at fifteen or sixteen. And a very specific skill can lose its value if the industry changes. So the better programs now build in general skills, like communication and math, alongside the trade itself. The real question isn't academic versus vocational. It's how to keep doors open in both directions.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The strengths and weaknesses of a work-based model of training",
+            "The reasons that university graduates struggle to find employment",
+            "The history of trade schools in three European countries",
+            "The cost to companies of hiring and paying teenage workers"
+          ],
+          "skill": "main_idea",
+          "why": "The professor describes the dual system of vocational training, explains why it works, and then presents criticisms and how better programs respond."
+        },
+        {
+          "q": "In the dual system that the professor describes, how do trainees divide their time?",
+          "opts": [
+            "Mostly at a workplace, with some days in school",
+            "Mostly in classrooms, with short company visits",
+            "Half a year at school, then half a year at work",
+            "Three years in school, followed by a paid job"
+          ],
+          "skill": "detail",
+          "why": "A trainee 'spends most of the week' at the company 'and the rest of the week in a vocational school'."
+        },
+        {
+          "q": "According to the professor, why does the training match what the labor market needs?",
+          "opts": [
+            "Companies take part in planning what is taught.",
+            "Students choose new subjects every single year.",
+            "Schools hire teachers directly from universities.",
+            "The government sets wages for every occupation."
+          ],
+          "skill": "detail",
+          "why": "She says it works 'partly because employers help design the training, so what students learn is what the labor market actually needs'."
+        },
+        {
+          "q": "What is the professor's attitude toward the dual system?",
+          "opts": [
+            "She sees real benefits but recognizes its limits.",
+            "She believes it should replace university study.",
+            "She doubts that it helps young people find jobs.",
+            "She thinks it only suits a few small countries."
+          ],
+          "skill": "attitude",
+          "why": "She presents its advantages (a recognized qualification, frequent job offers) and then says, 'I don't want to oversell this,' before listing criticisms. She ends by rejecting 'academic versus vocational' as the real question."
+        }
+      ]
+    }
+  ]
+}

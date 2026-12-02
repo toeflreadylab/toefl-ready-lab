@@ -1,0 +1,172 @@
+{
+ "number": 14,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "literature",
+     "topic": "fairy tale patterns"
+    },
+    {
+     "discipline": "linguistics",
+     "topic": "language families"
+    }
+   ],
+   "daily": [
+    {
+     "format": "social_post",
+     "subject": "a lost-and-found post"
+    },
+    {
+     "format": "receipt",
+     "subject": "an order confirmation with delivery details"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "geology",
+     "topic": "sinkholes"
+    },
+    {
+     "discipline": "computer science",
+     "topic": "the user interface"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "archaeology",
+     "topic": "obsidian trade routes"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a workshop or event"
+    },
+    {
+     "format": "menu",
+     "subject": "a cafe menu with special offers"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "technology",
+     "topic": "touchscreens"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "history",
+     "topic": "the Silk Road"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    },
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "a request that is first refused, then an alternative is offered"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a career center workshop leader",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a library public address system",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a campus radio bulletin",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "art history",
+     "topic": "art restoration"
+    },
+    {
+     "discipline": "climate and weather",
+     "topic": "cloud types"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "one speaker is reluctant and is persuaded"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a department secretary over an intercom",
+     "content": "a safety instruction with a specific requirement"
+    },
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two roommates",
+     "situation": "a surprise opportunity"
+    },
+    {
+     "speakers": "student and librarian",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "zoology",
+     "topic": "why cats purr"
+    },
+    {
+     "discipline": "medicine and health",
+     "topic": "X-rays"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the editor of the student newspaper about writing an article",
+  "discussion": {
+   "course": "Tourism Management",
+   "question": "whether popular tourist sites should limit visitor numbers"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new member of a debate team listening to the captain",
+  "interview_topic": "Learning languages"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

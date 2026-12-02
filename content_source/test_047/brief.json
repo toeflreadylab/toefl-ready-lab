@@ -1,0 +1,172 @@
+{
+ "number": 47,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "geography",
+     "topic": "population density"
+    },
+    {
+     "discipline": "literature",
+     "topic": "fables"
+    }
+   ],
+   "daily": [
+    {
+     "format": "webpage",
+     "subject": "rules for borrowing equipment"
+    },
+    {
+     "format": "text_messages",
+     "subject": "classmates coordinating a project"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "linguistics",
+     "topic": "slang"
+    },
+    {
+     "discipline": "geology",
+     "topic": "how fossils form"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "computer science",
+     "topic": "how data compression works"
+    }
+   ],
+   "daily": [
+    {
+     "format": "webpage",
+     "subject": "an FAQ about a campus service"
+    },
+    {
+     "format": "flyer",
+     "subject": "a workshop or event"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "archaeology",
+     "topic": "Gobekli Tepe"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "technology",
+     "topic": "fiber optics"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "customer and bank clerk",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "two roommates",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "student and career counselor",
+     "situation": "one speaker changes their mind after new information"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a voicemail from a department office",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a career center workshop leader",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "a deadline reminder with consequences"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "history",
+     "topic": "the Columbian exchange of crops"
+    },
+    {
+     "discipline": "art history",
+     "topic": "stained glass windows"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and bookstore clerk",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "equipment or a system that is not working"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a train station announcement",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a campus shuttle driver",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "customer and pharmacist",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    },
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "a problem with a payment or fee"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "climate and weather",
+     "topic": "monsoons"
+    },
+    {
+     "discipline": "zoology",
+     "topic": "the social life of meerkats"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "thank a professor for help with a project and ask a follow-up question about further reading",
+  "discussion": {
+   "course": "Journalism",
+   "question": "whether news should be free to read online"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student at a first-aid workshop listening to the trainer",
+  "interview_topic": "Success and failure"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

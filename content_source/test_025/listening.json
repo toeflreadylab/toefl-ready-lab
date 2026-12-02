@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "exams",
+      "text": "Do you think the professor will let us use our notes in the quiz?",
+      "opts": ["I doubt it. She didn't allow them last time.", "I took some notes on the quiz yesterday.", "She lets her office out to other teachers.", "It's a quick quiz with only ten questions."],
+      "skill": "inference",
+      "why": "The speaker wants a guess about whether notes will be allowed. The fitting reply gives an opinion based on past experience. The other replies pick up 'notes', 'let' and 'quiz' without answering."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "clubs",
+      "text": "I'm thinking of dropping out of the choir this term.",
+      "opts": ["Really? But you've only just joined.", "I dropped it on the stairs this morning.", "The choir rehearses in the main hall.", "This term finishes at the end of June."],
+      "skill": "inference",
+      "why": "The speaker shares a plan to quit. A natural reply reacts with surprise and a reason to reconsider. The distractors misuse 'dropping' or simply give facts about the choir and the term."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "studying",
+      "text": "Could you keep an eye on my backpack while I refill my water bottle?",
+      "opts": ["Sure, I'm not going anywhere.", "My eyes are fine, thanks.", "I filled mine at the fountain.", "Is that a new backpack?"],
+      "skill": "purpose",
+      "why": "'Keep an eye on' means 'watch', so this is a request for a small favor. 'Sure, I'm not going anywhere' agrees to it. The others take 'eye' literally or respond to the water bottle."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "transport",
+      "text": "The shuttle bus was absolutely packed again this morning.",
+      "opts": ["Maybe we should try leaving a bit earlier.", "I packed my suitcase last night, actually.", "It leaves from just outside the north gate.", "Yes, it was the bus with forty seats."],
+      "skill": "inference",
+      "why": "The speaker is complaining that the bus was too crowded. A sensible reply suggests a way to avoid the crowds. 'Packed my suitcase' plays on another meaning of 'packed'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "group work",
+      "text": "Who's in charge of booking a room for our study group?",
+      "opts": ["Mei said she'd take care of it.", "It's charged by the hour, I think.", "We study chemistry on Mondays.", "The book is in my locker."],
+      "skill": "inference",
+      "why": "A 'who' question about responsibility is answered by naming a person. The other replies confuse 'charge' and 'booking' with money and books, or give a time."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "scholarships",
+      "text": "Isn't the scholarship application due today?",
+      "opts": ["No, they pushed it back to Friday.", "Yes, I applied for a job there.", "The scholarship covers tuition.", "I'll be there at noon today."],
+      "skill": "inference",
+      "why": "The negative question checks a belief about a deadline. The correct reply corrects it with a new date. The others talk about a job, the value of the award or a meeting time."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "daily life",
+      "text": "You look shattered. Did you get any sleep at all?",
+      "opts": ["Barely. My neighbors had a party.", "No, the glass didn't break.", "I'll look for it after class.", "Yes, the night was really cold."],
+      "skill": "inference",
+      "why": "'Shattered' is informal British English for 'extremely tired'. The reply explains why the speaker slept so little. 'The glass didn't break' takes 'shattered' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "travel",
+      "text": "Why don't we split a taxi to the airport on Sunday?",
+      "opts": ["Good idea. It'll work out much cheaper.", "Because the taxi was late last time.", "I split my week between two jobs.", "The airport is about an hour away."],
+      "skill": "purpose",
+      "why": "'Why don't we...?' makes a suggestion rather than asking for a reason. The correct reply accepts it. 'Because...' treats it as a real why-question."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "laboratory",
+      "text": "I can't make heads or tails of these lab instructions.",
+      "opts": ["Want me to walk you through the first few steps?", "The lab is open until six tonight.", "I usually pick tails, to be honest.", "I made them myself last semester."],
+      "skill": "inference",
+      "why": "'Can't make heads or tails of' means 'can't understand at all'. Offering to explain the instructions responds to that difficulty. 'I usually pick tails' treats the idiom as a coin toss."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "everyday requests",
+      "text": "Mind if I borrow your stapler for a second?",
+      "opts": ["Go ahead. It's in the top drawer.", "Yes, I'll be back in a second.", "I don't mind the color at all.", "I borrowed one from Sam yesterday."],
+      "skill": "purpose",
+      "why": "'Mind if I...?' asks for permission. 'Go ahead' gives it and adds where to find the stapler. The others repeat 'second', 'mind' and 'borrow' without answering."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "campus dining",
+      "text": "The cafeteria's switched to a new menu, hasn't it?",
+      "opts": ["Yes, and the soups are much better now.", "I switched my major last spring, actually.", "It's right next door to the bookstore.", "The menu is printed on both sides."],
+      "skill": "inference",
+      "why": "The tag question asks the listener to confirm a change. The fitting reply confirms it and comments on the new food. The others echo 'switched' and 'menu' or give a location."
+    },
+    {
+      "type": "conversation", "topic": "sports center",
+      "context": "Listen to a conversation between a student and a receptionist at a campus sports center.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. I signed up for the beginners' swimming course on Wednesdays, but my timetable's just changed. I've got a seminar until six now." },
+        { "voice": "uk_f1", "text": "And the course starts at a quarter to six, doesn't it? So you'd miss the beginning every week." },
+        { "voice": "us_m2", "text": "Exactly. Is there another group I could move to?" },
+        { "voice": "uk_f1", "text": "There's a Saturday morning group, but it's full, I'm afraid." },
+        { "voice": "us_m2", "text": "Oh no. I really don't want to give it up." },
+        { "voice": "uk_f1", "text": "Well, the Wednesday instructor, Paolo, spends the first half hour on warm-up exercises beside the pool. If you got here at a quarter past six, you'd only miss those." },
+        { "voice": "us_m2", "text": "Would he be okay with that?" },
+        { "voice": "uk_f1", "text": "I'll check with him. But you'd have to do the warm-ups on your own before you get in." },
+        { "voice": "us_m2", "text": "That's fine. I can do them in the changing room." },
+        { "voice": "uk_f1", "text": "Great. I'll put a note on your booking and email you once he's said yes." }
+      ],
+      "questions": [
+        {
+          "q": "What is the student's problem?",
+          "opts": [
+            "A new class overlaps with the start of his swimming course.",
+            "The Wednesday swimming course has been moved to Saturdays.",
+            "He signed up for a course that is too advanced for him.",
+            "His seminar has been moved to the sports center building."
+          ],
+          "skill": "main_idea",
+          "why": "His seminar now ends at six, but the course starts at a quarter to six, so he would miss the beginning. The Saturday group is a separate group, and it is full."
+        },
+        {
+          "q": "What will the receptionist do next?",
+          "opts": [
+            "Ask the instructor whether he accepts the arrangement",
+            "Move the student into the Saturday morning group",
+            "Cancel the student's booking and refund his fee",
+            "Show the student some warm-up exercises he can do"
+          ],
+          "skill": "prediction",
+          "why": "She says, 'I'll check with him,' and will email the student 'once he's said yes'. The Saturday group is full, and it is the student who will do the warm-ups on his own."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "volunteering",
+      "context": "Listen to a conversation between two volunteers at a community book sale.",
+      "turns": [
+        { "voice": "us_f1", "text": "Liam, the wireless microphone keeps cutting out. The organizer's about to announce the prize draw, and nobody at the back will hear a thing." },
+        { "voice": "au_m1", "text": "Again? I put new batteries in it this morning." },
+        { "voice": "us_f1", "text": "I know, but the little light's flashing red. Are there any spares?" },
+        { "voice": "au_m1", "text": "Not that I've seen. Hang on, though. There's an old microphone with a cable in the box under the table." },
+        { "voice": "us_f1", "text": "Does the cable reach the stage? The speaker's way over by the door." },
+        { "voice": "au_m1", "text": "Not quite. She'd have to stand at the side of the stage instead of in the middle." },
+        { "voice": "us_f1", "text": "She won't love that. She's planned to hold up each prize as she announces it." },
+        { "voice": "au_m1", "text": "Well, I could stand in the middle and hold up the prizes while she reads out the winners." },
+        { "voice": "us_f1", "text": "That could work. I'll go and tell her before she starts." }
+      ],
+      "questions": [
+        {
+          "q": "Why are the volunteers concerned?",
+          "opts": [
+            "A microphone is failing just before an announcement.",
+            "The prizes for the draw have not been delivered yet.",
+            "The organizer has refused to speak from the stage.",
+            "Nobody has brought batteries for the speaker system."
+          ],
+          "skill": "main_idea",
+          "why": "The woman says the wireless microphone 'keeps cutting out' and the prize draw is about to be announced. Batteries were put in that morning; the problem is that they seem to be failing already."
+        },
+        {
+          "q": "Why does the man offer to stand in the middle of the stage?",
+          "opts": [
+            "The organizer will be stuck at the side of the stage.",
+            "He knows the names of the winners better than the organizer.",
+            "The old microphone works best in the middle of the stage.",
+            "The organizer has asked him to read out the winners."
+          ],
+          "skill": "inference",
+          "why": "The cable is too short, so the organizer would have to stand at the side and could not hold up the prizes as planned. The man solves this by holding them up himself while she reads the winners."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "coursework",
+      "context": "Listen to a conversation between two students after a history lecture.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Did you catch what Professor Halvorsen said at the end? About the city archive?" },
+        { "voice": "us_f2", "text": "No, I was packing up. What about it?" },
+        { "voice": "uk_m1", "text": "It's closing on Monday for a month. They're moving everything to the new building." },
+        { "voice": "us_f2", "text": "You're kidding. We were going to look at the old harbor photographs next Thursday. Our whole project's built around them." },
+        { "voice": "uk_m1", "text": "I know. So it's this Friday or nothing." },
+        { "voice": "us_f2", "text": "Friday's fine for me. Can you make it?" },
+        { "voice": "uk_m1", "text": "That's the problem. I work at the bike shop all day Friday, and I can't swap shifts this late." },
+        { "voice": "us_f2", "text": "Okay, then I'll go on my own and photograph whatever looks useful. You could start drafting the introduction while I'm there." },
+        { "voice": "uk_m1", "text": "Deal. And I'll email the archive tonight to ask whether they allow photography." }
+      ],
+      "questions": [
+        {
+          "q": "Why do the students need to change their plan?",
+          "opts": [
+            "The place they planned to visit will soon be closed.",
+            "Their professor has changed the topic of their project.",
+            "The photographs they wanted have been moved to a museum.",
+            "Their project is now due earlier than they expected."
+          ],
+          "skill": "detail",
+          "why": "The man reports that the archive 'is closing on Monday for a month' for a move, so their visit next Thursday is impossible. The documents are moving to a new building, not a museum."
+        },
+        {
+          "q": "What does the man agree to do?",
+          "opts": [
+            "Begin writing part of the project while the woman is out",
+            "Swap his Friday shift so that he can visit the archive",
+            "Photograph the harbor pictures before the archive closes",
+            "Ask the professor for more time to finish the project"
+          ],
+          "skill": "detail",
+          "why": "The woman suggests he could start 'drafting the introduction' while she is at the archive, and he says 'Deal'. He says he cannot swap shifts, and he will email the archive, not the professor."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student clubs",
+      "context": "Listen to the president of a hiking club speaking at a club meeting.",
+      "voice": "au_f1",
+      "text": "Okay, before we start, one quick thing. As some of you have noticed, the website we use to book places on club trips has been down since Tuesday, and the company says it could take another week to fix. So for Saturday's trip to Mirror Lake, please don't keep trying to book online. Instead, put your name on the sign-up sheet that's going around the room now. If you can't stay until the end tonight, text Amara, our secretary, and she'll add you. You'll pay in cash on the bus, fifteen dollars as usual. Oh, and if you'd already paid online before the site went down, you're fine. You're on the list.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To explain how to sign up for a trip while a website is broken",
+            "To announce that the club has changed the destination of a trip",
+            "To ask members to help the company repair the club website",
+            "To inform members that the price of club trips has gone up"
+          ],
+          "skill": "purpose",
+          "why": "The president explains that the booking website is down and tells members to use the sign-up sheet, or text the secretary, instead. The price is 'fifteen dollars as usual', and the destination is not changed."
+        },
+        {
+          "q": "What should a member who has to leave the meeting early do to join the trip?",
+          "opts": [
+            "Send a text message to the club secretary",
+            "Keep trying to book a place on the website",
+            "Pay fifteen dollars in cash before leaving",
+            "Ask another member to sign the sheet later"
+          ],
+          "skill": "detail",
+          "why": "The president says, 'If you can't stay until the end tonight, text Amara, our secretary, and she'll add you.' Payment happens on the bus, and members are told to stop trying online."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "conferences",
+      "context": "Listen to an organizer speaking at the opening session of a conference.",
+      "voice": "us_m1",
+      "text": "Good morning, everyone, and welcome to the regional conference on water management. Before we begin, there's one change from previous years. Because late arrivals interrupted so many talks last time, the doors to each session room will now close ten minutes after the session begins, and our volunteers won't let anyone in after that. The one exception is this main hall. It's large enough that you can slip in at the back without disturbing anyone, so the keynote talks and the closing panel stay open throughout. And if you do miss the start of a smaller session, don't worry too much. All the slides will be posted on the conference app by the end of each day.",
+      "questions": [
+        {
+          "q": "Why have the organizers introduced the new rule?",
+          "opts": [
+            "People coming in late disturbed speakers at the last conference.",
+            "The smaller session rooms do not have enough seats for everyone.",
+            "Volunteers had trouble checking tickets at the doors last year.",
+            "Several speakers asked to finish their talks earlier than planned."
+          ],
+          "skill": "detail",
+          "why": "The organizer says the doors will close 'because late arrivals interrupted so many talks last time'. Seating and ticket checks are not mentioned."
+        },
+        {
+          "q": "What can be inferred about a participant who arrives twenty minutes late to the closing panel?",
+          "opts": [
+            "The participant will still be allowed to enter.",
+            "The participant will have to wait outside until a break.",
+            "The participant will be sent to a smaller session room.",
+            "The participant will be able to watch only the slides."
+          ],
+          "skill": "inference",
+          "why": "The closing panel takes place in the main hall, the one exception to the rule, where people 'can slip in at the back' and sessions 'stay open throughout'. The slides are a fallback for smaller sessions."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus news",
+      "context": "Listen to a bulletin on a campus radio station.",
+      "voice": "us_f2",
+      "text": "You're listening to Campus Radio, and here's your afternoon update. First, a correction. In this morning's bulletin, we said that the student art exhibition would open on Thursday in the Fine Arts Gallery. That was wrong on both counts, and we apologize. The exhibition actually opens tomorrow, Wednesday, and because the gallery roof is being repaired, it'll be in the lobby of the Sullivan Library instead. What we did get right is that it's free, and that the artists will be there on the opening evening from six to eight to talk about their work. The exhibition runs until the end of the month.",
+      "questions": [
+        {
+          "q": "Why does the speaker mention this morning's bulletin?",
+          "opts": [
+            "It gave the wrong day and place for an event.",
+            "It failed to mention that the exhibition is free.",
+            "It announced that the gallery roof had been repaired.",
+            "It said the artists would not attend the opening."
+          ],
+          "skill": "purpose",
+          "why": "The speaker says the earlier report 'was wrong on both counts': the exhibition opens on Wednesday, not Thursday, and in the library lobby, not the gallery. The free entry was reported correctly."
+        },
+        {
+          "q": "Why has the location of the exhibition changed?",
+          "opts": [
+            "Work is being done on part of the gallery building.",
+            "The library lobby has more space for visitors.",
+            "The artists asked to show their work in the library.",
+            "The gallery is hosting a different exhibition."
+          ],
+          "skill": "detail",
+          "why": "The exhibition moves to the library 'because the gallery roof is being repaired'. The other reasons are not given."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "ecology", "title": "The Stone at the Top of the Arch",
+      "context": "Listen to part of a talk in an ecology class.",
+      "voice": "au_m1",
+      "text": "Okay, so today's term is keystone species. Where does the name come from? Picture a stone arch. Right at the top there's one wedge-shaped stone, the keystone, and if you pull it out, the whole arch falls down. Ecologists borrowed that image for species whose removal makes a community fall apart. The idea really goes back to an ecologist named Robert Paine, who studied rocky shores in Washington State in the nineteen sixties. What Paine did was pretty simple. On one stretch of shore, he kept removing a particular kind of starfish, a predator, and on another stretch he left the starfish alone. Now, you might expect that getting rid of a predator would help the animals it eats. And sure enough, mussels did well. Too well, in fact. Without starfish eating them, the mussels spread across the rocks and crowded out almost everything else, barnacles, seaweeds, snails. The number of species in his test area dropped sharply. So, the starfish wasn't important because there were lots of them. There weren't. It mattered because of what it did, keeping one strong competitor in check so that others had room. That's the point I want you to take away. A keystone species has an effect far out of proportion to how common it is. Which, by the way, is why a conservation plan that just counts animals can miss what really matters.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What a keystone species is and how an experiment revealed one",
+            "Why starfish are the most common predators on rocky shores",
+            "How mussels compete with barnacles for food on rocky coasts",
+            "Why ecologists prefer to study shores rather than forests"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the term, describes Paine's starfish experiment and draws the general lesson. He stresses that the starfish was not common, and mussels and barnacles appear only as part of the example."
+        },
+        {
+          "q": "Why does the professor describe a stone arch?",
+          "opts": [
+            "To explain where the name of the idea comes from",
+            "To show how starfish attach themselves to rocks",
+            "To describe the shape of the shore that Paine studied",
+            "To compare the strength of mussel shells with stone"
+          ],
+          "skill": "function",
+          "why": "He asks where the name comes from and then describes the keystone, whose removal makes an arch fall down, saying ecologists 'borrowed that image'."
+        },
+        {
+          "q": "According to the professor, what happened where the starfish were removed?",
+          "opts": [
+            "One type of animal took over and the variety of life fell.",
+            "The mussels were eaten by other predators instead.",
+            "The number of species grew because a predator was gone.",
+            "The barnacles and snails moved to the other stretch of shore."
+          ],
+          "skill": "detail",
+          "why": "The mussels 'spread across the rocks and crowded out almost everything else', and the number of species 'dropped sharply'. This is the opposite of what one might first expect."
+        },
+        {
+          "q": "What does the professor imply about conservation plans that only count animals?",
+          "opts": [
+            "They may overlook a species that is rare but very influential.",
+            "They usually give too much attention to predators like starfish.",
+            "They are the most reliable way to protect rocky shore habitats.",
+            "They were first developed by Paine in the nineteen sixties."
+          ],
+          "skill": "inference",
+          "why": "Since a keystone species has an effect 'far out of proportion to how common it is', a plan based on numbers alone could miss it. He does not say such plans favor predators or come from Paine."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "architecture", "title": "New Lives for Old Factories",
+      "context": "Listen to part of a talk in an architecture class.",
+      "voice": "uk_f1",
+      "text": "Right, today I want to talk about adaptive reuse, which simply means giving an old building a new purpose rather than knocking it down. And factories, it turns out, are some of the best candidates. Why? Well, think about what a nineteenth or early twentieth century factory had to do. It had to hold heavy machinery, so the floors are enormously strong. It needed space for production lines, so you get wide, open floors with few internal walls. And before electric lighting was cheap, it relied on daylight, so the windows are huge. Strong floors, open space, lots of light. That's exactly what you want for offices, apartments or galleries. A famous example is the old Fiat factory in Turin, called Lingotto. It's now a conference center, with shops and a hotel, and the architects kept the test track on the roof, where new cars used to be driven. People come just to see it. Now, I don't want to make this sound easy. Old industrial sites often have polluted soil, and those deep floors can be dark in the middle, even with big windows. Sorry, I should say dark in the middle of the building, away from the walls. But there's a strong environmental argument too. A huge amount of energy went into making the original steel and concrete. Demolish the building, and that's simply thrown away.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why old factories are well suited to being given new uses",
+            "How factories were designed to make the best use of electricity",
+            "Why car manufacturers built test tracks on their factory roofs",
+            "How architects clean up polluted soil at industrial sites"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines adaptive reuse and explains which features make factories good candidates, mentioning problems and an environmental benefit. The test track and polluted soil are only details."
+        },
+        {
+          "q": "According to the professor, why do old factories have very large windows?",
+          "opts": [
+            "They were built to rely on natural light.",
+            "They needed to let heat escape from machines.",
+            "They were designed to impress visitors.",
+            "They made the heavy floors easier to support."
+          ],
+          "skill": "detail",
+          "why": "She says that 'before electric lighting was cheap, it relied on daylight, so the windows are huge'."
+        },
+        {
+          "q": "Why does the professor mention the test track on the roof of the Lingotto building?",
+          "opts": [
+            "To show that an unusual original feature can attract visitors",
+            "To show that old factories were often unsafe for workers",
+            "To explain why the building could not be turned into homes",
+            "To suggest that the factory still produces cars today"
+          ],
+          "skill": "function",
+          "why": "She says the architects kept the track and that 'people come just to see it', so a feature from the factory's past became an attraction. Nothing suggests that cars are still made there."
+        },
+        {
+          "q": "What is the professor's attitude toward adaptive reuse of factories?",
+          "opts": [
+            "She favors it while admitting it has real difficulties.",
+            "She thinks its problems usually outweigh its benefits.",
+            "She believes it should replace all new construction.",
+            "She doubts that it saves any energy in the long run."
+          ],
+          "skill": "attitude",
+          "why": "She praises factories as 'some of the best candidates', but says 'I don't want to make this sound easy' and names polluted soil and dark interiors, before adding 'a strong environmental argument'. Her view is positive but realistic."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "campus services",
+      "text": "Where can I print my essay on campus?",
+      "opts": ["There's a printer in the library.", "I printed mine last night.", "It's a very long essay.", "About ten pages, I think."],
+      "skill": "purpose",
+      "why": "The question asks for a place. Only the reply naming the library gives one. The others talk about the essay or the speaker's own printing."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "shopping",
+      "text": "When does the pharmacy close?",
+      "opts": ["At seven, I think.", "It's next to the bank.", "I closed the door.", "Yes, it's open today."],
+      "skill": "purpose",
+      "why": "'What time' asks for a time, and 'At seven' gives one. The others give a place or answer as if it were a yes or no question."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "everyday requests",
+      "text": "Would you like some help with those boxes?",
+      "opts": ["Yes, please. They're heavy.", "I bought them at the store.", "There are six of them.", "No, I like them a lot."],
+      "skill": "purpose",
+      "why": "This is an offer of help. 'Yes, please' accepts it and gives a reason. 'I like them' answers a different question."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classes",
+      "text": "Has the lecture started yet?",
+      "opts": ["Yes, about five minutes ago.", "It's in Room twelve.", "Professor Kim gives it.", "It's about chemistry."],
+      "skill": "purpose",
+      "why": "The speaker wants to know whether the lecture has begun. Only the first reply says when it started; the others give a place, a person or a subject."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "small talk",
+      "text": "I really like your new jacket.",
+      "opts": ["Thanks! I got it on sale.", "I'll bring it back tomorrow.", "Yes, it might rain later.", "You're welcome, anytime."],
+      "skill": "purpose",
+      "why": "The speaker gives a compliment, and the natural reply is to say thanks. 'You're welcome' is a reply to thanks, not to praise."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "transport",
+      "text": "How often does the campus shuttle come?",
+      "opts": ["Every fifteen minutes.", "It's the blue bus.", "It came yesterday.", "To the train station."],
+      "skill": "purpose",
+      "why": "'How often' asks about frequency. 'Every fifteen minutes' answers it; the others describe the bus, a past event or a destination."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "directions",
+      "text": "Could you tell me where the gym is?",
+      "opts": ["Sure, it's behind the library.", "I go there every day.", "It closes at nine.", "Yes, I could."],
+      "skill": "purpose",
+      "why": "This is a polite request for directions. The helpful reply gives the location. 'Yes, I could' answers the words literally but gives no information."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "making plans",
+      "text": "I missed my bus, so I'll be a bit late.",
+      "opts": ["No problem. We'll wait for you.", "The bus is painted red.", "It's a bit late now.", "I missed you too."],
+      "skill": "inference",
+      "why": "The speaker is warning that they will arrive late. A friendly reply says this is acceptable. The others repeat 'bus', 'late' and 'missed' without responding."
+    },
+    {
+      "type": "conversation", "topic": "office hours",
+      "context": "Listen to a conversation between a student and her professor during office hours.",
+      "turns": [
+        { "voice": "us_f1", "text": "Professor Mensah, I wanted to ask about the final project. Is it better to write the essay or do the poster?" },
+        { "voice": "uk_m1", "text": "Both get the same grade, so it depends on you. What are you good at?" },
+        { "voice": "us_f1", "text": "I think I write well, but I'm nervous about speaking in front of people." },
+        { "voice": "uk_m1", "text": "With the poster, you stand next to it for an hour and answer questions. It's not a speech, though. People just come and chat." },
+        { "voice": "us_f1", "text": "Oh, that sounds less scary. And the essay?" },
+        { "voice": "uk_m1", "text": "The essay is three thousand words. It takes longer, but you can work on it at home." },
+        { "voice": "us_f1", "text": "Hmm. I want to get better at speaking, actually. Maybe the poster is good practice." },
+        { "voice": "uk_m1", "text": "I think so. Send me your poster idea by Friday." }
+      ],
+      "questions": [
+        {
+          "q": "What does the student want to know?",
+          "opts": [
+            "Which of two kinds of final project she should choose",
+            "How many words her final essay needs to have",
+            "Whether the poster will get a higher grade",
+            "When she has to give a speech in class"
+          ],
+          "skill": "main_idea",
+          "why": "She asks whether it is better to write the essay or do the poster. The professor says both get the same grade."
+        },
+        {
+          "q": "Why does the student decide on the poster?",
+          "opts": [
+            "She wants to improve her speaking skills.",
+            "She does not have time to write an essay.",
+            "She thinks posters are easier to make.",
+            "She cannot work on projects at home."
+          ],
+          "skill": "detail",
+          "why": "She says, 'I want to get better at speaking,' so the poster is 'good practice'. Time and working at home are not her reasons."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "lost property",
+      "context": "Listen to a conversation between a student and a campus security officer.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi. I think I left my headphones in Lecture Hall B this morning, and now the room's locked." },
+        { "voice": "us_f2", "text": "Okay. What do they look like?" },
+        { "voice": "au_m1", "text": "They're black, in a gray case. My initials are on the case, T and R." },
+        { "voice": "us_f2", "text": "Let me check the lost property book. Hmm, someone brought in some headphones at lunchtime." },
+        { "voice": "au_m1", "text": "Oh, great. Can I take them now?" },
+        { "voice": "us_f2", "text": "They're in our office across the street. I can't leave the desk, but my colleague is there until five." },
+        { "voice": "au_m1", "text": "Do I need anything?" },
+        { "voice": "us_f2", "text": "Bring your student card, and tell her what's written on the case." },
+        { "voice": "au_m1", "text": "Okay, I'll go right now. Thanks a lot." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student talk to the officer?",
+          "opts": [
+            "He left something in a room that is now locked.",
+            "He wants to report that his case was stolen.",
+            "He needs a key to open his lecture hall.",
+            "He found headphones that belong to someone else."
+          ],
+          "skill": "main_idea",
+          "why": "He says he left his headphones in Lecture Hall B and 'now the room's locked'. He did not find someone else's headphones or report a theft."
+        },
+        {
+          "q": "What will the student do next?",
+          "opts": [
+            "Go to the security office across the street",
+            "Wait at the desk until five o'clock",
+            "Write his initials in the lost property book",
+            "Go back to Lecture Hall B with the officer"
+          ],
+          "skill": "prediction",
+          "why": "The headphones are 'in our office across the street', and he says, 'I'll go right now.' The officer cannot leave the desk."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "residence life",
+      "context": "Listen to an announcement in a student residence hall.",
+      "voice": "us_m2",
+      "text": "Good evening, residents. This is a message from the hall office. Exams start next Monday, so from this Sunday, quiet hours will begin at ten p.m. instead of eleven. That means no music and no loud talking in rooms or hallways after ten. There is one exception. The study lounge on the ground floor will stay open for group study until midnight, so you can talk quietly there. The new hours will end when exams finish. Thank you, and good luck with your studying.",
+      "questions": [
+        {
+          "q": "What change is being announced?",
+          "opts": [
+            "Quiet hours will start one hour earlier.",
+            "Exams will start on Sunday this year.",
+            "The study lounge will close at ten p.m.",
+            "Music will be banned in the hall all day."
+          ],
+          "skill": "main_idea",
+          "why": "From Sunday, quiet hours will begin 'at ten p.m. instead of eleven'. The study lounge stays open until midnight, and exams start on Monday."
+        },
+        {
+          "q": "Where can students study together after ten p.m.?",
+          "opts": [
+            "In the ground floor study lounge",
+            "In the hallways near their rooms",
+            "In the hall office",
+            "In their own rooms"
+          ],
+          "skill": "detail",
+          "why": "The exception is the ground floor study lounge, which stays open 'for group study until midnight'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "bookstore",
+      "context": "Listen to an announcement in a campus bookstore.",
+      "voice": "au_m1",
+      "text": "Hello, shoppers. Here's some good news for anyone who loves mystery novels. Next Thursday evening at seven, the writer Grace Adeyemi will be here in the store to read from her new book and answer questions. Entry is free, but we only have forty seats, so you'll need a ticket. You can pick one up at any till today. There's a limit of two tickets per person. And everyone who comes will get ten percent off her books on the night.",
+      "questions": [
+        {
+          "q": "Why do people need a ticket for the event?",
+          "opts": [
+            "There are only a small number of seats.",
+            "The tickets show that people paid to enter.",
+            "Only students may come to the reading.",
+            "The writer wants to know who is coming."
+          ],
+          "skill": "detail",
+          "why": "Entry is free, 'but we only have forty seats, so you'll need a ticket'. The tickets control numbers; they are not paid for."
+        },
+        {
+          "q": "What will people who attend the event receive?",
+          "opts": [
+            "A discount on the writer's books",
+            "A free copy of the new book",
+            "Two tickets for a friend",
+            "A signed photo of the writer"
+          ],
+          "skill": "detail",
+          "why": "The speaker says everyone who comes 'will get ten percent off her books on the night'. Two tickets is the limit per person, not a gift."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "library",
+      "text": "I wouldn't count on the library being open over the long weekend.",
+      "opts": ["Then I'd better borrow what I need today.", "I counted all of them last weekend.", "The weekend felt longer than usual.", "Fine, I'll count on you instead."],
+      "skill": "inference",
+      "why": "'I wouldn't count on...' is a warning that the library will probably be closed. The sensible reply plans around that. The others misread 'count' or 'long weekend'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "exams",
+      "text": "Talk about cutting it close. The exam begins in about ninety seconds!",
+      "opts": ["I know. My train was stuck outside the station.", "Let's talk about the exam after lunch, then.", "It's close to the science building, isn't it?", "I cut it out of the newspaper this morning."],
+      "skill": "inference",
+      "why": "'Cutting it close' means leaving almost no time. The listener has arrived just before the exam, and the fitting reply explains the delay. The others take 'talk', 'cut' and 'close' literally."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "housing",
+      "text": "You couldn't have picked a worse day to move flats.",
+      "opts": ["Tell me about it. Who expected a storm?", "Thanks, I chose the color myself.", "The flat's on a very quiet street.", "I'll move it somewhere better, then."],
+      "skill": "inference",
+      "why": "The speaker means the day is extremely bad for moving. 'Tell me about it' strongly agrees, and the reply names the reason. 'Thanks' wrongly treats the remark as praise."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "course selection",
+      "text": "I'm on the fence about signing up for the advanced seminar.",
+      "opts": ["What's holding you back?", "The fence went up last week.", "I signed it on the back.", "Sure, I'll sit there too."],
+      "skill": "inference",
+      "why": "'On the fence' means undecided. Asking what is stopping the speaker invites them to talk through the decision. The others take 'fence' and 'signing' literally."
+    },
+    {
+      "type": "conversation", "topic": "deadlines",
+      "context": "Listen to a conversation between two students in a study group.",
+      "turns": [
+        { "voice": "us_m1", "text": "So if we split the data analysis tonight, we can write the discussion over the weekend and still hand it in next Friday." },
+        { "voice": "au_f1", "text": "Next Friday? Hang on. Have you looked at the course page since Monday?" },
+        { "voice": "us_m1", "text": "Not since the start of term, no. Why?" },
+        { "voice": "au_f1", "text": "Doctor Feld moved the lab report forward. She wants it before the midterm, so it's due this Friday at noon." },
+        { "voice": "us_m1", "text": "This Friday? That's three days. There's no way we can do the whole thing properly." },
+        { "voice": "au_f1", "text": "Well, it's not quite as bad as it sounds. She also cut the length to four pages, and the discussion only needs to cover the first experiment." },
+        { "voice": "us_m1", "text": "Okay, that takes some of the sting out of it. So what, analysis tonight and write tomorrow?" },
+        { "voice": "au_f1", "text": "Exactly. And from now on, maybe check the page once in a while." },
+        { "voice": "us_m1", "text": "Point taken." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the man surprised?",
+          "opts": [
+            "The report must be submitted a week earlier than he thought.",
+            "Their professor has decided to cancel the second experiment.",
+            "The midterm exam has been moved to the coming Friday.",
+            "The woman has already finished the data analysis herself."
+          ],
+          "skill": "detail",
+          "why": "He plans to hand the report in 'next Friday', but the woman tells him it is now 'due this Friday at noon'. The midterm itself was not moved, and the second experiment is only left out of the discussion."
+        },
+        {
+          "q": "What does the woman imply when she says, \"maybe check the page once in a while\"?",
+          "opts": [
+            "The man could have known about the change himself.",
+            "The professor may change the deadline yet again.",
+            "The course page has been very hard to open lately.",
+            "She will no longer tell him about course updates."
+          ],
+          "skill": "inference",
+          "why": "The man admits he has not looked at the course page since the start of term, where the change was posted. Her remark is a gentle criticism that he would have seen it. His reply, 'Point taken', accepts this."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between a student and an exchange program coordinator.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, Mister Whitfield. I'm applying for the exchange in Melbourne, and I've hit a snag. One of my professors still hasn't sent her reference letter." },
+        { "voice": "uk_m1", "text": "And the deadline's Wednesday. I see. What are you hoping I can do?" },
+        { "voice": "us_f2", "text": "Could you possibly accept the letter a few days late? She's away at a conference until Sunday." },
+        { "voice": "uk_m1", "text": "I can, but there are strings attached. Everything else, your essay, transcript and forms, still has to be in by Wednesday. No exceptions there." },
+        { "voice": "us_f2", "text": "That's no problem. It's all nearly done." },
+        { "voice": "uk_m1", "text": "And the letter has to come straight from her, by noon on Monday. If it's later than that, I can't pass your file to the selection panel." },
+        { "voice": "us_f2", "text": "Understood. I'll email her tonight so she knows." },
+        { "voice": "uk_m1", "text": "One more thing. Late files miss the first round of housing offers, so you might end up further from campus." },
+        { "voice": "us_f2", "text": "I can live with that, as long as I get in." }
+      ],
+      "questions": [
+        {
+          "q": "What is one condition the coordinator sets?",
+          "opts": [
+            "The other parts of the application must arrive on time.",
+            "The student must find a different professor to write a letter.",
+            "The student must deliver the letter to him in person.",
+            "The professor must contact the selection panel directly."
+          ],
+          "skill": "detail",
+          "why": "He says that the essay, transcript and forms 'still has to be in by Wednesday. No exceptions there.' The letter must come straight from the professor to him, not to the panel or through the student."
+        },
+        {
+          "q": "What can be inferred about the student's priorities?",
+          "opts": [
+            "Being accepted matters more to her than where she lives.",
+            "She would rather wait a year than live far from campus.",
+            "She is more worried about her essay than the letter.",
+            "She hopes to be given housing before other students."
+          ],
+          "skill": "inference",
+          "why": "When told she may miss the first round of housing offers and live further away, she says, 'I can live with that, as long as I get in.' Admission is what matters most to her."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "education", "title": "What Is a Library For?",
+      "context": "Listen to part of a talk in an education class.",
+      "voice": "us_f1",
+      "text": "So, if you walked into a university library forty years ago, what would you have found? Mostly shelves. Rows and rows of them, with a few tables squeezed in between. The building was designed around storing books, and the people were, frankly, an afterthought. Walk into a lot of libraries today and the balance has flipped. Shelves have been moved to compact storage or off site, and the space has been handed over to group rooms, whiteboard walls, cafes, even workshops with three dimensional printers. Planners often call it a learning commons. Now, one thing designers have learned is that students don't want just one kind of space. They want to choose. So many libraries now set up zones: a lively ground floor where talking is fine, and silent floors higher up. And interestingly, plenty of students who could study alone at home choose the silent floor anyway. There's something about working alongside other people who are concentrating that keeps you on task. I'd call it being alone together. That said, and here's where I'm a bit of a skeptic, I think some libraries have gone too far. When the books disappear from view, you lose the chance discovery, the book you weren't looking for sitting next to the one you were. A search engine is great at finding what you ask for. It's not so great at showing you what you didn't know to ask.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How libraries have shifted from storing books to supporting learners",
+            "Why students now prefer to study at home rather than in libraries",
+            "How search engines have replaced librarians in universities",
+            "Why the number of books printed each year has fallen sharply"
+          ],
+          "skill": "main_idea",
+          "why": "The professor describes the move from buildings 'designed around storing books' to learning commons built for people, then discusses zones and a possible cost. She says many students choose the library even when they could study at home."
+        },
+        {
+          "q": "According to the professor, why do libraries create different zones?",
+          "opts": [
+            "Students want to choose the kind of space that suits them.",
+            "Silent floors are cheaper to run than lively ones.",
+            "Group rooms take up less room than bookshelves do.",
+            "Cafes have to be kept apart from the book collection."
+          ],
+          "skill": "detail",
+          "why": "She says designers have learned that 'students don't want just one kind of space. They want to choose,' which is why there are lively and silent zones."
+        },
+        {
+          "q": "Why does the professor use the phrase \"alone together\"?",
+          "opts": [
+            "To describe studying quietly among others who are also focused",
+            "To criticize students who refuse to work in groups",
+            "To explain why group rooms are usually left empty",
+            "To show that students feel lonely in silent areas"
+          ],
+          "skill": "function",
+          "why": "The phrase sums up her point that working 'alongside other people who are concentrating' helps students stay on task, even though each is working individually."
+        },
+        {
+          "q": "What is the professor's attitude toward removing books from view?",
+          "opts": [
+            "She worries that it reduces the chance of unexpected discoveries.",
+            "She thinks it is necessary to make room for students.",
+            "She believes search engines make shelves pointless.",
+            "She has no strong opinion on the question."
+          ],
+          "skill": "attitude",
+          "why": "She calls herself 'a bit of a skeptic' and says some libraries 'have gone too far', because without visible shelves 'you lose the chance discovery'. A search engine, she says, cannot show you what you did not know to ask."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "business and marketing", "title": "Why We Trust a Friend's Advice",
+      "context": "Listen to part of a talk in a marketing class.",
+      "voice": "uk_m1",
+      "text": "Let's move on to word-of-mouth marketing, which is, in a sense, the oldest form of advertising there is. A friend tells you about a great little bakery, and on Saturday you go. Why is that so powerful? Mainly because of trust. When a company praises its own bread, you know it's trying to sell you something. When your friend praises it, you assume she gains nothing, so you take her more seriously. She also knows your tastes, which no billboard does. Now, businesses obviously want to harness this. The classic tool is the referral program. Recommend us to a friend, and you both get a discount. And these can work very well. But notice the risk. The moment the person listening realizes the recommender is being rewarded, the recommendation starts to look a bit like an advertisement again. The very thing that made it valuable, the lack of a motive, is weakened. So the smart approach, I'd argue, is to give people something worth talking about first, and only then make sharing easy. A bakery that puts a free sample in every bag isn't paying anyone to talk. It's simply giving them a story to tell. Oh, and one practical point for those of you heading into industry. In many countries, if you pay people to promote your product online, the law requires them to say so. So hiding the reward isn't really an option anyway.",
+      "questions": [
+        {
+          "q": "According to the professor, why is a friend's recommendation so persuasive?",
+          "opts": [
+            "People assume the friend has nothing to gain from it.",
+            "Friends usually know more about products than companies.",
+            "Friends tend to recommend only the cheapest products.",
+            "People hear a friend's advice more often than adverts."
+          ],
+          "skill": "detail",
+          "why": "He says the main reason is trust: 'you assume she gains nothing, so you take her more seriously'. He also mentions that a friend knows your tastes, but not that friends know more about products."
+        },
+        {
+          "q": "What problem with referral programs does the professor point out?",
+          "opts": [
+            "Rewards can make a recommendation seem less sincere.",
+            "Discounts usually cost companies more than they earn.",
+            "Customers rarely remember to pass the offer to friends.",
+            "Friends who receive discounts stop buying at full price."
+          ],
+          "skill": "inference",
+          "why": "Once the listener realizes the recommender is rewarded, 'the recommendation starts to look a bit like an advertisement again', weakening 'the lack of a motive'. He says referral programs 'can work very well', so cost is not his point."
+        },
+        {
+          "q": "Why does the professor mention a bakery that puts a free sample in every bag?",
+          "opts": [
+            "To illustrate encouraging conversation without paying for it",
+            "To show how referral discounts should be calculated",
+            "To argue that small shops cannot afford advertising",
+            "To prove that free samples always increase sales"
+          ],
+          "skill": "function",
+          "why": "The bakery 'isn't paying anyone to talk. It's simply giving them a story to tell', which illustrates his advice to give people something worth talking about first."
+        },
+        {
+          "q": "What does the professor say about paying people to promote a product online?",
+          "opts": [
+            "In many places, the payment has to be made known.",
+            "It is forbidden by law in most countries.",
+            "It works better than any referral program.",
+            "It is the oldest form of advertising there is."
+          ],
+          "skill": "detail",
+          "why": "He says that in many countries 'the law requires them to say so', so the reward cannot be hidden. He does not say the practice is banned."
+        }
+      ]
+    }
+  ]
+}

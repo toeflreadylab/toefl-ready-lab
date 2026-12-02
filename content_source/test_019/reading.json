@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "geography",
+      "text": "Canals are artificial waterways built for transport, irrigation or drainage. Unlike rivers, they [can] follow almost any route, but they must be kept [nearly] level, [because] water will otherwise drain [away]. Where the ground [rises], engineers build locks, which are chambers with gates [at] both ends. Water is let in or out [until] its level matches the next section, [allowing] boats to climb a hill in a [series] of steps. The Suez Canal, by contrast, [needs] no locks, because the seas it links lie at about the same level.",
+      "why": [
+        "Modal verb before the base form 'follow'; canals are able to take almost any route.",
+        "Adverb before 'level': canals cannot be perfectly flat, but almost.",
+        "Conjunction giving the reason that canals must be kept level.",
+        "Phrasal verb 'drain away': the water would run off.",
+        "Present-tense verb for 'the ground'; land that goes up requires locks.",
+        "Preposition in the fixed phrase 'at both ends'.",
+        "Time conjunction: water flows in or out up to the moment the levels match.",
+        "Participle clause showing the result: the process lets boats climb.",
+        "'A series of steps' is the collocation for a sequence of stages.",
+        "Singular verb for 'the Suez Canal', followed by an object: it requires no locks."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "children's literature",
+      "text": "For centuries, most books written for children were designed to teach rather than to entertain. Early titles [offered] lessons in manners, spelling [and] good behavior, and their stories [often] ended with a warning about [what] happened to disobedient boys and girls. During the nineteenth century, [however], writers began to [treat] childhood imagination [with] respect. Lewis Carroll's Alice's Adventures in Wonderland, [published] in 1865, made fun [of] the very idea of a moral lesson, and its success [showed] that young readers could enjoy pure fantasy.",
+      "why": [
+        "Past-tense verb for 'early titles', taking 'lessons' as its object.",
+        "Conjunction joining the last item of the list: manners, spelling and good behavior.",
+        "Frequency adverb between the subject and the verb 'ended'.",
+        "Pronoun introducing a noun clause: a warning about the thing that happened.",
+        "Linking adverb signalling a contrast with the instructive books just described.",
+        "'Treat something with respect' is a fixed pattern.",
+        "Preposition in 'with respect', completing the pattern begun by 'treat'.",
+        "Past participle in a reduced passive clause giving the book's date of release.",
+        "'Make fun of' is a fixed phrasal expression meaning 'mock'.",
+        "Past-tense verb followed by a 'that' clause: the success proved something."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "student housing",
+      "title": "Notice posted beside the lift in Calder House",
+      "body": "# Rooftop Terrace: New Rules from 1 October\nFollowing complaints from residents on the sixth floor, directly below the terrace, these rules now apply.\n- The terrace is open from 8 a.m. to 10 p.m. The door locks automatically at 10 p.m.\n- Groups of more than six must book through the front desk at least two days in advance.\n- Glass bottles and portable speakers are no longer permitted.\n- Barbecues may be used only in the marked area beside the water tap.\nResidents who break these rules may lose terrace access for the rest of the term. Questions? Ask Tomasz at the front desk.",
+      "questions": [
+        {
+          "q": "Why have the new rules been introduced?",
+          "opts": [
+            "People living under the terrace were unhappy.",
+            "The automatic door on the terrace was damaged.",
+            "Too many large groups had been booking the terrace.",
+            "A barbecue had caused damage to part of the roof."
+          ],
+          "skill": "purpose",
+          "why": "The rules follow 'complaints from residents on the sixth floor, directly below the terrace'. Booking is a new requirement, not the cause, and no damage is mentioned."
+        },
+        {
+          "q": "A resident wants to celebrate her birthday on the terrace with ten friends on Saturday evening. What must she do?",
+          "opts": [
+            "Arrange it at the front desk by Thursday",
+            "Make sure everyone has left the roof by 8 p.m.",
+            "Ask Tomasz to keep the door unlocked after 10 p.m.",
+            "Pay a deposit to the front desk on the day itself"
+          ],
+          "skill": "detail",
+          "why": "A group of eleven is 'more than six', so it must be booked at the front desk 'at least two days in advance', which means by Thursday for a Saturday event. The terrace is open until 10 p.m., and no deposit is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "library services",
+      "title": "Notice on the door of the library makerspace",
+      "body": "# Hargreave Library Makerspace: Updated Rules\nFrom Monday 15 January, the following changes take effect.\n- **Safety induction:** Everyone must complete the 30-minute induction before using any machine, including students who used the space last year. Sessions run every Tuesday at noon.\n- **Bookings:** 3D printers must now be reserved through the library app. Weekday bookings are limited to three hours; longer prints may run overnight on Fridays only.\n- **Materials:** Plastic filament is no longer free. It costs 10 cents per gram and is added to your student account.\n- **Clean-up:** Leave your workstation as you found it. Unclaimed prints will be recycled after seven days.\nStaff are on duty 10 a.m.–6 p.m., Monday to Friday.",
+      "questions": [
+        {
+          "q": "What is true about students who used the makerspace last year?",
+          "opts": [
+            "They have to attend an induction session again.",
+            "They can book the printers without using the app.",
+            "They may keep using the filament free of charge.",
+            "They are allowed to run long prints on any weeknight."
+          ],
+          "skill": "detail",
+          "why": "The induction is required of everyone, 'including students who used the space last year'. The booking, filament and overnight rules apply to all users without exception."
+        },
+        {
+          "q": "A student needs to make a print that will take about seven hours. When can she run it?",
+          "opts": [
+            "Overnight, starting on a Friday",
+            "On any weekday, if staff are on duty",
+            "On Tuesday, right after the noon induction",
+            "During the weekend, when the space is quiet"
+          ],
+          "skill": "inference",
+          "why": "Weekday bookings are limited to three hours, and 'longer prints may run overnight on Fridays only'. A seven-hour print is therefore possible only on a Friday night."
+        },
+        {
+          "q": "What can be inferred about a finished print that stays in the makerspace for two weeks?",
+          "opts": [
+            "Its owner will no longer be able to collect it.",
+            "Its owner will be charged extra for each day of storage.",
+            "It will be moved to the staff desk until someone claims it.",
+            "It will be added to the owner's account at 10 cents per gram."
+          ],
+          "skill": "inference",
+          "why": "Unclaimed prints 'will be recycled after seven days', so after two weeks the print will be gone. The 10-cent charge is for the filament used, not for storage."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "linguistics",
+      "title": "Where New Words Come From",
+      "text": "Every year, dictionary editors add hundreds of words to their pages, yet very few of these are invented from nothing. Most new words are built from material that a language already possesses.\n\nThe most common method in English is compounding, in which two existing words are joined, as in \"sunscreen\" or \"laptop\". A related process, blending, fuses parts of words rather than whole ones: \"brunch\" combines breakfast and lunch, and \"smog\" merges smoke and fog. Speakers also shorten long words through clipping, which turned \"laboratory\" into \"lab\" and \"influenza\" into \"flu\". Sometimes a word simply takes on a new grammatical role without changing its form. People now \"email\" each other and \"bottle\" fruit, using nouns as verbs, a shift linguists call conversion.\n\nA less obvious process is back-formation. The verb \"edit\" appeared after the noun \"editor\", because speakers assumed that \"editor\" must have been formed from an earlier verb, in the same way that \"actor\" comes from \"act\". In other words, a mistaken analysis produced a perfectly useful word. Such cases show that word formation is not governed by dictionaries or teachers. It is driven by ordinary speakers, who constantly recombine familiar pieces to name new things and ideas.",
+      "questions": [
+        {
+          "q": "The word \"fuses\" in the passage is closest in meaning to",
+          "opts": [
+            "joins",
+            "shortens",
+            "borrows",
+            "replaces"
+          ],
+          "skill": "vocabulary",
+          "why": "Blending 'fuses parts of words', as when breakfast and lunch become 'brunch'. The parts are put together into one word, so 'fuses' means joins."
+        },
+        {
+          "q": "According to paragraph 2, how is blending different from compounding?",
+          "opts": [
+            "It combines pieces of words instead of complete words.",
+            "It joins two words taken from different languages.",
+            "It turns existing nouns into verbs without changing them.",
+            "It is the most frequent way of making new English words."
+          ],
+          "skill": "detail",
+          "why": "Compounding joins two existing words, while blending 'fuses parts of words rather than whole ones'. Turning nouns into verbs is conversion, and compounding, not blending, is called the most common method."
+        },
+        {
+          "q": "Why does the author mention the word \"actor\"?",
+          "opts": [
+            "To show the pattern that misled speakers about \"editor\"",
+            "To give another example of a word formed by clipping",
+            "To suggest that verbs are generally older than nouns",
+            "To prove that \"edit\" and \"act\" come from the same root"
+          ],
+          "skill": "function",
+          "why": "Speakers assumed 'editor' came from a verb 'in the same way that \"actor\" comes from \"act\"'. The familiar pair explains why people wrongly analyzed 'editor' and created 'edit'."
+        },
+        {
+          "q": "What does the author suggest about dictionaries?",
+          "opts": [
+            "They record new words rather than decide how words are made.",
+            "They add fewer new words every year than they once did.",
+            "They have helped to slow down the creation of new words.",
+            "They usually refuse to include words made by back-formation."
+          ],
+          "skill": "inference",
+          "why": "Editors add words every year, but the author states that word formation 'is not governed by dictionaries' and is 'driven by ordinary speakers'. Dictionaries therefore follow usage instead of controlling it."
+        },
+        {
+          "q": "Which statement best summarizes the passage?",
+          "opts": [
+            "Most new words are created by reshaping or combining existing material.",
+            "English borrows most of its new vocabulary from other languages.",
+            "Back-formation is the most important source of new English verbs.",
+            "Dictionary editors invent hundreds of words for speakers every year."
+          ],
+          "skill": "main_idea",
+          "why": "The passage opens by saying most new words 'are built from material that a language already possesses' and then describes compounding, blending, clipping, conversion and back-formation. Borrowing is not discussed, and editors add words rather than invent them."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geology",
+      "title": "Messages from Deep Inside the Earth",
+      "text": "When rock suddenly breaks along a fault, the energy released travels outward as seismic waves. Seismologists distinguish several types, and the differences between them are the key to much of what we know about the planet's interior.\n\nThe fastest are primary, or P, waves. They move by squeezing and stretching the material they pass through, much as a pulse travels along a stretched spring, and they can cross solids, liquids and gases alike. Secondary, or S, waves arrive later. They shake the ground from side to side, perpendicular to their direction of travel, and they cannot pass through liquids at all, since a liquid offers no resistance to this kind of sideways shearing. Last come surface waves, which travel along the outer layer of the crust. Although they are the slowest, they usually cause the greatest damage to buildings.\n\nBecause P and S waves travel at different speeds, the delay between their arrivals at a recording station reveals how far away the earthquake occurred. The same contrast has also exposed the structure of the deep Earth. Stations on the side of the planet opposite a large earthquake record P waves but no direct S waves, a pattern best explained if the outer core is molten.",
+      "questions": [
+        {
+          "q": "According to paragraph 2, how do P waves move through rock?",
+          "opts": [
+            "By compressing and stretching it in turn",
+            "By shaking it at right angles to their path",
+            "By rippling along the top layer of the crust",
+            "By pushing it sideways in a shearing motion"
+          ],
+          "skill": "detail",
+          "why": "P waves 'move by squeezing and stretching the material they pass through'. Side-to-side shearing describes S waves, and travel along the crust describes surface waves."
+        },
+        {
+          "q": "Why does the author mention a stretched spring?",
+          "opts": [
+            "To help readers picture the motion of P waves",
+            "To explain why S waves are unable to cross liquids",
+            "To show that P waves lose their energy very quickly",
+            "To compare the speed of P waves with that of S waves"
+          ],
+          "skill": "function",
+          "why": "The spring appears in the sentence describing how P waves squeeze and stretch material, 'much as a pulse travels along a stretched spring'. It is an everyday image of that motion, not a point about speed or liquids."
+        },
+        {
+          "q": "The word \"perpendicular\" in the passage is closest in meaning to",
+          "opts": [
+            "at right angles",
+            "in parallel",
+            "at equal speed",
+            "in reverse"
+          ],
+          "skill": "vocabulary",
+          "why": "S waves shake the ground 'from side to side' while moving forward, so the shaking crosses their direction of travel at right angles."
+        },
+        {
+          "q": "What can be inferred about a recording station that measures a long delay between the arrival of P and S waves?",
+          "opts": [
+            "It is a long way from where the earthquake started.",
+            "It is located directly above the molten outer core.",
+            "It has recorded surface waves before any other kind.",
+            "It lies on the same fault that caused the earthquake."
+          ],
+          "skill": "inference",
+          "why": "The delay between arrivals 'reveals how far away the earthquake occurred'. Because the faster P waves pull further ahead over distance, a long delay means a distant earthquake."
+        },
+        {
+          "q": "According to the passage, why does the absence of direct S waves on the far side of the planet suggest that the outer core is molten?",
+          "opts": [
+            "S waves cannot travel through liquid material.",
+            "S waves move too slowly to reach distant stations.",
+            "Molten rock turns S waves into faster P waves.",
+            "Surface waves absorb S waves near the planet's crust."
+          ],
+          "skill": "relationship",
+          "why": "Paragraph 2 states that S waves 'cannot pass through liquids at all'. If they fail to cross the core, the simplest explanation is that part of the core is liquid."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "computer science",
+      "text": "A strong password is one of the simplest ways to protect personal information online. Many people [choose] passwords that are easy [to] remember, such as a pet's [name] or a birthday, but these [are] also [easy] for others to guess. Experts now say that [length] matters more than strange symbols. A [phrase] of four or five unrelated words is [both] hard to crack and simple [to] recall. It is also important [never] to use the same password for several accounts.",
+      "why": [
+        "Plural verb for 'many people', taking 'passwords' as its object.",
+        "'Easy to remember': an adjective followed by an infinitive.",
+        "A pet's name is a typical example of an easy password.",
+        "Plural verb for 'these', linking them to the adjective that follows.",
+        "Repeats the idea of 'easy to remember', now from the attacker's side: easy to guess.",
+        "Contrasted with 'strange symbols': how long a password is matters most.",
+        "A group of words used together; it has four or five words.",
+        "'Both ... and' links the two qualities of the password.",
+        "'Simple to recall' mirrors 'hard to crack': adjective plus infinitive.",
+        "Negative adverb before the infinitive: do not reuse passwords at any time."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "student union",
+      "title": "Notice on the door of a practice room",
+      "body": "# Practice Rooms: New Booking Rules\nFrom next week, the three music practice rooms in the Student Union basement can only be used with a booking.\n- Book at the Union information desk or online.\n- Each student may book up to two hours a day.\n- Drum kits may be played only in Room C.\n- Please do not move the pianos.\nIf you are more than 15 minutes late, your booking will be given to someone else.",
+      "questions": [
+        {
+          "q": "What is the main change described in the notice?",
+          "opts": [
+            "Students now need to reserve a room before using it.",
+            "A third practice room has opened in the basement.",
+            "The rooms will be open for only two hours each day.",
+            "The pianos have been moved into Room C for drummers."
+          ],
+          "skill": "main_idea",
+          "why": "The notice says the rooms 'can only be used with a booking' from next week. Two hours is the limit for each student, not the opening time, and the pianos must not be moved."
+        },
+        {
+          "q": "A student arrives 20 minutes after her booking starts. What will probably happen?",
+          "opts": [
+            "The room may already belong to someone else.",
+            "She will have to pay a fee at the information desk.",
+            "She will be sent to Room C for the rest of the hour.",
+            "She can still use the room, but only until it closes."
+          ],
+          "skill": "inference",
+          "why": "Anyone 'more than 15 minutes late' loses the booking to someone else. Twenty minutes is past that limit. No fee is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "group project",
+      "title": "Group chat: Environmental Science poster",
+      "body": "Priya: Hi both! Our poster for Environmental Science is due Thursday. Can we meet tomorrow to put it together?\nMateo: Tomorrow I work until 4. Any time after that is fine.\nJun: I have a lab until 5, so 5:30?\nPriya: OK, 5:30 in the library. I'll book a group room.\nMateo: I still need to print the graphs, and the printer in our building is broken.\nJun: Use the one in the library. It's 10 cents a page.\nPriya: Great. Jun, can you bring a poster board? I already bought glue and markers.\nJun: Sure, I'll pick one up on my way.",
+      "questions": [
+        {
+          "q": "Why do the students agree to meet at 5:30?",
+          "opts": [
+            "It is after Mateo's work and Jun's lab.",
+            "The library group rooms open at that time.",
+            "Priya has a class that finishes at five.",
+            "Mateo has to print the graphs before then."
+          ],
+          "skill": "inference",
+          "why": "Mateo works until 4 and Jun has a lab until 5, so Jun suggests 5:30, when both are free. Nothing is said about the rooms' opening time or Priya's classes."
+        },
+        {
+          "q": "What problem does Mateo mention?",
+          "opts": [
+            "He cannot print in his own building.",
+            "He has lost the graphs for the poster.",
+            "He does not have the money to print.",
+            "He will finish work too late to meet."
+          ],
+          "skill": "detail",
+          "why": "Mateo says 'the printer in our building is broken'. Jun suggests the library printer instead. Mateo is free after 4, so the meeting time is not a problem for him."
+        },
+        {
+          "q": "What will Jun probably do before the meeting?",
+          "opts": [
+            "Buy a poster board",
+            "Book a group room",
+            "Buy glue and markers",
+            "Print the graphs"
+          ],
+          "skill": "prediction",
+          "why": "Priya asks Jun to bring a poster board, and he replies that he will 'pick one up' on his way. Priya is booking the room and has already bought the glue and markers."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "archaeology",
+      "text": "Bread may be older than farming. At a site in northeastern Jordan, archaeologists [discovered] charred crumbs of flatbread about 14,000 years [old], baked by hunter-gatherers [thousands] of years before crops were [first] cultivated. The bakers [appear] to have ground wild cereals [together] with plant roots, [mixed] the flour with water, and baked the dough [over] a fire. Because preparing [such] bread took so much effort, some researchers suggest it was a [special] food, and that the desire for it may have encouraged people to grow cereals.",
+      "why": [
+        "Past-tense verb for 'archaeologists', taking 'charred crumbs' as its object.",
+        "'Years old' expresses age after a number.",
+        "'Thousands of years' is the fixed expression for a long period.",
+        "Adverb before 'cultivated': the moment crops were grown for the very first time.",
+        "'Appear to have' + past participle expresses what the evidence suggests.",
+        "'Together with' means 'in combination with'.",
+        "Past-tense verb in a list of steps (ground, mixed, baked); flour is combined with water.",
+        "Preposition of position: dough is cooked above a fire.",
+        "Determiner referring back to the bread just described: bread of this kind.",
+        "Adjective before 'food'; the effort involved suggests the bread was not everyday food."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "technology",
+      "title": "An Accidental Oven",
+      "text": "Few household appliances owe as much to chance as the microwave oven. In the mid-1940s, Percy Spencer, an engineer at the American firm Raytheon, was working with magnetrons, the tubes that generate the microwaves used in radar. Standing near an active set, he noticed that a chocolate bar in his pocket had begun to melt. Rather than dismiss the incident, he placed popcorn kernels near the tube and watched them burst, and he soon proposed that the effect could be harnessed for cooking.\n\nThe explanation lies largely in water. Microwaves cause the water molecules in food to rotate rapidly back and forth, and this agitation is converted into heat. Contrary to a popular belief, the oven does not cook from the inside out; the waves penetrate only a few centimeters, and the center of a thick dish warms mainly by conduction from the outer layers.\n\nRaytheon's first commercial model, introduced in 1947, was taller than a person and cost thousands of dollars, so it was bought chiefly by restaurants and ships. Only two decades later, when a compact countertop version reached the market, did the appliance begin to appear in ordinary kitchens. What had started as an unexpected side effect of military equipment thus became a domestic convenience.",
+      "questions": [
+        {
+          "q": "Why does the author mention the popcorn kernels?",
+          "opts": [
+            "To show that Spencer tested his observation on purpose",
+            "To explain why it was risky to stand near radar tubes",
+            "To identify the first food sold for microwave cooking",
+            "To suggest that dry foods heat more quickly than chocolate"
+          ],
+          "skill": "function",
+          "why": "Instead of dismissing the melted chocolate, Spencer 'placed popcorn kernels near the tube and watched them burst'. The kernels show a deliberate experiment following up a chance event."
+        },
+        {
+          "q": "The word \"agitation\" in the passage is closest in meaning to",
+          "opts": [
+            "rapid motion",
+            "chemical change",
+            "gradual cooling",
+            "loss of moisture"
+          ],
+          "skill": "vocabulary",
+          "why": "The agitation is the molecules' rotating 'rapidly back and forth', which then becomes heat. It refers to quick, vigorous movement."
+        },
+        {
+          "q": "What can be inferred about a thick piece of meat heated in a microwave oven?",
+          "opts": [
+            "Its middle warms up later than its outer part.",
+            "Every part of it reaches the same heat at once.",
+            "Its center heats first and then warms the surface.",
+            "It cannot be heated at all unless water is added."
+          ],
+          "skill": "inference",
+          "why": "The waves 'penetrate only a few centimeters', and the center of a thick dish warms 'by conduction from the outer layers', so the inside heats after the outside. The passage calls cooking from the inside out a popular belief that is wrong."
+        },
+        {
+          "q": "According to the passage, why were the first microwave ovens bought mainly by businesses?",
+          "opts": [
+            "They were too big and expensive for most homes.",
+            "They could only cook food in very large amounts.",
+            "They were sold only to firms that worked with radar.",
+            "They were thought too dangerous for ordinary families."
+          ],
+          "skill": "detail",
+          "why": "The 1947 model 'was taller than a person and cost thousands of dollars, so it was bought chiefly by restaurants and ships'. Size and cost explain the buyers; safety and cooking quantity are not mentioned."
+        },
+        {
+          "q": "What is the author's main purpose in the passage?",
+          "opts": [
+            "To trace how a chance observation led to a familiar appliance",
+            "To argue that military research usually benefits ordinary households",
+            "To correct several common misunderstandings about how microwaves cook",
+            "To compare the size and price of early and modern microwave ovens"
+          ],
+          "skill": "purpose",
+          "why": "The passage moves from Spencer's accidental discovery through the science of microwave heating to the oven's arrival in homes. Only one misconception is corrected, and no general claim about military research is made."
+        }
+      ]
+    }
+  ]
+}

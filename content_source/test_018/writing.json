@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Did you manage to get tickets for the concert?",
+      "pre": "Yes, but", "chunks": ["only after", "waiting", "in line", "for two hours"], "post": ".",
+      "extra": ["waited"],
+      "alt": [["only after", "waiting", "for two hours", "in line"]],
+      "sentence": "Yes, but only after waiting in line for two hours.",
+      "focus": "preposition + gerund",
+      "why": "After the preposition 'after', the verb takes the -ing form (waiting), so the past form 'waited' cannot be used. The place phrase 'in line' comes before the length of time."
+    },
+    {
+      "prompt": "Where should I put these boxes?",
+      "pre": "Could you", "chunks": ["leave them", "next to", "the door", "that leads", "to the garden"], "post": "?",
+      "sentence": "Could you leave them next to the door that leads to the garden?",
+      "focus": "relative clause with 'that'",
+      "why": "The relative clause 'that leads to the garden' follows directly after the noun it describes, 'the door'."
+    },
+    {
+      "prompt": "Do you know when the computer lab reopens?",
+      "pre": "I'm not sure", "chunks": ["when", "it", "reopens,", "but I", "can find out"], "post": ".",
+      "extra": ["does it"],
+      "sentence": "I'm not sure when it reopens, but I can find out.",
+      "focus": "embedded question",
+      "why": "In an embedded question the word order is subject + verb (when it reopens), so the question form 'does it' is not used."
+    },
+    {
+      "prompt": "Why is the student café closed today?",
+      "pre": "It's", "chunks": ["being", "repainted", "while", "the students", "are away"], "post": ".",
+      "sentence": "It's being repainted while the students are away.",
+      "focus": "present continuous passive",
+      "why": "'Is being' + past participle shows an action happening now that is done by someone else. 'While' introduces the time clause."
+    },
+    {
+      "prompt": "Is it better to catch the bus or walk to the arena tonight?",
+      "pre": "If I were you,", "chunks": ["I'd", "take", "the bus,", "since it's", "about to rain"], "post": ".",
+      "sentence": "If I were you, I'd take the bus, since it's about to rain.",
+      "focus": "second conditional for advice; 'be about to'",
+      "why": "'If I were you' is followed by 'would' + base verb. 'Since' introduces the reason, and 'be about to' means that something will happen very soon."
+    },
+    {
+      "prompt": "What did your advisor tell you about the research seminar?",
+      "pre": "She", "chunks": ["advised me", "to sign up", "for it", "as soon", "as possible"], "post": ".",
+      "extra": ["signing"],
+      "sentence": "She advised me to sign up for it as soon as possible.",
+      "focus": "advise + object + to-infinitive",
+      "why": "'Advise' takes an object and then a to-infinitive (advised me to sign up), so 'signing' does not fit. 'As soon as possible' stays together at the end."
+    },
+    {
+      "prompt": "Is your new apartment better than the old one?",
+      "pre": "It's", "chunks": ["much quieter", "than", "the one", "I lived in", "last year"], "post": ".",
+      "sentence": "It's much quieter than the one I lived in last year.",
+      "focus": "comparative with a contact relative clause",
+      "why": "'Much' strengthens the comparative 'quieter'. In 'the one I lived in', the relative pronoun is left out and the preposition stays at the end of the clause."
+    },
+    {
+      "prompt": "Why didn't you answer my message yesterday?",
+      "pre": "Sorry, I", "chunks": ["didn't", "see it", "until", "I got home", "late at night"], "post": ".",
+      "sentence": "Sorry, I didn't see it until I got home late at night.",
+      "focus": "not ... until",
+      "why": "'Not ... until' shows that something happened only at a later point. 'Until' is followed by a full clause, and the time expression comes at the end."
+    },
+    {
+      "prompt": "Have you finished the group report yet?",
+      "pre": "Not yet. We", "chunks": ["are still", "waiting for", "Leo", "to send us", "his section"], "post": ".",
+      "sentence": "Not yet. We are still waiting for Leo to send us his section.",
+      "focus": "wait for + object + to-infinitive",
+      "why": "The pattern is 'wait for someone to do something'. 'Still' goes after 'are' and before the main verb."
+    },
+    {
+      "prompt": "Would you recommend Professor Haddad's course on urban design?",
+      "pre": "Definitely. It's", "chunks": ["the most", "useful course", "I have", "ever", "taken"], "post": ".",
+      "sentence": "Definitely. It's the most useful course I have ever taken.",
+      "focus": "superlative + present perfect with 'ever'",
+      "why": "A superlative is often followed by a relative clause in the present perfect. 'Ever' goes between 'have' and the past participle."
+    }
+  ],
+  "email": {
+    "scenario": "You are the president of the Sustainable Engineering Club at your university. You recently read an article about Greenline Recycling, a local company that has developed a new way of sorting plastic waste. The article quoted the company's operations manager, Ms. Nkemelu. Your club would like her to give a talk to its members. Write an email to her.",
+    "to": "Ms. Nkemelu",
+    "subject_hint": "Invitation to speak to our student club",
+    "bullets": [
+      "Introduce yourself and your club",
+      "Invite her to give a talk and explain why your members are interested",
+      "Suggest a date and describe the practical arrangements"
+    ],
+    "keywords": [
+      ["president", "club", "members", "student", "my name is", "university", "engineering"],
+      ["invite", "talk", "speak", "interested", "article", "recycling", "sorting", "plastic"],
+      ["date", "evening", "room", "minutes", "audience", "projector", "available", "time"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Invitation to speak to our student club\n\nDear Ms. Nkemelu,\n\nMy name is Sofia Lindqvist, and I am the president of the Sustainable Engineering Club at Westbrook University. Our club has about thirty members, most of whom are studying environmental or mechanical engineering.\n\nI recently read the article about Greenline Recycling's new method of sorting plastic waste, and I shared it with our members. Many of them were fascinated, so I would like to invite you to give a short talk about how the system was developed and what challenges your team faced.\n\nWe meet on Wednesday evenings, and we would be delighted if you could come on 12 March at 6 p.m. The talk could last about thirty minutes, followed by questions. Our room has a projector, and we would be happy to cover your parking costs.\n\nThank you for considering our invitation.\n\nKind regards,\nSofia Lindqvist",
+    "why_effective": [
+      "The writer introduces herself and the club in two sentences, including who the audience would be.",
+      "She explains clearly how she learned about the company and why the members are interested, which makes the invitation sound genuine.",
+      "The request is specific: a topic, a date, a time and a length for the talk.",
+      "Practical details (projector, parking) show that the visit has been thought through and make it easier for the speaker to say yes.",
+      "The tone is polite and formal without being stiff, which suits a professional the writer has never met."
+    ],
+    "phrases": [
+      "My name is ..., and I am the president of ...",
+      "I recently read the article about ...",
+      "I would like to invite you to give a short talk about ...",
+      "We would be delighted if you could come on ...",
+      "The talk could last about ..., followed by questions.",
+      "We would be happy to cover ...",
+      "Thank you for considering our invitation."
+    ],
+    "pitfalls": [
+      "Inviting the speaker without saying what you would like her to talk about",
+      "Forgetting to propose a date, time and length for the talk",
+      "Writing too casually ('Hey, want to come to our club?') to a professional you have never met"
+    ]
+  },
+  "discussion": {
+    "course": "Management",
+    "professor": "Doctor Ishikawa",
+    "prof_post": "This week we have been looking at leadership in organizations. Some people believe that great leaders are born with qualities such as confidence and charisma, which cannot really be taught. Others argue that leadership is a set of skills, like communication and decision-making, that almost anyone can develop through training and experience. Which view do you find more convincing? Are leaders mainly born or mainly made? Why?",
+    "students": [
+      {
+        "name": "Amira",
+        "post": "I think leaders are mostly born. In every group project I've done, one person naturally takes charge from the first meeting, and the others follow without being asked. You can teach someone to run a meeting, but you can't really teach the kind of presence that makes people want to follow you."
+      },
+      {
+        "name": "Lukas",
+        "post": "I disagree. Confidence often comes from experience rather than from personality. When I started working at a summer camp, I was too shy to give instructions to a group of children. After a few weeks of practice and some advice from my supervisor, I was leading activities for forty kids. That skill was clearly learned."
+      }
+    ],
+    "keywords": ["leadership", "born", "made", "skills", "training", "experience", "confidence", "personality", "practice", "feedback"],
+    "sample": "In my view, leaders are mainly made, although I understand why Amira feels otherwise. The person who takes charge in the first meeting is often just the most outgoing, and being outgoing is not the same as leading well. Lukas's experience at the summer camp shows that confidence can grow with practice, and I would add that the most important leadership skills are actually quite unglamorous. For example, when I was treasurer of our student club, the president was not especially charismatic, but she listened carefully, gave everyone clear tasks and always followed up. Our club ran more smoothly that year than ever before. These are habits that anyone can learn through training and feedback. Natural charm may help someone get noticed, but in my opinion it is reliable, learned skills that keep people following a leader over time.",
+    "why_effective": [
+      "The first sentence states a clear position and immediately acknowledges a classmate's opposing view.",
+      "It challenges Amira's example by pointing out that being outgoing is different from leading well.",
+      "It adds a new idea that neither student raised: the most important leadership skills are ordinary, everyday habits.",
+      "A concrete personal example (the club president) supports that new idea in a believable way.",
+      "The conclusion balances natural charm against learned skills and finishes on the writer's own position."
+    ],
+    "vocab": [
+      { "term": "charisma", "meaning": "a strong personal charm that makes other people want to follow or listen to you" },
+      { "term": "take charge", "meaning": "start controlling or organizing a situation or group" },
+      { "term": "outgoing", "meaning": "friendly and comfortable talking to new people" },
+      { "term": "unglamorous", "meaning": "ordinary and not exciting, although it may be important" },
+      { "term": "follow up", "meaning": "check later that something has been done" },
+      { "term": "run smoothly", "meaning": "work well without problems" },
+      { "term": "get noticed", "meaning": "attract other people's attention" }
+    ],
+    "structure_tip": "State your position → respond to one classmate's example → build on the other classmate's point with a new idea → support it with a concrete example → finish with a balanced but clear conclusion.",
+    "pitfalls": [
+      "Describing a famous leader at length instead of answering whether leaders are born or made",
+      "Agreeing with Lukas without adding any reason or example of your own",
+      "Saying 'both are true' without making clear which view you find more convincing"
+    ]
+  }
+}

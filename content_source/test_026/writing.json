@@ -1,0 +1,157 @@
+{
+  "build": [
+    {
+      "prompt": "Did you manage to get a seat on the shuttle this morning?",
+      "pre": "It was", "chunks": ["so crowded", "that I", "ended up", "walking"], "post": ".",
+      "sentence": "It was so crowded that I ended up walking.",
+      "focus": "so + adjective + that; end up + -ing",
+      "why": "'So crowded' is followed by a that-clause giving the result, and 'end up' takes the -ing form of the verb."
+    },
+    {
+      "prompt": "Have you heard back about the internship?",
+      "pre": "They", "chunks": ["said", "they would", "let me", "know", "by Friday"], "post": ".",
+      "extra": ["knew"],
+      "alt": [["said", "by Friday", "they would", "let me", "know"]],
+      "sentence": "They said they would let me know by Friday.",
+      "focus": "reported speech; let + object + base verb",
+      "why": "After 'said', 'will' moves back to 'would'. 'Let' is followed by an object and the base verb 'know', so the past form 'knew' cannot be used."
+    },
+    {
+      "prompt": "Why is the lecture in a different room today?",
+      "pre": "The projector", "chunks": ["in our", "usual room", "is still", "being", "fixed"], "post": ".",
+      "alt": [["is still", "being", "fixed", "in our", "usual room"]],
+      "sentence": "The projector in our usual room is still being fixed.",
+      "focus": "present continuous passive with 'still'",
+      "why": "The phrase 'in our usual room' follows the noun it describes. The passive is 'is being' + past participle, and 'still' comes after the first auxiliary."
+    },
+    {
+      "prompt": "You look a bit lost. Can I help you with something?",
+      "pre": "Could you", "chunks": ["tell me", "how late", "the print shop", "stays", "open"], "post": "?",
+      "extra": ["does"],
+      "sentence": "Could you tell me how late the print shop stays open?",
+      "focus": "embedded question",
+      "why": "Inside a polite question, the embedded clause keeps statement word order (how late + subject + verb), so the auxiliary 'does' is not needed."
+    },
+    {
+      "prompt": "Is the new statistics course as hard as people say?",
+      "pre": "It's", "chunks": ["not nearly", "as difficult", "as I", "had been", "led to", "believe"], "post": ".",
+      "sentence": "It's not nearly as difficult as I had been led to believe.",
+      "focus": "negative comparison with 'not nearly as ... as'; passive 'be led to believe'",
+      "why": "'Not nearly' modifies the comparison 'as difficult as'. The second 'as' introduces a clause with the past perfect passive 'had been led', followed by the infinitive 'to believe'."
+    },
+    {
+      "prompt": "Should I tell the group that I can't make the meeting?",
+      "pre": "You'd better", "chunks": ["let them", "know", "before they", "book", "the room"], "post": ".",
+      "sentence": "You'd better let them know before they book the room.",
+      "focus": "had better + base verb; time clause in the present",
+      "why": "'Had better' is followed by a base verb ('let'), and 'let' takes an object plus a base verb ('know'). After 'before', the present simple refers to the future."
+    },
+    {
+      "prompt": "What did your advisor say about switching majors?",
+      "pre": "She", "chunks": ["suggested", "waiting", "until I", "had taken", "a few more", "courses"], "post": ".",
+      "extra": ["to wait"],
+      "sentence": "She suggested waiting until I had taken a few more courses.",
+      "focus": "suggest + -ing; past perfect after 'until'",
+      "why": "'Suggest' is followed by the -ing form, never by an infinitive, so 'to wait' is wrong. 'Until I had taken' uses the past perfect for an action to be completed first."
+    },
+    {
+      "prompt": "Did you get into the seminar you wanted?",
+      "pre": "I", "chunks": ["would have", "got in", "if I", "had registered", "a day", "earlier"], "post": ".",
+      "sentence": "I would have got in if I had registered a day earlier.",
+      "focus": "third conditional",
+      "why": "An unreal past situation takes 'would have' + past participle in the main clause and the past perfect in the if-clause. 'A day' comes before the comparative 'earlier' to say by how much."
+    },
+    {
+      "prompt": "How did you find such a cheap apartment?",
+      "pre": "", "chunks": ["Having", "lived in", "the area", "before,", "I knew", "where to look"], "post": ".",
+      "sentence": "Having lived in the area before, I knew where to look.",
+      "focus": "perfect participle clause (reduced adverbial clause)",
+      "why": "'Having' + past participle replaces 'Because I had lived...'. The participle clause comes first, is closed by a comma, and shares its subject with the main clause, 'I knew'."
+    },
+    {
+      "prompt": "Was the guest speaker any good?",
+      "pre": "Not only", "chunks": ["was she", "funny,", "but she", "also", "answered", "every question"], "post": ".",
+      "extra": ["she was"],
+      "sentence": "Not only was she funny, but she also answered every question.",
+      "focus": "negative inversion after 'Not only'",
+      "why": "When 'Not only' begins a sentence, the subject and auxiliary are inverted ('was she'), so 'she was' is incorrect. In the second clause, 'also' goes between the subject and the main verb."
+    }
+  ],
+  "email": {
+    "scenario": "You live off campus and take the university shuttle bus to your morning classes. For the past three weeks, the 8:10 a.m. shuttle from the Riverside stop has often arrived late or already full, and this has made you late for class several times. Write an email to the Campus Transport Office.",
+    "to": "Campus Transport Office",
+    "subject_hint": "Problem with the morning shuttle",
+    "bullets": [
+      "Describe the problem and how often it happens",
+      "Explain how it has affected you",
+      "Suggest what the office could do about it"
+    ],
+    "keywords": [
+      ["late", "delayed", "full", "crowded", "8:10", "riverside", "three weeks", "twice a week"],
+      ["class", "missed", "quiz", "lecture", "late for", "as a result", "affected"],
+      ["suggest", "extra bus", "additional", "larger", "earlier", "could you", "consider", "app"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Recurring problem with the 8:10 Riverside shuttle\n\nDear Campus Transport Office,\n\nI am writing to report a recurring problem with the morning shuttle from the Riverside stop. For the past three weeks, the 8:10 a.m. bus has arrived between ten and twenty minutes late at least twice a week. On several occasions it was also full, so some of us could not board.\n\nAs a result, I have been late for my 9:00 a.m. statistics class four times, and last Tuesday I missed the beginning of a quiz.\n\nI understand that traffic is unpredictable. However, since the problem keeps happening, could you consider adding an extra bus at around 8:00 or using a larger vehicle on this route? It would also help if delays were announced on the shuttle app.\n\nThank you for looking into this.\n\nSincerely,\nLena Fischer",
+    "why_effective": [
+      "The first sentence states the purpose and names the exact stop and bus, so the office knows at once which service is meant.",
+      "The problem is described with specific facts (three weeks, ten to twenty minutes, twice a week) instead of general complaints.",
+      "The effect on the writer is concrete and brief: four late arrivals and a partly missed quiz.",
+      "The tone stays polite and fair ('I understand that traffic is unpredictable'), which makes the request more persuasive.",
+      "It ends with practical suggestions that the office could realistically act on."
+    ],
+    "phrases": [
+      "I am writing to report a recurring problem with ...",
+      "On several occasions ...",
+      "As a result, I have been late for ...",
+      "I understand that ... However, ...",
+      "Could you consider adding ...?",
+      "It would also help if ...",
+      "Thank you for looking into this."
+    ],
+    "pitfalls": [
+      "Complaining angrily or blaming the drivers instead of describing the facts",
+      "Writing 'the bus is always late' without saying which bus, which stop, or how often",
+      "Describing the problem at length and forgetting to suggest any solution"
+    ]
+  },
+  "discussion": {
+    "course": "Communication Studies",
+    "professor": "Doctor Marchetti",
+    "prof_post": "This week we are examining how communication technologies shape the way people relate to one another. Text messaging is now the default channel for much everyday contact, and scholars disagree about its effects. Some argue that constant texting keeps people connected and makes them more careful writers. Others claim that it replaces richer conversation and breeds misunderstanding. In your view, has texting made people better or worse communicators overall? Explain why.",
+    "students": [
+      {
+        "name": "Yuki",
+        "post": "I think texting has made us better communicators. Because a message can be edited before it is sent, people have time to choose their words, which helps shy people especially. I say things to my relatives overseas by text that I would never manage on a rushed phone call, and we are closer for it."
+      },
+      {
+        "name": "Andre",
+        "post": "For me, texting has made communication worse. A short message carries no tone of voice or facial expression, so jokes are read as insults and silence is read as anger. People also avoid difficult conversations now by sending a text instead of talking. We are in touch more often, but we understand each other less."
+      }
+    ],
+    "keywords": ["texting", "message", "tone", "face to face", "misunderstanding", "conversation", "channel", "in person", "connected", "communicator"],
+    "sample": "In my opinion, texting has not made people worse communicators, but it has turned choosing the right channel into a skill of its own. Andre is right that a text carries no tone of voice, and I have seen a harmless message start a real argument. However, I think the problem is using texts for the wrong purpose, not texting itself. In my part-time job at a cafe, our team arranges shifts in a group chat, and it works far better than phone calls ever did: everyone sees the same information, and nobody is interrupted. When a colleague was upset about her hours, though, our manager did not answer in the chat. She asked her to come in early and spoke to her in person. To me, that is what a good communicator does today. Texting handles the routine, which leaves more time and energy for the conversations that really matter.",
+    "why_effective": [
+      "The first sentence gives a clear position that is more precise than a simple 'better' or 'worse'.",
+      "It engages with Andre by name, concedes the part of his argument that is true, and then explains where it goes too far.",
+      "It adds a new idea that neither student raised: the real skill is matching the channel to the purpose.",
+      "One workplace example shows both sides of the point, a routine task handled well by text and a sensitive one handled in person.",
+      "The final sentence draws the example back to the question instead of simply stopping."
+    ],
+    "vocab": [
+      { "term": "a channel", "meaning": "a means of communicating, such as text, phone or face-to-face talk" },
+      { "term": "tone of voice", "meaning": "the way someone's voice shows their feelings" },
+      { "term": "breed misunderstanding", "meaning": "cause people to understand each other wrongly" },
+      { "term": "the default", "meaning": "the option people use automatically unless they choose another" },
+      { "term": "handle the routine", "meaning": "deal with ordinary, everyday matters" },
+      { "term": "in person", "meaning": "physically present, not by phone or message" },
+      { "term": "a skill of its own", "meaning": "an ability that has to be learned separately" }
+    ],
+    "structure_tip": "State a precise position → concede one point to a classmate by name → explain your own idea → give one concrete example that shows it → return to the question in a closing sentence.",
+    "pitfalls": [
+      "Agreeing with Yuki or Andre and repeating their reasons without adding an idea of your own",
+      "Listing advantages and disadvantages of texting without ever saying which side you take",
+      "Writing about technology in general (social media, video calls) instead of the question about texting"
+    ]
+  }
+}

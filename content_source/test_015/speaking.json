@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just started a part-time job at the campus print shop. Listen to the manager and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Welcome to the print shop.",
+      "Your shift starts at nine.",
+      "Always check the paper size before you press print.",
+      "Large poster orders usually take about two days.",
+      "If a customer's file won't open, ask them to email it to us.",
+      "The binding machine, which sits next to the counter, gets very hot.",
+      "When things get busy around exam time, try to finish the smaller jobs first so that nobody waits too long."
+    ]
+  },
+  "interview": {
+    "topic": "Online learning",
+    "voice": "us_m1",
+    "intro": "Hi, and thanks for taking part in our study on how students learn online. I'll ask you four questions. Just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To start with, have you ever taken a course or a class online? Tell me a little about what it was and how it worked.",
+        "function": "personal experience",
+        "model": "Yes, I took an online statistics course last summer. It was offered by my university, and it lasted about six weeks. Every week, the professor posted recorded lectures, and we had to watch them and then complete a short quiz. There was also a live video session on Thursday evenings, where we could ask questions. I liked that I could watch the lectures whenever I wanted, because I had a part-time job at the time. The hardest part was staying motivated, but in the end I passed with a good grade.",
+        "stronger": "I did, actually. Last summer I took an introductory statistics course online, mainly so I could keep my part-time job at a cafe. It ran for six weeks, and the format was pretty straightforward. Each Monday the professor uploaded a set of recorded lectures, and by Sunday we had to finish a short quiz on them. On Thursday evenings there was a live session where we could ask questions, which turned out to be the most useful part, because you could see where other people were getting stuck. The flexibility was great, but I'll admit it took real discipline. A couple of weeks I left everything until Saturday night, and I definitely paid for it.",
+        "tips": [
+          "Say what the course was, how long it lasted and how it was organized.",
+          "Add one personal detail, such as why you chose an online course, to make the answer natural.",
+          "Finish with a short reflection on how it went."
+        ]
+      },
+      {
+        "q": "Thanks. Now, if you could choose, would you rather take a class online or in a classroom? Why?",
+        "function": "preference",
+        "model": "If I could choose, I would rather take a class in a classroom. The main reason is concentration. At home, there are a lot of distractions, like my phone and my roommates, so I lose focus easily. In a classroom, I feel more involved, and I can ask the teacher questions immediately. I also enjoy meeting classmates and studying together after class. For example, in my history class, I made friends who helped me prepare for exams. Online classes are convenient, but for me, learning works better face to face.",
+        "stronger": "Given the choice, I'd go for the classroom almost every time. For me it comes down to focus. When I'm studying at home, my phone and everything else in the apartment are competing for my attention, and I drift off far more than I'd like to admit. In a classroom, there's a kind of shared energy that keeps me engaged, and I can ask a question the moment I'm confused instead of typing it into a chat box. There's the social side too. Some of my closest friends at university are people I met in a first-year history seminar. That said, I can see why online classes suit people with jobs or long commutes. It's just not the best fit for me.",
+        "tips": [
+          "State your preference clearly in the first sentence.",
+          "Give at least two reasons, for example concentration and social contact.",
+          "Acknowledge briefly that the other option suits some people."
+        ]
+      },
+      {
+        "q": "Some universities now record every lecture and put it online for students to watch later. Is that a good thing for students, in your view?",
+        "function": "opinion",
+        "model": "I think it's mostly a good idea. Recordings help students who are sick or who have to work, so they don't fall behind. They are also useful for reviewing difficult topics before an exam, because you can pause and watch a part again. However, there is a risk that some students will stop coming to class and plan to watch everything later, and then they never do. So I believe recordings are helpful, but universities should still encourage students to attend in person, maybe by including class discussions in the grade.",
+        "stronger": "On the whole, I think it's a very good idea, though it comes with a catch. The benefits are obvious. If you're ill or you have to work a shift, you don't miss the material, and before an exam you can go back to the one explanation that didn't make sense the first time. I've done that myself in chemistry, and it really helped. The catch is that recordings make it very easy to tell yourself you'll catch up later, and later often never comes. Attendance tends to drop, and students lose the discussion that happens in the room. So I'd keep the recordings, but I'd also make sure there's something in each class, like a discussion or a short activity, that you can't get from a video.",
+        "tips": [
+          "Give a clear opinion, even if it is 'mostly yes, but...'.",
+          "Mention one benefit and one risk, and explain each with a reason.",
+          "End with a practical suggestion to show balanced thinking."
+        ]
+      },
+      {
+        "q": "Some people predict that in twenty years most university education will take place online. How likely do you think that is, and what might be lost if it happens?",
+        "function": "prediction",
+        "model": "I don't think it's very likely that most university education will be online in twenty years. Some subjects, like science and engineering, need laboratories and practical work, which are difficult to do online. Also, many students want the experience of living on campus and meeting new people. However, I expect more courses to become partly online. If most education did move online, I think we would lose a lot of personal contact. Students might feel lonely, and they would have fewer chances to build friendships and professional networks.",
+        "stronger": "I'd be surprised if most university education were fully online in twenty years, although I'm sure the share will keep growing. A lot of learning is hands-on. You can't really learn to run a lab experiment or perform in an orchestra through a screen. And for many people, university is as much about the experience as the degree: moving away from home, meeting people from completely different backgrounds, and building a network that lasts. What I'd expect instead is a blended model, with lectures online and smaller, practical sessions in person. If things did go fully online, though, I think the biggest loss would be those unplanned conversations, the chat after class or in the library, which is often where real ideas and friendships start.",
+        "tips": [
+          "Answer both parts: how likely it is, and what might be lost.",
+          "Use language of probability such as 'I doubt', 'I'd expect' and 'I'd be surprised if'.",
+          "Give a concrete example of something that is hard to learn online."
+        ]
+      }
+    ]
+  }
+}

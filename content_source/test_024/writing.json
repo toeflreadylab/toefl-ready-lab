@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "Which option course are you thinking of signing up for?",
+      "pre": "I'm", "chunks": ["leaning", "toward", "the one", "about", "film history"], "post": ".",
+      "sentence": "I'm leaning toward the one about film history.",
+      "focus": "phrasal verb + substitute 'one'",
+      "why": "'Lean toward' means 'be inclined to choose'. 'The one' replaces 'the elective' and is followed by a prepositional phrase describing it."
+    },
+    {
+      "prompt": "Who's that woman talking to the dean?",
+      "pre": "She's", "chunks": ["the architect", "who", "designed", "the new", "science building"], "post": ".",
+      "sentence": "She's the architect who designed the new science building.",
+      "focus": "defining relative clause",
+      "why": "The relative pronoun 'who' follows the person it describes, 'the architect', and is the subject of 'designed'."
+    },
+    {
+      "prompt": "How do you like the new chemistry textbook?",
+      "pre": "It's", "chunks": ["far", "easier", "to follow", "than", "the old one"], "post": ".",
+      "alt": [["far", "easier", "than", "the old one", "to follow"]],
+      "sentence": "It's far easier to follow than the old one.",
+      "focus": "comparative + infinitive",
+      "why": "'Far' intensifies the comparative 'easier', which can take an infinitive ('to follow') before 'than' introduces the comparison."
+    },
+    {
+      "prompt": "Could you tell me when the career fair starts?",
+      "pre": "Sorry, I", "chunks": ["have", "no idea", "what time", "it", "begins"], "post": ".",
+      "extra": ["does"],
+      "sentence": "Sorry, I have no idea what time it begins.",
+      "focus": "embedded question",
+      "why": "After 'I have no idea', the question is embedded and uses statement word order (subject + verb), so the auxiliary 'does' is not needed."
+    },
+    {
+      "prompt": "What's happening to the old student lounge?",
+      "pre": "It's", "chunks": ["being", "turned", "into", "a quiet", "study area"], "post": ".",
+      "extra": ["turning"],
+      "sentence": "It's being turned into a quiet study area.",
+      "focus": "present continuous passive",
+      "why": "The present continuous passive is 'is being' + past participle. 'Turning' would make the lounge the one doing the action."
+    },
+    {
+      "prompt": "How come you're heading off before dessert?",
+      "pre": "I", "chunks": ["promised", "to help", "my brother", "move", "his furniture"], "post": ".",
+      "extra": ["helping"],
+      "sentence": "I promised to help my brother move his furniture.",
+      "focus": "verb + infinitive; help + object + base verb",
+      "why": "'Promise' is followed by a to-infinitive, not a gerund. 'Help someone do something' takes the base verb 'move' after the object."
+    },
+    {
+      "prompt": "How come you missed Monday's review session?",
+      "pre": "Nobody", "chunks": ["told me", "it", "had been", "moved", "to Wednesday"], "post": ".",
+      "sentence": "Nobody told me it had been moved to Wednesday.",
+      "focus": "past perfect passive in reported speech",
+      "why": "The change happened before the telling, so the past perfect passive 'had been moved' is used after the past verb 'told'."
+    },
+    {
+      "prompt": "What was the librarian asking you about?",
+      "pre": "She asked", "chunks": ["whether", "we", "had returned", "the atlas", "on time"], "post": ".",
+      "sentence": "She asked whether we had returned the atlas on time.",
+      "focus": "reported yes/no question",
+      "why": "A reported yes/no question begins with 'whether' and uses statement word order; the tense shifts back to the past perfect."
+    },
+    {
+      "prompt": "Are you going to apply for the exchange program?",
+      "pre": "I would", "chunks": ["if", "the deadline", "weren't", "quite", "so soon"], "post": ".",
+      "sentence": "I would if the deadline weren't quite so soon.",
+      "focus": "second conditional with ellipsis",
+      "why": "'I would' is short for 'I would apply'. The unreal condition uses the past form 'weren't', and 'quite so' modifies 'soon'."
+    },
+    {
+      "prompt": "Do you ever study at the café downstairs?",
+      "pre": "Hardly ever, because", "chunks": ["it's", "usually", "too noisy", "to", "concentrate"], "post": ".",
+      "alt": [["usually", "it's", "too noisy", "to", "concentrate"]],
+      "sentence": "Hardly ever, because it's usually too noisy to concentrate.",
+      "focus": "too + adjective + infinitive; adverb position",
+      "why": "The frequency adverb 'usually' comes after the verb 'be'. 'Too' + adjective is followed by a to-infinitive showing the result."
+    }
+  ],
+  "email": {
+    "scenario": "You belong to a weekly study group for an introductory economics course. The group's leader, a classmate named Hannah, runs each session by going through all of the week's lecture slides from beginning to end. The sessions now last about three hours, several members have stopped coming, and many people are on their phones. Write an email to Hannah proposing a new way of organizing the sessions.",
+    "to": "Hannah",
+    "subject_hint": "An idea for our study sessions",
+    "bullets": [
+      "Explain what is not working in the current sessions",
+      "Describe your proposal for organizing the sessions",
+      "Suggest how the group could try out your idea"
+    ],
+    "keywords": [
+      ["too long", "three hours", "stopped coming", "phones", "lose focus", "attention", "problem", "not working"],
+      ["each member", "prepare", "topic", "explain", "take turns", "rotate", "practice questions", "divide"],
+      ["try", "trial", "next week", "two weeks", "test", "feedback", "see how it goes", "vote"]
+    ],
+    "register": "semi-formal",
+    "sample": "Subject: An idea for our study sessions\n\nHi Hannah,\n\nThanks for organizing our economics group every week. I really appreciate the effort, but I've noticed that the sessions have become quite long. Going through every slide takes about three hours, and by the end, a lot of people are on their phones. A few members have also stopped coming.\n\nI'd like to suggest a different approach. Each week, we could divide the main topics among the members. Everyone would prepare one topic and explain it in about ten minutes, and then we could spend the rest of the time on practice questions together.\n\nMaybe we could try this for the next two sessions and then ask everyone for feedback. I'd be happy to go first and prepare the topic on supply and demand.\n\nLet me know what you think!\n\nBest,\nOmar",
+    "why_effective": [
+      "It begins by thanking Hannah, which makes the criticism that follows easier to accept.",
+      "The problem is described with concrete details (three hours, phones, members leaving) rather than vague complaints.",
+      "The proposal is specific: who prepares what, how long each explanation lasts, and what happens afterwards.",
+      "It suggests a short trial with feedback, so Hannah does not have to commit to a permanent change.",
+      "Offering to go first shows the writer is willing to do part of the work."
+    ],
+    "phrases": [
+      "I really appreciate the effort, but ...",
+      "I've noticed that ...",
+      "I'd like to suggest a different approach.",
+      "We could divide the main topics among the members.",
+      "Maybe we could try this for ... and then ask everyone for feedback.",
+      "I'd be happy to go first.",
+      "Let me know what you think!"
+    ],
+    "pitfalls": [
+      "Criticizing Hannah personally instead of describing the format as the problem",
+      "Describing the problem in detail but leaving the proposal vague",
+      "Forgetting the third point: how the group could test the idea"
+    ]
+  },
+  "discussion": {
+    "course": "Public Policy",
+    "professor": "Doctor Vasquez",
+    "prof_post": "This week we are looking at how cities divide limited budgets among public services. Many city councils have to choose between investing in public libraries and investing in sports facilities such as pools, fields and recreation centers. Both serve the community, but in different ways. If your city could increase funding for only one of these, which should it be: libraries or sports facilities? Explain why.",
+    "students": [
+      {
+        "name": "Aisha",
+        "post": "I would choose libraries. They are one of the few places where anyone can go for free and stay as long as they want. People use them to look for jobs, get help with technology or study in a quiet space. Those services make a real difference to families who cannot pay for them at home."
+      },
+      {
+        "name": "Rafael",
+        "post": "I think sports facilities deserve the money. A lot of health problems come from people not being active, and many neighborhoods have nowhere safe to exercise. A good recreation center also gives teenagers somewhere to go after school. Libraries are important, but much of their information is now available online anyway."
+      }
+    ],
+    "keywords": ["libraries", "sports facilities", "funding", "community", "access", "health", "free", "budget", "online", "programs"],
+    "sample": "I agree with Aisha that libraries should get the extra funding, but I would add a reason that neither post mentions: libraries serve every age group at once. On a single afternoon, my local library runs a reading hour for toddlers, a homework club for teenagers and a computer class for seniors. A pool or a soccer field, on the other hand, mostly serves people who are already able and willing to play sports. I also disagree with Rafael that the internet has made libraries less necessary. Information may be online, but many people still need a free computer, a printer or someone to show them how to fill in a form. That said, Rafael is right that health matters. Libraries could even support it by lending sports equipment or hosting fitness classes. For these reasons, I believe libraries give a city the most value for its money.",
+    "why_effective": [
+      "It takes a clear position in the first sentence and signals that it will add something new.",
+      "The new idea (libraries serve all ages at the same time) is supported by a specific, believable example.",
+      "It responds directly to Rafael's argument about the internet with a concrete counterpoint.",
+      "It acknowledges the strength of the other side before concluding, which makes the argument sound fair.",
+      "Linking expressions such as 'on the other hand', 'that said' and 'for these reasons' guide the reader."
+    ],
+    "vocab": [
+      { "term": "value for money", "meaning": "a good result compared with the amount spent" },
+      { "term": "serve a community", "meaning": "provide something useful for the people who live in an area" },
+      { "term": "every age group", "meaning": "people of all ages, from children to older adults" },
+      { "term": "make a real difference", "meaning": "have an important, noticeable effect" },
+      { "term": "that said", "meaning": "used to introduce a point that partly balances what came before" },
+      { "term": "allocate funds", "meaning": "decide how money will be divided and used" },
+      { "term": "a recreation center", "meaning": "a public building for sports, games and leisure activities" }
+    ],
+    "structure_tip": "State your choice → add a new reason with a concrete example → answer one classmate's argument → acknowledge a point from the other side → conclude in one sentence.",
+    "pitfalls": [
+      "Repeating Aisha's point about free access without adding a new reason",
+      "Arguing that both should be funded equally, which avoids the question",
+      "Making general claims about health or education with no example"
+    ]
+  }
+}

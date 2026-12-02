@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Have you made a start on the lab report yet?",
+      "pre": "I", "chunks": ["haven't had", "a chance", "to look", "at it"], "post": "yet.",
+      "extra": ["looking"],
+      "sentence": "I haven't had a chance to look at it yet.",
+      "focus": "noun + to-infinitive; present perfect with 'yet'",
+      "why": "'A chance' is followed by a to-infinitive ('to look'), not by an -ing form. 'Yet' goes at the end of a negative present perfect sentence."
+    },
+    {
+      "prompt": "Why did you switch to the evening section?",
+      "pre": "The", "chunks": ["morning one", "clashed", "with", "the shifts", "I work"], "post": "at the café.",
+      "sentence": "The morning one clashed with the shifts I work at the café.",
+      "focus": "contact relative clause",
+      "why": "'Clash with' is a fixed pattern. 'I work' is a relative clause without 'that', describing 'the shifts'; the object pronoun can be left out."
+    },
+    {
+      "prompt": "Do you know where the seminar has been moved to?",
+      "pre": "I have", "chunks": ["no idea", "where", "it is", "being held"], "post": "now.",
+      "extra": ["is it"],
+      "sentence": "I have no idea where it is being held now.",
+      "focus": "embedded question with a continuous passive",
+      "why": "In an embedded question the subject comes before the verb ('where it is'), so the question order 'is it' is wrong. 'Is being held' is the present continuous passive."
+    },
+    {
+      "prompt": "Was the guest lecture any good?",
+      "pre": "It was", "chunks": ["so", "technical", "that", "hardly anyone", "could follow"], "post": "it.",
+      "sentence": "It was so technical that hardly anyone could follow it.",
+      "focus": "so + adjective + that; negative quantifier",
+      "why": "'So' + adjective is completed by a 'that' clause of result. 'Hardly anyone' means almost nobody and acts as the subject of 'could follow'."
+    },
+    {
+      "prompt": "What did your tutor think of your draft?",
+      "pre": "She said", "chunks": ["it would", "have been", "stronger", "had I", "cut"], "post": "the introduction.",
+      "sentence": "She said it would have been stronger had I cut the introduction.",
+      "focus": "inverted third conditional in reported speech",
+      "why": "'Had I cut' replaces 'if I had cut' in a formal third conditional. The result clause uses 'would have been' + adjective."
+    },
+    {
+      "prompt": "Why are the archives closed this week?",
+      "pre": "The", "chunks": ["staff", "responsible for", "the collection", "are being", "trained"], "post": "on a new system.",
+      "sentence": "The staff responsible for the collection are being trained on a new system.",
+      "focus": "noun phrase with a postmodifying adjective phrase; continuous passive",
+      "why": "'Responsible for the collection' follows the noun it describes, as a reduced form of 'who are responsible for'. The verb is the present continuous passive 'are being trained'."
+    },
+    {
+      "prompt": "Did the committee approve your funding request?",
+      "pre": "Not until", "chunks": ["I had", "resubmitted", "the budget", "did they", "agree"], "post": "to it.",
+      "extra": ["agreed"],
+      "sentence": "Not until I had resubmitted the budget did they agree to it.",
+      "focus": "inversion after 'not until'",
+      "why": "When 'not until' + clause begins the sentence, the main clause is inverted ('did they agree'), while the time clause keeps normal order. After 'did' the base form is needed, so 'agreed' cannot be used."
+    },
+    {
+      "prompt": "Is it worth reading the whole report?",
+      "pre": "Little", "chunks": ["of what", "it", "says", "is", "new to", "anyone"], "post": "in the field.",
+      "sentence": "Little of what it says is new to anyone in the field.",
+      "focus": "complex subject with 'little of' + nominal relative clause",
+      "why": "The subject is 'little of what it says', in which 'what it says' means 'the things that it says'. 'Little' is treated as singular, so the verb is 'is'."
+    },
+    {
+      "prompt": "Why did your experiment fall so far behind schedule?",
+      "pre": "Having", "chunks": ["underestimated", "the time", "needed", "for the samples", "to dry"], "post": ", we lost a week.",
+      "sentence": "Having underestimated the time needed for the samples to dry, we lost a week.",
+      "focus": "perfect participle clause; reduced relative clause",
+      "why": "'Having underestimated' is a participle clause meaning 'because we had underestimated'. 'Needed' is a reduced relative ('the time that was needed'), followed by 'for' + noun + to-infinitive."
+    },
+    {
+      "prompt": "Is the field trip definitely going ahead?",
+      "pre": "Should", "chunks": ["the weather", "worsen,", "the trip", "will be", "postponed"], "post": "until spring.",
+      "extra": ["worsens"],
+      "sentence": "Should the weather worsen, the trip will be postponed until spring.",
+      "focus": "inverted conditional with 'should'",
+      "why": "'Should' + subject + base verb is a formal way of saying 'if the weather worsens'. Because 'should' is a modal, the verb after it has no -s, so 'worsens' is wrong."
+    }
+  ],
+  "email": {
+    "scenario": "Last week you bought a textbook for your Introduction to Microeconomics course at the campus bookstore. You later realized that you had picked up the wrong edition: your professor requires the eighth edition, and you bought the seventh. You have not used the book, and you still have the receipt, but the bookstore's website says textbook returns must be requested by email. Write an email to the bookstore's customer service team.",
+    "to": "Campus Bookstore Customer Service",
+    "subject_hint": "Refund request for a textbook bought in error",
+    "bullets": [
+      "Explain what you bought and why it was a mistake",
+      "Ask for a refund and describe the condition of the book",
+      "Ask how and when you can return it"
+    ],
+    "keywords": [
+      ["edition", "wrong", "mistake", "bought", "purchased", "microeconomics", "required", "seventh"],
+      ["refund", "unused", "condition", "receipt", "original", "money back", "card"],
+      ["return", "bring", "drop off", "when", "hours", "how", "procedure", "deadline"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Refund request for a textbook bought in error\n\nDear Customer Service Team,\n\nI am writing to request a refund for a textbook I bought at the campus bookstore last Tuesday. I purchased the seventh edition of Principles of Microeconomics, but I have since learned that my course requires the eighth edition, so I bought the wrong book by mistake.\n\nThe book is in perfect condition. I have not written in it or removed the plastic wrapping, and I still have the original receipt. I paid by debit card, so I would be grateful if the money could be returned to the same card.\n\nCould you please let me know how I should return the book? I am on campus every weekday afternoon, so I could bring it to the store at any time that suits you. I would also like to know whether there is a deadline.\n\nThank you for your help.\n\nSincerely,\nAyaan Kapoor",
+    "why_effective": [
+      "The first sentence states the purpose of the email, and the second gives the exact details of the mistake.",
+      "It anticipates the store's questions by confirming the book is unused, still wrapped, and accompanied by the receipt.",
+      "It asks clearly how the refund should be paid, which makes the request easy to process.",
+      "It asks both how and by when to return the book and offers flexible availability.",
+      "The tone is polite and formal without being stiff, which suits a request to a service department."
+    ],
+    "phrases": [
+      "I am writing to request a refund for ...",
+      "I have since learned that ...",
+      "The book is in perfect condition.",
+      "I would be grateful if ...",
+      "Could you please let me know how I should ...?",
+      "at any time that suits you"
+    ],
+    "pitfalls": [
+      "Forgetting to mention the receipt and the condition of the book, which the store will need to know",
+      "Blaming the bookstore or the professor instead of simply explaining the mistake",
+      "Asking for a refund without asking how or when to bring the book back"
+    ]
+  },
+  "discussion": {
+    "course": "Linguistics",
+    "professor": "Doctor Haddad",
+    "prof_post": "This week we looked at how English, Mandarin, Spanish and a few other languages are spreading while thousands of smaller languages are losing speakers. Some people welcome this trend and imagine a future in which everyone shares one global language, alongside or instead of their own. Others see such a future as a serious loss. Would a single global language be good for the world? Explain your view.",
+    "students": [
+      {
+        "name": "Mateo",
+        "post": "I think a shared global language would bring huge benefits. Scientists, businesses and ordinary travelers waste enormous amounts of time and money on translation, and misunderstandings between countries can be costly. If everyone learned one common language from childhood, people could cooperate on problems like climate change far more easily. Nobody would be shut out of opportunities simply because of the language they grew up speaking."
+      },
+      {
+        "name": "Sakura",
+        "post": "I disagree. Every language carries a particular way of seeing the world, including words for local plants, customs and feelings that other languages lack. If the world moved to one language, those ways of thinking would gradually disappear. I also doubt it would end conflict, since people who speak the same language still disagree all the time."
+      }
+    ],
+    "keywords": ["global language", "communication", "translation", "culture", "identity", "bilingual", "minority languages", "cooperation"],
+    "sample": "In my view, a global language would be good for the world only if it were added to people's own languages rather than replacing them. Mateo is right that a common language saves time and opens doors. I saw this at an international summer school, where students from twelve countries worked together in English, and nobody needed an interpreter. However, I share Sakura's concern about what disappears when a language dies. My grandmother speaks a regional dialect with dozens of words for different kinds of rain, and my generation barely knows them. The answer, I think, is bilingualism. Children can learn a global language at school while their home language is protected and used in families, local media and even government. Many countries, such as Switzerland, show that people can live comfortably with more than one language. So the real danger is not having a shared language, but letting it push everything else out.",
+    "why_effective": [
+      "The opening sentence takes a clear but qualified position instead of a simple yes or no.",
+      "It refers to both classmates by name, agreeing with part of Mateo's argument and building on Sakura's concern.",
+      "It adds a new idea, bilingualism as a solution, which neither classmate proposed.",
+      "Two concrete personal examples, the summer school and the grandmother's words for rain, make the argument vivid.",
+      "The final sentence restates the position in a memorable way rather than repeating the opening."
+    ],
+    "vocab": [
+      { "term": "open doors", "meaning": "create new opportunities for someone" },
+      { "term": "a regional dialect", "meaning": "a form of a language spoken in one area" },
+      { "term": "bilingualism", "meaning": "the ability to use two languages regularly" },
+      { "term": "home language", "meaning": "the language a person speaks with their family" },
+      { "term": "push something out", "meaning": "gradually replace something and take its place" },
+      { "term": "language death", "meaning": "the situation in which a language no longer has any speakers" },
+      { "term": "a common language", "meaning": "a language that people with different first languages share" }
+    ],
+    "structure_tip": "Give a qualified position → agree with one classmate and add your own example → acknowledge the other classmate's concern with a second example → propose a solution → close by restating your view in one sentence.",
+    "pitfalls": [
+      "Discussing only English as if it were already the global language, instead of the general idea",
+      "Repeating Mateo's point about translation costs without adding a new reason or example",
+      "Taking an extreme position, such as saying all small languages should be abandoned, without considering the costs"
+    ]
+  }
+}

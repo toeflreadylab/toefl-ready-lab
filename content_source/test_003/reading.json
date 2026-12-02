@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "business and marketing",
+      "text": "Franchising allows a business to grow without opening every new branch itself. The owner of a brand, called the franchisor, [sells] other people the [right] to use its name and [methods]. In return, each local operator [pays] an initial fee and a [share] of the monthly sales. The [system] spreads quickly [because] local operators invest their [own] money. However, they [must] follow strict rules, so customers [find] the same products in every location.",
+      "why": [
+        "Verb for the singular subject 'the owner'; the right to use a brand is sold to other people.",
+        "'The right to use' something is the fixed pattern for a legal permission.",
+        "Plural noun joined by 'and' to 'name'; a franchise copies the brand's ways of working.",
+        "Verb for 'each local operator'; you pay a fee.",
+        "'A share of the sales' means a part of the money earned.",
+        "Noun after 'the'; franchising as a whole is a system that spreads.",
+        "Conjunction giving the reason for the quick spread.",
+        "'Their own money' stresses that the money belongs to the operators themselves.",
+        "Modal verb before the base verb 'follow', expressing obligation with 'strict rules'.",
+        "Plural verb for 'customers', followed by the object 'the same products'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "anthropology",
+      "text": "In many societies, giving a gift is rarely a simple act of kindness. Anthropologists have [shown] that a gift usually creates [an] obligation to give something [back]. The person who [receives] a present is expected to [return] one of similar value, [though] not immediately. This [exchange] continues for years and [builds] trust between families or [even] whole villages. Refusing a gift can [therefore] be understood as refusing a relationship.",
+      "why": [
+        "Past participle after 'have'; researchers have shown that something is true.",
+        "Article before a noun beginning with a vowel sound, 'obligation'.",
+        "'Give something back' means to return it; this is the idea of the whole paragraph.",
+        "Verb for the relative clause 'the person who ...'; a present is received.",
+        "'Expected to' + base verb; the receiver gives a present in return.",
+        "Conjunction introducing a contrast: the gift is returned, but not at once.",
+        "Noun after 'this'; giving and giving back is an exchange.",
+        "Second verb joined by 'and' to 'continues'; the fixed expression is 'build trust'.",
+        "Adverb adding emphasis: not only families but whole villages.",
+        "Linking adverb showing a result of the earlier sentences."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "part-time work",
+      "title": "Advertisement on a campus job board",
+      "body": "# Weekend Barista Wanted\n**Copper Kettle Cafe, two blocks from the north campus gate**\nWe need one more person for Saturdays and Sundays, 7 a.m. to 1 p.m.\n- No experience needed: we give two paid training shifts\n- $17 an hour plus a share of tips\n- A free drink and a sandwich on every shift\nYou must be able to work both weekend days until at least the end of April.\nTo apply, bring a one-page work history to the cafe and ask for Ines. Please do not phone. We are too busy to answer!",
+      "questions": [
+        {
+          "q": "Who would be the most suitable person for this job?",
+          "opts": [
+            "A student who is free every Saturday and Sunday morning this term",
+            "A student with cafe experience who can work on Saturdays but not Sundays",
+            "A student who is looking for evening work during the week",
+            "A student who wants a short job for two weekends in March"
+          ],
+          "skill": "inference",
+          "why": "The cafe needs someone for both weekend days, 7 a.m. to 1 p.m., until at least the end of April. Experience is not needed, so the experienced student who cannot work Sundays is still unsuitable."
+        },
+        {
+          "q": "How should people apply for the job?",
+          "opts": [
+            "By going to the cafe with a short document",
+            "By calling Ines during the cafe's opening hours",
+            "By sending an email to the manager before April",
+            "By signing up for one of the two training shifts"
+          ],
+          "skill": "detail",
+          "why": "Applicants are told to 'bring a one-page work history to the cafe and ask for Ines', and they are asked not to phone. The training shifts come after someone is hired."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "student housing",
+      "title": "Card attached to a heater in a student residence",
+      "body": "# Portable Heater: Safety Instructions\nThis heater is lent to you by the Residence Office. Please read before use.\n- Place the heater on the floor, at least one meter from curtains, bedding and paper.\n- Plug it directly into a wall socket. Never use an extension cord.\n- Do not dry clothes on or above the heater.\n- Switch it off whenever you leave the room or go to sleep.\n- If the heater falls over, it stops automatically. Stand it upright, wait five minutes, then switch it on again.\n**Return the heater to the front desk by April 30.** A damaged heater costs $45 to replace.",
+      "questions": [
+        {
+          "q": "According to the instructions, where should the heater be placed?",
+          "opts": [
+            "On the floor, away from things that could burn",
+            "On a desk, as close to a wall socket as possible",
+            "Beside the bed, so that it can be reached at night",
+            "Under the window, about one meter below the curtains"
+          ],
+          "skill": "detail",
+          "why": "The card says to place the heater 'on the floor, at least one meter from curtains, bedding and paper', which are all things that burn easily."
+        },
+        {
+          "q": "What should a student do if the heater is knocked over?",
+          "opts": [
+            "Set it upright and wait before turning it on again",
+            "Take it to the front desk and ask for another one",
+            "Unplug it and connect it to an extension cord instead",
+            "Report the accident and pay forty-five dollars"
+          ],
+          "skill": "detail",
+          "why": "The heater stops by itself; the student should 'stand it upright, wait five minutes, then switch it on again'. The $45 charge applies only to a damaged heater."
+        },
+        {
+          "q": "What can be inferred about the heater?",
+          "opts": [
+            "It should not be left running when nobody is watching it.",
+            "It becomes the student's property after April 30.",
+            "It can safely be used to dry small items of clothing.",
+            "It needs about five minutes before it starts to feel warm."
+          ],
+          "skill": "inference",
+          "why": "Students must switch the heater off whenever they leave the room or go to sleep, so it should only run while someone is present and awake. The five minutes refers to waiting after the heater has fallen over."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "psychology",
+      "title": "Two Kinds of Motivation",
+      "text": "Psychologists distinguish between two reasons for doing something. A person who is intrinsically motivated acts because the activity itself is enjoyable or interesting. A person who is extrinsically motivated acts in order to gain something separate from the activity, such as money, a prize, or a good grade.\n\nIt might seem that adding a reward to an enjoyable activity would make people even more eager to do it. A well-known experiment from the 1970s suggests otherwise. Researchers visited a preschool and chose children who liked drawing. Some of the children were promised a certificate for drawing pictures, while others were promised nothing. A week or two later, the researchers observed the children during free play. Those who had been promised the certificate now spent much less time drawing than the others did.\n\nOne explanation is that the reward changed how the children understood their own behavior. Instead of thinking \"I draw because I like it,\" they began to think \"I draw to get a prize.\" When the prize disappeared, so did the reason to draw. This does not mean that rewards are always harmful. They can be useful for getting people started on tasks that they find dull. For activities people already enjoy, however, rewards should be used with caution.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what is true of a person who is extrinsically motivated?",
+          "opts": [
+            "The person wants a result that lies outside the activity.",
+            "The person finds the activity interesting for its own sake.",
+            "The person has been ordered by someone else to do the activity.",
+            "The person has done the activity many times before."
+          ],
+          "skill": "detail",
+          "why": "Extrinsic motivation means acting 'in order to gain something separate from the activity', such as money or a grade. Enjoying the activity itself describes intrinsic motivation."
+        },
+        {
+          "q": "The word \"eager\" in the passage is closest in meaning to",
+          "opts": [
+            "keen",
+            "able",
+            "afraid",
+            "slow"
+          ],
+          "skill": "vocabulary",
+          "why": "People who are eager to do something want to do it very much; 'keen' has the same meaning. The sentence is about wanting to do an activity, not about being able to do it."
+        },
+        {
+          "q": "How did the children who had been promised a certificate behave during free play?",
+          "opts": [
+            "They chose to draw less than the other children.",
+            "They drew pictures that were less careful than before.",
+            "They asked the researchers for another prize.",
+            "They spent more time drawing than they had earlier."
+          ],
+          "skill": "detail",
+          "why": "The passage says these children 'now spent much less time drawing than the others did'. Nothing is said about the quality of their pictures or about asking for prizes."
+        },
+        {
+          "q": "What can be inferred about the children who were promised nothing?",
+          "opts": [
+            "They went on drawing because they still enjoyed it.",
+            "They were less skilled at drawing than the other group.",
+            "They lost interest in drawing sooner than the other group.",
+            "They expected to receive a certificate at a later time."
+          ],
+          "skill": "inference",
+          "why": "All the children liked drawing at the start, and only the rewarded group drew much less afterward. The unrewarded children therefore kept their original reason for drawing: they liked it."
+        },
+        {
+          "q": "Why does the author mention \"tasks that they find dull\"?",
+          "opts": [
+            "To identify a situation in which rewards can help",
+            "To explain why the children in the experiment stopped drawing",
+            "To argue that most school activities are boring",
+            "To show that rewards work better for adults than for children"
+          ],
+          "skill": "function",
+          "why": "After saying that rewards are not always harmful, the author gives the case where they are useful: getting people started on tasks they do not enjoy. The children's drawing was the opposite case, an activity they already liked."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "music",
+      "title": "Songs Without Authors",
+      "text": "A folk song is a song that has been passed from one generation to the next by ear rather than on paper. For most of history, ordinary people could not read music, so songs were learned by listening and repeating. This way of handing down knowledge is called oral tradition.\n\nBecause nothing was written, folk songs were never fixed. A singer might forget a line and invent a new one, change a name to that of a local village, or leave out a verse that seemed too long. If listeners liked the change, they copied it; if not, it was soon forgotten. Over many years, a single song could therefore develop into dozens of versions, and its original composer, if there ever was just one, was no longer remembered. In this sense, a folk song belongs to a community rather than to an individual.\n\nIn the late nineteenth and early twentieth centuries, collectors began traveling through the countryside to write down and, later, to record these songs before they vanished. Their work preserved thousands of melodies. Yet it also had an unintended effect: once a version appeared in a book, many people came to regard it as the \"correct\" one, although it was only one of many.",
+      "questions": [
+        {
+          "q": "According to the passage, why were folk songs learned by listening?",
+          "opts": [
+            "Most people were unable to read written music.",
+            "Paper was too expensive for ordinary people to buy.",
+            "Singers wanted to keep their songs secret.",
+            "Written music had not yet been invented."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says 'ordinary people could not read music, so songs were learned by listening and repeating'. The cost of paper and secrecy are not mentioned, and the passage does not say written music did not exist."
+        },
+        {
+          "q": "According to the second paragraph, what decided whether a singer's change to a song survived?",
+          "opts": [
+            "Whether other people chose to repeat it",
+            "Whether the original composer approved of it",
+            "Whether it made the song easier to remember",
+            "Whether a collector wrote it down in time"
+          ],
+          "skill": "relationship",
+          "why": "'If listeners liked the change, they copied it; if not, it was soon forgotten.' Survival depended on other people repeating the new version. Collectors appear only later, in paragraph 3."
+        },
+        {
+          "q": "What can be inferred about a traditional folk song that was sung in two villages far apart?",
+          "opts": [
+            "Its words were probably not exactly the same in both places.",
+            "It was most likely written by two different composers.",
+            "It must have been learned from a printed collection.",
+            "Its older version was the more popular of the two."
+          ],
+          "skill": "inference",
+          "why": "Singers forgot lines, invented new ones and changed names to local ones, so a song developed 'into dozens of versions'. Two distant villages would therefore be likely to sing it differently."
+        },
+        {
+          "q": "The word \"vanished\" in the passage is closest in meaning to",
+          "opts": [
+            "disappeared",
+            "changed",
+            "spread",
+            "improved"
+          ],
+          "skill": "vocabulary",
+          "why": "Collectors wanted to record the songs before they vanished, that is, before they disappeared and could no longer be heard."
+        },
+        {
+          "q": "What does the author suggest about the versions of songs printed in collectors' books?",
+          "opts": [
+            "They had no special claim to be the true form of a song.",
+            "They were more accurate than the versions people sang.",
+            "They were rarely seen by the people who sang folk songs.",
+            "They joined many different versions into a single song."
+          ],
+          "skill": "inference",
+          "why": "The author puts 'correct' in quotation marks and adds that the printed version 'was only one of many', suggesting it was no more authentic than the others, even though people treated it that way."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "economics",
+      "text": "Many cities are known for one main industry. This often [begins] with a natural advantage, [such] as a deep harbor or rich farmland nearby. When one company [does] well, similar firms move [to] the same place. Skilled [workers] follow them, because [jobs] are easy to find there. Suppliers [open] offices close to their [customers]. Over [time], the city becomes famous [for] that industry, and it is hard for other places to compete.",
+      "why": [
+        "Verb for the singular subject 'this'; the process begins with an advantage.",
+        "Fixed expression 'such as', used to introduce examples.",
+        "Verb for 'one company'; 'do well' means to be successful.",
+        "'Move to' a place is the fixed pattern.",
+        "Plural noun after the adjective 'skilled'; people who follow the firms.",
+        "Plural noun before 'are'; workers come because there is work.",
+        "Plural verb for 'suppliers'; you open an office.",
+        "Plural noun after 'their'; suppliers sell to customers.",
+        "Fixed expression 'over time', meaning gradually.",
+        "'Famous for' something is the fixed pattern."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "meeting a friend",
+      "title": "Text messages between two friends",
+      "body": "Tariq: Hi Wen! Can we move our coffee from 3 to 4:30 today? My lab is running long.\nWen: 4:30 is fine, but the Bean Tree closes at 5 on Fridays.\nTariq: Oh no. What about the tea shop beside the bookstore?\nWen: Good idea. It's open until 8. I'll get us a table by the window.\nTariq: Thanks! I'll bring your chemistry notes.",
+      "questions": [
+        {
+          "q": "Why does Tariq want to meet later?",
+          "opts": [
+            "His lab class will not finish on time.",
+            "He has to buy a book before they meet.",
+            "He needs more time to copy some notes.",
+            "He forgot that the cafe closes early."
+          ],
+          "skill": "detail",
+          "why": "Tariq writes, 'My lab is running long,' which means it is taking more time than planned. It is Wen who mentions the cafe's closing time."
+        },
+        {
+          "q": "Why do the friends decide to meet in a different place?",
+          "opts": [
+            "The first cafe would close soon after they arrived.",
+            "The first cafe has no tables near the window.",
+            "The tea shop is closer to the chemistry lab.",
+            "The tea shop is cheaper than the Bean Tree."
+          ],
+          "skill": "inference",
+          "why": "The Bean Tree closes at 5 on Fridays, only half an hour after the new meeting time, so they choose the tea shop, which is open until 8."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "city transport",
+      "title": "Webpage of a bike-sharing service",
+      "body": "# CityCycle Bike Share: Choose Your Pass\nPass | Price | Each ride | Best for\nDay Pass | $6 | Up to 30 minutes | Visitors\nMonth Pass | $15 | Up to 45 minutes | Regular riders\nStudent Year Pass | $60 | Up to 60 minutes | Students with a valid card\nLonger rides cost $2 for each extra 15 minutes.\nHelmets are not included, but you can borrow one free at the Student Center.",
+      "questions": [
+        {
+          "q": "Which pass allows the longest ride at no extra cost?",
+          "opts": [
+            "The Student Year Pass",
+            "The Month Pass",
+            "The Day Pass",
+            "The Visitor Pass"
+          ],
+          "skill": "detail",
+          "why": "The Student Year Pass allows rides of up to 60 minutes, compared with 45 minutes for the Month Pass and 30 for the Day Pass."
+        },
+        {
+          "q": "What happens if a rider keeps a bike longer than the pass allows?",
+          "opts": [
+            "The rider has to pay some more money.",
+            "The rider is not allowed to use the pass again.",
+            "The rider must buy a new Day Pass.",
+            "The rider has to return the bike to the Student Center."
+          ],
+          "skill": "detail",
+          "why": "The page says, 'Longer rides cost $2 for each extra 15 minutes,' so the rider simply pays an additional charge."
+        },
+        {
+          "q": "What does the webpage say about helmets?",
+          "opts": [
+            "Riders can get one on campus without paying.",
+            "Riders receive one with every bike.",
+            "Riders can rent one for two dollars.",
+            "Riders need one only for long rides."
+          ],
+          "skill": "detail",
+          "why": "Helmets 'are not included, but you can borrow one free at the Student Center'. The two dollars is the charge for extra riding time."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "philosophy",
+      "text": "Philosophers have long debated whether human beings truly choose their own actions. According to determinism, every [event] is the inevitable result of [earlier] causes, including the states of our [brains]. If this view is correct, a [decision] that feels free was [already] settled before we made it. Some thinkers [conclude] that moral responsibility is an [illusion]. Others argue that a person [acts] freely whenever the choice [reflects] her own desires, [without] pressure from outside.",
+      "why": [
+        "Singular noun after 'every'; things that happen and have causes are events.",
+        "Comparative adjective before 'causes'; a cause comes before its result.",
+        "Plural noun after 'our'; choices are made in the brain.",
+        "Noun described by 'that feels free'; it matches 'choose' in the first sentence.",
+        "Adverb used with 'was settled before we made it' to stress that it happened earlier.",
+        "Plural verb for 'some thinkers', followed by a 'that' clause giving the result of their reasoning.",
+        "Noun after 'an'; if nobody chooses freely, responsibility only seems real.",
+        "Verb for 'a person', modified by the adverb 'freely'.",
+        "Verb for 'the choice'; a free choice shows or expresses the person's own desires.",
+        "Preposition meaning 'with no'; freedom here means the absence of outside pressure."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "physics",
+      "title": "Three Ways Heat Moves",
+      "text": "Heat always flows from a warmer object to a cooler one, but it can make the journey in three different ways.\n\nThe first is conduction, in which energy passes through a material as its rapidly vibrating particles strike their neighbors. Metals conduct heat well, which is why a steel spoon left in hot soup soon becomes too hot to hold. Materials such as wood, wool and, above all, still air conduct heat poorly and are therefore used as insulators.\n\nThe second way, convection, occurs only in liquids and gases. When a fluid is heated from below, the warm portion expands, becomes less dense and rises, while cooler fluid sinks to take its place. The resulting circulation carries heat far more quickly than conduction alone could. A wool sweater keeps its wearer warm largely because its fibers trap air in tiny pockets, where it cannot circulate.\n\nThe third way, radiation, requires no material at all. Every object gives off electromagnetic waves, and these can cross empty space; this is how the Sun's energy reaches the Earth. A vacuum flask is designed to defeat all three processes. The vacuum between its double walls blocks conduction and convection, and the walls' silvered surfaces reflect radiation back toward the contents.",
+      "questions": [
+        {
+          "q": "The word \"strike\" in the passage is closest in meaning to",
+          "opts": [
+            "hit",
+            "heat",
+            "follow",
+            "avoid"
+          ],
+          "skill": "vocabulary",
+          "why": "In conduction, vibrating particles strike, or hit, the particles next to them and so pass their energy along."
+        },
+        {
+          "q": "According to the passage, why does the heated part of a fluid rise?",
+          "opts": [
+            "It becomes lighter for its size than the fluid around it.",
+            "It is pushed upward by rapidly vibrating particles.",
+            "It gives off waves that carry it toward the surface.",
+            "It loses its heat to the cooler fluid that is sinking."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 3 says the warm portion 'expands, becomes less dense and rises'. Being less dense means being lighter for the same volume. Vibrating particles belong to the description of conduction."
+        },
+        {
+          "q": "What can be inferred about a wool sweater that has been pressed so flat that it holds almost no air?",
+          "opts": [
+            "It would keep its wearer less warm than before.",
+            "It would stop the wearer's body from radiating heat.",
+            "It would conduct heat about as well as a metal does.",
+            "It would allow more air to circulate inside its fibers."
+          ],
+          "skill": "inference",
+          "why": "The sweater works 'largely because its fibers trap air in tiny pockets', and still air is the poorest conductor listed. Without that air, most of the insulating effect would be lost. Wool itself still conducts poorly, so it would not behave like metal."
+        },
+        {
+          "q": "Why does the author mention the Sun?",
+          "opts": [
+            "To give an example of heat traveling where there is no matter",
+            "To show that radiation is the fastest of the three processes",
+            "To explain why the Earth is warmer than the space around it",
+            "To compare natural sources of heat with artificial ones"
+          ],
+          "skill": "function",
+          "why": "The author has just said that radiation 'requires no material at all' and that waves 'can cross empty space'. Sunlight reaching the Earth illustrates that point. The speeds of the three processes are not compared."
+        },
+        {
+          "q": "According to the passage, how does a vacuum flask reduce the loss of heat by radiation?",
+          "opts": [
+            "Its shiny walls send the waves back inside.",
+            "Its vacuum absorbs the waves before they escape.",
+            "Its double walls are made of a thick insulator.",
+            "Its tight lid prevents warm air from rising."
+          ],
+          "skill": "detail",
+          "why": "The last sentence says 'the walls' silvered surfaces reflect radiation back toward the contents'. The vacuum is what blocks conduction and convection, not radiation."
+        }
+      ]
+    }
+  ]
+}

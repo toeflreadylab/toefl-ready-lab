@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are volunteering at a water station during a city marathon. Listen to the race official and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Fill each cup about halfway.",
+      "Keep the tables clear of empty boxes.",
+      "The leading runners should reach us around nine fifteen.",
+      "Hold the cups out at arm's length as they pass.",
+      "If a runner looks unwell, wave down one of the medics on bikes.",
+      "Stack the spare water behind the tent, where it won't block the course.",
+      "Once the last runner has gone through, we'll need everyone to help collect the cups scattered along the road."
+    ]
+  },
+  "interview": {
+    "topic": "Mentors and role models",
+    "voice": "us_f2",
+    "intro": "Hi, and thanks for taking part in our project on mentors and role models. I'll ask you four questions. Just answer naturally and say what you really think.",
+    "questions": [
+      {
+        "q": "To start with, is there someone you regularly go to for advice, like a teacher, a relative or a friend? Tell me a little about them.",
+        "function": "personal experience",
+        "model": "Yes, I usually go to my older cousin, Reza. He's about eight years older than me, and he studied engineering at the same university I'm at now. Whenever I have to make a decision about my courses, I call him, because he knows which professors are good and which classes are really difficult. He's also very honest. If he thinks my plan is a bad idea, he tells me directly, but in a kind way. We usually talk once or twice a month, and I always feel calmer after our conversations.",
+        "stronger": "The person I turn to most is my cousin Reza, who's about eight years older than me and went through the same engineering program I'm in now. So when I'm choosing courses or wondering whether to take on a part-time job, he's the obvious person to ask, because he's been through exactly the same thing. What I value most is that he doesn't just tell me what I want to hear. Last year I was about to drop a statistics course I was struggling with, and he talked me out of it. He pointed out it was a prerequisite for half my later courses. I stuck with it, and I'm really glad I did.",
+        "tips": [
+          "Choose one person and say clearly who they are and how you know them.",
+          "Explain why you go to that person in particular, not just that you do.",
+          "One short example of advice they gave you makes the answer memorable."
+        ]
+      },
+      {
+        "q": "Would you rather learn from a mentor you meet in person or from someone you follow online, like an expert who posts videos? Why?",
+        "function": "preference",
+        "model": "I'd rather learn from a mentor I meet in person. The main reason is that a real mentor can give me advice about my own situation. An online expert might make great videos, but they're talking to thousands of people at once, so the advice is very general. When I meet someone face to face, I can ask follow-up questions, and they can see what I'm doing wrong. For example, my piano teacher noticed small mistakes in my posture that no video could have shown me. Online experts are useful, but they can't replace that.",
+        "stronger": "Given the choice, I'd go for someone I meet in person, mainly because the advice is tailored to me. People who post videos can be brilliant, and I've learned a lot from them, but they're speaking to an audience of thousands, so they can't know what my particular problem is. A real mentor can watch what I'm doing and catch things I'd never notice myself. My piano teacher, for instance, spotted that I was tensing my shoulders, which was why I kept getting tired. No video would have picked that up. So I see online experts as a good supplement, but not as a substitute for someone who actually knows you.",
+        "tips": [
+          "State your preference in the first sentence, then give one main reason.",
+          "Show balance by saying briefly what the other option is good for.",
+          "Use contrast language: 'whereas', 'on the other hand', 'a supplement, not a substitute'."
+        ]
+      },
+      {
+        "q": "Some universities now pair every new student with an older student mentor. Do you think programs like this are a good idea? Why or why not?",
+        "function": "opinion",
+        "model": "I think these programs are a good idea, especially for students who come from far away. In the first few weeks, there are so many things you don't know, like how to register for courses or where to get help with writing. An older student remembers those problems and can explain things in a relaxed way. Some new students are too shy to ask professors or staff. However, I think the program should be optional, because some students don't need it. Also, the mentors should get some training, so they give accurate information.",
+        "stronger": "On the whole, I think they're a very good idea, particularly for international students or anyone who's the first in their family to go to university. So much of what you need to know in your first term isn't written down anywhere, like which offices are actually helpful, or how much reading people really do. An older student can pass that on informally, and new students often find it far easier to ask a peer than a professor. That said, I think two things are essential. Mentors need some basic training, so they don't spread misinformation, and the pairing should be flexible, so a student can switch mentors if the match doesn't work.",
+        "tips": [
+          "Give your opinion clearly, then explain who benefits and why.",
+          "A condition or a limit ('That said, ...') shows mature, balanced thinking.",
+          "Refer to concrete first-year problems rather than speaking only in general terms."
+        ]
+      },
+      {
+        "q": "People often say that celebrities and athletes are role models for young people, whether they want to be or not. Do you think it's fair to expect famous people to set a good example?",
+        "function": "evaluation",
+        "model": "I think it's partly fair. Famous people have a lot of influence, especially on teenagers, who copy their clothes, their language and sometimes their behavior. Because they earn a lot from this attention, it seems reasonable to expect them to act responsibly in public. On the other hand, many athletes became famous because they're good at a sport, not because they wanted to be role models. They're also human and will make mistakes. So I think we can expect basic responsible behavior, but parents and teachers should be the main role models for young people.",
+        "stronger": "I'd say it's fair up to a point. Celebrities benefit enormously from public attention, so it seems reasonable that some responsibility comes with it, at least for how they behave in public. If a footballer with millions of young fans is openly rude to referees, that does send a message. But I think the expectation can go too far. Most athletes became famous for being exceptionally good at one thing, not for being wise or virtuous, and holding them to a standard of perfection is unrealistic. Personally, I think the more useful approach is to teach young people to admire specific qualities, like an athlete's discipline, without treating the whole person as a model to copy.",
+        "tips": [
+          "'Is it fair...?' invites a nuanced answer: say which part is fair and which part is not.",
+          "Give a quick, believable example to support each side.",
+          "End with your own conclusion or a better alternative, not just a summary of both sides."
+        ]
+      }
+    ]
+  }
+}

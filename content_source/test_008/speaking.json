@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are volunteering at a welcome event for new international students. Listen to the organizer and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Please wear your name badge.",
+      "The doors open at nine thirty.",
+      "Give each new student a bag and a map.",
+      "If anyone asks about housing, send them to table three.",
+      "Students who haven't got their ID cards can collect them in the main hall.",
+      "When the campus tour starts, two volunteers should walk at the back of the group.",
+      "Before you leave tonight, make sure the tables are cleared and the extra bags go back to the office."
+    ]
+  },
+  "interview": {
+    "topic": "Sports and exercise",
+    "voice": "au_m1",
+    "intro": "Thanks for agreeing to take part in our survey about students and exercise. I'm going to ask you a few questions. Just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "Let's start with your routine. How do you usually stay active during a normal week?",
+        "function": "personal experience",
+        "model": "During a normal week, I try to stay active in a few simple ways. First, I walk to campus instead of taking the bus. It takes about twenty minutes each way, so that's already quite a lot of exercise. Second, I go to the university gym twice a week, usually in the evenings, when it's less crowded. I do some running on the treadmill and a few exercises with weights. On weekends, I sometimes play badminton with my friends. It's not a strict routine, but it helps me feel more energetic and less stressed.",
+        "stronger": "Honestly, I don't follow a strict training plan, but I've built a few habits into my week. The main one is that I walk to campus every day instead of catching the bus. It's about twenty minutes each way, and it gives me time to wake up properly before class. On top of that, I try to get to the university gym twice a week, usually in the evenings when it's quieter, and I mix some running with light weights. Then on Saturdays, a group of us books a badminton court for an hour or so. It's more social than serious, but by the end we're all exhausted. Overall, it keeps me fit without feeling like a chore.",
+        "tips": [
+          "Mention two or three specific activities and say how often you do them.",
+          "Add a small detail, such as how long your walk takes, so the answer sounds real.",
+          "Finish by saying how the routine makes you feel."
+        ]
+      },
+      {
+        "q": "Do you prefer playing team sports or exercising on your own? Please explain why.",
+        "function": "preference",
+        "model": "I prefer team sports, especially volleyball. The main reason is that playing with other people keeps me motivated. When I exercise alone, I often stop early or skip a day, because nobody notices. But when I'm on a team, I don't want to let my teammates down, so I always show up. Team sports are also a good way to meet people. Most of my close friends at university are from my volleyball club. Of course, exercising alone is more flexible, but for me, the social side makes a big difference.",
+        "stronger": "I'd definitely choose team sports, and volleyball in particular. For me, the biggest factor is motivation. If I'm running on my own, it's very easy to talk myself out of it, especially when it's cold or I'm busy. With a team, though, there's a real sense of commitment. If I don't turn up, the others are a player short, so I make the effort. There's also the social side. When I first moved here, I didn't know anyone, and joining the club was the quickest way to make friends. I'll admit that exercising alone is more flexible, but I'd happily give up a bit of flexibility for that sense of belonging.",
+        "tips": [
+          "Give your preference in the first sentence.",
+          "Support it with one main reason and a short personal example.",
+          "Briefly mention an advantage of the other option, then return to your choice."
+        ]
+      },
+      {
+        "q": "Some universities require all first-year students to take a physical education course. Do you think that's a good idea? Why or why not?",
+        "function": "opinion",
+        "model": "I think it's a good idea, as long as the course isn't too demanding. Many first-year students stop exercising when they start university, because they're busy and living away from home for the first time. A required course would help them build a healthy habit early. It could also reduce stress, which is a big problem for new students. However, I think students should be able to choose the activity, like swimming, dance or yoga, so that it feels enjoyable rather than like a punishment.",
+        "stronger": "On the whole, I think it's a sensible idea, provided it's designed well. The first year of university is when a lot of people's routines fall apart. They're juggling new courses, maybe a part-time job, and they're living on their own for the first time, so exercise is often the first thing to go. A required course would put physical activity into the timetable, which could help students form habits that last. That said, if everyone has to do the same activity, people will resent it. I'd offer a wide range of options, from rock climbing to dance, and grade it on attendance rather than performance, so it doesn't add academic pressure.",
+        "tips": [
+          "Take a clear side, then add a condition with 'as long as' or 'provided'.",
+          "Explain why first-year students in particular might benefit or suffer.",
+          "Suggest one practical improvement to show balanced thinking."
+        ]
+      },
+      {
+        "q": "Lots of people now track their exercise with phones and smartwatches. How do you think this technology will change the way people exercise in the future?",
+        "function": "prediction",
+        "model": "I think this technology will make exercise more personal. Today, apps already count our steps and measure our heart rate, and in the future they will probably give us advice, like a personal coach. This could help beginners exercise safely and stay motivated, because they can see their progress. On the other hand, some people might start to focus only on numbers and forget to enjoy the activity. So I expect more people will exercise with technology, but they will need to use it in a balanced way.",
+        "stronger": "I think it'll turn our devices into something like a personal trainer. At the moment, a smartwatch mostly records things like steps and heart rate, but future versions will probably interpret that data and tell you, for example, that you need a rest day or that you're ready to run further. That could be really valuable for beginners, who often either give up or push too hard and get injured. The risk is that exercise becomes all about the numbers. I've seen friends get annoyed when they forget their watch, as if the run didn't count. So on balance, tracking will help most people, as long as they remember the point is to feel healthier.",
+        "tips": [
+          "Use future forms such as 'will probably' and 'I expect' to make a prediction.",
+          "Describe one benefit and one risk of the technology.",
+          "End with a balanced conclusion that answers the question directly."
+        ]
+      }
+    ]
+  }
+}

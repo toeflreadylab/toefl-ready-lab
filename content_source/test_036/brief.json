@@ -1,0 +1,172 @@
+{
+ "number": 36,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "education",
+     "topic": "project-based learning"
+    },
+    {
+     "discipline": "business and marketing",
+     "topic": "corporate social responsibility"
+    }
+   ],
+   "daily": [
+    {
+     "format": "menu",
+     "subject": "a catering order form with conditions"
+    },
+    {
+     "format": "flyer",
+     "subject": "a call for volunteers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "anthropology",
+     "topic": "clothing and identity"
+    },
+    {
+     "discipline": "psychology",
+     "topic": "the anchoring effect"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "music",
+     "topic": "work songs"
+    }
+   ],
+   "daily": [
+    {
+     "format": "receipt",
+     "subject": "an order confirmation with delivery details"
+    },
+    {
+     "format": "text_messages",
+     "subject": "friends rearranging a meeting"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "economics",
+     "topic": "why prices end in ninety-nine"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "philosophy",
+     "topic": "thought experiments"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and department secretary",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a bookstore announcement",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a club president at a meeting",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a bookstore announcement",
+     "content": "a deadline reminder with consequences"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "physics",
+     "topic": "sound waves and pitch"
+    },
+    {
+     "discipline": "environmental science",
+     "topic": "microplastics"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "a problem with a payment or fee"
+    },
+    {
+     "speakers": "student and registrar's assistant",
+     "situation": "one speaker changes their mind after new information"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a library public address system",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "a change of time or place with a reason"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and print shop employee",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "two students in a study group",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "geography",
+     "topic": "oasis towns"
+    },
+    {
+     "discipline": "literature",
+     "topic": "the rise of the novel"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the parking office to cancel a ticket you believe was issued unfairly",
+  "discussion": {
+   "course": "Business Ethics",
+   "question": "whether companies should be allowed to advertise to young children"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a volunteer at an animal shelter listening to the staff member",
+  "interview_topic": "Advertising"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

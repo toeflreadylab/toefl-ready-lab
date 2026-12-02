@@ -1,0 +1,413 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "art history",
+      "text": "Many famous bronze statues were made with a method called lost-wax casting. First, the artist [creates] a model of the figure [in] wax. The model is [covered] with a thick layer [of] clay and then heated, so the wax [melts] and flows out through small [holes]. This leaves an empty space [inside] the hard clay mold. Workers pour [hot] liquid bronze into this space, and once the metal has [cooled], the clay is [broken] away to reveal the statue.",
+      "why": [
+        "Present-tense verb for 'the artist' describing a step in a process; the artist makes a model.",
+        "'In wax' tells us the material the model is made of.",
+        "Passive verb after 'is': the model is covered with clay.",
+        "'A layer of clay' — 'of' links the layer to its material.",
+        "Heat turns solid wax into liquid, so the wax melts.",
+        "Plural noun after 'small'; the liquid wax escapes through openings.",
+        "The space is within the clay, so 'inside' the mold.",
+        "Bronze must be heated to become liquid; a short adjective before 'liquid'.",
+        "Past participle after 'has': the metal must become cold and hard first.",
+        "Past participle after 'is': the clay mold is broken away to show the statue."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "climate and weather",
+      "text": "High above the Earth, a thin layer of ozone gas protects living things. Ozone [absorbs] most of the harmful ultraviolet light [that] comes from the sun. Without [this] shield, far more people [would] suffer from sunburn and skin damage. In the 1980s, [scientists] discovered that the layer [was] becoming thinner over Antarctica. The [main] cause was a group of chemicals [used] in refrigerators and spray cans. Most countries then [agreed] to stop using them, and the layer is now slowly [recovering].",
+      "why": [
+        "Third-person singular verb for 'ozone'; the layer takes in harmful light.",
+        "Relative pronoun introducing a clause about the light.",
+        "Demonstrative before 'shield', referring back to the ozone layer.",
+        "Modal for an imagined situation: without the shield, more people would suffer.",
+        "Plural noun for the people who made the discovery.",
+        "Past form of 'be' in the past continuous 'was becoming'.",
+        "Adjective before 'cause'; the most important cause.",
+        "Past participle in a reduced relative clause: chemicals (that were) used in refrigerators.",
+        "Past-tense verb followed by 'to stop'; countries made an agreement.",
+        "Present continuous after 'is now slowly'; the layer is getting better."
+      ],
+      "alt": { "3": ["that"] }
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "part-time work",
+      "title": "Memo to library student assistants",
+      "body": "# MEMO\nTo: All student assistants, Harlow Library\nFrom: Dana Whitfield, Circulation Supervisor\nDate: February 12\nRe: February staff meeting\n\nOur monthly staff meeting will not take place on Thursday, February 20, in the Reading Room as planned. The Reading Room has been booked for a visiting author's talk that afternoon.\n\nInstead, we will meet on Friday, February 21, at 4:30 p.m. in Seminar Room B on the ground floor. The meeting will be shorter than usual (about 30 minutes), so please read the new shelving guidelines attached to this memo before you come.\n\nIf you are scheduled to work at the desk at 4:30, Marcus will cover for you. You will still be paid for the meeting time.",
+      "questions": [
+        {
+          "q": "Why did Dana Whitfield write the memo?",
+          "opts": [
+            "To tell staff that a meeting has a new time and place",
+            "To invite staff to a talk by a visiting author in the Reading Room",
+            "To ask staff to suggest changes to the shelving guidelines",
+            "To explain why monthly meetings will be shorter from now on"
+          ],
+          "skill": "purpose",
+          "why": "The memo says the meeting will not happen on Thursday in the Reading Room and gives the new day, time and room. The author's talk is only the reason for the change, and only this meeting is described as shorter."
+        },
+        {
+          "q": "What should a student assistant do before the meeting?",
+          "opts": [
+            "Read a document that came with the memo",
+            "Ask Marcus to take over their desk shift",
+            "Reserve Seminar Room B on the ground floor",
+            "Tell the supervisor whether they can attend"
+          ],
+          "skill": "detail",
+          "why": "Staff are asked to 'read the new shelving guidelines attached to this memo before you come'. Marcus will cover desk shifts automatically, so nobody needs to ask him."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "campus events",
+      "title": "Flyer in a student residence",
+      "body": "# Cooking on a Student Budget\n**Free workshop: Wednesday, March 5, 6:00–8:00 p.m.**\n**Kitchen Lab, Room 110, Ferris Hall**\nTired of instant noodles? Chef Amara Osei from Campus Dining will show you how to make three healthy meals for under $5 each.\n- Learn to plan a week of meals\n- Practice basic knife skills\n- Take home recipe cards\nAll ingredients and equipment are provided. For safety, please wear closed-toe shoes and tie back long hair.\nSpace is limited to 16 people. Register at the Wellness Center front desk by Monday, March 3. If you have a food allergy, please mention it when you register.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the flyer?",
+          "opts": [
+            "To promote a session on preparing meals cheaply",
+            "To advertise a new restaurant opened by Campus Dining",
+            "To find students to work in the Kitchen Lab at Ferris Hall",
+            "To announce a change in the price of campus meal plans"
+          ],
+          "skill": "purpose",
+          "why": "The flyer advertises a free workshop where a chef shows students how to make healthy meals for under $5 each. No restaurant, job or meal-plan price is mentioned."
+        },
+        {
+          "q": "What are participants asked to do?",
+          "opts": [
+            "Wear shoes that cover their feet",
+            "Bring their own ingredients and knives",
+            "Pay five dollars when they arrive",
+            "Plan a week of meals before the workshop"
+          ],
+          "skill": "detail",
+          "why": "The flyer says 'please wear closed-toe shoes'. Ingredients and equipment are provided, the workshop is free, and planning meals is something participants will learn there."
+        },
+        {
+          "q": "What can be inferred about the workshop?",
+          "opts": [
+            "Some students who want to attend may not get a place.",
+            "Students need some cooking experience to take part in it.",
+            "It will be repeated every Wednesday for the rest of term.",
+            "Students with food allergies will not be allowed to join."
+          ],
+          "skill": "inference",
+          "why": "Space is 'limited to 16 people', so if more students want to come, some will miss out. Students with allergies are only asked to mention them, and nothing suggests experience is required or the event is repeated."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "zoology",
+      "title": "Hunting by Ear",
+      "text": "Most birds find food mainly by sight, but many owls hunt with their ears. A barn owl can catch a mouse in a completely dark room, guided only by the faint rustling sounds the animal makes as it moves.\n\nPart of the owl's skill comes from the shape of its face. The flat circle of stiff feathers around its eyes, called the facial disc, works like a satellite dish. It collects sound waves and directs them toward the ear openings, which are hidden under feathers at the sides of the head.\n\nThe position of the ears is also unusual. In barn owls and several other species, one ear opening is higher on the head than the other. As a result, a sound coming from below is a little louder in one ear than in the other. Sounds from the left or right, meanwhile, reach the two ears at slightly different times. By comparing these tiny differences, the owl can judge both the direction of its prey and how high or low it is.\n\nFinally, owls fly almost silently. Soft edges on their wing feathers reduce the noise of flight, so the owl does not drown out the very sounds it is listening for.",
+      "questions": [
+        {
+          "q": "The word \"faint\" in the passage is closest in meaning to",
+          "opts": [
+            "weak",
+            "sudden",
+            "familiar",
+            "high-pitched"
+          ],
+          "skill": "vocabulary",
+          "why": "The owl is guided by the faint, or weak, sounds a mouse makes while moving — which is why its hunting skill is impressive."
+        },
+        {
+          "q": "According to the passage, what does the facial disc do?",
+          "opts": [
+            "It gathers sounds and guides them to the ears.",
+            "It protects the owl's eyes from bright light.",
+            "It hides the owl from the animals it hunts.",
+            "It makes the owl's own calls louder and clearer."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 2 says the disc 'collects sound waves and directs them toward the ear openings'. It is described as surrounding the eyes, not protecting them."
+        },
+        {
+          "q": "Why does the author compare the facial disc to a satellite dish?",
+          "opts": [
+            "To help readers picture how the disc collects sound",
+            "To show that owls can hear sounds from very far away",
+            "To suggest that the disc is made of a hard material",
+            "To explain why owls need to turn their heads so often"
+          ],
+          "skill": "function",
+          "why": "A satellite dish is a familiar object that catches signals and focuses them, so the comparison makes the disc's job of collecting sound easy to imagine."
+        },
+        {
+          "q": "What can be inferred about an owl whose two ear openings were at the same height?",
+          "opts": [
+            "It would find it harder to tell how high or low a sound was.",
+            "It would be unable to hear any sounds from the left or right.",
+            "It would need to fly faster in order to catch its prey.",
+            "It would rely on its facial disc to see in the dark."
+          ],
+          "skill": "inference",
+          "why": "The uneven ears make a sound from below louder in one ear, which lets the owl judge height. Left and right are judged from timing differences, which would still be available."
+        },
+        {
+          "q": "According to the passage, why is silent flight useful to an owl?",
+          "opts": [
+            "Its wing noise does not cover the sounds of its prey.",
+            "It can fly long distances without becoming tired.",
+            "It is able to hunt during the day as well as at night.",
+            "Other owls cannot find out where it is hunting."
+          ],
+          "skill": "detail",
+          "why": "The last paragraph says quiet wings mean the owl 'does not drown out the very sounds it is listening for'. The other ideas are not in the passage."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "medicine and health",
+      "title": "Seeing Inside the Body",
+      "text": "For most of history, doctors could learn about the inside of the body only by examining it from the outside or by surgery. That changed in 1895, when the German physicist Wilhelm Röntgen discovered X-rays. Within months, hospitals were using them to look for broken bones.\n\nAn X-ray image works because different tissues block radiation to different degrees. Dense materials such as bone absorb much of it and appear white on the image, while soft tissues let most of it pass through and look gray or dark. This makes X-rays excellent for finding fractures but less useful for organs such as the brain, whose tissues are similar in density. Computed tomography, or CT, partly solves this problem. A CT scanner takes many X-ray images from different angles, and a computer combines them into detailed slices of the body.\n\nOther methods avoid X-rays altogether. Ultrasound sends high-frequency sound waves into the body and records the echoes that bounce back, and it is routinely used to check on babies before birth. Magnetic resonance imaging (MRI) uses a powerful magnet and radio waves to produce clear pictures of soft tissues. Because each method has its own strengths, doctors choose the one that best fits the question they need to answer.",
+      "questions": [
+        {
+          "q": "According to the passage, why does bone appear white on an X-ray image?",
+          "opts": [
+            "It takes in a large share of the radiation.",
+            "It sends sound waves back toward the scanner.",
+            "It is softer than the tissues that surround it.",
+            "It is photographed from many different angles."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 2 says dense materials such as bone 'absorb much of it and appear white'. Echoes belong to ultrasound, and many angles describe CT."
+        },
+        {
+          "q": "The word \"fractures\" in the passage is closest in meaning to",
+          "opts": [
+            "breaks",
+            "organs",
+            "shadows",
+            "tissues"
+          ],
+          "skill": "vocabulary",
+          "why": "X-rays were first used to look for broken bones, and they are 'excellent for finding fractures', that is, breaks in bones."
+        },
+        {
+          "q": "What can be inferred about an ordinary X-ray image of the brain?",
+          "opts": [
+            "It shows little contrast between different parts.",
+            "It is usually clearer than an image of a broken bone.",
+            "It can only be produced with a powerful magnet.",
+            "It is the safest way to examine a baby before birth."
+          ],
+          "skill": "inference",
+          "why": "X-ray images show differences in density, and brain tissues are 'similar in density', so they would look much the same on the image. That is why X-rays are 'less useful' for the brain."
+        },
+        {
+          "q": "How is CT different from an ordinary X-ray?",
+          "opts": [
+            "It combines many images to show the body in slices.",
+            "It uses sound waves instead of radiation to make images.",
+            "It is useful only for dense materials such as bone.",
+            "It was developed before X-rays had been discovered."
+          ],
+          "skill": "relationship",
+          "why": "A CT scanner 'takes many X-ray images from different angles, and a computer combines them into detailed slices'. It still uses X-rays, so it does not use sound."
+        },
+        {
+          "q": "Why does the author mention checking on babies before birth?",
+          "opts": [
+            "To give an example of a common use of ultrasound",
+            "To show that MRI is unsafe for some groups of patients",
+            "To explain how Röntgen first tested his discovery",
+            "To suggest that CT scans are not used in hospitals"
+          ],
+          "skill": "function",
+          "why": "The author says ultrasound 'is routinely used to check on babies before birth', which illustrates an everyday use of a method that avoids X-rays. MRI safety, Röntgen's tests and CT use in hospitals are not discussed."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "astronomy",
+      "text": "Astronomers cannot measure the distance to a star with a ruler. For [nearby] stars, they use parallax: as the Earth moves [around] the sun, a close star [seems] to shift a little against the [distant] background. The [size] of this shift tells them how [far] away the star is. For stars that are [much] farther away, the shift is too [small] to see, so astronomers use other [methods]. Each method is checked [against] the one before it, like the steps of a ladder.",
+      "why": [
+        "Adjective before 'stars'; parallax works for stars that are close.",
+        "The Earth travels in a circle around the sun.",
+        "'Seems to' + verb: the star only looks as if it moves.",
+        "Adjective describing a background that is very far away.",
+        "Noun after 'the'; how big the shift is.",
+        "'How far away' asks about distance.",
+        "Intensifier before a comparative: 'much farther'.",
+        "'Too small to see' — the opposite of big.",
+        "Plural noun after 'other'; other ways of measuring.",
+        "'Checked against' means compared with something to test it."
+      ],
+      "alt": { "1": ["nearer"] }
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "library services",
+      "title": "Instructions given with a library laptop",
+      "body": "# Laptop Loan: Care Instructions\n- Keep food and drinks away from the laptop.\n- Carry it in the padded bag we give you.\n- Do not leave it in a car or in direct sunlight.\n- Save your work on your own USB drive or online. Files left on the laptop are deleted when it is returned.\n- Return it to the Help Desk by 9 p.m. on the due date.\nIf the laptop is damaged or stops working, tell Help Desk staff right away. Please leave all repairs to our technicians.",
+      "questions": [
+        {
+          "q": "What happens to files saved on the laptop?",
+          "opts": [
+            "They are removed after the laptop is returned.",
+            "They are copied onto a USB drive for the student.",
+            "They are checked by the staff at the Help Desk.",
+            "They are kept until the next due date."
+          ],
+          "skill": "detail",
+          "why": "The instructions say 'Files left on the laptop are deleted when it is returned', so students must save their work somewhere else."
+        },
+        {
+          "q": "What should a student do if the laptop stops working?",
+          "opts": [
+            "Report the problem to the Help Desk",
+            "Try to repair it at home carefully",
+            "Leave it in the padded bag overnight",
+            "Wait until the due date to return it"
+          ],
+          "skill": "detail",
+          "why": "Students must 'tell Help Desk staff right away' and are told not to repair it themselves."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "making plans",
+      "title": "Text messages between two friends",
+      "body": "Kofi: Hi Lena! Are we still meeting at the café at 3 to study for the chemistry quiz?\nLena: Oh no, I forgot to tell you. My piano lesson moved to 3 today.\nKofi: No problem. When are you free?\nLena: I'm done at 4:15. Can we meet at 4:30?\nKofi: That works. But the café closes at 5 on Sundays.\nLena: Then let's go to the library. It's open until 10.\nKofi: OK. I'll book a study room. Can you bring your notes from Tuesday? I missed that class.\nLena: Sure. See you at 4:30!",
+      "questions": [
+        {
+          "q": "Why does Lena need to change the plan?",
+          "opts": [
+            "She now has another activity at 3.",
+            "She forgot about the chemistry quiz.",
+            "The café is closed all day on Sundays.",
+            "She wants to study somewhere quieter."
+          ],
+          "skill": "detail",
+          "why": "Lena writes, 'My piano lesson moved to 3 today,' the same time as their meeting. The café is open on Sundays but closes at 5."
+        },
+        {
+          "q": "Why do they decide not to meet at the café?",
+          "opts": [
+            "It would close soon after they arrived.",
+            "It is too noisy for studying there.",
+            "It does not have any study rooms.",
+            "It is too far from Lena's lesson."
+          ],
+          "skill": "inference",
+          "why": "They plan to meet at 4:30, and Kofi points out that the café closes at 5, so they would have only half an hour there."
+        },
+        {
+          "q": "What will Kofi probably do next?",
+          "opts": [
+            "Reserve a room at the library",
+            "Go with Lena to her piano lesson",
+            "Copy Lena's notes from Tuesday",
+            "Ask the café to stay open later"
+          ],
+          "skill": "prediction",
+          "why": "Kofi writes, 'I'll book a study room.' He asks Lena to bring her notes later, at the meeting."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "chemistry",
+      "text": "Plastics are made of polymers, which are very long molecules built from repeating units. Each unit, [called] a monomer, is a small molecule that can [bond] with others of the same [kind]. When thousands of monomers [join] together in a chain, the resulting [material] may be flexible, tough or [rigid], depending on its structure. Most plastics break down extremely [slowly] in nature [because] their chains are long and [stable]. This [explains] why plastic waste can remain in the environment for centuries.",
+      "why": [
+        "Past participle in a reduced clause naming the unit: '(which is) called a monomer'.",
+        "Verb after 'can'; molecules bond, or connect, chemically.",
+        "Fixed expression 'of the same kind'.",
+        "Plural verb for 'monomers', followed by 'together'.",
+        "Noun after 'the resulting'; plastic is a material.",
+        "Adjective in a list with 'flexible' and 'tough'; the opposite of flexible.",
+        "Adverb describing how plastics break down.",
+        "Conjunction introducing the reason for slow breakdown.",
+        "Adjective joined to 'long' by 'and'; chains that do not easily change.",
+        "Third-person verb for 'this'; the previous sentence gives the reason."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "biology",
+      "title": "Growing Back a Leg",
+      "text": "If a salamander loses a leg to a predator, it does something no mammal can: it grows a complete new one, with bones, muscles, nerves and skin arranged as before. The axolotl, a salamander native to lakes near Mexico City, has become a favorite subject of scientists who want to understand how this is possible.\n\nThe process begins within hours of the injury. Skin cells move across the wound and seal it, but unlike in mammals, no thick scar forms. Beneath this thin covering, cells from the remaining tissue gather into a small mound called a blastema. These cells lose some of their specialized features and begin to divide rapidly. Over the following weeks, the blastema expands and gradually rebuilds the missing structures in the correct order.\n\nTwo findings have been particularly revealing. First, regeneration depends on nerves: if the nerves supplying the injured limb are cut, a blastema does not develop properly. Second, the cells appear to retain information about their original location. A blastema that forms at the wrist produces only a hand, not an entire arm.\n\nNobody expects humans to regrow limbs in the near future. However, understanding why salamanders heal without scarring could eventually improve the treatment of wounds.",
+      "questions": [
+        {
+          "q": "According to the passage, how does a salamander's healing differ from a mammal's in the first hours?",
+          "opts": [
+            "The wound is closed without a thick scar forming.",
+            "The wound stays open until a blastema has formed.",
+            "The skin cells divide faster than any other cells.",
+            "The damaged nerves are replaced before the skin."
+          ],
+          "skill": "detail",
+          "why": "Skin cells 'seal' the wound within hours, 'but unlike in mammals, no thick scar forms'. The blastema forms beneath the skin after the wound is closed."
+        },
+        {
+          "q": "What happens to the cells that form a blastema?",
+          "opts": [
+            "They become less specialized and multiply quickly.",
+            "They travel to the wound from the uninjured limbs.",
+            "They turn into scar tissue that protects the limb.",
+            "They stop dividing until new nerves have grown."
+          ],
+          "skill": "detail",
+          "why": "The passage says these cells 'lose some of their specialized features and begin to divide rapidly'. They come from 'the remaining tissue' of the injured limb, not from other limbs."
+        },
+        {
+          "q": "What would most likely happen if the nerves in a salamander's injured leg were cut?",
+          "opts": [
+            "The leg would fail to grow back normally.",
+            "The leg would grow back faster than usual.",
+            "The blastema would form at a different place.",
+            "The new leg would develop without any bones."
+          ],
+          "skill": "inference",
+          "why": "Regeneration 'depends on nerves': without them 'a blastema does not develop properly', and the blastema is what rebuilds the limb, so normal regrowth would fail."
+        },
+        {
+          "q": "The word \"retain\" in the passage is closest in meaning to",
+          "opts": [
+            "keep",
+            "lose",
+            "share",
+            "repeat"
+          ],
+          "skill": "vocabulary",
+          "why": "The cells 'retain information about their original location' — they keep it, which is why a blastema at the wrist builds only a hand."
+        },
+        {
+          "q": "Why does the author mention a blastema that forms at the wrist?",
+          "opts": [
+            "To illustrate that cells carry information about their origin",
+            "To show that hands grow back more quickly than whole arms",
+            "To explain why salamanders often lose their hands to predators",
+            "To prove that regeneration cannot take place without nerves"
+          ],
+          "skill": "function",
+          "why": "The wrist example follows the claim that cells 'retain information about their original location': they rebuild only what was below the cut. The nerve finding is a separate point."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just joined the accessibility office as a volunteer note-taker. Listen to the coordinator and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Thanks for signing up as a note-taker.",
+      "You'll be covering two biology lectures.",
+      "Please upload your notes within a day of each class.",
+      "Typed notes are best, but clear handwriting is fine too.",
+      "If you can't make it to a lecture, let us know the night before.",
+      "The student who receives your notes will stay anonymous, so please respect that.",
+      "At the end of term, you'll get a certificate showing how many hours you've contributed to the program."
+    ]
+  },
+  "interview": {
+    "topic": "Using public transport",
+    "voice": "au_m1",
+    "intro": "Thanks for agreeing to take part in our survey on how people get around their cities. I'm going to ask you four questions about public transport. Please speak as naturally as you can.",
+    "questions": [
+      {
+        "q": "To begin with, how do you usually get to your classes or your workplace, and roughly how long does the journey take you?",
+        "function": "personal experience",
+        "model": "I usually take the bus to my university. There's a stop about five minutes from my apartment, and the ride itself takes around twenty-five minutes, so the whole journey is roughly half an hour. Sometimes, when the weather is nice, I ride my bike instead, which is actually a little faster because I can avoid the traffic. But in winter the bus is much more comfortable. I also like that I can read or listen to music on the way, so the time isn't wasted. Overall, it's a pretty easy trip.",
+        "stronger": "Most days I take the number nine bus, which stops just around the corner from my apartment. Door to door, it's about half an hour, though that can stretch to forty-five minutes if I get caught in the morning rush. When the weather cooperates, I cycle instead. It's a bit quicker, since there's a bike lane most of the way and I'm not stuck behind traffic. That said, I don't really mind the bus. It's the one part of my day when nobody expects anything from me, so I put my headphones on and catch up on a podcast or just look out of the window. By the time I get to campus, I feel reasonably awake.",
+        "tips": [
+          "Answer both parts of the question: how you travel and how long it takes.",
+          "Add one small detail about the journey, such as what you do on the way, to fill the time naturally.",
+          "Approximating language ('roughly', 'around', 'door to door') sounds more natural than exact figures."
+        ]
+      },
+      {
+        "q": "Thanks. Now, some people would rather drive even when good public transport is available. If you had the choice, would you prefer to drive or to use public transport, and why?",
+        "function": "preference",
+        "model": "If I had the choice, I would prefer public transport, at least in a big city. The main reason is stress. When I drive, I have to concentrate on the road, look for parking, and worry about traffic jams. On a train, I can just sit and relax. It's also cheaper, because I don't need to pay for gas, insurance and parking. For example, a monthly pass in my city costs less than one week of parking downtown. Of course, a car is more convenient late at night or for carrying heavy things. But for everyday travel, I'd choose the train.",
+        "stronger": "Given a decent network, I'd pick public transport almost every time. For me, it comes down to what you can do with the time. Behind the wheel, an hour in traffic is simply an hour lost, and I arrive tense. On a train, that same hour is mine. I can read, answer messages, or stare into space. There's the cost as well. Once you add up fuel, insurance and parking, a car is a remarkably expensive way to sit still. I'll admit there are situations where driving wins hands down, like a late-night trip home or a big grocery run. But those are exceptions, and for the daily commute I'd happily leave the car keys at home.",
+        "tips": [
+          "State your preference in the first sentence, using the conditional the interviewer used ('I would prefer', 'I'd pick').",
+          "Give two different kinds of reason, for example comfort and cost, rather than repeating one.",
+          "Admit one situation where the other choice is better, then come back to your own preference."
+        ]
+      },
+      {
+        "q": "Some cities have made their buses and trams completely free for everyone. Do you think that's a good way to get more people to use public transport?",
+        "function": "opinion",
+        "model": "I think it's a nice idea, but I'm not sure it's the best way. Free transport would definitely help students and people with low incomes, and some drivers might leave their cars at home. However, in my experience, price is not the main problem. People avoid buses because they are slow, crowded, or don't come often enough. If a bus only comes every forty minutes, it doesn't matter that it's free. So I believe cities should first spend money on more frequent and reliable service. After that, lower prices would work much better.",
+        "stronger": "It's an appealing idea, and I can see why it's popular, but I suspect it tackles the wrong problem. In my experience, what puts people off buses isn't really the fare. It's that the bus is slow, packed, or turns up twice an hour. Make that service free and you'll certainly help people on tight budgets, which matters, but the person with a car in the driveway will probably keep driving. And the money has to come from somewhere. If free fares mean there's less to spend on new routes and extra vehicles, the service could actually get worse. So I'd put frequency and reliability first, and keep fares low rather than abolishing them altogether.",
+        "tips": [
+          "You do not have to say simply yes or no; 'a good idea, but not the best one' is a clear position if you explain it.",
+          "Identify what you think the real obstacle is (price, speed, frequency) and build your answer around it.",
+          "End with what you would do instead, so the answer finishes with a recommendation."
+        ]
+      },
+      {
+        "q": "Looking ahead, some people predict that self-driving cars will eventually make buses and trains unnecessary. How likely do you think that is, and would it be a good thing?",
+        "function": "prediction",
+        "model": "I don't think that is very likely, at least not in big cities. Self-driving cars may become common, but they are still cars, and they still take up space on the road. If everyone travels in a separate vehicle, traffic jams won't disappear. A train can carry hundreds of people in the space of a few cars. I also don't think it would be a good thing, because cars use more energy per person. In small towns, where buses are often empty, self-driving cars could be useful. But in cities, I believe we will still need public transport.",
+        "stronger": "I'm fairly skeptical, to be honest. A self-driving car solves the problem of who's driving, but not the problem of space. A subway train moves a thousand people along a strip of land barely wider than a road lane, and no fleet of cars, however clever, can match that. If anything, cheap driverless rides might tempt people off trains and make congestion worse. Where I can imagine it working is in rural areas or late at night, when running a half-empty bus makes little sense. There, small shared vehicles could fill the gaps. So I'd expect the two to end up complementing each other rather than one replacing the other, and frankly I think that would be the healthier outcome for cities.",
+        "tips": [
+          "There are two questions here: how likely it is, and whether it would be good. Make sure you answer both.",
+          "Use language of probability ('I doubt', 'may', 'I'd expect') instead of stating the future as a fact.",
+          "Distinguishing between places, such as big cities and small towns, is an easy way to give a more thoughtful prediction."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "build": [
+    {
+      "prompt": "Where do you think you left your umbrella?",
+      "pre": "I think", "chunks": ["I left it", "by the door", "of the", "lecture hall"], "post": ".",
+      "sentence": "I think I left it by the door of the lecture hall.",
+      "focus": "prepositional phrases of place",
+      "why": "The object pronoun 'it' follows the verb directly, and the place phrase 'by the door' is completed by 'of the lecture hall'."
+    },
+    {
+      "prompt": "Have you decided on a topic for your project?",
+      "pre": "Not yet, but", "chunks": ["I'm", "leaning", "towards", "something about", "urban gardens"], "post": ".",
+      "sentence": "Not yet, but I'm leaning towards something about urban gardens.",
+      "focus": "present continuous with a phrasal verb",
+      "why": "'Lean towards' means 'tend to prefer'. The present continuous (I'm leaning) shows a choice still in progress, and the preposition is followed by its object."
+    },
+    {
+      "prompt": "What did the woman at the library desk say?",
+      "pre": "She told me", "chunks": ["to bring", "the books", "back", "by", "the twentieth"], "post": ".",
+      "extra": ["bringing"],
+      "alt": [["to bring", "back", "the books", "by", "the twentieth"]],
+      "sentence": "She told me to bring the books back by the twentieth.",
+      "focus": "tell + object + infinitive",
+      "why": "In reported instructions, 'tell' is followed by the person and a to-infinitive (told me to bring). The -ing form cannot follow 'told me', and 'back' follows the object of 'bring'."
+    },
+    {
+      "prompt": "Which elective would you recommend?",
+      "pre": "Take the one", "chunks": ["that", "Professor Lin", "teaches", "on", "Monday mornings"], "post": ".",
+      "sentence": "Take the one that Professor Lin teaches on Monday mornings.",
+      "focus": "object relative clause",
+      "why": "'That' introduces a relative clause in which 'the one' is the object, so the clause continues with its own subject and verb (Professor Lin teaches). The time phrase comes last."
+    },
+    {
+      "prompt": "Has the new bus route made your commute quicker?",
+      "pre": "It's", "chunks": ["actually", "a lot", "slower", "than", "the old one"], "post": ".",
+      "alt": [["a lot", "slower", "than", "the old one", "actually"]],
+      "sentence": "It's actually a lot slower than the old one.",
+      "focus": "modified comparative",
+      "why": "'A lot' intensifies the comparative 'slower' and must come directly before it. 'Than' then introduces the thing being compared, and 'actually' signals a surprising answer."
+    },
+    {
+      "prompt": "Do you know when the career office opens?",
+      "pre": "I'm not sure", "chunks": ["what time", "it", "opens", "on", "Fridays"], "post": ".",
+      "extra": ["does it"],
+      "sentence": "I'm not sure what time it opens on Fridays.",
+      "focus": "embedded question",
+      "why": "Inside an embedded question the word order is that of a statement: subject + verb (it opens). The auxiliary 'does' is not used, so the tile 'does it' is not needed."
+    },
+    {
+      "prompt": "Why did you stop going to choir practice?",
+      "pre": "I", "chunks": ["couldn't", "manage", "to fit", "rehearsals", "into", "my schedule"], "post": ".",
+      "sentence": "I couldn't manage to fit rehearsals into my schedule.",
+      "focus": "manage + infinitive; fit something into",
+      "why": "'Manage' is followed by a to-infinitive (manage to fit). The verb 'fit' takes an object and then 'into' + the place or time where it goes."
+    },
+    {
+      "prompt": "Why is the science building closed this week?",
+      "pre": "It's", "chunks": ["being", "rewired, so", "all classes", "have been", "moved"], "post": "online.",
+      "sentence": "It's being rewired, so all classes have been moved online.",
+      "focus": "present continuous passive and present perfect passive",
+      "why": "'Is being' + past participle describes work in progress done by others. The result clause uses the present perfect passive (have been moved) because the change has already happened."
+    },
+    {
+      "prompt": "Would you take the job in Toronto if they offered it?",
+      "pre": "If", "chunks": ["they", "offered", "me", "more flexible", "hours, I"], "post": "would.",
+      "extra": ["offer"],
+      "sentence": "If they offered me more flexible hours, I would.",
+      "focus": "second conditional",
+      "why": "An imaginary situation uses the past simple in the 'if' clause (offered) and 'would' in the result clause. 'Offer' takes two objects: the person (me) and the thing (hours)."
+    },
+    {
+      "prompt": "What did Doctor Osei ask you in the meeting?",
+      "pre": "She asked", "chunks": ["whether", "I had", "already", "completed", "the required", "courses"], "post": ".",
+      "alt": [["whether", "I had", "completed", "the required", "courses", "already"]],
+      "sentence": "She asked whether I had already completed the required courses.",
+      "focus": "reported yes/no question with past perfect",
+      "why": "A reported yes/no question is introduced by 'whether' and uses statement order. The past perfect (had completed) shows the action came before the asking, and 'already' sits between the auxiliary and the participle."
+    }
+  ],
+  "email": {
+    "scenario": "On Tuesday evening, you watched a basketball game in the Morrison Sports Hall on campus. When you got home, you realized that you had left your rain jacket in the hall, and your apartment keys were in one of its pockets. Write an email to the Campus Security office.",
+    "to": "Campus Security office",
+    "subject_hint": "Lost jacket in Morrison Sports Hall",
+    "bullets": [
+      "Explain when and where you lost the item",
+      "Describe the item so that it can be recognized",
+      "Ask what will happen if it is found"
+    ],
+    "keywords": [
+      ["tuesday", "evening", "sports hall", "game", "left", "lost", "bleachers", "seat"],
+      ["jacket", "blue", "color", "size", "hood", "pocket", "keys", "tear"],
+      ["contact", "let me know", "handed in", "found", "collect", "pick up", "reach me", "turn up"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Lost blue rain jacket in Morrison Sports Hall\n\nDear Campus Security team,\n\nI am writing to report a jacket that I lost on Tuesday evening. I was watching the basketball game in Morrison Sports Hall from about seven to nine, and I think I left it on the bleachers near the main entrance.\n\nIt is a navy blue rain jacket, size medium, with a hood and a white zip. There is a small tear on the left sleeve. Most importantly, the right pocket contains my apartment keys, which are on a red key ring shaped like a fish.\n\nCould you please let me know whether anything like this has been handed in? If not, I would be grateful if you could contact me should it turn up. I can come to your office to collect it at any time.\n\nThank you very much for your help.\n\nKind regards,\nAmira Haddad",
+    "why_effective": [
+      "The first sentence states the purpose of the email, so the reader knows immediately what is being reported.",
+      "The time and place are precise (the game, the hours, the bleachers near the entrance), which helps staff search the right area.",
+      "The description moves from general features (color, size, hood) to unusual details (the tear, the fish-shaped key ring) that make the jacket easy to identify.",
+      "The request is polite and covers both possibilities: the jacket has already been found, or it turns up later.",
+      "The tone is formal but friendly, with a clear greeting, thanks and closing."
+    ],
+    "phrases": [
+      "I am writing to report ...",
+      "I think I left it ...",
+      "It is a ..., with ...",
+      "Most importantly, ...",
+      "Could you please let me know whether ...?",
+      "I would be grateful if you could ...",
+      "should it turn up"
+    ],
+    "pitfalls": [
+      "Describing the jacket only as 'blue' without the small details that make it recognizable",
+      "Forgetting to mention the keys, which make the matter urgent",
+      "Not saying how or when the writer can be contacted or will collect the item"
+    ]
+  },
+  "discussion": {
+    "course": "Urban Planning",
+    "professor": "Doctor Ferreira",
+    "prof_post": "This week we are looking at how cities manage traffic in their historic centers. Several European cities have closed central districts to private cars, allowing only buses, bicycles, delivery vans and pedestrians. Supporters say this makes streets cleaner, quieter and safer. Critics argue that it harms local businesses and makes life harder for people who depend on cars. Should city centers be closed to private cars? Why or why not?",
+    "students": [
+      {
+        "name": "Yuki",
+        "post": "I think they should. When I visited a city where the old town was car-free, the streets were full of people sitting at cafes and children playing. It felt like a place to live, not just a place to drive through. Without cars, there is also more space for trees and benches, which makes the center more attractive to visitors."
+      },
+      {
+        "name": "Marcus",
+        "post": "I disagree. My grandfather can't walk more than a few hundred meters, and he relies on his car to reach the doctor and the shops downtown. A complete ban would cut people like him off from the center. I also worry that shoppers would simply drive to big malls outside the city instead, and small shops would lose customers."
+      }
+    ],
+    "keywords": ["car-free", "city center", "pedestrians", "public transport", "local businesses", "pollution", "accessibility", "traffic", "exceptions"],
+    "sample": "I believe city centers should be closed to private cars, but only if the ban comes with good alternatives. Yuki is right that car-free streets feel more alive, and I would add a practical benefit: the space used for parking could become bus lanes, which would make public transport faster for everyone. However, Marcus raises a serious point about people with limited mobility. In my view, the answer is not to keep all cars, but to allow exceptions. For example, my hometown closed its main square to traffic five years ago, but residents with disability permits can still drive in, and a free electric minibus circles the center every ten minutes. At first, shop owners complained, yet most of them now say they have more customers on foot. A ban works when people still have an easy way to get in.",
+    "why_effective": [
+      "The opening sentence takes a clear position and immediately adds a condition, which makes the argument more thoughtful.",
+      "It agrees with Yuki and then adds a new idea of its own: turning parking space into bus lanes.",
+      "It takes Marcus's concern seriously and responds to it with a concrete solution rather than ignoring it.",
+      "The hometown example is specific and believable, with details about permits, a minibus and shop owners' reactions.",
+      "The short final sentence sums up the argument in a memorable way."
+    ],
+    "vocab": [
+      { "term": "car-free", "meaning": "closed to cars, so that only people on foot, bicycles or public transport can use it" },
+      { "term": "limited mobility", "meaning": "difficulty walking or moving around easily" },
+      { "term": "an exception", "meaning": "a person or case that a rule does not apply to" },
+      { "term": "a permit", "meaning": "an official document that allows you to do something" },
+      { "term": "bus lane", "meaning": "a part of a road that only buses may use" },
+      { "term": "cut someone off from", "meaning": "make it impossible for someone to reach a place or a service" },
+      { "term": "on foot", "meaning": "walking" }
+    ],
+    "structure_tip": "Give your position with a condition → agree with one classmate and add a new benefit → answer the other classmate's concern → support it with a concrete example → end with a one-line conclusion.",
+    "pitfalls": [
+      "Listing general problems with cars, such as pollution, without discussing city centers specifically",
+      "Ignoring Marcus's point about people who cannot walk far, which makes the argument look one-sided",
+      "Copying Yuki's cafe example instead of adding a new reason or example"
+    ]
+  }
+}

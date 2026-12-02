@@ -1,0 +1,172 @@
+{
+ "number": 35,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "art history",
+     "topic": "pointillism"
+    },
+    {
+     "discipline": "climate and weather",
+     "topic": "ocean currents and climate"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a part-time job opening"
+    },
+    {
+     "format": "flyer",
+     "subject": "a call for volunteers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "zoology",
+     "topic": "termite mounds"
+    },
+    {
+     "discipline": "medicine and health",
+     "topic": "hydration and performance"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "astronomy",
+     "topic": "the search for water on Europa"
+    }
+   ],
+   "daily": [
+    {
+     "format": "menu",
+     "subject": "a cafe menu with special offers"
+    },
+    {
+     "format": "email",
+     "subject": "a reply to a complaint or request"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "chemistry",
+     "topic": "the periodic table's organization"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "biology",
+     "topic": "ant colony division of labor"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "customer and pharmacist",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "student and academic advisor",
+     "situation": "a request that is first refused, then an alternative is offered"
+    },
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "a disagreement about how to divide work"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a student union event host",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a bookstore announcement",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a cafeteria announcement",
+     "content": "a correction of earlier information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "sociology",
+     "topic": "social mobility"
+    },
+    {
+     "discipline": "agriculture and food science",
+     "topic": "beekeeping"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and exchange program coordinator",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a surprise opportunity"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "a temporary closure and an alternative"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "student and career counselor",
+     "situation": "a mistake that has to be corrected"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "ecology",
+     "topic": "mangrove forests as coastal protection"
+    },
+    {
+     "discipline": "architecture",
+     "topic": "Japanese timber joinery"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the international student office about documents needed for a work permit",
+  "discussion": {
+   "course": "Entrepreneurship",
+   "question": "whether it is better to work for a large company or start your own business"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new assistant at a university archive listening to the archivist",
+  "interview_topic": "Neighbors and community"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

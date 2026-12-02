@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are helping at a campus recycling drive. Listen to the sustainability officer and repeat what she says.",
+    "voice": "us_f2",
+    "sentences": [
+      "Cans go in the blue bin.",
+      "Please flatten every cardboard box.",
+      "Electronics need to go to the tent at the back.",
+      "Check that the bottles are empty before you sort them.",
+      "If somebody asks about batteries, point them to the red container near the entrance.",
+      "Anything that's still usable goes on the swap table instead of in the bin.",
+      "Once the lunch break starts, I'd like two of you to stay here and keep counting what comes in."
+    ]
+  },
+  "interview": {
+    "topic": "Working from home",
+    "voice": "uk_f1",
+    "intro": "Thank you for taking part in this study about working and studying from home. I will ask you four questions, and there are no right or wrong answers, so please answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To begin, do you ever work or study from home? Tell me a little about where you do it and what a typical session looks like.",
+        "function": "personal experience",
+        "model": "Yes, I study at home several days a week, mostly when I don't have classes on campus. I use a small desk in the corner of my bedroom, next to the window, because the light is good there. A typical session starts around nine in the morning. I make a cup of tea, put my phone in a drawer, and work for about ninety minutes before taking a short walk. In the afternoon I usually read or write. It isn't a perfect setup, but it's quiet, and it saves me a long commute, which gives me more time to actually work.",
+        "stronger": "Yes, I'd say I study from home about three days a week, mainly when I have no classes. My setup is modest: a small desk wedged into the corner of my bedroom, right by the window, since natural light keeps me alert. I try to keep a routine. I start around nine, make tea, put my phone in a drawer, and work in blocks of ninety minutes with a short walk in between. The afternoons are for lighter tasks, like reading or replying to emails. It isn't glamorous, but cutting out the commute gives me nearly two extra hours a day, and that makes a real difference.",
+        "tips": [
+          "Describe one concrete routine rather than listing many places.",
+          "Add small sensory details, such as the window or the cup of tea, to make the answer vivid.",
+          "Finish with one honest comment about the advantage or the weakness of your setup."
+        ]
+      },
+      {
+        "q": "Would you rather work from home or from somewhere else, like an office, a library or a cafe? What matters most to you when you choose a place?",
+        "function": "preference",
+        "model": "I prefer working from home for tasks that need deep concentration, like writing essays. At home I control the noise, the temperature and the breaks, and nobody interrupts me. What matters most to me is silence. In a cafe there's music and conversation, and even in the library people whisper and walk around, which distracts me. However, when I want to discuss ideas, I go to campus, because talking to classmates in person is much easier than on a video call. So I use home for focus and campus for company.",
+        "stronger": "Honestly, it depends on the task, but for anything that demands real concentration I'd choose home every time. The main thing for me is control: I can decide how quiet it is, when I take a break and what I eat, and nobody taps me on the shoulder. Cafes sound appealing, yet I end up listening to other people's conversations, and even the library has its distractions. Where home falls short is collaboration. When I need to bounce ideas off classmates, I go to campus, because that's far quicker in person than on a video call. So I treat home as my workshop and campus as my meeting room.",
+        "tips": [
+          "Say clearly which place you prefer, then name the single factor that matters most.",
+          "Mention one situation in which you would choose the other option; it shows balanced thinking.",
+          "A short image, such as 'workshop' and 'meeting room', makes the ending memorable."
+        ]
+      },
+      {
+        "q": "Some companies now allow employees to work from home permanently. Do you think that is a good idea for most workers? Why, or why not?",
+        "function": "opinion",
+        "model": "I think it's a good idea for many workers, but not for everyone. Employees save time and money on commuting, and many say they're more productive because there are fewer interruptions. Companies can also hire people who live in other cities, which gives them a bigger choice. On the other hand, new employees often learn faster when they sit near experienced colleagues, and some people feel lonely at home. So I think the best solution is flexibility. Workers could stay home on most days and come to the office for important meetings or training.",
+        "stronger": "I'd say it's a good idea for a lot of people, provided it's not imposed on everyone. The benefits are real: no commute, fewer interruptions and, for companies, the chance to hire talented people wherever they live. But I don't think it suits every stage of a career. Someone in their first job learns an enormous amount just by overhearing how experienced colleagues handle a difficult call, and that rarely survives a video link. Some people also find home isolating rather than freeing. So rather than making it permanent for all, I'd favor flexibility, with a few agreed days together for meetings and training.",
+        "tips": [
+          "Give a position with a limit, such as 'for many, but not for everyone', rather than a flat yes or no.",
+          "Mention both employees and employers; the question says 'most workers'.",
+          "Conclude with a practical compromise."
+        ]
+      },
+      {
+        "q": "Looking ahead, how might widespread remote work change cities and communities? What could be gained, and what might be lost?",
+        "function": "prediction",
+        "model": "I think cities might change quite a lot. If fewer people travel to offices every day, city centers could become quieter, and some cafes and shops that depend on office workers might close. On the other hand, people might move to smaller towns, where housing is cheaper, and that could bring new life to those places. Traffic and pollution could also go down. What we might lose is the casual contact between people, like chatting with colleagues at lunch. So the challenge will be creating new places where people can meet.",
+        "stronger": "I suspect the effects will be uneven. City centers built around office workers could lose a lot of daytime trade, so some cafes and shops might struggle, and empty buildings would need new uses, perhaps as housing. At the same time, people who no longer have to commute might settle in smaller towns, where cheaper homes and quieter streets could revive local life. Less traffic would help the air too. What worries me is the loss of casual contact, the unplanned chats that lead to friendships and ideas. If communities want that back, they'll have to build places on purpose, like libraries and workspaces, where people can mix.",
+        "tips": [
+          "Say plainly that you are predicting, using 'I suspect' or 'might', and cover both gains and losses.",
+          "Give one specific example of a change, such as cafes losing customers or smaller towns gaining residents.",
+          "Close with a solution or challenge so the answer feels complete."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Who has the spare key for the darkroom now?",
+      "pre": "I", "chunks": ["gave", "it", "to Aisha", "before", "I left"], "post": ".",
+      "sentence": "I gave it to Aisha before I left.",
+      "focus": "past simple with a time clause",
+      "why": "'Give' takes the object 'it' before 'to' + person. The time clause 'before I left' comes at the end."
+    },
+    {
+      "prompt": "Do you want to grab dinner after the seminar?",
+      "pre": "I'd love to,", "chunks": ["but", "I have", "to finish", "my report", "first"], "post": ".",
+      "extra": ["finishing"],
+      "alt": [["but", "first", "I have", "to finish", "my report"]],
+      "sentence": "I'd love to, but I have to finish my report first.",
+      "focus": "have to + base verb",
+      "why": "'Have to' is followed by the base form of the verb (finish), not the -ing form. 'First' goes at the end of the clause."
+    },
+    {
+      "prompt": "How long have you been learning Korean?",
+      "pre": "I've", "chunks": ["been", "studying it", "for", "almost", "two years"], "post": ".",
+      "sentence": "I've been studying it for almost two years.",
+      "focus": "present perfect continuous with 'for'",
+      "why": "The present perfect continuous (have been + -ing) describes an activity that started in the past and continues now. 'Almost' comes before the amount of time it modifies."
+    },
+    {
+      "prompt": "Why is the library so crowded this week?",
+      "pre": "It's", "chunks": ["the only", "building", "that", "stays open", "all night"], "post": ".",
+      "sentence": "It's the only building that stays open all night.",
+      "focus": "defining relative clause",
+      "why": "'That' introduces a relative clause describing the noun 'building'. The verb 'stays' agrees with the singular noun."
+    },
+    {
+      "prompt": "Should I cycle to the concert hall tonight or take the tram?",
+      "pre": "If I", "chunks": ["were", "you,", "I'd", "leave the bike", "at home"], "post": ".",
+      "sentence": "If I were you, I'd leave the bike at home.",
+      "focus": "second conditional for advice",
+      "why": "'If I were you' uses 'were' for an imaginary situation, and the result clause uses 'would' + base verb (I'd leave)."
+    },
+    {
+      "prompt": "Did the professor say anything about the final exam?",
+      "pre": "She", "chunks": ["told us", "that it", "would cover", "everything", "since the midterm"], "post": ".",
+      "sentence": "She told us that it would cover everything since the midterm.",
+      "focus": "reported speech: will becomes would",
+      "why": "'Tell' needs an object (us) before the 'that' clause. In reported speech, 'will cover' changes to 'would cover'."
+    },
+    {
+      "prompt": "How did you find the trip to the observatory?",
+      "pre": "It was", "chunks": ["much", "more interesting", "than", "I had", "expected"], "post": ".",
+      "extra": ["most"],
+      "sentence": "It was much more interesting than I had expected.",
+      "focus": "comparative with 'much' and past perfect",
+      "why": "'Much' strengthens a comparative (more interesting ... than). 'Most' is a superlative and cannot be used with 'than'. The past perfect shows the expectation came before the trip."
+    },
+    {
+      "prompt": "What's happening to the old science building?",
+      "pre": "It", "chunks": ["is being", "turned", "into", "a student", "center"], "post": ".",
+      "sentence": "It is being turned into a student center.",
+      "focus": "present continuous passive",
+      "why": "The present continuous passive (is being + past participle) describes work happening now, done by someone not named. 'Turn into' means change into."
+    },
+    {
+      "prompt": "Do you know where the new café on campus is?",
+      "pre": "I'm", "chunks": ["not sure", "where", "it is,", "but", "Mateo", "knows"], "post": ".",
+      "extra": ["is it"],
+      "sentence": "I'm not sure where it is, but Mateo knows.",
+      "focus": "embedded question",
+      "why": "After 'I'm not sure', the question word is followed by statement order (where it is), so the question order 'is it' cannot be used."
+    },
+    {
+      "prompt": "Why didn't Hana show up at the club meeting?",
+      "pre": "She", "chunks": ["must have", "forgotten", "that", "the meeting", "had been", "moved"], "post": ".",
+      "sentence": "She must have forgotten that the meeting had been moved.",
+      "focus": "modal perfect for deduction; past perfect passive",
+      "why": "'Must have' + past participle expresses a confident guess about the past. The meeting was moved earlier by someone else, so the past perfect passive 'had been moved' is used."
+    }
+  ],
+  "email": {
+    "scenario": "You use the campus gym three times a week. You and several friends would like to try yoga, but the gym's current yoga classes seem to be aimed at experienced members. You want to start a weekly group for beginners. Write an email to the gym manager, Mr. Haddad.",
+    "to": "Mr. Haddad",
+    "subject_hint": "A beginners' yoga group",
+    "bullets": [
+      "Explain why you want to start a beginners' group",
+      "Ask what would be needed to set it up",
+      "Offer to help and suggest when the group could meet"
+    ],
+    "keywords": [
+      ["beginners", "experienced", "new", "difficult", "basic", "friends", "interested", "safely"],
+      ["room", "studio", "instructor", "need", "available", "possible", "requirements", "book"],
+      ["help", "posters", "organize", "evening", "tuesday", "thursday", "time", "collect names"]
+    ],
+    "register": "formal",
+    "sample": "Subject: A beginners' yoga group\n\nDear Mr. Haddad,\n\nMy name is Lucía Ortega, and I am a second-year biology student who uses the campus gym regularly. I am writing to ask whether it would be possible to start a weekly yoga group for beginners.\n\nSeveral friends and I would like to try yoga, but the current classes seem to be aimed at experienced members, and we feel a little lost in them. A slower group would help new students learn the basic poses safely.\n\nCould you tell me whether a studio might be free once a week, and whether we would need a qualified instructor? I would be happy to put up posters and collect the names of interested students. Tuesday or Thursday evenings after six would suit most of us.\n\nThank you for considering this idea.\n\nBest regards,\nLucía Ortega",
+    "why_effective": [
+      "The first paragraph introduces the writer and states the purpose of the email in one sentence.",
+      "The reason for the request is specific: current classes are too advanced, and beginners need to learn safely.",
+      "The questions about a studio and an instructor are concrete, so the manager knows exactly what to answer.",
+      "The writer offers practical help and suggests times, which makes the idea easier to say yes to.",
+      "The tone is polite and formal without being stiff, and the email is short enough to read quickly."
+    ],
+    "phrases": [
+      "I am writing to ask whether it would be possible to ...",
+      "... seem to be aimed at ...",
+      "Could you tell me whether ...",
+      "I would be happy to ...",
+      "... would suit most of us.",
+      "Thank you for considering this idea."
+    ],
+    "pitfalls": [
+      "Complaining about the existing classes instead of proposing a solution",
+      "Asking to start a group without saying what help or times you can offer",
+      "Writing in a casual style ('Hey, can we do yoga?') to a manager you do not know"
+    ]
+  },
+  "discussion": {
+    "course": "Child Development",
+    "professor": "Doctor Mbeki",
+    "prof_post": "This week we have been studying how children learn to manage money. Many parents give their children a weekly allowance, and some link it directly to household chores, such as washing dishes or tidying their rooms. Others believe chores are simply part of belonging to a family and should never be paid. Should children receive pocket money in exchange for doing chores at home? Why or why not?",
+    "students": [
+      {
+        "name": "Sofia",
+        "post": "I think paying for chores is a good idea. It teaches children that money is earned through effort, which is an important lesson for adult life. When I was ten, I earned a little each week for walking our dog, and I started saving for things I wanted instead of just asking my parents."
+      },
+      {
+        "name": "Jun",
+        "post": "I disagree. If children are paid for chores, they may start to think that helping at home is optional. A child could say, 'I don't need money this week, so I won't wash the dishes.' Families work because everyone contributes, not because everyone gets paid."
+      }
+    ],
+    "keywords": ["pocket money", "allowance", "chores", "responsibility", "earn", "family", "saving", "reward", "budget"],
+    "sample": "I think the best approach combines both views. Jun makes a strong point: basic chores, like making your bed or clearing your plate, should be expected from everyone in a family, so they should not be paid. However, I agree with Sofia that earning money teaches a valuable lesson. My solution would be to separate the two. Children could do everyday tasks for free, but receive pocket money for extra jobs that an adult might otherwise pay for, such as washing the car or helping to paint a fence. My parents did this with my younger brother, and it worked well. He never argued about the daily chores, but he often asked for extra jobs when he was saving for a new bike. In this way, children learn both that families depend on cooperation and that money comes from real work.",
+    "why_effective": [
+      "It takes a clear position from the first sentence: a combination of the two views, explained precisely.",
+      "It engages with both classmates by name and says exactly which part of each argument it accepts.",
+      "It adds a new idea that neither student mentioned: paying only for extra jobs, not for everyday chores.",
+      "A short, believable family example shows how the system works in practice.",
+      "The final sentence connects the solution back to both lessons the professor's question raises."
+    ],
+    "vocab": [
+      { "term": "an allowance", "meaning": "money that parents give a child regularly, often every week" },
+      { "term": "household chores", "meaning": "regular jobs that need to be done at home, such as cleaning" },
+      { "term": "pocket money", "meaning": "a small amount of money given to a child to spend or save" },
+      { "term": "contribute", "meaning": "to do your share to help a group" },
+      { "term": "optional", "meaning": "something you can choose to do or not do" },
+      { "term": "save up for something", "meaning": "to keep money over time in order to buy something" },
+      { "term": "a sense of responsibility", "meaning": "an understanding that you should do your duties" }
+    ],
+    "structure_tip": "State your position → accept the strongest point from one classmate → accept a different point from the other → offer your own solution → support it with an example → conclude.",
+    "pitfalls": [
+      "Discussing pocket money in general without connecting it to chores",
+      "Repeating Sofia's or Jun's argument in different words without adding your own idea",
+      "Giving an example that is too long and leaves no time for a conclusion"
+    ]
+  }
+}

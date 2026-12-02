@@ -1,0 +1,803 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "Have you seen the new schedule for the campus shuttle?",
+      "opts": ["Not yet. Did the times change?", "I'll schedule a meeting for Monday.", "It's parked behind the gym.", "Yes, I saw the new movie."],
+      "skill": "inference",
+      "why": "The speaker is asking about the new shuttle timetable. Asking whether the times changed continues that topic. The other replies pick up 'schedule', 'shuttle' or 'new' with a different meaning."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "campus facilities",
+      "text": "I'm afraid the photocopier on this floor is out of order again.",
+      "opts": ["There's another one downstairs.", "I'll order a copy for you.", "Yes, it's in alphabetical order.", "I'm not afraid of hard work."],
+      "skill": "inference",
+      "why": "'Out of order' means broken, so a helpful reply points to another machine. The distractors misuse 'order' and 'afraid'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "making plans",
+      "text": "Would you rather meet at the cafe or in the library?",
+      "opts": ["The library's quieter, so let's go there.", "Yes, I would.", "I've already had lunch, thanks.", "I met her in the library last week."],
+      "skill": "inference",
+      "why": "The question offers two places, so 'Yes, I would' does not answer it. The correct reply chooses one place and gives a reason."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "courses",
+      "text": "Do you happen to know who's teaching statistics next term?",
+      "opts": ["I heard it's Professor Nakamura.", "It happens every term.", "The course meets on Wednesdays.", "I'm not good at statistics either."],
+      "skill": "purpose",
+      "why": "'Who's teaching...' asks for a person. Only the first reply names one; the others answer 'when' or repeat 'happen'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "I didn't realize the assignment was due today.",
+      "opts": ["You could ask for a short extension.", "Yes, I realized it yesterday.", "It's due to the heavy rain.", "I signed up for it today."],
+      "skill": "inference",
+      "why": "The speaker has a problem: the work is due and probably not ready. Suggesting an extension responds to that. 'Due to' in another reply means 'because of'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "classes",
+      "text": "Could you pick up some milk on your way home?",
+      "opts": ["Sure. Do we need anything else?", "I picked it up off the floor.", "I usually walk home from class.", "Yes, I drank some this morning."],
+      "skill": "purpose",
+      "why": "This is a request. Agreeing and asking whether anything else is needed is the natural reply. The others use 'pick up', 'home' and the topic of milk in unrelated ways."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "social plans",
+      "text": "Why don't you join us for dinner after the game?",
+      "opts": ["I'd love to. Where are you going?", "Because the game was cancelled.", "I joined the team last year.", "The dinner was delicious."],
+      "skill": "purpose",
+      "why": "'Why don't you...' is an invitation, not a question about reasons. Accepting and asking where they are going fits; 'Because...' treats it as a real why-question."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "eating out",
+      "text": "These noodles are way too spicy for me.",
+      "opts": ["Want me to ask for something milder?", "Yes, I'll order the noodles as well.", "The spices are on the top shelf.", "It's way cheaper than the rice."],
+      "skill": "inference",
+      "why": "The speaker is complaining about the food. Offering to ask for a different dish responds to the complaint. The others echo 'noodles', 'spicy' and 'way'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "transport",
+      "text": "How long have you lived in this city?",
+      "opts": ["Almost three years now.", "It's a very big city.", "Until next summer, I think.", "I'm living with two friends."],
+      "skill": "purpose",
+      "why": "'How long have you lived...' asks for a length of time up to now. Only 'Almost three years now' gives one; 'Until next summer' answers how long the person will stay."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "jobs",
+      "text": "I can't decide whether to take the job at the bookstore.",
+      "opts": ["What's making it a hard choice?", "The bookstore closes at six.", "I decided that yesterday.", "Yes, I bought a book there."],
+      "skill": "inference",
+      "why": "The speaker is sharing a difficult decision. Asking what makes it hard invites them to talk about it. The others only repeat 'decide' or 'bookstore'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "careers",
+      "text": "Did you end up going to the career fair on Friday?",
+      "opts": ["No, I had to work, unfortunately.", "It ends on Friday.", "Yes, the fare was cheap.", "I'd like to be a nurse."],
+      "skill": "inference",
+      "why": "'Did you end up going' asks whether the person finally went. Saying no and giving a reason answers it. 'Fare' sounds like 'fair' but means a ticket price."
+    },
+    {
+      "type": "conversation", "topic": "transport",
+      "context": "Listen to a conversation between two students at a bus stop.",
+      "turns": [
+        { "voice": "us_f2", "text": "Oh no. The machine says my bus card doesn't have enough money on it." },
+        { "voice": "au_m1", "text": "Didn't you add money to it last week?" },
+        { "voice": "us_f2", "text": "I thought I did. Maybe the payment didn't go through." },
+        { "voice": "au_m1", "text": "That happens sometimes with the app." },
+        { "voice": "us_f2", "text": "But the bus is coming in two minutes, and the drivers don't take cash anymore." },
+        { "voice": "au_m1", "text": "Right, it's cards only now. Here, I'll tap my card twice. It works for two people." },
+        { "voice": "us_f2", "text": "Really? Thanks so much. I'll send you the money tonight." },
+        { "voice": "au_m1", "text": "No rush. But you should call the transit office. If they took the money from your bank and didn't add it to your card, they'll fix it." },
+        { "voice": "us_f2", "text": "Good idea. I'll call them when I get to campus." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's problem?",
+          "opts": [
+            "Her card does not have enough credit for the trip.",
+            "She has lost her bus card on the way to the stop.",
+            "The bus she needs is running much later than usual.",
+            "The app charged her twice for the same journey."
+          ],
+          "skill": "main_idea",
+          "why": "The machine says her card 'doesn't have enough money on it', probably because a payment did not go through. Nothing is said about a late bus or a double charge."
+        },
+        {
+          "q": "What does the man suggest the woman do?",
+          "opts": [
+            "Contact the transit office about the payment",
+            "Pay the driver in cash when the bus comes",
+            "Add more money through the app right now",
+            "Wait at the stop for the following bus"
+          ],
+          "skill": "detail",
+          "why": "He tells her to 'call the transit office', which will fix the problem if her bank was charged. Drivers no longer take cash."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank clerk.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'd like to send some money to my sister in Brazil. She's starting university next month." },
+        { "voice": "uk_f1", "text": "Of course. How much would you like to send?" },
+        { "voice": "us_m2", "text": "About eight hundred dollars, from my checking account." },
+        { "voice": "uk_f1", "text": "Let me look. Oh, I'm sorry. There's a hold on that account. A check you deposited on Monday hasn't cleared yet." },
+        { "voice": "us_m2", "text": "A hold? How long will that last?" },
+        { "voice": "uk_f1", "text": "Usually three business days, so the money should be available on Thursday." },
+        { "voice": "us_m2", "text": "Hmm. Her tuition is due on Friday. Would a transfer on Thursday arrive in time?" },
+        { "voice": "uk_f1", "text": "International transfers can take two or three days, so probably not. But you could send part of it today from your savings account." },
+        { "voice": "us_m2", "text": "Good idea. I've got about five hundred there. I'll send that now and the rest on Thursday." },
+        { "voice": "uk_f1", "text": "Perfect. I'll set up the first transfer for you." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the man send the full amount today?",
+          "opts": [
+            "Some of his money is not available yet.",
+            "His sister's bank account has been closed.",
+            "The bank limits transfers to other countries.",
+            "He has no money in his savings account."
+          ],
+          "skill": "detail",
+          "why": "There is a hold on his checking account because a check 'hasn't cleared yet', so that money cannot be used until Thursday. He does have about five hundred dollars in savings."
+        },
+        {
+          "q": "What will the man most likely do on Thursday?",
+          "opts": [
+            "Send the rest of the money to his sister",
+            "Deposit another check at the same bank",
+            "Pay his sister's tuition at her university",
+            "Open a new savings account for his sister"
+          ],
+          "skill": "prediction",
+          "why": "He says, 'I'll send that now and the rest on Thursday,' when the held money becomes available."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "academic advising",
+      "context": "Listen to a conversation between a student and an office assistant in the advising center.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I have an appointment with Doctor Reyes at two. I'm a little early." },
+        { "voice": "au_f1", "text": "Oh, I'm sorry. Didn't you get our email? Doctor Reyes had to leave for a conference this morning." },
+        { "voice": "us_m1", "text": "No, I didn't see it. I really need to talk to someone about switching my major." },
+        { "voice": "au_f1", "text": "Is there a deadline?" },
+        { "voice": "us_m1", "text": "Next Wednesday. I need an advisor to sign the form." },
+        { "voice": "au_f1", "text": "Doctor Reyes is back on Monday. I can put you in at ten that morning." },
+        { "voice": "us_m1", "text": "I have a lab on Monday mornings. Do you have anything later in the day?" },
+        { "voice": "au_f1", "text": "Let me see. Three thirty is open. Or, if you prefer, Doctor Okeke could see you today at four." },
+        { "voice": "us_m1", "text": "Today would be better. Then I can hand in the form tomorrow." },
+        { "voice": "au_f1", "text": "Great. I'll book you with Doctor Okeke. Bring the form with you." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student need to see an advisor soon?",
+          "opts": [
+            "He needs a signature before a deadline.",
+            "He missed an email about his classes.",
+            "He wants to drop his Monday lab.",
+            "He has questions about a conference."
+          ],
+          "skill": "detail",
+          "why": "He wants to switch his major, and 'I need an advisor to sign the form' by next Wednesday. Missing the email is why he came, not why he needs an advisor."
+        },
+        {
+          "q": "Which appointment does the student choose?",
+          "opts": [
+            "One with a different advisor this afternoon",
+            "One with Doctor Reyes on Monday morning",
+            "One with Doctor Reyes on Monday afternoon",
+            "One with Doctor Okeke tomorrow morning"
+          ],
+          "skill": "detail",
+          "why": "He says 'Today would be better', choosing Doctor Okeke at four today instead of waiting for Doctor Reyes."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "museum tour",
+      "context": "Listen to a tour guide speaking to a group before a museum visit.",
+      "voice": "au_m1",
+      "text": "Good morning, everyone, and welcome to the City History Museum. Before we start, I need to correct something on the printed schedule you received. It says the tour ends at noon. But because the second floor is closed for painting today, we'll finish about thirty minutes early, at half past eleven. That means we'll skip the clothing exhibit, I'm afraid. However, your ticket lets you come back free of charge any day this month to see it. Also, please leave your bags in the lockers by the entrance. Large bags aren't allowed in the galleries. All right, let's begin in the maps room.",
+      "questions": [
+        {
+          "q": "Why will the tour end earlier than planned?",
+          "opts": [
+            "Part of the building is closed today.",
+            "The guide has another group at noon.",
+            "The maps room is being repaired.",
+            "The museum closes early on weekdays."
+          ],
+          "skill": "detail",
+          "why": "The guide says the tour will finish early 'because the second floor is closed for painting today'."
+        },
+        {
+          "q": "What can visitors do if they want to see the clothing exhibit?",
+          "opts": [
+            "Come back another day without paying",
+            "Join a later tour this afternoon",
+            "Buy a separate ticket at the entrance",
+            "Ask the guide to show it at the end"
+          ],
+          "skill": "detail",
+          "why": "Their ticket 'lets you come back free of charge any day this month to see it'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "class opportunity",
+      "context": "Listen to a professor speaking at the start of a lecture.",
+      "voice": "us_f2",
+      "text": "Before we get into today's topic, I have an opportunity to share. The city's water treatment plant is offering a guided tour for students in this course on Saturday the eighteenth. It's a great chance to see the processes we've been studying. The plant can only take fifteen visitors, though, so places will go to the first fifteen people who sign up. The sign-up sheet will be on my office door from three o'clock this afternoon. Please don't email me to reserve a spot, because I can't accept those. And if you do sign up, wear closed shoes. Sandals aren't allowed, for safety reasons.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To tell students about a visit with few places",
+            "To change the date of an upcoming class test",
+            "To ask students to email their weekend plans",
+            "To explain safety rules for the laboratory"
+          ],
+          "skill": "purpose",
+          "why": "The professor announces a tour of the water treatment plant that 'can only take fifteen visitors'. The shoe rule is a detail of the tour, not the purpose."
+        },
+        {
+          "q": "How can students get a place on the tour?",
+          "opts": [
+            "By writing their names on a sheet",
+            "By sending the professor an email",
+            "By arriving early on Saturday",
+            "By calling the treatment plant"
+          ],
+          "skill": "detail",
+          "why": "Places go to the first fifteen who sign up on the sheet on her office door. She says she cannot accept email requests."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student residence",
+      "context": "Listen to an announcement in a student residence.",
+      "voice": "uk_m1",
+      "text": "Good afternoon, residents of Cedar House. This is the front desk. Tomorrow morning, from nine until about one, the water will be turned off in the whole building while a leaking pipe in the basement is repaired. During that time, you won't be able to shower, use the toilets or run the taps in the kitchens. If you need a shower tomorrow, please take it before nine. Or you can use the showers in the Birch House gym, just across the courtyard. Your key card will open the door. Please fill a bottle or two with water tonight for drinking and cooking. And if the water looks brown when it comes back on, just let it run for a minute.",
+      "questions": [
+        {
+          "q": "Why will the water be turned off?",
+          "opts": [
+            "A pipe needs to be repaired.",
+            "The kitchens are being cleaned.",
+            "The water has turned brown.",
+            "The gym showers are being replaced."
+          ],
+          "skill": "detail",
+          "why": "The water will be off 'while a leaking pipe in the basement is repaired'. Brown water is only something that might happen when the water comes back on."
+        },
+        {
+          "q": "What does the speaker ask residents to do tonight?",
+          "opts": [
+            "Store some water to drink",
+            "Take a shower in Birch House",
+            "Run the taps for a minute",
+            "Report any leaks to the desk"
+          ],
+          "skill": "detail",
+          "why": "She asks residents to 'fill a bottle or two with water tonight for drinking and cooking'. The Birch House showers are an option for tomorrow, and running the taps is for after the repair."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "business and marketing", "title": "Selling From the Shelf",
+      "context": "Listen to part of a talk in a marketing class.",
+      "voice": "us_m2",
+      "text": "OK, today let's talk about something you probably throw away every day without thinking about it: packaging. When we discuss marketing, people usually think of advertising. But for many products, the package is the last chance a company has to influence you. Think about it. You're standing in a supermarket aisle, there are dozens of brands of cereal, and you'll spend maybe a few seconds looking. So what makes you reach for one box rather than another? Color is a big part of it. Companies often use the same color on every product, so that shoppers can recognize the brand instantly, even from across the store. Shape matters too. A bottle with an unusual shape can stand out on a crowded shelf, and some shapes become so famous that people recognize the product without seeing the name. But packaging also sends messages about quality. Heavy glass, simple designs and plenty of empty space tend to suggest a premium product. Bright colors and big lettering, on the other hand, often say good value. Oh, and I need to correct something I said last week. I told you that most shoppers read labels carefully. Actually, it's mostly the opposite. Most shoppers just glance at a package, which is exactly why these visual signals matter so much.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How a package's look affects what people buy",
+            "Why advertising costs more than packaging",
+            "How supermarkets decide where to put products",
+            "Why companies are using less packaging today"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains how color, shape and design signals on a package influence shoppers in the few seconds they spend choosing."
+        },
+        {
+          "q": "According to the professor, why do companies use the same color on all their products?",
+          "opts": [
+            "So that shoppers can spot the brand quickly",
+            "Because printing one color is less expensive",
+            "So that the products look more expensive",
+            "Because bright colors suggest good value"
+          ],
+          "skill": "detail",
+          "why": "He says one color lets shoppers 'recognize the brand instantly, even from across the store'. Bright colors suggesting value is a separate point."
+        },
+        {
+          "q": "What does the professor imply about a product sold in a heavy glass jar with a simple label?",
+          "opts": [
+            "Shoppers may expect it to be high quality.",
+            "It is probably made by a famous company.",
+            "Shoppers will read its label more carefully.",
+            "It is aimed at people looking for bargains."
+          ],
+          "skill": "inference",
+          "why": "He says heavy glass and simple designs 'tend to suggest a premium product', that is, one of high quality. Big lettering and bright colors suggest bargains."
+        },
+        {
+          "q": "Why does the professor mention something he said last week?",
+          "opts": [
+            "To correct a claim about how shoppers read labels",
+            "To remind students about an assignment that is due",
+            "To show that his earlier example was about cereal",
+            "To introduce a new topic about television advertising"
+          ],
+          "skill": "function",
+          "why": "He had said shoppers read labels carefully and now says it is 'mostly the opposite', which supports his point that visual signals matter."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "anthropology", "title": "Where Music Comes From",
+      "context": "Listen to part of a talk in an anthropology class.",
+      "voice": "uk_f1",
+      "text": "Let's turn now to a question that anthropologists still argue about: where does music come from? Every known human culture makes music of some kind, so it seems to be a very old part of being human. But how old? Well, the oldest instruments found so far are flutes made from bird bones and mammoth ivory. They're roughly forty thousand years old, and they were discovered in caves in what is now Germany. And here's the thing. A flute is a fairly advanced instrument. People were almost certainly singing and clapping long before anyone carved one, but voices and hand claps don't leave anything behind for archaeologists to dig up. So why did music develop? There are several ideas. Charles Darwin suggested that it may have begun as a way to attract partners, a bit like birdsong. Another idea focuses on parents and babies. Parents everywhere sing to infants in a slow, high, repetitive way, and babies respond to it long before they understand any words. A third idea, and personally I find this one quite convincing, is that music helped groups bond. When people sing or dance together, they move in time, and that shared rhythm seems to create a feeling of trust. Think of a crowd singing together at a football match. Of course, these explanations don't exclude one another. Music may well have served all three purposes.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Possible reasons why humans began to make music",
+            "How ancient flutes were made and then played",
+            "Differences between music in various cultures",
+            "Why birdsong sounds similar to human singing"
+          ],
+          "skill": "main_idea",
+          "why": "After discussing how old music is, the professor presents three ideas about why it developed. Flutes and birdsong are examples within the talk."
+        },
+        {
+          "q": "According to the professor, why is it hard to know when music began?",
+          "opts": [
+            "The earliest music left no physical evidence.",
+            "Ancient flutes are too damaged to be dated.",
+            "Few cultures in the past made any music.",
+            "Archaeologists have searched very few caves."
+          ],
+          "skill": "detail",
+          "why": "People probably sang and clapped long before flutes existed, but 'voices and hand claps don't leave anything behind for archaeologists to dig up'."
+        },
+        {
+          "q": "What does the professor say about the way parents sing to babies?",
+          "opts": [
+            "Babies react to it before they know words.",
+            "It is fast and uses many different notes.",
+            "It is found in only a few cultures.",
+            "It developed later than group singing."
+          ],
+          "skill": "detail",
+          "why": "She says babies 'respond to it long before they understand any words'. The singing is described as slow and found everywhere."
+        },
+        {
+          "q": "What is the professor's attitude toward the three explanations?",
+          "opts": [
+            "She thinks more than one may be correct.",
+            "She believes Darwin's idea has been disproved.",
+            "She considers all of them impossible to test.",
+            "She thinks only the idea about babies is likely."
+          ],
+          "skill": "attitude",
+          "why": "She ends by saying the explanations 'don't exclude one another' and that music may have served all three purposes."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "shopping",
+      "text": "Where do I hand in my lost-and-found form?",
+      "opts": ["At the front desk downstairs.", "I lost it last week.", "Yes, it's a long form.", "My hands are full."],
+      "skill": "purpose",
+      "why": "'Where...?' asks for a place. Only 'At the front desk downstairs' gives one; the others echo 'lost', 'form' and 'hand'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "weather",
+      "text": "Is it going to rain this afternoon?",
+      "opts": ["The forecast says it will.", "I'm free this afternoon.", "The train leaves at noon.", "Yes, I went there yesterday."],
+      "skill": "inference",
+      "why": "The speaker wants to know about the weather. Mentioning the forecast answers the question. 'Train' sounds a little like 'rain'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday requests",
+      "text": "Could you turn off the light when you leave?",
+      "opts": ["Sure, no problem.", "It's a very light bag.", "I'm leaving on Friday.", "The light is on the left."],
+      "skill": "purpose",
+      "why": "This is a polite request. 'Sure, no problem' agrees to it. The others misuse 'light' and 'leave'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "campus events",
+      "text": "Who's giving the talk this evening?",
+      "opts": ["A visiting scientist from Kenya.", "At seven in the main hall.", "It's about climate change.", "I'll give it to you later."],
+      "skill": "purpose",
+      "why": "'Who...?' asks for a person. Only the first reply names a speaker; the others give a time, a place or a topic."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "eating out",
+      "text": "How much does a large tea cost here?",
+      "opts": ["About three dollars.", "Yes, very much.", "I drink it every morning.", "It's here on the left."],
+      "skill": "purpose",
+      "why": "'How much...?' asks for a price. Only 'about three dollars' gives one."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "small talk",
+      "text": "I'm so hungry. I skipped breakfast this morning.",
+      "opts": ["Do you want half of my sandwich?", "Breakfast starts at seven.", "I skipped rope as a child.", "Yes, the morning was sunny."],
+      "skill": "inference",
+      "why": "The speaker is hungry, so offering food is a kind, natural reply. The others repeat 'breakfast', 'skipped' and 'morning'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "eating out",
+      "text": "Excuse me, does this bus stop at the hospital?",
+      "opts": ["Yes, it's the third stop.", "I stopped at the shop.", "The hospital is very big.", "No, I don't have a ticket."],
+      "skill": "purpose",
+      "why": "The speaker wants to know if the bus goes to the hospital. 'Yes, it's the third stop' answers and adds useful information. The others echo 'stop' and 'hospital'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "transport",
+      "text": "When does the next train to the city leave?",
+      "opts": ["In about ten minutes.", "From platform two.", "It's usually crowded.", "I left it on the train."],
+      "skill": "purpose",
+      "why": "'When...?' asks for a time. Only 'in about ten minutes' gives one; 'from platform two' answers 'where'."
+    },
+    {
+      "type": "conversation", "topic": "computer problems",
+      "context": "Listen to a conversation between a student and a worker at the computer help desk.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. My laptop screen went black, and I have an essay due tomorrow." },
+        { "voice": "uk_m1", "text": "Let me have a look. Hmm, I think it's the screen. We'll need to order a new one." },
+        { "voice": "us_f1", "text": "How long will that take?" },
+        { "voice": "uk_m1", "text": "About five days, I'm afraid." },
+        { "voice": "us_f1", "text": "Five days? But all my notes are on it." },
+        { "voice": "uk_m1", "text": "Don't worry. Your files should be fine. I can copy them to a memory stick for you right now." },
+        { "voice": "us_f1", "text": "Oh, that helps. But I still need a computer tonight." },
+        { "voice": "uk_m1", "text": "The library lends laptops for three days. You just need your student card." },
+        { "voice": "us_f1", "text": "Great. I'll go there after this." },
+        { "voice": "uk_m1", "text": "OK. Give me ten minutes to copy your files." }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with the woman's laptop?",
+          "opts": [
+            "It needs a new screen.",
+            "Its files were deleted.",
+            "Its battery is dead.",
+            "It has a computer virus."
+          ],
+          "skill": "detail",
+          "why": "The worker says, 'I think it's the screen. We'll need to order a new one.' He also says her files should be fine."
+        },
+        {
+          "q": "What will the woman probably do after she leaves the help desk?",
+          "opts": [
+            "Borrow a laptop from the library",
+            "Buy a new screen at a shop",
+            "Ask her professor for more time",
+            "Go home to look for her notes"
+          ],
+          "skill": "prediction",
+          "why": "The library lends laptops, and she says, 'I'll go there after this.'"
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "exam review",
+      "context": "Listen to a conversation between a student and a teaching assistant.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, Sara. I wanted to ask about the review session on Thursday." },
+        { "voice": "us_f2", "text": "Oh, I was just going to email everyone. We can't use our room anymore. They're setting up for a concert in that building." },
+        { "voice": "us_m2", "text": "So is the session cancelled?" },
+        { "voice": "us_f2", "text": "No, we're moving it to Friday at four, in the science building, room two twelve." },
+        { "voice": "us_m2", "text": "Friday at four? I have a soccer game then." },
+        { "voice": "us_f2", "text": "That's a shame. Well, I'll record the session and put it online." },
+        { "voice": "us_m2", "text": "That would be great. Can I still send you questions?" },
+        { "voice": "us_f2", "text": "Of course. Email them by Thursday night, and I'll answer them in the session." },
+        { "voice": "us_m2", "text": "Thanks. I'll send them tomorrow." }
+      ],
+      "questions": [
+        {
+          "q": "Why has the review session been changed?",
+          "opts": [
+            "The first room can't be used.",
+            "The teaching assistant is ill.",
+            "Too few students signed up.",
+            "The exam date has moved."
+          ],
+          "skill": "detail",
+          "why": "Sara says they can't use the room because people are setting up for a concert in that building."
+        },
+        {
+          "q": "How will the man get help even though he cannot attend?",
+          "opts": [
+            "By watching a recording and sending questions",
+            "By meeting the teaching assistant on Thursday",
+            "By going to another session on Saturday",
+            "By borrowing notes from a classmate"
+          ],
+          "skill": "detail",
+          "why": "Sara will record the session and put it online, and he can email questions that she will answer during the session."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "air travel",
+      "context": "Listen to an announcement at an airport gate.",
+      "voice": "us_f1",
+      "text": "Good afternoon, passengers on flight two eighty to Vancouver. We will begin boarding in about ten minutes. Please note that this flight is full, so each passenger may bring only one small bag into the cabin today. Larger bags must be checked here at the gate, free of charge. The only exception is for passengers traveling with a baby. They may bring one extra bag for baby items. We will board passengers with young children first, followed by rows twenty to thirty. Please have your boarding pass ready. Thank you.",
+      "questions": [
+        {
+          "q": "Why can passengers bring only one bag into the cabin today?",
+          "opts": [
+            "Every seat on the plane is taken.",
+            "The bags are too heavy for the plane.",
+            "The airline changed its rules for all flights.",
+            "The flight will leave later than planned."
+          ],
+          "skill": "detail",
+          "why": "The speaker says 'this flight is full', which means all the seats are taken, so there is less space for bags."
+        },
+        {
+          "q": "Who may bring an extra bag?",
+          "opts": [
+            "People traveling with a baby",
+            "People sitting in rows twenty to thirty",
+            "People who pay a fee at the gate",
+            "People with a large suitcase"
+          ],
+          "skill": "detail",
+          "why": "'The only exception is for passengers traveling with a baby. They may bring one extra bag for baby items.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "rail travel",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "au_f1",
+      "text": "Attention, please. The ten fifteen train to Riverside is cancelled because a fallen tree is blocking the line near Hill Street. Passengers for Riverside should take a replacement bus. The buses leave from the front of the station, next to the taxi stand, every twenty minutes. The first bus leaves at ten twenty. Your train ticket is valid on the bus, so you don't need to buy a new one. The trip will take about fifteen minutes longer than usual. We're sorry for the delay.",
+      "questions": [
+        {
+          "q": "Why is the train cancelled?",
+          "opts": [
+            "A tree is blocking the line.",
+            "The driver is not available.",
+            "There is too much snow.",
+            "Hill Street station is closed."
+          ],
+          "skill": "detail",
+          "why": "The train is cancelled 'because a fallen tree is blocking the line near Hill Street'."
+        },
+        {
+          "q": "What should passengers going to Riverside do?",
+          "opts": [
+            "Use their train ticket on a bus",
+            "Buy a new ticket for the bus",
+            "Take a taxi from the station",
+            "Wait for the next train"
+          ],
+          "skill": "detail",
+          "why": "They should take the replacement bus, and 'your train ticket is valid on the bus'. The taxi stand is only mentioned to show where the buses leave."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "classes",
+      "text": "I'd lend you my notes, but my handwriting's practically unreadable.",
+      "opts": ["I'll take my chances.", "Your hand looks fine to me.", "I didn't know you'd read them.", "Yes, I wrote the note by hand."],
+      "skill": "inference",
+      "why": "The speaker is warning that the notes are hard to read. 'I'll take my chances' means the listener still wants them. The others misuse 'hand', 'read' and 'notes'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "moving",
+      "text": "You couldn't have picked a worse day to move house.",
+      "opts": ["Tell me about it. It hasn't stopped raining.", "Thanks, I picked it out myself.", "Yes, the new house is worse.", "I couldn't pick it up either."],
+      "skill": "inference",
+      "why": "The speaker means the day is very bad for moving. 'Tell me about it' agrees strongly and gives the reason. The others treat 'picked' and 'worse' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "entertainment",
+      "text": "If I were you, I'd get to the box office before noon.",
+      "opts": ["Are the tickets selling that fast?", "The box is in my office.", "I usually eat lunch at noon.", "I'd be you if I could."],
+      "skill": "inference",
+      "why": "'If I were you, I'd...' gives advice, which suggests tickets may sell out. Asking whether they are selling fast shows the listener understood the hint."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "courses",
+      "text": "Professor Diaz's exams are tough, but she's fair about grading.",
+      "opts": ["So her class is worth taking, then?", "Yes, the weather is fair today.", "I'll grade them tonight.", "Her office hours are on Mondays."],
+      "skill": "inference",
+      "why": "The speaker gives a mostly positive opinion of the professor. Checking whether that means the class is worth taking follows naturally. 'Fair' about weather is a different meaning."
+    },
+    {
+      "type": "conversation", "topic": "campus dining",
+      "context": "Listen to a conversation between a student and the manager of a cafeteria.",
+      "turns": [
+        { "voice": "us_f1", "text": "Sorry to bother you, but is the manager around? The card reader at the salad bar keeps rejecting my meal plan." },
+        { "voice": "au_m1", "text": "That's me. Sorry about that. That reader's been acting up all week. Did it charge you?" },
+        { "voice": "us_f1", "text": "That's the thing. It declined me twice, but my app shows two meals taken off anyway." },
+        { "voice": "au_m1", "text": "So you've paid twice and got nothing. Not great." },
+        { "voice": "us_f1", "text": "Not really. And I'm on the smallest plan, so every meal counts." },
+        { "voice": "au_m1", "text": "Understood. I can't reverse it here, but if you fill in this form, the meal plan office will give the meals back within a week. Meanwhile, lunch today is on the house." },
+        { "voice": "us_f1", "text": "Oh, that's kind of you. Should I use the main register next time?" },
+        { "voice": "au_m1", "text": "Please do, until the technician's been. He's supposed to come Thursday, but I wouldn't hold my breath." },
+        { "voice": "us_f1", "text": "Fair enough. I'll stick to the main register." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's main complaint?",
+          "opts": [
+            "She lost meals without getting any food.",
+            "The salad bar had run out of food.",
+            "Her meal plan is too small for her.",
+            "The app does not show her balance."
+          ],
+          "skill": "main_idea",
+          "why": "The reader declined her card, yet two meals were taken off her plan, so she 'paid twice and got nothing'. She mentions the small plan only to show why this matters."
+        },
+        {
+          "q": "What does the manager imply about the technician?",
+          "opts": [
+            "He may not come as soon as expected.",
+            "He has already fixed the reader once.",
+            "He works at the cafeteria on Thursdays.",
+            "He is the person who handles refunds."
+          ],
+          "skill": "inference",
+          "why": "'I wouldn't hold my breath' means he does not expect the technician to arrive on Thursday as planned."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "fitness center",
+      "context": "Listen to a conversation between a student and a receptionist at the campus gym.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Hi. I signed up for the beginner climbing course, but the website says I'm in the advanced one." },
+        { "voice": "us_f2", "text": "Let me check. Oh, I see what happened. The two courses have similar codes, and someone entered the wrong one." },
+        { "voice": "uk_m1", "text": "I've never climbed in my life, so advanced would be a bit much." },
+        { "voice": "us_f2", "text": "Definitely. The trouble is, the beginner course is now full." },
+        { "voice": "uk_m1", "text": "Seriously? I signed up three weeks ago." },
+        { "voice": "us_f2", "text": "I know. Since the mistake was ours, I'll add you to the beginner list anyway. The instructor can take one extra." },
+        { "voice": "uk_m1", "text": "That's a relief. Do I owe you anything?" },
+        { "voice": "us_f2", "text": "Actually, it's the other way round. Advanced costs more, so you're due fifteen dollars back. It'll go back on your card." },
+        { "voice": "uk_m1", "text": "Even better. Thanks for sorting it out." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the receptionist add the man to a full course?",
+          "opts": [
+            "The gym caused the registration error.",
+            "Another student just dropped out.",
+            "The man has some climbing experience.",
+            "The advanced course was cancelled."
+          ],
+          "skill": "detail",
+          "why": "She says, 'Since the mistake was ours, I'll add you to the beginner list anyway.' He has never climbed before."
+        },
+        {
+          "q": "What will happen with the man's payment?",
+          "opts": [
+            "Part of it will be returned to him.",
+            "He will pay fifteen dollars more.",
+            "It will be moved to a later course.",
+            "He will get it back in cash."
+          ],
+          "skill": "detail",
+          "why": "He paid the higher advanced price, so 'you're due fifteen dollars back', which will go back on his card, not in cash."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "psychology", "title": "The Placebo Effect",
+      "context": "Listen to part of a talk in a psychology class.",
+      "voice": "us_m1",
+      "text": "Today I want to look at one of the strangest findings in medicine, and it's really a psychological one: the placebo effect. A placebo is a treatment with no active ingredient, say, a sugar pill. You'd expect it to do nothing. Yet when patients believe they're getting real medicine, a noticeable number of them report feeling better, particularly with symptoms like pain, nausea or tiredness. So how can a sugar pill reduce pain? Expectation seems to be central. When you expect relief, your brain can release its own pain-relieving chemicals, so the improvement isn't simply imaginary. There's also conditioning. If you've taken real painkillers many times, your body may have learned to respond to the act of swallowing a pill. And here's where it gets interesting. The details matter. In some studies, injections have produced stronger placebo responses than pills, and pills in branded packaging have done better than plain ones. Even more surprising, a few experiments have found that some patients improve when they're told openly that they're taking a placebo. That one still puzzles researchers. I should be careful, though. Placebos don't shrink tumors or cure infections. Their effects are mostly on how people feel, not on the disease itself. Which is exactly why new drugs are tested against a placebo. A drug has to do better than belief alone.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why treatments with no active ingredient can make people feel better",
+            "How new drugs are tested before they can be sold to the public",
+            "Why patients often stop taking the medicine their doctors prescribe",
+            "How sugar affects the chemicals that the brain produces"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines a placebo, explains why it can reduce symptoms, and describes its limits. Drug testing is mentioned only at the end."
+        },
+        {
+          "q": "According to the professor, what is one reason a placebo can reduce pain?",
+          "opts": [
+            "The brain may produce its own pain relief.",
+            "Sugar has a mild calming effect on nerves.",
+            "Patients stop paying attention to symptoms.",
+            "The pill contains a small dose of medicine."
+          ],
+          "skill": "detail",
+          "why": "He says that when you expect relief, 'your brain can release its own pain-relieving chemicals'. A placebo has no active ingredient."
+        },
+        {
+          "q": "Why does the professor mention patients who are told that they are taking a placebo?",
+          "opts": [
+            "To give an example of a result that is hard to explain",
+            "To show that honesty always stops placebos from working",
+            "To explain why placebos are used when testing new drugs",
+            "To argue that doctors should prescribe placebos more often"
+          ],
+          "skill": "function",
+          "why": "He calls this finding 'even more surprising' and says it 'still puzzles researchers'. In fact some of these patients improve, so honesty does not always stop the effect."
+        },
+        {
+          "q": "What can be inferred about a new drug that works no better than a placebo?",
+          "opts": [
+            "It would not be considered effective.",
+            "It would be approved for pain only.",
+            "It would be useful against infections.",
+            "It would need branded packaging."
+          ],
+          "skill": "inference",
+          "why": "New drugs are tested against a placebo because 'a drug has to do better than belief alone', so a drug that does not would fail the test."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "music", "title": "Minimalism",
+      "context": "Listen to part of a talk in a music history class.",
+      "voice": "uk_m1",
+      "text": "So far in this course we've mostly listened to music that develops through contrast: new themes, sudden changes in volume, that sort of thing. Today we're looking at a style that takes almost the opposite approach. It's called minimalism, and it emerged in the United States in the nineteen sixties, with composers such as Terry Riley, Steve Reich and Philip Glass. Minimalist pieces are built from very short musical patterns that are repeated many times. Now, if you're thinking that sounds boring, well, quite a few critics reacted that way at first. But the key is that the patterns don't stay exactly the same. They change very gradually, a note added here, a rhythm shifted there, so the listener's attention moves to tiny details. Reich developed a technique called phasing. He played the same recorded phrase on two tape machines at once. Because the machines ran at very slightly different speeds, the two copies slowly drifted apart, creating constantly shifting patterns, and eventually came back together. Later he had live musicians do the same thing, which, believe me, takes enormous concentration. Part of the appeal was a reaction against a lot of mid-century concert music, which many listeners found hard to follow. Minimalism offered a steady pulse and simple, clear harmonies. And its influence spread well beyond the concert hall, into film music and pop.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "A style of music based on repetition and slow change",
+            "The way film music borrowed ideas from concert music",
+            "The use of tape machines in recording studios",
+            "Why critics disliked most music of the nineteen sixties"
+          ],
+          "skill": "main_idea",
+          "why": "The professor describes minimalism: short patterns repeated many times that change very gradually, with phasing as an example. Film music is mentioned only at the end."
+        },
+        {
+          "q": "According to the professor, how did Reich's phasing technique work?",
+          "opts": [
+            "Two copies of a phrase slowly went out of step.",
+            "A recorded phrase was played backward.",
+            "Two different phrases were played at different volumes.",
+            "A phrase was repeated more slowly each time."
+          ],
+          "skill": "detail",
+          "why": "The same phrase was played on two machines running at slightly different speeds, so the copies 'slowly drifted apart' and later came back together."
+        },
+        {
+          "q": "Why does the professor mention that some critics found minimalism boring?",
+          "opts": [
+            "To admit a natural first reaction to the style",
+            "To show that minimalism was never popular",
+            "To argue that music critics are usually wrong",
+            "To compare minimalism with music for films"
+          ],
+          "skill": "function",
+          "why": "He expects students may think repetition sounds boring, admits critics reacted that way, and then explains that the gradual changes are the key."
+        },
+        {
+          "q": "What does the professor suggest about much concert music from the middle of the century?",
+          "opts": [
+            "It was less accessible to ordinary listeners.",
+            "It relied heavily on repeated patterns.",
+            "It was written mainly for use in films.",
+            "It was usually performed on tape machines."
+          ],
+          "skill": "inference",
+          "why": "Minimalism was partly 'a reaction against' that music, which many listeners 'found hard to follow', so it was less accessible than minimalism with its steady pulse."
+        }
+      ]
+    }
+  ]
+}

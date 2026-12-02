@@ -1,0 +1,304 @@
+{
+  "build": [
+    {
+      "prompt": "Were you able to get through that article last night?",
+      "pre": "I",
+      "chunks": [
+        "only got",
+        "halfway",
+        "through it",
+        "before",
+        "falling asleep"
+      ],
+      "post": ".",
+      "sentence": "I only got halfway through it before falling asleep.",
+      "focus": "preposition + -ing form",
+      "why": "'Halfway' comes before 'through it' to say how far, and the preposition 'before' is followed by the -ing form 'falling'."
+    },
+    {
+      "prompt": "Why were you so late this morning?",
+      "pre": "The bus",
+      "chunks": [
+        "I",
+        "usually",
+        "take",
+        "was cancelled",
+        "without warning"
+      ],
+      "post": ".",
+      "extra": [
+        "takes"
+      ],
+      "sentence": "The bus I usually take was cancelled without warning.",
+      "focus": "relative clause without a relative pronoun",
+      "why": "'I usually take' describes 'the bus' without 'that', and the main verb 'was cancelled' follows the whole subject. After 'I', the verb is 'take', not 'takes'."
+    },
+    {
+      "prompt": "Do you know when the results will be posted?",
+      "pre": "Nobody",
+      "chunks": [
+        "seems to",
+        "know",
+        "when",
+        "they'll",
+        "be released"
+      ],
+      "post": ".",
+      "sentence": "Nobody seems to know when they'll be released.",
+      "focus": "embedded question with a passive",
+      "why": "'Seem' is followed by a to-infinitive, and the embedded question keeps statement word order: 'when they'll be released'."
+    },
+    {
+      "prompt": "How was the guest lecture yesterday?",
+      "pre": "It was",
+      "chunks": [
+        "far more",
+        "interesting",
+        "than",
+        "I had",
+        "expected"
+      ],
+      "post": ".",
+      "extra": [
+        "expecting"
+      ],
+      "sentence": "It was far more interesting than I had expected.",
+      "focus": "intensified comparative; past perfect",
+      "why": "'Far' strengthens the comparative 'more interesting', and 'than' introduces a past perfect clause, so the participle 'expected' is needed, not 'expecting'."
+    },
+    {
+      "prompt": "Should I email the professor about my grade now?",
+      "pre": "I'd wait",
+      "chunks": [
+        "until",
+        "the grades",
+        "have been",
+        "officially",
+        "posted"
+      ],
+      "post": ".",
+      "sentence": "I'd wait until the grades have been officially posted.",
+      "focus": "present perfect passive; adverb placement",
+      "why": "After 'until', the present perfect refers to a completed future event. The adverb 'officially' goes between the auxiliary 'have been' and the participle."
+    },
+    {
+      "prompt": "Why do you take the bus instead of driving to campus?",
+      "pre": "Parking",
+      "chunks": [
+        "costs",
+        "so much",
+        "that it's",
+        "not worth",
+        "bringing",
+        "the car"
+      ],
+      "post": ".",
+      "sentence": "Parking costs so much that it's not worth bringing the car.",
+      "focus": "so ... that; worth + -ing",
+      "why": "'So much' is followed by a that-clause of result, and 'worth' is followed by the -ing form 'bringing'."
+    },
+    {
+      "prompt": "Did your group ever agree on a topic?",
+      "pre": "We",
+      "chunks": [
+        "ended up",
+        "choosing",
+        "the one",
+        "that",
+        "nobody",
+        "had objected to"
+      ],
+      "post": ".",
+      "sentence": "We ended up choosing the one that nobody had objected to.",
+      "focus": "end up + -ing; relative clause ending in a preposition",
+      "why": "'End up' takes the -ing form. In the relative clause, the preposition 'to' stays at the end after 'objected'."
+    },
+    {
+      "prompt": "Is the new library app any good?",
+      "pre": "Not only",
+      "chunks": [
+        "does it",
+        "show",
+        "which rooms",
+        "are free,",
+        "but it also",
+        "lets you",
+        "book them"
+      ],
+      "post": ".",
+      "extra": [
+        "it does"
+      ],
+      "sentence": "Not only does it show which rooms are free, but it also lets you book them.",
+      "focus": "negative inversion after 'Not only'",
+      "why": "A sentence beginning with 'Not only' inverts the auxiliary and subject ('does it show'), so 'it does' is wrong. The second clause uses normal order with 'also' before the verb."
+    },
+    {
+      "prompt": "Why do you think so few people finished your survey?",
+      "pre": "Had",
+      "chunks": [
+        "the survey",
+        "been",
+        "shorter,",
+        "more people",
+        "would have",
+        "completed it"
+      ],
+      "post": ".",
+      "sentence": "Had the survey been shorter, more people would have completed it.",
+      "focus": "inverted third conditional",
+      "why": "'Had the survey been shorter' replaces 'If the survey had been shorter'. The result clause uses 'would have' + past participle."
+    },
+    {
+      "prompt": "Why was the field trip canceled?",
+      "pre": "",
+      "chunks": [
+        "Given",
+        "how few",
+        "people",
+        "had signed up,",
+        "the department",
+        "decided",
+        "not to run it"
+      ],
+      "post": ".",
+      "sentence": "Given how few people had signed up, the department decided not to run it.",
+      "focus": "'given' + clause; negative infinitive",
+      "why": "'Given' introduces the reason, followed by the clause 'how few people had signed up'. After 'decided', the negative infinitive is 'not to run', with 'not' before 'to'."
+    }
+  ],
+  "email": {
+    "scenario": "You have a valid annual permit to park in Lot C on campus. Last Tuesday you parked there as usual, but when you returned you found a $40 parking ticket stating that the lot had been reserved that day for a sports event. A notice about the event had been posted at the north entrance of the lot, but you had entered from the south entrance, where there was no notice. Write an email to Parking Services.",
+    "to": "Parking Services",
+    "subject_hint": "Request to cancel a parking ticket",
+    "bullets": [
+      "Explain the circumstances in which you received the ticket",
+      "Explain why you believe the ticket was issued unfairly",
+      "Ask for the ticket to be cancelled and say what evidence you can provide"
+    ],
+    "keywords": [
+      [
+        "ticket",
+        "permit",
+        "lot c",
+        "parked",
+        "tuesday",
+        "sports event",
+        "reserved"
+      ],
+      [
+        "notice",
+        "sign",
+        "south entrance",
+        "north entrance",
+        "no way of knowing",
+        "unfair",
+        "not aware"
+      ],
+      [
+        "cancel",
+        "withdraw",
+        "photos",
+        "photographs",
+        "copy",
+        "evidence",
+        "attach",
+        "grateful"
+      ]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request to cancel parking ticket issued in Lot C\n\nDear Parking Services,\n\nI am writing to ask you to cancel a parking ticket I received last Tuesday, March 12. I hold a valid annual permit for Lot C, and I parked there at 8:30 a.m. as I always do.\n\nWhen I returned at noon, I found a $40 ticket stating that the lot had been reserved for a sports event. However, the only notice about this was posted at the north entrance. I entered from the south entrance, where there was no sign at all, so I had no way of knowing about the closure.\n\nI would therefore be grateful if you could cancel the ticket. I can send the photos I took of the south entrance that afternoon, as well as a copy of my permit.\n\nThank you for considering my request.\n\nSincerely,\nArash Karimi",
+    "why_effective": [
+      "The first sentence states exactly what the writer wants, so the reader knows the purpose at once.",
+      "It establishes that the writer was entitled to park there by mentioning the valid permit.",
+      "The argument rests on one clear, checkable fact: there was no notice at the entrance the writer used.",
+      "It offers concrete evidence (photos and a copy of the permit) instead of only asking for sympathy.",
+      "The tone stays calm and polite throughout, which makes the request easier to grant."
+    ],
+    "phrases": [
+      "I am writing to ask you to ...",
+      "I hold a valid ... for ...",
+      "However, the only notice about this was ...",
+      "I had no way of knowing about ...",
+      "I would therefore be grateful if you could ...",
+      "I can send ..., as well as ...",
+      "Thank you for considering my request."
+    ],
+    "pitfalls": [
+      "Writing angrily or accusing the parking officer instead of explaining the facts",
+      "Forgetting to mention the permit, so it looks as if you had no right to park there",
+      "Asking for the ticket to be cancelled without offering any evidence"
+    ]
+  },
+  "discussion": {
+    "course": "Business Ethics",
+    "professor": "Doctor Mensah",
+    "prof_post": "This week we are discussing marketing aimed at children. Companies spend large sums advertising toys, snacks and games to young children, often through cartoons, apps and online videos. Some countries restrict such advertising, arguing that young children cannot recognize persuasion. Others leave the decision to parents and industry codes. Should companies be allowed to advertise directly to children under the age of about eight? Explain your reasoning.",
+    "students": [
+      {
+        "name": "Sofia",
+        "post": "I don't think companies should be allowed to target young children at all. A five-year-old cannot tell the difference between a cartoon and an advertisement that looks like one. Advertising works by persuasion, and it is unfair to persuade someone who doesn't know they are being persuaded. Adults can make that judgment; small children cannot."
+      },
+      {
+        "name": "Kwame",
+        "post": "I understand the concern, but I think a ban goes too far. Parents, not governments, should decide what their children watch, and they are the ones who actually buy the products. Advertising also pays for a lot of free children's programs and apps. If it disappeared, families would have to pay for content they now get for free."
+      }
+    ],
+    "keywords": [
+      "advertising",
+      "children",
+      "persuasion",
+      "parents",
+      "ban",
+      "regulation",
+      "apps",
+      "influencers",
+      "disguised",
+      "free content"
+    ],
+    "sample": "I mostly agree with Sofia, but I think the biggest problem today is not traditional advertising. It is advertising that is hidden inside the content itself. A television commercial at least has a clear beginning and end, so parents can explain what it is. In many children's games, however, characters wear branded clothes or the game rewards players for buying a particular snack. My little cousin once asked for a certain cereal simply because it gave her extra points in an app. She had no idea she had been shown an advert. Kwame is right that parents should be involved, but they cannot control what they cannot see. For that reason, I would ban advertising aimed at children under eight inside games and videos, while allowing clearly labeled adverts on general family channels, where parents are usually present.",
+    "why_effective": [
+      "It takes a clear position in the first sentence while refining Sofia's argument rather than repeating it.",
+      "It adds a new idea that neither student raised: advertising built into games and videos is the real problem.",
+      "A short personal example (the cousin and the cereal) makes the argument concrete and believable.",
+      "It responds to Kwame directly, accepting his point about parents and then showing its limit.",
+      "The ending proposes a specific, balanced rule instead of a vague conclusion."
+    ],
+    "vocab": [
+      {
+        "term": "aimed at",
+        "meaning": "intended for a particular group of people"
+      },
+      {
+        "term": "recognize persuasion",
+        "meaning": "understand that someone is trying to influence you"
+      },
+      {
+        "term": "hidden advertising",
+        "meaning": "promotion that is not presented as an advertisement"
+      },
+      {
+        "term": "clearly labeled",
+        "meaning": "marked so that people know exactly what something is"
+      },
+      {
+        "term": "go too far",
+        "meaning": "be more extreme than is reasonable"
+      },
+      {
+        "term": "industry codes",
+        "meaning": "rules that businesses in a sector agree to follow voluntarily"
+      },
+      {
+        "term": "a branded product",
+        "meaning": "an item that carries a company's name or logo"
+      }
+    ],
+    "structure_tip": "State your position and how it differs from a classmate's → introduce a new idea → support it with one concrete example → answer the other classmate's point → finish with a specific proposal.",
+    "pitfalls": [
+      "Repeating Sofia's point about cartoons without adding anything new",
+      "Discussing advertising in general instead of advertising to young children",
+      "Ignoring Kwame's argument about parents and free content when disagreeing with him"
+    ]
+  }
+}

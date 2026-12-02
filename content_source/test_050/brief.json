@@ -1,0 +1,172 @@
+{
+ "number": 50,
+ "tier": "very_advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "archaeology",
+     "topic": "the terracotta army"
+    },
+    {
+     "discipline": "technology",
+     "topic": "QR codes"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a sale or fundraising event"
+    },
+    {
+     "format": "menu",
+     "subject": "a cafe menu with special offers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "history",
+     "topic": "medieval universities"
+    },
+    {
+     "discipline": "art history",
+     "topic": "Impressionism"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "climate and weather",
+     "topic": "how hurricanes form"
+    }
+   ],
+   "daily": [
+    {
+     "format": "text_messages",
+     "subject": "a customer and a seller arranging a pickup"
+    },
+    {
+     "format": "social_post",
+     "subject": "a question to a community group with replies"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "zoology",
+     "topic": "penguin huddling"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "medicine and health",
+     "topic": "the stethoscope"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two friends planning a trip",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "student and academic advisor",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus shuttle driver",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "an orientation leader to new students",
+     "content": "a change of time or place with a reason"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "astronomy",
+     "topic": "tides and the Moon"
+    },
+    {
+     "discipline": "chemistry",
+     "topic": "the discovery of oxygen"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and campus security officer",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a scheduling conflict that needs a compromise"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a sports coach before practice",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "a change of time or place with a reason"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "a choice between two options with different advantages"
+    },
+    {
+     "speakers": "student and academic advisor",
+     "situation": "a choice between two options with different advantages"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "biology",
+     "topic": "echolocation in bats"
+    },
+    {
+     "discipline": "sociology",
+     "topic": "the sharing economy"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a professor whether you can join a course that is already full",
+  "discussion": {
+   "course": "Marketing",
+   "question": "whether influencer marketing is more honest or less honest than traditional advertising"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new assistant in a biology greenhouse listening to the head gardener",
+  "interview_topic": "Generational differences"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "ecology",
+      "text": "Forest fragmentation multiplies the length of edge, the zone where woodland meets cleared land. Near this [boundary], conditions differ [sharply] from those in the [interior]: more sunlight [reaches] the ground, winds are stronger, and the air is [drier]. Such changes may [extend] dozens of meters into a fragment, favoring species [that] tolerate disturbance [while] harming those adapted to [shade] and humidity. Consequently, a small patch can [consist] almost entirely of edge.",
+      "why": [
+        "The line between woodland and cleared land, already called 'the zone where woodland meets cleared land', is its 'boundary'.",
+        "Adverb modifying 'differ'; to 'differ sharply' is to differ a great deal.",
+        "'The interior' is the inside of the forest, contrasted with the edge.",
+        "Singular verb for 'more sunlight'; light 'reaches the ground'.",
+        "Comparative adjective after 'the air is', parallel to 'stronger'; the spelling 'dryer' is also accepted.",
+        "'May' + base verb; effects that 'extend into' an area spread into it.",
+        "Relative pronoun introducing a clause that describes 'species'.",
+        "Conjunction contrasting the benefit to some species with the harm to others.",
+        "Interior species are adapted to 'shade and humidity', the opposite of the sunny, dry edge.",
+        "'Consist of' is the fixed pattern; 'of edge' follows the gap."
+      ],
+      "alt": { "5": ["dryer"] }
+    },
+    {
+      "type": "ctw",
+      "topic": "architecture",
+      "text": "Many cities are laid out on a grid, in which streets cross at right angles to form rectangular blocks. The pattern is [ancient]: planned towns [in] the Indus Valley [followed] it more than four thousand years ago. The [appeal] lies in simplicity, [since] land can be divided [and] sold in uniform plots, and visitors [rarely] get lost. Critics, [however], argue that a rigid grid [ignores] the natural terrain, producing streets [too] steep for comfort where hills intervene.",
+      "why": [
+        "Adjective after 'is'; the example from four thousand years ago shows the pattern is very old.",
+        "Preposition of place before 'the Indus Valley'.",
+        "Past tense verb: the towns used, or followed, the grid pattern.",
+        "'The appeal lies in' something is a fixed way of naming what makes it attractive.",
+        "Conjunction giving the reason for the appeal.",
+        "Two verbs joined by 'and': land is divided and sold.",
+        "Adverb of frequency; a simple grid means people seldom, or rarely, get lost.",
+        "Contrast marker between commas, turning from advantages to criticism.",
+        "Singular verb for 'a rigid grid'; a grid that takes no account of terrain ignores it.",
+        "'Too' + adjective: so steep that walking is uncomfortable."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "sustainability event",
+      "title": "Flyer in a campus building",
+      "body": "# Repair Café: Bring It Back to Life\n**Sustainability Office and the Engineering Society**\n**Sunday, 9 November, 1–5 p.m., Atrium of the Mercer Building**\nVolunteer fixers will help you mend clothing, bicycles and small electrical items free of charge. You do the work; they show you how.\n- One item per visitor, so that everyone gets a turn\n- Thread, patches and basic tools are provided; bring spare parts if you have them\n- Anything with a damaged power cord will be turned away for safety reasons\n- Book a 30-minute slot online by Thursday. Walk-ins are seen only when a booked visitor has not arrived within ten minutes of their slot\n- Items cannot be stored overnight, so unfinished repairs must go home with you at 5 p.m.",
+      "questions": [
+        {
+          "q": "A student who has not booked arrives at 2 p.m. with a torn jacket. In what circumstances will she be helped?",
+          "opts": [
+            "If someone with a booking fails to turn up on time",
+            "If she has brought her own thread and patches",
+            "Once every booked visitor has been seen",
+            "Provided that she has no other items with her"
+          ],
+          "skill": "inference",
+          "why": "Walk-ins 'are seen only when a booked visitor has not arrived within ten minutes of their slot'. Materials are provided, and the one-item rule applies to every visitor rather than being the condition for walk-ins."
+        },
+        {
+          "q": "What can be inferred about the volunteer fixers?",
+          "opts": [
+            "They will guide visitors instead of doing repairs for them.",
+            "They are all members of the Engineering Society.",
+            "They will refuse to look at any electrical items.",
+            "They will keep unfinished items until the next event."
+          ],
+          "skill": "inference",
+          "why": "The flyer says 'You do the work; they show you how.' Only items with damaged power cords are refused, unfinished repairs must be taken home, and the fixers' membership is never stated."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "shared space",
+      "title": "Notice on the door of a graduate student lounge",
+      "body": "# Graduate Lounge (Room 412): Revised Arrangements\nFollowing repeated complaints, the department has revised the lounge rules, effective 1 December.\n- The fridge will be emptied every Friday at 4 p.m. Food labelled with a name and a date within the previous five days will be kept; everything else will be discarded.\n- The meeting table in the main room may be reserved for up to two hours through the departmental calendar. When not reserved, it is first come, first served.\n- Phone and video calls are no longer permitted in the main room. The booth by the window may be used for calls of up to 20 minutes.\n- Belongings may not be left on sofas or desks overnight. Lockers are available; keys are issued by the department office against a $20 deposit, refunded when the key is returned.\nQuestions to Hamid Sadeghi, Graduate Administrator.",
+      "questions": [
+        {
+          "q": "On Friday 5 December, a student's yogurt in the fridge is labelled with her name and the date 28 November. What will happen to it?",
+          "opts": [
+            "It will be thrown out, since the date is too old.",
+            "It will be kept, because it carries the owner's name.",
+            "It will be stored in a locker until she collects it.",
+            "It will stay in the fridge until the following Friday."
+          ],
+          "skill": "inference",
+          "why": "Only food with a name and a date 'within the previous five days' is kept. 28 November is a week before 5 December, so the name alone does not save it."
+        },
+        {
+          "q": "A student needs to make a 45-minute video call. What does the notice imply she should do?",
+          "opts": [
+            "Find somewhere outside the lounge to make it",
+            "Use the booth by the window for the call",
+            "Reserve the meeting table for the call",
+            "Ask the administrator for a key to the booth"
+          ],
+          "skill": "inference",
+          "why": "Calls are banned in the main room, where the meeting table is, and the booth is limited to calls 'of up to 20 minutes', so a 45-minute call cannot take place in the lounge at all."
+        },
+        {
+          "q": "What does the notice say about the lockers?",
+          "opts": [
+            "The money paid for a key is given back later.",
+            "They are reserved for people using the table.",
+            "They may be used only during office hours.",
+            "Items may be left in them for up to five days."
+          ],
+          "skill": "detail",
+          "why": "Keys are issued 'against a $20 deposit, refunded when the key is returned'. The five-day limit concerns food in the fridge, not lockers."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "education",
+      "title": "The Promise of the Impersonal Examination",
+      "text": "Standardized testing is often regarded as a modern invention, but its central premise is far older. For roughly thirteen centuries, imperial China selected officials through written examinations on classical texts, open in principle to men of almost any background. The aim was to replace patronage with demonstrated merit, and in some periods papers were recopied by clerks so that examiners could not recognize a candidate's handwriting.\n\nIn the West, a comparable shift came in the nineteenth century, when reformers in Boston replaced oral examinations in the city's schools with uniform written ones. Their case rested partly on fairness, since every pupil now answered identical questions, but it was also administrative: written results could be compared across schools and thus used to judge teachers as well as children.\n\nThe early twentieth century added the ambition of measuring aptitude rather than learning. Alfred Binet's scale, devised in France to identify children who needed extra support, was adapted in the United States into tests given to more than a million army recruits during the First World War. The scores were soon cited as evidence of innate differences between groups, a use Binet himself had cautioned against. The episode exposes an enduring tension: a test can be impersonal in its administration yet far from neutral in what it measures and in how its results are read.",
+      "questions": [
+        {
+          "q": "According to the passage, why were some Chinese examination papers recopied by clerks?",
+          "opts": [
+            "To stop examiners from knowing whose work they were marking",
+            "To produce duplicates that could be kept as official records",
+            "To correct mistakes before the papers reached the examiners",
+            "To let candidates from distant regions be examined together"
+          ],
+          "skill": "detail",
+          "why": "Papers were recopied 'so that examiners could not recognize a candidate's handwriting', which protected anonymity. Record-keeping and correction are not mentioned."
+        },
+        {
+          "q": "The word \"premise\" in the passage is closest in meaning to",
+          "opts": [
+            "assumption",
+            "location",
+            "advantage",
+            "procedure"
+          ],
+          "skill": "vocabulary",
+          "why": "The 'central premise' of standardized testing is the basic idea on which it rests, that is, its underlying assumption."
+        },
+        {
+          "q": "Which of the following would the Boston reformers most likely have seen as a weakness of oral examinations?",
+          "opts": [
+            "Pupils faced different questions, so results could not be compared.",
+            "They required teachers to spend too long marking written answers.",
+            "They rewarded the memorization of classical texts over reasoning.",
+            "They let examiners recognize each candidate by his handwriting."
+          ],
+          "skill": "inference",
+          "why": "The reformers valued written tests because 'every pupil now answered identical questions' and results 'could be compared across schools', implying that oral examinations lacked both features. Classical texts and handwriting belong to the Chinese system."
+        },
+        {
+          "q": "Why does the author mention that Binet's scale was devised to identify children who needed extra support?",
+          "opts": [
+            "To contrast its original aim with the way test scores were later used",
+            "To show that aptitude tests were first designed for military purposes",
+            "To explain why the army tests were given to so many recruits",
+            "To suggest that Binet doubted that ability could be measured at all"
+          ],
+          "skill": "function",
+          "why": "The helpful original purpose is set against the later use of scores 'as evidence of innate differences between groups', which Binet 'had cautioned against'. The military use came later, and nothing suggests Binet rejected measurement entirely."
+        },
+        {
+          "q": "What does the author suggest in the final sentence of the passage?",
+          "opts": [
+            "Treating every candidate identically does not make a test's results fair.",
+            "Test scores are rarely compared between different groups of candidates.",
+            "Standardized tests have grown less impersonal since the First World War.",
+            "Measuring innate ability is more reliable than measuring what was learned."
+          ],
+          "skill": "inference",
+          "why": "A test can be 'impersonal in its administration yet far from neutral' in what it measures and how results are read, so uniform treatment alone does not guarantee fairness. The passage describes group comparisons rather than denying them."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "business and marketing",
+      "title": "Who Counts as an Entrepreneur?",
+      "text": "The word entrepreneur is so familiar that it is easy to forget how unsettled its meaning remains. One of the earliest economic treatments, by the eighteenth-century writer Richard Cantillon, defined the entrepreneur by a single feature: such a person buys at a known price in order to sell at a price that cannot be known in advance. On this view, a street trader and a merchant shipowner belong to the same category, since both bear the burden of an uncertain future.\n\nLater theorists narrowed the definition in opposite directions. For Joseph Schumpeter, the true entrepreneur was an innovator who introduces a new product, method or form of organization and thereby unsettles established industries; owners who merely run existing firms would not qualify. Israel Kirzner, by contrast, stressed alertness to opportunities that others have overlooked, such as a price gap between two markets. Where Schumpeter's figure disrupts equilibrium, Kirzner's tends to restore it, since exploiting a gap also closes it.\n\nThese are not idle distinctions. Policies intended to promote entrepreneurship frequently count the number of new businesses registered, a measure that treats Cantillon's trader and Schumpeter's innovator as interchangeable. Yet most new firms are modest ventures that neither introduce novelty nor aim to grow, so a rising count may reveal little about the activity such policies hope to encourage.",
+      "questions": [
+        {
+          "q": "According to the passage, what defines an entrepreneur in Cantillon's account?",
+          "opts": [
+            "Buying goods without knowing what they will later sell for",
+            "Owning the means of carrying goods to distant markets",
+            "Introducing a product that did not exist before",
+            "Trading on a larger scale than ordinary merchants"
+          ],
+          "skill": "detail",
+          "why": "Cantillon's entrepreneur 'buys at a known price in order to sell at a price that cannot be known in advance'. Innovation is Schumpeter's criterion, and Cantillon puts the small street trader in the same category as the shipowner."
+        },
+        {
+          "q": "How would Schumpeter most likely classify the owner of a long-established bakery that uses traditional methods?",
+          "opts": [
+            "As falling outside the category of entrepreneur",
+            "As an entrepreneur because the bakery's prices are uncertain",
+            "As an entrepreneur because the bakery restores equilibrium",
+            "As belonging to the same category as a merchant shipowner"
+          ],
+          "skill": "inference",
+          "why": "For Schumpeter, 'owners who merely run existing firms would not qualify'; only innovators count. Uncertain prices are Cantillon's test, and restoring equilibrium describes Kirzner's figure."
+        },
+        {
+          "q": "The word \"idle\" in the passage is closest in meaning to",
+          "opts": [
+            "trivial",
+            "recent",
+            "popular",
+            "hidden"
+          ],
+          "skill": "vocabulary",
+          "why": "'These are not idle distinctions' means they are not unimportant: the author goes on to show their practical consequences for policy."
+        },
+        {
+          "q": "According to the passage, how does Kirzner's entrepreneur differ from Schumpeter's?",
+          "opts": [
+            "Such a person's activity brings markets back toward balance.",
+            "Such a person depends on new technology to make a profit.",
+            "Such a person accepts a greater degree of uncertainty.",
+            "Such a person trades only between two separate countries."
+          ],
+          "skill": "relationship",
+          "why": "'Where Schumpeter's figure disrupts equilibrium, Kirzner's tends to restore it, since exploiting a gap also closes it.' The price gap between two markets is only an example, not a limit on where such a person trades."
+        },
+        {
+          "q": "What does the author imply about policies that measure success by the number of new businesses?",
+          "opts": [
+            "Their figures may track activity unlike what they are meant to foster.",
+            "They have caused a great many modest ventures to fail within a year.",
+            "They are built on Schumpeter's narrow definition of the entrepreneur.",
+            "They ought to count only those firms that plan to grow substantially."
+          ],
+          "skill": "inference",
+          "why": "Because most new firms 'neither introduce novelty nor aim to grow', a rising count 'may reveal little about the activity such policies hope to encourage'. The count treats all founders alike, so it is not Schumpeter's definition, and the author makes no recommendation."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "anthropology",
+      "text": "Cooking is one of the habits that make humans unusual among animals. Some researchers [believe] that our ancestors began [to] cook food much earlier [than] once thought. Heat makes food [softer] and easier to digest, [so] the body gets more energy [from] each meal. This extra energy [may] have helped the human brain [grow] larger. Clear evidence of [controlled] fire, however, is rare, so the exact date is still [debated].",
+      "why": [
+        "Plural verb for 'researchers', followed by a 'that' clause stating an opinion.",
+        "'Began to' + base verb.",
+        "Comparative 'earlier than'.",
+        "Comparative adjective joined by 'and' to 'easier'; heat makes food less hard.",
+        "Conjunction introducing a result.",
+        "To get energy 'from' something.",
+        "'May have' + past participle expresses a possibility about the past.",
+        "'Help something grow': the brain became bigger.",
+        "Fire that people can manage and use is 'controlled' fire.",
+        "Passive 'is still debated': people still disagree about the date."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "housing",
+      "title": "Advertisement on a student housing website",
+      "body": "# Room Available from January\nBright single room in a three-bedroom house on Elm Crescent, a ten-minute walk from the north end of campus.\n- $640 a month, including heating and internet; electricity is split three ways\n- Shared kitchen and bathroom; the two current housemates are graduate students\n- Furnished with a bed, desk and wardrobe\n- Minimum stay: six months\n- No pets, as the owner lives next door and is allergic\nViewings on weekday evenings only. Text Farida on 555-0148 to arrange a time.",
+      "questions": [
+        {
+          "q": "What is included in the monthly rent?",
+          "opts": [
+            "Heating and an internet connection",
+            "All the electricity the tenant uses",
+            "A parking space close to the house",
+            "Weekly cleaning of the kitchen"
+          ],
+          "skill": "detail",
+          "why": "The rent is '$640 a month, including heating and internet'. Electricity is shared between the three housemates, so it is paid separately."
+        },
+        {
+          "q": "What can be inferred about a person who needs a room only from January to March?",
+          "opts": [
+            "This room would not meet their needs.",
+            "They would pay extra for electricity.",
+            "They could view the room at weekends.",
+            "They could bring a pet with permission."
+          ],
+          "skill": "inference",
+          "why": "The minimum stay is six months, and January to March is only three. Viewings are on weekday evenings only, and pets are not allowed."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "lost and found",
+      "title": "Post in an online campus community group",
+      "body": "Posted by Lin Feng in Westbrook Campus Community\nFound yesterday (Tuesday) around 4 p.m.: a dark blue water bottle with a mountain sticker, on the bench outside the Chemistry Building. There's a small silver key tied to the handle, which is why I'm posting. I'd hate for someone to be locked out! I've taken it to the Security Office in Hallam House, since I'm away until Monday. They're open 24 hours. To collect it, you'll need to describe the key ring, so I haven't added a photo here. Please share!",
+      "questions": [
+        {
+          "q": "Why did Lin Feng write the post?",
+          "opts": [
+            "To help an owner get back something they lost",
+            "To ask for help in finding her own house key",
+            "To complain that the Security Office was closed",
+            "To sell a water bottle she no longer needs"
+          ],
+          "skill": "purpose",
+          "why": "She found a bottle with a key attached and is trying to reach the owner. The key is not hers, and the office is open 24 hours."
+        },
+        {
+          "q": "Where can the owner collect the bottle?",
+          "opts": [
+            "At an office in Hallam House",
+            "Outside the Chemistry Building",
+            "From Lin Feng on Monday",
+            "At the Chemistry Department"
+          ],
+          "skill": "detail",
+          "why": "She has 'taken it to the Security Office in Hallam House'. The Chemistry Building is only where she found it."
+        },
+        {
+          "q": "Why has Lin Feng not included a photo?",
+          "opts": [
+            "So that only the real owner can describe it",
+            "Because the sticker was badly damaged",
+            "Because security told her not to post one",
+            "So that people will visit the Security Office"
+          ],
+          "skill": "inference",
+          "why": "The owner must 'describe the key ring' to collect the bottle; a photo would let anyone do this. She does not say security asked her to leave it out."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "psychology",
+      "text": "Cognitive dissonance is the discomfort people feel when they hold beliefs, or perform actions, that conflict with one another. Leon Festinger, who [introduced] the term in the 1950s, argued that [such] tension motivates people to [restore] consistency. Because behavior already performed [cannot] easily be undone, the [adjustment] often falls on belief: having [chosen] between two attractive options, people tend to [inflate] the merits of the one selected [and] disparage the other. The effect is [strongest] when the choice was free [rather] than imposed.",
+      "why": [
+        "Past tense verb with 'the term': Festinger first used, or introduced, it.",
+        "'Such tension' refers back to the discomfort just described.",
+        "'Motivate someone to' + base verb; to bring back consistency is to 'restore' it.",
+        "Negative modal before 'easily be undone'.",
+        "Noun after 'the'; the change people make to reduce dissonance is an 'adjustment'.",
+        "'Having' + past participle; after choosing between two options.",
+        "'Tend to' + base verb; to exaggerate merits is to 'inflate' them.",
+        "Two verbs joined: inflate one option and disparage the other.",
+        "Superlative after 'is': the effect is greatest under this condition.",
+        "Fixed pattern 'rather than', contrasting free and imposed choices."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "music",
+      "title": "Soft and Loud",
+      "text": "Keyboard players around 1700 faced an awkward trade-off. The harpsichord, the dominant instrument, plucks its strings with small quills, and because a pluck sounds much the same however hard the key is struck, a player can alter the volume only by adding or removing sets of strings. The clavichord, whose metal blades press against the strings, does respond to touch, but its tone is so faint that it scarcely carries beyond a small room.\n\nThe instrument that resolved this dilemma was built in Florence by Bartolomeo Cristofori, keeper of instruments at the Medici court, and is documented by 1700. The decisive problem was mechanical. A hammer must strike the string firmly yet must not remain in contact with it, or it will damp the very vibration it has produced. Cristofori's escapement threw the hammer toward the string and let it fall clear at once, so that the string rang freely while the key was still held down.\n\nIngenuity, however, did not guarantee success. The early instruments were quieter than the harpsichords they were meant to rival, Italian musicians showed little interest, and the design was developed further largely by German builders. Only later in the century, as composers began writing music that depended on gradations of volume, did the invention find a repertoire that justified it.",
+      "questions": [
+        {
+          "q": "According to the passage, how could a harpsichord player change the loudness of the instrument?",
+          "opts": [
+            "By changing how many strings sounded for each note",
+            "By striking the keys with greater or lesser force",
+            "By pressing small metal blades against the strings",
+            "By holding the keys down after playing each note"
+          ],
+          "skill": "detail",
+          "why": "A player 'can alter the volume only by adding or removing sets of strings', because the force of the touch makes little difference to a pluck. Metal blades belong to the clavichord."
+        },
+        {
+          "q": "What can be inferred about the clavichord from the first paragraph?",
+          "opts": [
+            "It was unsuitable for performing to a large audience.",
+            "It was more widely played than the harpsichord was.",
+            "Its strings were plucked rather than struck by blades.",
+            "Its volume could not be varied by the player's touch."
+          ],
+          "skill": "inference",
+          "why": "Its tone 'scarcely carries beyond a small room', so it could not fill a large hall. It does respond to touch, and the harpsichord is called the dominant instrument."
+        },
+        {
+          "q": "The word \"damp\" in the passage is closest in meaning to",
+          "opts": [
+            "deaden",
+            "moisten",
+            "prolong",
+            "repeat"
+          ],
+          "skill": "vocabulary",
+          "why": "A hammer left touching the string would stop, or deaden, its vibration. 'Moisten' is a different meaning of 'damp' that does not fit here."
+        },
+        {
+          "q": "Why does the author state that a hammer must not remain in contact with the string?",
+          "opts": [
+            "To identify the difficulty the escapement was designed to solve",
+            "To explain why early pianos were quieter than harpsichords",
+            "To show how the clavichord's mechanism differed from the piano's",
+            "To suggest that Cristofori's mechanism proved to be unreliable"
+          ],
+          "skill": "function",
+          "why": "The sentence sets out 'the decisive problem', and the next describes how the escapement let the hammer 'fall clear at once'. The quietness of early pianos is raised later, without being linked to this point."
+        },
+        {
+          "q": "What does the final paragraph suggest about the piano's eventual success?",
+          "opts": [
+            "It depended on music that could exploit the instrument's chief strength.",
+            "It came about once Italian builders managed to increase its volume.",
+            "It followed directly from the court's support for Cristofori's work.",
+            "It was delayed mainly by the high cost of building the instrument."
+          ],
+          "skill": "inference",
+          "why": "The invention found a repertoire 'that justified it' only when composers wrote music depending on 'gradations of volume', which is exactly what the piano could do. Development was mainly German, and cost is never mentioned."
+        }
+      ]
+    }
+  ]
+}

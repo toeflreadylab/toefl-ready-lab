@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "everyday requests",
+      "text": "You wouldn't happen to have a spare phone charger in your bag, would you?",
+      "opts": ["Only one for a different kind of phone, unfortunately.", "No, I never happen to go there on weekdays.", "It charges about twenty dollars for a new one.", "I'd rather keep my bag with me, thanks."],
+      "skill": "inference",
+      "why": "'You wouldn't happen to have...' is a tentative request to borrow something. The reply explains why the speaker cannot help. The other replies play on 'happen', 'charger' and 'bag' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "campus facilities",
+      "text": "I'm not convinced the library's silent floor really lives up to its name.",
+      "opts": ["Tell me about it. Someone took a phone call next to me all morning.", "Which part of the building does it live in?", "The name was changed a couple of years ago when they renovated, I believe.", "Then let's head up there. We need somewhere quiet."],
+      "skill": "inference",
+      "why": "If a place does not 'live up to its name', it is not as described: the silent floor is noisy. The reply agrees and gives an example. Suggesting going there for quiet contradicts the complaint."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "coursework",
+      "text": "Professor Lindqvist marks hard, but you can't say she isn't fair about it.",
+      "opts": ["True. At least you always know why you lost points.", "I can't say anything about the fair this year.", "She's hard to reach by email, though.", "Yes, she marked the dates on the calendar."],
+      "skill": "inference",
+      "why": "The speaker admits the professor is strict but praises her fairness. The reply agrees by pointing to clear reasons for her grades. The others react to 'fair', 'hard' and 'marks' in other senses or change the subject."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "transport",
+      "text": "We might as well walk. The campus shuttle's running about twenty minutes behind.",
+      "opts": ["Fine by me. It's a nice evening for it.", "Then we'd better run if we want to catch it.", "I'd rather sit right behind the driver.", "It's twenty minutes from here to the stop."],
+      "skill": "inference",
+      "why": "'We might as well walk' suggests walking because the shuttle is late. Agreeing fits. Running to catch it ignores the delay, and the others misuse 'behind' and 'twenty minutes'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "careers",
+      "text": "If I were you, I'd jump at that research assistant position.",
+      "opts": ["I'm tempted, but it's twenty hours a week on top of classes.", "I jumped a lot higher last time, actually.", "If you were me, you'd already have applied for it.", "The assistant said the position was in Room four."],
+      "skill": "inference",
+      "why": "'Jump at' an opportunity means accept it eagerly, so this is strong advice. The reply shows interest but explains a hesitation. The others take 'jump' literally or simply echo the speaker's words."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "deadlines",
+      "text": "Correct me if I'm wrong, but wasn't the policy essay due last Friday?",
+      "opts": ["It was, but she gave the whole class an extension.", "You're right to correct it, it's full of mistakes.", "I'll be free on Friday afternoon, if that helps.", "Yes, the policy changed last Friday."],
+      "skill": "inference",
+      "why": "The speaker is politely checking a fact and implies the listener may have missed the deadline. The reply confirms the date and explains why the essay is not late. The distractors misread 'correct' and 'policy'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "group work",
+      "text": "Between you and me, I don't think this group project is going anywhere.",
+      "opts": ["I've been thinking the same. Should we raise it at the next meeting?", "I think it's going to the department office later this afternoon, actually.", "Sure, I'll sit between you and Daniel.", "It's right between the two of us on the map."],
+      "skill": "inference",
+      "why": "'Between you and me' marks a confidential remark, and 'not going anywhere' means making no progress. The reply shares the concern and proposes action. The others take 'going' and 'between' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "housing",
+      "text": "Remind me what we agreed about splitting the electricity bill.",
+      "opts": ["Equal shares, unless someone's away for most of the month.", "The bill was split in two when it arrived.", "I'll remind you tomorrow morning, I promise.", "We agreed on the blue one in the end."],
+      "skill": "purpose",
+      "why": "The speaker wants to be told the arrangement they made. Stating the rule answers the request. Promising a reminder later takes 'remind me' too literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "student clubs",
+      "text": "Would you mind casting an eye over the club budget before I submit it?",
+      "opts": ["Not at all. Leave it with me and I'll look at it tonight.", "I'll cast my vote for the club tomorrow.", "Yes, I'd mind it if you submitted it late.", "The budget was much smaller than last year's."],
+      "skill": "inference",
+      "why": "To 'cast an eye over' something means to check it quickly, so this is a polite request for help. 'Not at all' accepts it and offers to review the budget. The others misuse 'cast' and 'mind' or comment on the budget instead."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "entertainment",
+      "text": "There's no point queuing now. They'll have sold out by the time we're at the front.",
+      "opts": ["You're probably right. Shall we try for the afternoon show tomorrow?", "Point taken. I'll just sell mine at the door to someone in the queue, then.", "The queue's pointing the other way, actually.", "We got to the front at about seven."],
+      "skill": "inference",
+      "why": "The speaker predicts that the tickets will be gone and suggests giving up. The reply accepts this and proposes another plan. The others misuse 'point', 'sold' and 'front'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "studying",
+      "text": "You've been at that problem set for hours. Why not call it a night?",
+      "opts": ["One more question, and then I'll stop. Promise.", "I'll call him first thing tomorrow morning.", "Because it's due tomorrow night, not tonight.", "It's been about three hours, I'd say."],
+      "skill": "purpose",
+      "why": "'Call it a night' means stop working for the day, so this is a suggestion to stop. The reply accepts it with a small delay. The others treat 'call' literally or answer a question about time."
+    },
+    {
+      "type": "conversation", "topic": "weekend trip",
+      "context": "Listen to a conversation between two friends.",
+      "turns": [
+        { "voice": "au_f1", "text": "So, are we still booking that campsite by the falls for the long weekend?" },
+        { "voice": "us_m1", "text": "About that. My cousin just texted. Her family's cabin on Pine Lake is empty that weekend, and she says we can have it for free." },
+        { "voice": "au_f1", "text": "Free? You're kidding. What's the catch?" },
+        { "voice": "us_m1", "text": "No catch, really. We'd just have to bring our own sheets and leave the place spotless." },
+        { "voice": "au_f1", "text": "That's hardly a sacrifice. But isn't Pine Lake miles away?" },
+        { "voice": "us_m1", "text": "About four hours, so we'd want to leave on Friday after class instead of Saturday morning." },
+        { "voice": "au_f1", "text": "I've got a lab until three on Friday." },
+        { "voice": "us_m1", "text": "Then we'll head off at half past three. We'd still get there before dark." },
+        { "voice": "au_f1", "text": "Deal. I'd better cancel the campsite hold before they charge my card." }
+      ],
+      "questions": [
+        {
+          "q": "What change to their plans do the speakers agree on?",
+          "opts": [
+            "They will stay somewhere different and set off a day earlier.",
+            "They will keep the campsite but leave on Friday afternoon.",
+            "They will invite the man's cousin to join them at the lake.",
+            "They will wait until Saturday so the woman can finish her lab."
+          ],
+          "skill": "main_idea",
+          "why": "They accept the free cabin instead of the campsite and decide to leave on Friday after the woman's lab rather than on Saturday morning. The cousin is offering the cabin, not coming along."
+        },
+        {
+          "q": "What will the woman probably do next?",
+          "opts": [
+            "Call off a reservation she has already made",
+            "Buy sheets to take with them to the cabin",
+            "Ask her instructor whether she can skip the lab",
+            "Text the man's cousin to accept the offer"
+          ],
+          "skill": "prediction",
+          "why": "She says she had 'better cancel the campsite hold before they charge my card'. Her lab is not a problem, because they will leave at half past three."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between a student and the coordinator of an exchange program.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. I'd like to withdraw my application for the Seoul exchange next spring." },
+        { "voice": "uk_f1", "text": "Oh, that's a shame. May I ask why?" },
+        { "voice": "us_m2", "text": "I worked it out, and with their tuition plus the flights, I just can't afford it." },
+        { "voice": "uk_f1", "text": "Their tuition? You wouldn't pay any. Under the exchange agreement, you keep paying your fees here, as usual." },
+        { "voice": "us_m2", "text": "Wait, really? Their website lists fees for international students." },
+        { "voice": "uk_f1", "text": "That page is for people who apply to them directly. And your scholarship here carries over, too." },
+        { "voice": "us_m2", "text": "So it's really just the flights and the rent." },
+        { "voice": "uk_f1", "text": "Right. And there's a travel grant that covers part of the airfare. Applications close on the fifteenth." },
+        { "voice": "us_m2", "text": "Then forget everything I just said. I'm staying in, and I'll apply for the grant today." },
+        { "voice": "uk_f1", "text": "Good. I'll keep your file open." }
+      ],
+      "questions": [
+        {
+          "q": "Why did the student originally want to withdraw?",
+          "opts": [
+            "He thought he would have to pay the partner university's fees.",
+            "He had missed the deadline for the travel grant.",
+            "He would lose his scholarship while he was abroad.",
+            "He could not find any affordable housing near the university in Seoul."
+          ],
+          "skill": "detail",
+          "why": "He says that 'with their tuition plus the flights' he cannot afford it. The coordinator explains that he would not pay their tuition and that his scholarship carries over; the grant deadline has not passed."
+        },
+        {
+          "q": "What does the coordinator imply about the information on the partner university's website?",
+          "opts": [
+            "It applies to a different group of students.",
+            "It is out of date and should be ignored.",
+            "It shows the cost of rent and flights as well.",
+            "It was written for students' parents."
+          ],
+          "skill": "inference",
+          "why": "She says the page 'is for people who apply to them directly', not for exchange students. She does not say it is wrong or out of date."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "shared apartment",
+      "context": "Listen to a conversation between two roommates.",
+      "turns": [
+        { "voice": "us_f1", "text": "Oliver, did you put band practice on the calendar for Saturday, four to seven?" },
+        { "voice": "uk_m1", "text": "Yeah. The drummer's garage flooded, so we need the living room. Is that a problem?" },
+        { "voice": "us_f1", "text": "Kind of. My parents are coming for dinner at six. I need the kitchen, and some peace and quiet." },
+        { "voice": "uk_m1", "text": "Ah. I can't really cancel. Two of the guys are driving in from out of town." },
+        { "voice": "us_f1", "text": "Could you start earlier? Like, one o'clock?" },
+        { "voice": "uk_m1", "text": "Not one. Jun works until two. But we could do half past two to five." },
+        { "voice": "us_f1", "text": "That gives me an hour to cook and to clear away all your cables." },
+        { "voice": "uk_m1", "text": "I'll clear the cables. And I'll vacuum before your parents get here." },
+        { "voice": "us_f1", "text": "Then it's a deal. They'll never know a band was here." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the band need to practice in the apartment?",
+          "opts": [
+            "The place where they normally rehearse cannot be used.",
+            "Two band members have moved to another town.",
+            "The woman's parents want to hear the band play.",
+            "The apartment is the only place with enough cables."
+          ],
+          "skill": "detail",
+          "why": "Oliver explains that 'the drummer's garage flooded', so the band's usual space is unavailable. Two members are driving in from out of town, but they have not moved."
+        },
+        {
+          "q": "Why can't the practice start at one o'clock?",
+          "opts": [
+            "One band member is busy at work until two.",
+            "The woman needs the living room at that time.",
+            "The two visiting members arrive later in the day.",
+            "Oliver promised to vacuum before the practice."
+          ],
+          "skill": "detail",
+          "why": "Oliver says, 'Not one. Jun works until two.' The visitors' arrival time is not mentioned, and the vacuuming will happen after the practice."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "train travel",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "uk_m1",
+      "text": "Good morning. This is an announcement for passengers on the eleven fifteen service to Kingsbridge, departing from platform six. Please be aware that this train divides at Halsey Junction. Only the front four carriages continue to Kingsbridge. The rear four carriages go on to Southport. So, first, check the carriage letter printed on your seat reservation. Carriages A to D are at the front. If you're traveling to Kingsbridge and you're seated in carriages E to H, you'll need to move forward. Second, please don't try to do that at Halsey Junction itself, because the connecting doors are locked while the train is being divided. Instead, move during the stop at Elmfield, where we wait for four minutes. Thank you.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To make sure passengers end up in the part of the train going to their destination",
+            "To warn passengers that the train to Kingsbridge will leave from a different platform",
+            "To explain that passengers for Southport must change trains at Halsey Junction",
+            "To tell passengers that the train will wait at Elmfield because of a delay"
+          ],
+          "skill": "main_idea",
+          "why": "The train splits, so the speaker explains how to check one's carriage and when to move to the correct section. No platform change or delay is announced, and Southport passengers stay on the rear carriages."
+        },
+        {
+          "q": "When should a Kingsbridge passenger seated in carriage F move forward?",
+          "opts": [
+            "During the stop at Elmfield",
+            "As soon as the train leaves platform six",
+            "When the train reaches Halsey Junction",
+            "After the rear carriages have been removed"
+          ],
+          "skill": "detail",
+          "why": "The speaker says not to move at Halsey Junction, where the doors are locked, but 'during the stop at Elmfield, where we wait for four minutes'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "museum visit",
+      "context": "Listen to a tour guide speaking to a group before a museum visit.",
+      "voice": "au_m1",
+      "text": "OK, everyone, before we head inside, some good news. A resident artist is running a sketching session in the sculpture hall this afternoon, and she's kept a few places for our group. She'll show you how to draw the statues quickly with a pencil. It starts at two and lasts about forty minutes, and materials are provided. The catch is that there are only ten places, so it's first come, first served. If you're interested, give me your name at the coat check after the first gallery. Anyone under sixteen will need a parent with them, I'm afraid. And if you sign up, you'll miss our stop at the map room, but that's open until five, so you can pop back later.",
+      "questions": [
+        {
+          "q": "What is the guide mainly offering the group?",
+          "opts": [
+            "A chance to take part in a short art activity led by a professional",
+            "A tour of the rooms where the museum repairs its statues",
+            "A longer visit to the map room for those who arrive early",
+            "A free drawing class intended for children under sixteen"
+          ],
+          "skill": "main_idea",
+          "why": "A resident artist is running a sketching session and has kept places for the group. Nothing is said about repairs, and young people under sixteen may join only with a parent."
+        },
+        {
+          "q": "What does the guide imply about the map room?",
+          "opts": [
+            "People who join the session can still see it on their own afterward.",
+            "It is closed to the public while the sketching session is taking place.",
+            "It is where the drawing materials will be handed out.",
+            "It is the place where visitors should leave their names."
+          ],
+          "skill": "inference",
+          "why": "He says those who sign up will miss the group's stop there, 'but that's open until five, so you can pop back later'. Names are given at the coat check, and materials are simply 'provided'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "department office",
+      "context": "Listen to an announcement made over the intercom in a university department.",
+      "voice": "us_f1",
+      "text": "Hello, everyone. This is Rosa in the chemistry office with a change to this afternoon's schedule. Kwame Mensah's thesis defense, which was due to start at three o'clock in Room two ten, will now begin at four. The external examiner's train has been held up, and she won't reach campus until about half past three. Because Room two ten is booked by another group from four, the defense will take place in the Hartley seminar room on the first floor instead. If you were planning to join by video, the link hasn't changed, but it won't open until a quarter to four. And the coffee afterwards will still be in the staff lounge. Thanks, everyone.",
+      "questions": [
+        {
+          "q": "Why has the defense been moved to a later time?",
+          "opts": [
+            "One of the examiners has been delayed while traveling.",
+            "Room two ten is needed by another group at three.",
+            "The video link for remote viewers was not working earlier in the day.",
+            "The student asked for more time to prepare."
+          ],
+          "skill": "detail",
+          "why": "Rosa explains that 'the external examiner's train has been held up'. The room is booked by another group from four, which explains the change of room, not the change of time."
+        },
+        {
+          "q": "What does the speaker say about people who will attend remotely?",
+          "opts": [
+            "They can use the original link, though it opens later.",
+            "They will be sent a new link by the office before four o'clock.",
+            "They must come to the Hartley seminar room instead.",
+            "They should contact the office to request access."
+          ],
+          "skill": "detail",
+          "why": "She says 'the link hasn't changed, but it won't open until a quarter to four'. No new link or change of attendance method is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "environmental science", "title": "Acid Rain",
+      "context": "Listen to part of a talk in an environmental science class.",
+      "voice": "us_m2",
+      "text": "OK, so today, acid rain. First, let me correct something a lot of people assume. Ordinary rain isn't neutral. It's always slightly acidic, because carbon dioxide in the air dissolves in it. What we call acid rain is rain that's considerably more acidic than that, and the main culprits are sulfur dioxide and nitrogen oxides, mostly from burning coal and from vehicle engines. In the atmosphere, those gases are converted into sulfuric and nitric acid, and they come down with the rain. Now, here's what made acid rain such a political headache. The gases can travel hundreds of kilometers before they fall. So in the nineteen sixties and seventies, lakes in Scandinavia were losing their fish largely because of smoke from power stations in other countries. But why were some lakes hit and not others? Think of it like heartburn. If you've taken an antacid, a bit of extra acid in your stomach does no harm. Lakes that sit on limestone have a kind of built-in antacid. Lakes on hard granite don't, so they turn acidic quickly. And the damage isn't only from the acid itself. It also frees aluminum from the soil, and aluminum is toxic to fish. The encouraging part is that once countries fitted their power stations with scrubbers, which are basically filters for the smoke, and put limits on emissions, the rain got cleaner. The lakes, though, are recovering far more slowly.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What produces acid rain and why its effects differ from place to place",
+            "Why ordinary rain has become steadily more acidic since the nineteen sixties",
+            "How Scandinavian countries cleaned up their own power stations",
+            "Why aluminum in the soil is the main cause of acid rain"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains the gases that cause acid rain, how it crosses borders, and why lakes on some rocks suffer more than others. Aluminum is a consequence, not a cause, and the polluting power stations were in other countries."
+        },
+        {
+          "q": "According to the professor, why did acid rain become a political issue?",
+          "opts": [
+            "Pollution produced in one country damaged lakes in another.",
+            "Governments disagreed about whether rain is naturally acidic.",
+            "Power stations refused to stop burning coal for many years.",
+            "Fishing communities blamed vehicle engines for their losses."
+          ],
+          "skill": "detail",
+          "why": "Because the gases 'can travel hundreds of kilometers', Scandinavian lakes lost fish 'because of smoke from power stations in other countries'. The other options are not mentioned."
+        },
+        {
+          "q": "Why does the professor mention heartburn?",
+          "opts": [
+            "To explain why certain lakes are shielded from added acidity",
+            "To show that acid rain can directly harm the health of people as well",
+            "To suggest that lakes could be treated with medicine",
+            "To describe how quickly acid moves through the soil"
+          ],
+          "skill": "function",
+          "why": "An antacid neutralizes extra acid, and lakes on limestone 'have a kind of built-in antacid', so they resist acid rain. The comparison explains protection; it is not a claim about human health."
+        },
+        {
+          "q": "What does the professor imply about affected lakes today?",
+          "opts": [
+            "Cleaner rain has not yet undone all the earlier damage.",
+            "They have returned to their natural condition.",
+            "They are being harmed now mainly by vehicle engines.",
+            "They will never be able to support fish again."
+          ],
+          "skill": "inference",
+          "why": "The rain 'got cleaner', but 'the lakes, though, are recovering far more slowly': improvement is under way but incomplete. Saying they will never recover goes too far."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "geography", "title": "How Fjords Are Formed",
+      "context": "Listen to part of a talk in a geography class.",
+      "voice": "au_f1",
+      "text": "Right, let's turn to fjords. You've all seen the photos: a long, narrow arm of the sea, with cliffs rising almost straight out of the water. Norway's the classic example, but you'll find them in Chile, New Zealand, Greenland and western Canada too. And notice what those places have in common. They're all mountainous coasts that were buried under thick ice during the ice ages. A fjord is basically a valley that a glacier carved out. A river cuts a narrow, V-shaped valley, but a glacier is an enormous grinding mass, so it scours out a much deeper, U-shaped trough. Then the ice melted, sea level rose, and the sea flooded in. Here's the puzzle, though. If you sailed into a fjord and measured the depth, you'd often find it's far deeper well inside than it is at the mouth. Isn't that backwards? You'd expect a valley to get deeper toward the sea. The explanation is that the glacier was thickest, and did most of its carving, further inland. Near the coast it spread out, thinned, and dropped some of the rock it was carrying, which built up a ridge across the entrance. We call that a sill. And the sill matters for anything living in the fjord, because it limits how freely ocean water can flow in and out. In some fjords, the deepest water is hardly ever replaced, so it can run very short of oxygen.",
+      "questions": [
+        {
+          "q": "What does the professor mainly explain?",
+          "opts": [
+            "How glaciers created fjords and why their depth follows an unexpected pattern",
+            "Why fjords are found only in Norway and in a few of the nearby northern countries",
+            "How rivers and glaciers worked together to cut V-shaped valleys",
+            "Why rising sea levels are now making fjords deeper and wider"
+          ],
+          "skill": "main_idea",
+          "why": "The talk explains glacial carving and flooding, then the 'puzzle' of fjords being deeper inside than at the mouth. Fjords are found in many countries, and V-shaped valleys are cut by rivers, not glaciers."
+        },
+        {
+          "q": "According to the professor, how does a valley carved by a glacier differ from one cut by a river?",
+          "opts": [
+            "It is deeper and has a broad, rounded shape.",
+            "It is narrower and has steeper sides near the top.",
+            "It is shallower because ice moves so slowly.",
+            "It becomes gradually deeper toward the sea."
+          ],
+          "skill": "detail",
+          "why": "A glacier 'scours out a much deeper, U-shaped trough', while a river cuts a narrow V-shaped valley. Fjords are in fact often shallower toward the sea."
+        },
+        {
+          "q": "Why does the professor ask, \"Isn't that backwards?\"",
+          "opts": [
+            "To stress that the depth pattern seems to contradict what one would predict",
+            "To admit that she has described the formation of fjords in the wrong order",
+            "To suggest that the measurements taken inside fjords are unreliable",
+            "To introduce a disagreement among geographers about how fjords formed"
+          ],
+          "skill": "function",
+          "why": "She has just said fjords are deeper inside than at the mouth, and she adds that 'you'd expect a valley to get deeper toward the sea'. The question highlights the surprise before she explains it."
+        },
+        {
+          "q": "What can be inferred about a fjord with a high sill at its entrance?",
+          "opts": [
+            "Its deepest waters may be poor places for marine life to survive.",
+            "Its surface water is noticeably warmer than the water in the open ocean.",
+            "Its entrance is too shallow for any boats to pass through.",
+            "Its glacier must have been thickest close to the coast."
+          ],
+          "skill": "inference",
+          "why": "The sill limits exchange with the ocean, so deep water 'is hardly ever replaced' and 'can run very short of oxygen', which would make it hard for living things. The glacier was thickest inland, not at the coast."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "campus dining",
+      "text": "Do you know if the new café takes cards, or is it cash only?",
+      "opts": ["Cards are fine. I paid that way yesterday.", "It takes about ten minutes to get there.", "Sorry, I don't have any cash on me.", "The cards are on the table by the door."],
+      "skill": "purpose",
+      "why": "The speaker is asking how people can pay at the café. Only the reply about paying by card answers that. The others use 'takes', 'cash' and 'cards' in a different way."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "classes",
+      "text": "Would you mind closing the window? It's getting a bit chilly in here.",
+      "opts": ["Not at all. I was starting to feel it too.", "Yes, the window is very close to my desk.", "It got quite chilly last winter as well.", "I don't mind the cold weather much."],
+      "skill": "purpose",
+      "why": "'Would you mind...?' is a polite request, and 'Not at all' agrees to it. The other replies play on 'close', 'chilly' and 'mind' without doing what was asked."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "careers",
+      "text": "Are you going to the career fair in the gym this afternoon?",
+      "opts": ["I'd like to, but I've got a lab until four.", "It was fair enough, I suppose.", "I went to the gym by bike.", "My career in sales started last summer, actually."],
+      "skill": "purpose",
+      "why": "The speaker asks about the listener's plans. The reply explains that a lab may prevent it. The others react to 'fair', 'gym' and 'career' only."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "lost property",
+      "text": "I can't find my student card anywhere, and I need it for the exam.",
+      "opts": ["Did you leave it in your other jacket?", "I can find the exam room on the map.", "Students need it for lots of things.", "Yes, it's a very nice card."],
+      "skill": "inference",
+      "why": "The speaker is worried about a lost card. Suggesting where to look is helpful. The other replies do not deal with the problem."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "coursework",
+      "text": "How long does it usually take to get our quizzes back in this class?",
+      "opts": ["About a week, in my experience.", "It takes the number nine bus.", "I got a good grade in the last one.", "She gives them back to the office."],
+      "skill": "purpose",
+      "why": "The question asks how much time passes before quizzes are returned. 'About a week' gives that time. The others answer different questions."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classes",
+      "text": "If you get to the lecture hall before me, could you grab me a seat?",
+      "opts": ["Sure, I'll put my bag on the one next to me.", "I grabbed a coffee on the way, thanks.", "I'll get to the lecture by bus.", "The seats in that hall are very comfortable."],
+      "skill": "purpose",
+      "why": "The speaker asks the listener to keep a seat for them. The reply agrees and explains how. The others use 'grab', 'lecture' and 'seat' in unrelated ways."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus facilities",
+      "text": "The printer on this floor has stopped working again.",
+      "opts": ["There's another one downstairs, next to the lifts.", "It's been working very hard all day.", "I'll print the floor plan for you.", "Yes, I work on this floor too."],
+      "skill": "inference",
+      "why": "The speaker implies they need another way to print. Pointing out a different printer is helpful. The others play on 'working', 'floor' and 'print'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "study groups",
+      "text": "Shall I bring anything to the study session tonight?",
+      "opts": ["Maybe some snacks, if you don't mind.", "The session last week was really useful.", "I'll bring it back tomorrow morning.", "It's at the library, on the third floor."],
+      "skill": "purpose",
+      "why": "'Shall I bring anything?' is an offer. The reply accepts and names something to bring. The others talk about the past, returning something, or the place."
+    },
+    {
+      "type": "conversation", "topic": "student fees",
+      "context": "Listen to a conversation between a student and a department secretary.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi. I got an email saying I owe a fifteen-dollar lab fee for Biology two oh one. But I'm not taking that lab." },
+        { "voice": "us_f2", "text": "Let me have a look. Hmm, you're right. You dropped the course in the first week, but the fee stayed on your account." },
+        { "voice": "au_m1", "text": "So do I still have to pay it?" },
+        { "voice": "us_f2", "text": "No, I'll remove it now. It might take two or three days to disappear from your online account, though." },
+        { "voice": "au_m1", "text": "OK. Will I get a late charge in the meantime?" },
+        { "voice": "us_f2", "text": "No, I'll add a note to your file so that doesn't happen." },
+        { "voice": "au_m1", "text": "Great. Should I come back to check?" },
+        { "voice": "us_f2", "text": "Just look online on Friday. If it's still there, send me an email." },
+        { "voice": "au_m1", "text": "Will do. Thanks a lot." }
+      ],
+      "questions": [
+        {
+          "q": "What is the student's problem?",
+          "opts": [
+            "He was charged for a course he is no longer taking.",
+            "He paid a lab fee twice by mistake.",
+            "He cannot log in to his online account.",
+            "He missed the deadline to pay his fees."
+          ],
+          "skill": "main_idea",
+          "why": "He received a bill for a lab fee, and the secretary confirms that he 'dropped the course in the first week, but the fee stayed on your account'."
+        },
+        {
+          "q": "What should the student do if the fee still appears on Friday?",
+          "opts": [
+            "Send the secretary an email",
+            "Pay the fee and ask for a refund",
+            "Come back to the office in person",
+            "Ask his professor to sign a form"
+          ],
+          "skill": "detail",
+          "why": "The secretary says, 'If it's still there, send me an email.' She tells him he does not need to come back or pay."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "campus security",
+      "context": "Listen to a conversation between a student and a campus security officer.",
+      "turns": [
+        { "voice": "uk_f1", "text": "Excuse me, officer. I left my portfolio in the art building, and it's due at nine tomorrow morning. Is there any way I could get in?" },
+        { "voice": "us_m1", "text": "The building's locked after ten. But I can let you in if you show me your student card." },
+        { "voice": "uk_f1", "text": "Yes, here it is." },
+        { "voice": "us_m1", "text": "OK. You'll also need to sign the after-hours book, and I have to go in with you." },
+        { "voice": "uk_f1", "text": "That's fine. It's just in the studio on the ground floor." },
+        { "voice": "us_m1", "text": "Good. And just so you know, I can only do this once. Next time, ask your instructor for a key card." },
+        { "voice": "uk_f1", "text": "Understood. I'll be quick, I promise." },
+        { "voice": "us_m1", "text": "No problem. Let's go, then." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student want to enter the building?",
+          "opts": [
+            "To collect work she has to hand in the next day",
+            "To finish a painting in the studio before ten",
+            "To return a key card she borrowed from her instructor",
+            "To look for her student card, which she lost there"
+          ],
+          "skill": "purpose",
+          "why": "She left her portfolio inside, and 'it's due at nine tomorrow morning'. She has her student card with her."
+        },
+        {
+          "q": "What does the officer require the student to do?",
+          "opts": [
+            "Sign a record of people entering after hours",
+            "Get permission from her instructor first",
+            "Leave her student card at the security desk",
+            "Wait until the building opens in the morning"
+          ],
+          "skill": "detail",
+          "why": "He says she must 'sign the after-hours book' and that he will go in with her. Asking the instructor for a key card is advice for next time."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "train station",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "au_f1",
+      "text": "Attention, please. The footbridge between platforms one and two is closed today for repairs. To reach platform two, please use the underpass at the north end of the station, next to the ticket office. Passengers who can't use stairs should speak to a member of staff at the ticket office, who will take you across by the service crossing. Please allow an extra five minutes to reach your train. The footbridge is expected to reopen tomorrow morning. We're sorry for any inconvenience.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "A route between platforms that cannot be used today",
+            "A train that will leave from a different platform",
+            "A ticket office that has moved to the north end",
+            "A delay of five minutes to all trains today"
+          ],
+          "skill": "main_idea",
+          "why": "The footbridge is closed for repairs, and passengers are told to use the underpass instead. The extra five minutes is advice for passengers, not a train delay."
+        },
+        {
+          "q": "What should passengers who cannot use stairs do?",
+          "opts": [
+            "Ask staff at the ticket office for help",
+            "Use the underpass at the north end",
+            "Wait until the footbridge reopens",
+            "Take a train from platform one instead"
+          ],
+          "skill": "detail",
+          "why": "They 'should speak to a member of staff at the ticket office', who will take them across by the service crossing. The underpass is for other passengers."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "guest lecture",
+      "context": "Listen to a professor speaking at the start of a class.",
+      "voice": "uk_m1",
+      "text": "Before we start, a quick announcement. Next Thursday evening, the department is hosting a talk by a visiting marine biologist about coral reefs. It's at six o'clock in the main hall. It's free, but you need to register on the department website by Monday, because there are only eighty seats. Also, the talk counts as one of the two events you have to attend for this course, but only if you write a one-page summary and hand it in the following week. Right, let's begin.",
+      "questions": [
+        {
+          "q": "Why must students register by Monday?",
+          "opts": [
+            "There are a limited number of seats.",
+            "The talk costs money after Monday.",
+            "The speaker needs a list of questions.",
+            "The location will be decided on Monday."
+          ],
+          "skill": "detail",
+          "why": "Students must register 'because there are only eighty seats'. The talk is free."
+        },
+        {
+          "q": "What must students do for the talk to count toward the course?",
+          "opts": [
+            "Hand in a short written summary of it",
+            "Attend a second talk the following week",
+            "Ask the speaker a question in the hall",
+            "Arrive at the hall before six o'clock"
+          ],
+          "skill": "detail",
+          "why": "It counts 'only if you write a one-page summary and hand it in the following week'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "exams",
+      "text": "I'd take whatever Marco tells you about the exam with a pinch of salt.",
+      "opts": ["How come? Is his information usually unreliable?", "Thanks, I'll add a little more next time.", "So it's definitely on the twelfth, then?", "I'll take it round to Marco this evening."],
+      "skill": "inference",
+      "why": "Taking something 'with a pinch of salt' means not fully believing it. The reply asks why Marco is unreliable. Treating his information as definite ignores the warning, and the others take the idiom literally."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "Talk about cutting it fine. The doors closed right behind you.",
+      "opts": ["Tell me about it. I ran the whole way from the library.", "I cut it into fine pieces, just like you said.", "Let's talk about it once the doors open again.", "Sorry, I'll try to close them more gently."],
+      "skill": "inference",
+      "why": "'Cutting it fine' means leaving almost no spare time: the listener only just caught the train. 'Tell me about it' agrees and explains the rush. The others take 'cut', 'talk' and 'doors' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "graduate applications",
+      "text": "I'm not saying your plan won't work, but that's a lot of eggs in one basket.",
+      "opts": ["Fair point. Maybe I'll apply to a couple more programs.", "Don't worry, I'll carry the basket myself all the way home.", "So you're sure it's going to work, then?", "I only bought half a dozen, actually."],
+      "skill": "inference",
+      "why": "The idiom warns that relying on a single option is risky. Agreeing to spread the risk responds to the warning. Asking whether the speaker is sure misses her doubt, and the others take 'eggs' and 'basket' literally."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "lab work",
+      "text": "You might want to run that by the lab manager before you order anything.",
+      "opts": ["Good thinking. I'll email her this morning.", "I'll run over there after I've ordered it.", "The lab manager ran the order last year.", "Anything you need, just add it to the list."],
+      "skill": "inference",
+      "why": "'You might want to...' is polite advice, and to 'run something by' someone means to check it with them. The reply accepts the advice. The others treat 'run' literally or ignore the suggestion to check first."
+    },
+    {
+      "type": "conversation", "topic": "internship",
+      "context": "Listen to a conversation between a student intern and her supervisor.",
+      "turns": [
+        { "voice": "uk_m1", "text": "Nadia, have you got a minute? Something's come up with the Lisbon pitch next week." },
+        { "voice": "us_f1", "text": "Sure. Is something wrong with the figures I sent?" },
+        { "voice": "uk_m1", "text": "Not at all. They were spot on. Actually, that's the point. Daniel's been called to head office that week, and I'd like you to come in his place." },
+        { "voice": "us_f1", "text": "Me? I've only been here two months." },
+        { "voice": "uk_m1", "text": "You built most of that market analysis. Nobody knows it better. You'd present that section, about ten minutes." },
+        { "voice": "us_f1", "text": "I'd love to. My only worry is my Thursday seminar. Attendance counts toward the grade." },
+        { "voice": "uk_m1", "text": "We fly out Wednesday night and we're back Friday. Is there any chance you could switch to another seminar group that week?" },
+        { "voice": "us_f1", "text": "There's a Tuesday group. I'll ask my tutor this afternoon." },
+        { "voice": "uk_m1", "text": "Great. Let me know by tomorrow so I can book your flight." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the supervisor say, \"Actually, that's the point\"?",
+          "opts": [
+            "To indicate that the quality of her work is why he is approaching her",
+            "To explain that the figures will be the main topic of the pitch",
+            "To suggest that she should check all of the figures again before the trip",
+            "To admit that Daniel had found a problem with her analysis"
+          ],
+          "skill": "function",
+          "why": "Right after praising her figures as 'spot on', he invites her to the pitch, and adds that 'nobody knows it better'. Her good work is the reason for the invitation, not a problem to fix."
+        },
+        {
+          "q": "What will the student probably do next?",
+          "opts": [
+            "Ask to attend a different meeting of her seminar",
+            "Tell the supervisor she cannot travel that week",
+            "Book a flight to Lisbon for Wednesday night",
+            "Send her market analysis to Daniel"
+          ],
+          "skill": "prediction",
+          "why": "She says there is a Tuesday group and 'I'll ask my tutor this afternoon'. The supervisor, not she, will book the flight once she confirms."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank clerk.",
+      "turns": [
+        { "voice": "au_m1", "text": "Hi. I'd like to withdraw two thousand dollars in cash, please. I'm buying a used car this afternoon." },
+        { "voice": "us_f2", "text": "I'm sorry, but for cash withdrawals over a thousand at the counter, we need two days' notice. We just don't keep that much in the drawer." },
+        { "voice": "au_m1", "text": "Two days? The seller's leaving town tomorrow." },
+        { "voice": "us_f2", "text": "I understand. Would a bank draft work instead? It's like a check, but the bank guarantees it, so most sellers are happy to take one." },
+        { "voice": "au_m1", "text": "How long does that take?" },
+        { "voice": "us_f2", "text": "About ten minutes. There's a twelve-dollar fee." },
+        { "voice": "au_m1", "text": "Twelve dollars is nothing compared with losing the car. But how do I know he'll accept it?" },
+        { "voice": "us_f2", "text": "You could give him a ring now. If he insists on cash, the most I can give you today is a thousand." },
+        { "voice": "au_m1", "text": "Fair enough. Let me call him. Hang on a second." }
+      ],
+      "questions": [
+        {
+          "q": "Why can't the clerk give the man the amount he asks for?",
+          "opts": [
+            "Large cash withdrawals must be arranged in advance.",
+            "His account does not contain two thousand dollars.",
+            "The bank does not allow cash to be used for cars.",
+            "The counter has closed for the afternoon."
+          ],
+          "skill": "detail",
+          "why": "Withdrawals over a thousand 'need two days' notice' because the bank does not keep that much cash in the drawer. His balance is never questioned."
+        },
+        {
+          "q": "What will the man probably do next?",
+          "opts": [
+            "Find out whether the seller will take a guaranteed payment",
+            "Withdraw one thousand dollars now and pay the seller the rest later",
+            "Ask the seller to wait two days before leaving town",
+            "Pay the fee and collect a bank draft from the clerk"
+          ],
+          "skill": "prediction",
+          "why": "Unsure whether the seller will accept a draft, he says, 'Let me call him.' Whether he gets a draft or a smaller amount in cash depends on that call."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "literature", "title": "Novels in Installments",
+      "context": "Listen to part of a talk in a literature class.",
+      "voice": "us_f1",
+      "text": "So, when we read a Victorian novel today, we usually read it as one fat book. But a lot of these novels didn't reach their first readers that way. Charles Dickens, for instance, published most of his novels in installments, typically a monthly part of a few chapters, stretched over a year and a half or so. Now, why should that matter to us? Well, think about what it does to the writing. Each installment has to work on its own. It needs an incident, a bit of comedy, and ideally an ending that leaves you desperate for the next one. So the cliffhanger isn't a cheap trick here. It's structural. And there's something even more interesting. Dickens was writing while the earlier parts were already on sale. He hadn't finished the book. So he could watch the sales and the letters from readers, and adjust. When he introduced the character Sam Weller into The Pickwick Papers, sales rose sharply, and Sam's role grew. In a way, the novel became a slow conversation with the public. Now, critics have sometimes held this against these books. They call them baggy, overstuffed with characters and subplots. And, well, sometimes they are. But I'd argue that's the price of a form that had to bring thousands of readers back, month after month. If that sounds familiar, it should. It's not so different from the way a television series gets made today.",
+      "questions": [
+        {
+          "q": "What is the professor's main point?",
+          "opts": [
+            "Publication in parts influenced both how these novels were written and their shape.",
+            "Dickens preferred monthly publication because it earned him more money.",
+            "Victorian readers bought novels in parts because whole books were rare.",
+            "Modern readers often misunderstand Victorian novels by reading them far too quickly."
+          ],
+          "skill": "main_idea",
+          "why": "She explains that installments needed their own structure and that Dickens adjusted the story while it was being published. Money and the availability of whole books are not discussed."
+        },
+        {
+          "q": "According to the professor, what happened after Sam Weller appeared in The Pickwick Papers?",
+          "opts": [
+            "Dickens gave the character a bigger part as the story went on.",
+            "Readers wrote letters asking Dickens to remove the character.",
+            "Dickens finished the novel earlier than he had planned.",
+            "Critics complained that the novel had too many characters."
+          ],
+          "skill": "detail",
+          "why": "'Sales rose sharply, and Sam's role grew.' Complaints about crowded casts are a general criticism, not a reaction to this character."
+        },
+        {
+          "q": "What is the professor's attitude toward the claim that these novels are baggy?",
+          "opts": [
+            "She partly accepts it but sees it as a natural cost of the form.",
+            "She rejects it as a misunderstanding by later critics.",
+            "She agrees with it and thinks it makes the novels hard to enjoy today.",
+            "She believes it applies only to Dickens's early work."
+          ],
+          "skill": "attitude",
+          "why": "She concedes, 'sometimes they are', but argues that this is 'the price of a form' that had to keep readers returning. She neither dismisses the criticism nor condemns the books."
+        },
+        {
+          "q": "Why does the professor mention television series?",
+          "opts": [
+            "To suggest that the logic of serial storytelling is still at work",
+            "To argue that television has replaced the Victorian novel",
+            "To recommend television adaptations of Dickens's novels",
+            "To show that cliffhangers were invented for television"
+          ],
+          "skill": "function",
+          "why": "She says the Victorian practice is 'not so different' from how television series are made, implying that the same pressures of serial release continue today. Cliffhangers, she says, were already structural in Dickens."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "linguistics", "title": "Tone Languages",
+      "context": "Listen to part of a talk in a linguistics class.",
+      "voice": "au_m1",
+      "text": "Let's talk about tone. In English, pitch mostly carries attitude. Say the word really with a rising pitch and it's a question. Say it with a fall and it's more like a shrug. But the word itself stays the same. In a tone language, pitch is part of the word, just as much as a consonant or a vowel is. Change the pitch and you've said a different word altogether. Mandarin's the example everyone knows, but tone languages are found right across Africa, East and Southeast Asia, and the Americas. By some estimates, something like half the world's languages use tone in this way. Now, a question students always ask. If pitch is that important, what happens when a man with a deep voice and a small child say the same word? Surely the child's low tone is higher than the man's high tone? And often it is. The answer is that tones are relative. Listeners judge each tone against the speaker's own range, and they seem to tune in to that range within the first few syllables. It's a bit like reading someone's handwriting. You adjust to how they form their letters, and pretty soon you stop noticing. And here's a lovely illustration of just how much information tone carries. Among the Yoruba in West Africa, drummers use so-called talking drums, whose pitch can be varied, to reproduce the tone patterns of phrases. There are no consonants or vowels at all, and yet listeners who know the conventions can often tell what's being said.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How pitch can distinguish one word from another in many languages",
+            "Why tone languages are disappearing outside Africa and Asia",
+            "How English speakers learn to use tone in questions",
+            "Why Mandarin is harder to learn than other tone languages"
+          ],
+          "skill": "main_idea",
+          "why": "The professor contrasts English, where pitch shows attitude, with tone languages, where it is 'part of the word', and then explains how listeners interpret tone. Nothing is said about languages disappearing or about difficulty."
+        },
+        {
+          "q": "What can be inferred about how listeners understand a child and a man speaking the same tone language?",
+          "opts": [
+            "They interpret each speaker's pitch in relation to that speaker's voice.",
+            "They rely mainly on consonants and vowels and ignore the pitch.",
+            "They find children's speech especially difficult because their tones are higher.",
+            "They need several sentences before they can recognize any tones."
+          ],
+          "skill": "inference",
+          "why": "Tones 'are relative': listeners 'judge each tone against the speaker's own range', adjusting within 'the first few syllables', not several sentences."
+        },
+        {
+          "q": "Why does the professor mention reading someone's handwriting?",
+          "opts": [
+            "To compare adjusting to a voice with a familiar, largely unconscious process",
+            "To show that the written forms of tone languages are especially hard for learners to read",
+            "To suggest that tone should be marked more clearly in writing",
+            "To explain why children learn tones more quickly than adults"
+          ],
+          "skill": "function",
+          "why": "Just as readers adapt to a person's letters 'and pretty soon you stop noticing', listeners quickly adapt to a speaker's pitch range. The comparison is not about writing systems."
+        },
+        {
+          "q": "What point does the professor make with the example of talking drums?",
+          "opts": [
+            "Tone patterns alone can carry a surprising amount of meaning.",
+            "Yoruba is the only language that can be played on a drum.",
+            "Drummers invented the tones that the Yoruba language uses.",
+            "Listeners need no special knowledge to understand the drums."
+          ],
+          "skill": "inference",
+          "why": "The drums reproduce only tone, 'no consonants or vowels', yet listeners can often understand them, which illustrates 'how much information tone carries'. Listeners must know the conventions."
+        }
+      ]
+    }
+  ]
+}

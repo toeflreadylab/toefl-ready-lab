@@ -1,0 +1,800 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday requests",
+      "text": "Did you remember to bring the charger I lent you?",
+      "opts": ["Oh no, it's still on my desk.", "Yes, I lent it to my brother.", "It charges in about an hour.", "I remember that day very well."],
+      "skill": "inference",
+      "why": "The speaker wants the charger back. Saying it is still on the desk admits indirectly that it was forgotten. The other replies only repeat 'lent', 'charger' or 'remember'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus life",
+      "text": "The queue at the cafeteria is enormous today.",
+      "opts": ["Let's try the food truck instead.", "Yes, the cafeteria is a big building.", "It opens at half past eleven.", "I waited for you yesterday."],
+      "skill": "inference",
+      "why": "A queue is a line of people waiting. The speaker is complaining about a long wait, so suggesting another place to eat responds to the problem. The others talk about the building's size or a time."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "classes",
+      "text": "Could you save me a seat at the lecture this afternoon?",
+      "opts": ["Sure, I'll be in the third row.", "I saved some money last month.", "The lecture is about economics.", "No, I sat there yesterday."],
+      "skill": "purpose",
+      "why": "This is a request to keep a seat free. Agreeing and saying where to find the listener is the natural reply. 'Saved some money' uses a different meaning of 'save'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "making plans",
+      "text": "Shall I book the meeting room for Thursday or Friday?",
+      "opts": ["Friday suits everyone better.", "Yes, please book it.", "It's quite a large room.", "I read that book on Thursday."],
+      "skill": "inference",
+      "why": "The question offers two choices, so 'Yes, please' does not answer it. Choosing Friday and giving a reason does."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "transport",
+      "text": "I've been waiting for the bus for half an hour.",
+      "opts": ["Maybe the snow is slowing it down.", "It takes thirty minutes by car.", "I weighed it at the post office.", "Half of them are waiting outside."],
+      "skill": "inference",
+      "why": "The speaker is complaining that the bus is late. Suggesting a reason for the delay responds to that. The other replies confuse 'half', 'waiting' and 'weight'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "job applications",
+      "text": "Would you like me to look over your cover letter before you send it?",
+      "opts": ["That would be great, thanks.", "I covered it with brown paper.", "Yes, I sent it last Monday.", "I'd like to look at the view."],
+      "skill": "purpose",
+      "why": "This is an offer of help. 'That would be great, thanks' accepts it. 'I sent it last Monday' cannot be right, because the letter has not been sent yet."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus facilities",
+      "text": "Why is the gym so crowded this evening?",
+      "opts": ["There's a basketball game at seven.", "It's on the east side of campus.", "Since the start of September.", "The crowd was really loud."],
+      "skill": "inference",
+      "why": "'Why' asks for a reason. A game that is about to start explains the crowd. The others answer 'where' or 'since when', or only repeat 'crowd'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "course planning",
+      "text": "Are you taking chemistry next semester too?",
+      "opts": ["I haven't decided yet.", "It takes about an hour.", "Yes, I took it off the shelf.", "Next to the chemistry lab."],
+      "skill": "inference",
+      "why": "The speaker asks about the listener's plans. 'I haven't decided yet' answers honestly. The other replies use 'take' in other senses or give a location."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "campus facilities",
+      "text": "I'm afraid the photocopier has jammed again.",
+      "opts": ["I'll let the office know.", "Ten copies should be enough.", "Don't worry, I'm not afraid.", "It's the newest model, though."],
+      "skill": "inference",
+      "why": "'I'm afraid' here politely introduces bad news, not fear. Offering to report the broken machine responds to the problem."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "languages",
+      "text": "How long have you been learning Japanese?",
+      "opts": ["Since my first year here.", "For a trip to Osaka next spring.", "It's a very long word.", "I learned it from a book."],
+      "skill": "inference",
+      "why": "'How long have you been...' asks for a length of time. 'Since my first year' gives a starting point. A trip to Osaka gives a reason, which answers 'why'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "coursework",
+      "text": "Didn't you say you'd already finished the reading for today?",
+      "opts": ["I did, but I'm going over it again.", "Yes, the reading room is upstairs.", "I'll probably finish it tonight.", "No, I didn't say anything to him."],
+      "skill": "inference",
+      "why": "The speaker is surprised to see the listener reading. Confirming and explaining that it is a second look answers that surprise. Finishing it tonight contradicts having already finished."
+    },
+    {
+      "type": "conversation", "topic": "volunteering",
+      "context": "Listen to a conversation between a student volunteer and a museum guide.",
+      "turns": [
+        { "voice": "us_f1", "text": "Mister Hughes, I saw the plan for Saturday's school visit. You've got me leading a tour on my own?" },
+        { "voice": "uk_m1", "text": "That's right. There are two classes, so I thought we'd each take one group for the full hour." },
+        { "voice": "us_f1", "text": "I'm not sure I know enough about the dinosaur fossils yet. I've only watched you do it twice." },
+        { "voice": "uk_m1", "text": "You know more than you think. But what would you suggest?" },
+        { "voice": "us_f1", "text": "Could we split it by room instead? I'd do the ocean gallery, since I'm studying marine biology, and you'd do the dinosaurs. Then the groups swap halfway." },
+        { "voice": "uk_m1", "text": "Hmm. Swapping means moving forty children between rooms. That could get noisy." },
+        { "voice": "us_f1", "text": "True, but the rooms are right next to each other. It'd only take two minutes." },
+        { "voice": "uk_m1", "text": "All right, let's try it. But you're in charge of the swap. Ring the bell at half past ten." },
+        { "voice": "us_f1", "text": "Deal. I'll make a quiz for the ocean room, too." }
+      ],
+      "questions": [
+        {
+          "q": "What do the speakers disagree about?",
+          "opts": [
+            "How to share the tour between the two of them",
+            "Which rooms the school classes should visit first",
+            "Whether the children are too young for the museum",
+            "How long the tour of the museum should last"
+          ],
+          "skill": "main_idea",
+          "why": "The guide planned for each of them to take one group for the hour, but the student suggests splitting by room and swapping groups. They do not discuss the children's age or a different length."
+        },
+        {
+          "q": "Why is the man unsure about the woman's suggestion at first?",
+          "opts": [
+            "Moving the groups could be disorderly.",
+            "The ocean gallery is far from the fossils.",
+            "She has not studied the ocean gallery.",
+            "The tour would take more than an hour."
+          ],
+          "skill": "detail",
+          "why": "He says that swapping means 'moving forty children between rooms. That could get noisy.' The woman answers that the rooms are right next to each other."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "coursework",
+      "context": "Listen to a conversation between a student and his professor.",
+      "turns": [
+        { "voice": "au_m1", "text": "Professor Diaz, could I ask about the field report? I was hoping to do it on my own instead of with a partner." },
+        { "voice": "us_f2", "text": "I'd rather you didn't. Collecting the water samples at the river is really a two-person job." },
+        { "voice": "au_m1", "text": "I understand. It's just that my partner and I can't find a time. She works every weekend." },
+        { "voice": "us_f2", "text": "What about a weekday morning? The river's only fifteen minutes away." },
+        { "voice": "au_m1", "text": "I have class every morning except Wednesday, and she has a lab on Wednesdays." },
+        { "voice": "us_f2", "text": "I see. Well, Kenji and Laila are going this Sunday. Why don't you go with them?" },
+        { "voice": "au_m1", "text": "Oh, I didn't know groups of three were allowed. That's much better than working alone." },
+        { "voice": "us_f2", "text": "Three is fine, as long as each of you writes your own analysis section." },
+        { "voice": "au_m1", "text": "Great. I'll message them tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student go to see the professor?",
+          "opts": [
+            "To ask permission to complete an assignment alone",
+            "To complain that his partner has stopped working",
+            "To ask for a later deadline for the field report",
+            "To find out how to get to the river site"
+          ],
+          "skill": "purpose",
+          "why": "He says he was hoping to do the report 'on my own instead of with a partner', because the two of them cannot find a time. He does not complain about his partner's effort."
+        },
+        {
+          "q": "What condition does the professor set for a group of three?",
+          "opts": [
+            "Each student must write a separate part of the analysis.",
+            "The group must collect its water samples on a Sunday.",
+            "The students must go to the river on a weekday morning.",
+            "One member must take responsibility for the whole report."
+          ],
+          "skill": "detail",
+          "why": "She says three is fine 'as long as each of you writes your own analysis section'. Sunday is simply when the other two students are going."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "careers",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'm Daniel Osei. I booked a practice interview with you for Thursday at two, but my professor just moved our midterm to that afternoon." },
+        { "voice": "uk_f1", "text": "Oh, that's bad luck. Let me check. I could see you on Friday at ten." },
+        { "voice": "us_m2", "text": "Friday's actually the day of the real interview. It's at nine in the morning." },
+        { "voice": "uk_f1", "text": "Ah, then Friday's no good. How about tomorrow at half past four? It's after my usual hours, but I can stay a bit later." },
+        { "voice": "us_m2", "text": "That would be perfect. Are you sure it's no trouble?" },
+        { "voice": "uk_f1", "text": "Not at all. Just bring the job description, so I can ask you realistic questions." },
+        { "voice": "us_m2", "text": "I will. Should I dress the way I would for the real thing?" },
+        { "voice": "uk_f1", "text": "It helps, yes. Practising in your interview clothes makes the day itself feel more familiar." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student need to change his appointment?",
+          "opts": [
+            "An exam has been moved to the same time.",
+            "His job interview was changed to Thursday.",
+            "The counselor will be away on Thursday.",
+            "He forgot to bring the job description."
+          ],
+          "skill": "detail",
+          "why": "He explains that his professor 'just moved our midterm to that afternoon', the time of his appointment. His real interview is on Friday."
+        },
+        {
+          "q": "Why does the student not accept the Friday appointment?",
+          "opts": [
+            "The real interview would already be over by then.",
+            "He has a class on Friday mornings at ten.",
+            "He would rather practise late in the afternoon.",
+            "His midterm exam takes place on Friday."
+          ],
+          "skill": "inference",
+          "why": "The counselor offers Friday at ten, but his real interview is on Friday at nine, so a practice session after it would be useless. The counselor herself says, 'then Friday's no good.'"
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "transport",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "uk_m1",
+      "text": "Attention, please, passengers waiting for the eleven fifteen service to Riverside. Because of a signal problem near Elm Park, this train will now depart from platform six instead of platform two. It will also leave about ten minutes late, at eleven twenty-five. Passengers with bicycles or heavy luggage should use the lift at the end of the main hall, as the stairs to platform six are narrow. The café on platform two will remain open, but please allow enough time to reach the new platform. We apologise for the inconvenience.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To tell passengers about a new platform and a short delay",
+            "To announce that a train to Riverside has been cancelled",
+            "To warn passengers that the signals near Elm Park are unsafe",
+            "To explain that the café on platform two is about to close"
+          ],
+          "skill": "purpose",
+          "why": "The speaker says the train will depart from platform six instead of two and leave about ten minutes late. The train is not cancelled, and the café will remain open."
+        },
+        {
+          "q": "What are passengers with bicycles asked to do?",
+          "opts": [
+            "Take the lift instead of the stairs",
+            "Wait on platform two until called",
+            "Leave their bicycles in the main hall",
+            "Catch a later train to Riverside"
+          ],
+          "skill": "detail",
+          "why": "Passengers with bicycles or heavy luggage 'should use the lift at the end of the main hall', because the stairs to platform six are narrow."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "department events",
+      "context": "Listen to a voicemail message from a university department office.",
+      "voice": "us_f1",
+      "text": "Hi, this is Grace from the Geography Department office, with a message for all second-year majors. Next Friday, we're holding a mapping workshop with a visiting researcher who builds flood maps for cities. It runs from one to four in the computer lab in Turner Hall. Places are limited to twenty, and you'll need to sign up on the department website by Wednesday. Also, please make sure you've completed the online safety module for the lab before you come, or you won't be able to log in to the computers. Lunch isn't provided, but there'll be coffee. Thanks, and have a good week.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the message?",
+          "opts": [
+            "To invite students to a workshop and explain how to take part",
+            "To remind students that a computer lab is closing for repairs",
+            "To ask students to help a researcher collect information on floods",
+            "To tell students that the date of a workshop has been changed"
+          ],
+          "skill": "purpose",
+          "why": "Grace describes an upcoming mapping workshop and gives the conditions for joining: sign up by Wednesday and finish the safety module. Nothing has been changed or closed."
+        },
+        {
+          "q": "What will happen to a student who has not finished the safety module?",
+          "opts": [
+            "The student will not be able to use the lab computers.",
+            "The student will have to complete it during the workshop.",
+            "The student will be placed on a waiting list.",
+            "The student will need to sign up again on Wednesday."
+          ],
+          "skill": "detail",
+          "why": "Students must finish the online safety module 'or you won't be able to log in to the computers'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "recreation",
+      "context": "Listen to an announcement at a campus recreation center.",
+      "voice": "au_f1",
+      "text": "Hi, everyone, a quick announcement from the front desk. Starting next month, the recreation center is offering free beginner rock climbing sessions on Tuesday and Thursday evenings. Each session takes only eight people, so that every climber gets close attention from an instructor. You don't need any equipment of your own. We'll provide the shoes and harnesses. Sign-up sheets will go up at this desk tomorrow at eight in the morning, and last term every place was gone within an hour. If you miss out, you can add your name to the waiting list, because people do sometimes drop out.",
+      "questions": [
+        {
+          "q": "Why are the climbing groups kept small?",
+          "opts": [
+            "So that instructors can watch each climber closely",
+            "Because the center has only eight pairs of climbing shoes",
+            "Because the climbing wall is open only two evenings a week",
+            "So that beginners do not have to wait for their turn"
+          ],
+          "skill": "detail",
+          "why": "Each session takes only eight people 'so that every climber gets close attention from an instructor'. The number of shoes is not mentioned."
+        },
+        {
+          "q": "What does the speaker imply about signing up?",
+          "opts": [
+            "Students who want a place should come early tomorrow.",
+            "Students can sign up online at any time this month.",
+            "Students on the waiting list will certainly get a place.",
+            "Students must sign up for both Tuesday and Thursday."
+          ],
+          "skill": "inference",
+          "why": "Sheets go up at eight in the morning, and last term every place 'was gone within an hour', so arriving early is important. People only 'sometimes' drop out, so the waiting list is not a guarantee."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "anthropology", "title": "Why Children Play",
+      "context": "Listen to part of a talk in an anthropology class.",
+      "voice": "uk_f1",
+      "text": "OK, so today let's think about something every one of you did as a child: play. Now, you might think play is just a way to pass the time. But anthropologists have found play in every human society they've studied, and when something is that universal, it's worth asking what it does. One clue comes from what children actually play at. In many farming communities, young children build tiny fields in the dirt and pretend to plant and harvest. In fishing villages, they make little boats and race them in the shallow water. In other words, a lot of play copies the work of adults. So play is partly a kind of practice. Children rehearse skills they'll need later, but without any real risk. If your toy boat sinks, nobody goes hungry. There's a second thing, though. Think about a game of make-believe. Who decides the rules? The children do, and they argue about them constantly. That sounds like a waste of time, but actually, it's the point. When kids negotiate who plays which role, or what's fair, they're learning how to cooperate and settle disagreements. Oh, and one more thing. In many small communities, children play in groups of mixed ages rather than with kids exactly their own age. The older ones teach the younger ones, and the younger ones push themselves to keep up. So rather than being the opposite of learning, play is one of the main ways children do it.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How play helps children develop practical and social skills",
+            "Why children in farming communities play more than others",
+            "How anthropologists record the games of different societies",
+            "Why adults should spend more time playing with children"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that play lets children practise adult skills, learn to cooperate, and learn from older children, concluding that play is one of the main ways children learn."
+        },
+        {
+          "q": "Why does the professor mention children racing little boats?",
+          "opts": [
+            "To show that play often imitates the work adults do",
+            "To show that children in fishing villages are very competitive",
+            "To explain why some games are dangerous for young children",
+            "To give an example of a game played only by older children"
+          ],
+          "skill": "function",
+          "why": "The toy boats, like the tiny fields, illustrate her point: 'a lot of play copies the work of adults'. She stresses that this practice involves no real risk."
+        },
+        {
+          "q": "According to the professor, what do children gain from arguing about the rules of a game?",
+          "opts": [
+            "They learn to work together and resolve conflicts.",
+            "They learn which roles adults will expect them to fill.",
+            "They discover which of their friends are the strongest.",
+            "They find ways to finish games more quickly."
+          ],
+          "skill": "detail",
+          "why": "When children negotiate roles and fairness, 'they're learning how to cooperate and settle disagreements'."
+        },
+        {
+          "q": "What does the professor imply about playing in groups of mixed ages?",
+          "opts": [
+            "Both the older and the younger children benefit from it.",
+            "It is less common now than it was in the past.",
+            "Younger children find it frustrating and leave the group.",
+            "It mainly helps older children practise adult work."
+          ],
+          "skill": "inference",
+          "why": "She says older children teach younger ones, while the younger ones 'push themselves to keep up', so each side gains something. She does not compare past and present."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "psychology", "title": "Sleep and Memory",
+      "context": "Listen to part of a talk in a psychology class.",
+      "voice": "us_m2",
+      "text": "Last week we talked about how memories are formed. Today I want to look at what happens to them while you're asleep. For a long time, people assumed that sleep was simply rest, a time when the brain more or less switched off. But that's not right. During sleep, the brain is busy, and one of the things it seems to be doing is strengthening the memories you made during the day. Psychologists call this consolidation. Here's the kind of study that shows it. Researchers teach people a list of word pairs in the evening and test them the next morning. Some of the participants sleep normally in between, and others are kept awake all night, which, as you can imagine, they don't enjoy much. The ones who sleep remember noticeably more. And researchers have checked that it isn't simply because the sleepers feel more alert at test time. So why would sleep help? One idea is that during deep sleep, the brain replays the day's experiences, a bit like rewinding a video and watching it again, and moves the important parts into long-term storage. Well, to be precise, it's still a theory, but there's quite a lot of evidence for it. So, what does this mean for you? Pulling an all-nighter before an exam may cost you more than it gains. You get a few extra hours of reading, but you lose the very process that makes that reading stick.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "The role that sleep plays in strengthening memories",
+            "The reasons that some people need more sleep than others",
+            "The best methods for learning lists of words",
+            "The effects of tiredness on students' exam scores"
+          ],
+          "skill": "main_idea",
+          "why": "The professor introduces consolidation, the strengthening of memories during sleep, describes a study that shows it, and gives a possible explanation."
+        },
+        {
+          "q": "In the study the professor describes, what happened to the people who slept?",
+          "opts": [
+            "They recalled more of the word pairs.",
+            "They learned the word pairs faster.",
+            "They felt less alert during the test.",
+            "They dreamed about the word pairs."
+          ],
+          "skill": "detail",
+          "why": "He says, 'The ones who sleep remember noticeably more.' He adds that this is not just because they feel more alert."
+        },
+        {
+          "q": "Why does the professor mention rewinding a video?",
+          "opts": [
+            "To help explain one idea of how the brain processes memories in sleep",
+            "To suggest that students should rewatch recorded lectures before sleeping",
+            "To describe a method researchers use to measure brain activity at night",
+            "To show that memories made during the day are often incorrect"
+          ],
+          "skill": "function",
+          "why": "The video comparison illustrates the theory that during deep sleep 'the brain replays the day's experiences' and stores the important parts."
+        },
+        {
+          "q": "What is the professor's opinion about staying up all night to study before an exam?",
+          "opts": [
+            "It is likely to do more harm than good.",
+            "It is useful only for very short exams.",
+            "It works well for students who usually sleep little.",
+            "It is acceptable if a student takes a nap later."
+          ],
+          "skill": "attitude",
+          "why": "He says an all-nighter 'may cost you more than it gains', because the student loses the process that makes the reading stick."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "library",
+      "text": "Where can I get a library card?",
+      "opts": ["At the front desk, near the entrance.", "It's free for students.", "In about five minutes.", "Yes, I have one."],
+      "skill": "purpose",
+      "why": "'Where' asks for a place. Only the reply about the front desk names one. The others give a price or a time, or answer 'yes', which does not fit a 'where' question."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "transport",
+      "text": "Do you want to sit by the window?",
+      "opts": ["No, I'd like the aisle.", "I cleaned the windows yesterday.", "The train is quite slow.", "Yes, I sat down."],
+      "skill": "purpose",
+      "why": "The speaker offers a choice of seat. Saying the aisle is preferred politely refuses the window seat."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "family",
+      "text": "When is your sister coming to visit?",
+      "opts": ["Next weekend, I think.", "She lives in Lagos.", "By train, probably.", "Yes, she is."],
+      "skill": "purpose",
+      "why": "'When' asks for a time. 'Next weekend' gives one; the other replies answer 'where' or 'how'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "everyday requests",
+      "text": "Could you turn the music down a little?",
+      "opts": ["Sorry, of course.", "I turned left at the corner.", "It's a new song.", "Down the stairs."],
+      "skill": "purpose",
+      "why": "This is a polite request to make the music quieter. 'Sorry, of course' agrees to do it."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus services",
+      "text": "How much does it cost to print a page?",
+      "opts": ["Ten cents each.", "About fifty pages.", "On the third floor.", "It's printed already."],
+      "skill": "purpose",
+      "why": "'How much does it cost' asks for a price. Only 'Ten cents each' gives one. 'About fifty pages' answers 'how many'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "everyday requests",
+      "text": "Is it OK if I open the window?",
+      "opts": ["Sure, it's very warm in here.", "It opens at nine.", "I'm OK, thanks.", "The window is new."],
+      "skill": "purpose",
+      "why": "The speaker is asking for permission. 'Sure' gives it, and the speaker adds a reason. The other replies echo 'open', 'OK' and 'window' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "food",
+      "text": "Have you had dinner yet?",
+      "opts": ["No, I was waiting for you.", "Yes, it's a nice restaurant.", "I eat there every day.", "The menu is on the table."],
+      "skill": "inference",
+      "why": "The speaker asks whether the listener has eaten. 'No, I was waiting for you' answers and suggests eating together."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "campus facilities",
+      "text": "Which floor is the computer lab on?",
+      "opts": ["The second one.", "It has forty computers.", "Yes, it's open now.", "On Mondays only."],
+      "skill": "purpose",
+      "why": "'Which floor' asks for a location in the building. Only 'The second one' answers it."
+    },
+    {
+      "type": "conversation", "topic": "sports",
+      "context": "Listen to a conversation between a student and her coach.",
+      "turns": [
+        { "voice": "us_f2", "text": "Coach Bennett, do you have a minute?" },
+        { "voice": "au_m1", "text": "Sure, Priya. What's up?" },
+        { "voice": "us_f2", "text": "I'm applying to work at a children's soccer camp this summer. They want a letter from someone who knows me. Could you write one?" },
+        { "voice": "au_m1", "text": "I'd be happy to. When do they need it?" },
+        { "voice": "us_f2", "text": "By next Wednesday." },
+        { "voice": "au_m1", "text": "Hmm, I'm away at a tournament until Wednesday. Could they wait until Friday?" },
+        { "voice": "us_f2", "text": "I think so. I'll ask them today." },
+        { "voice": "au_m1", "text": "Good. And send me an email with the camp's name and what the job involves." },
+        { "voice": "us_f2", "text": "OK, I'll do that tonight." },
+        { "voice": "au_m1", "text": "I can talk about how you helped the new players this season." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student go to see the coach?",
+          "opts": [
+            "To ask him to write a letter for her",
+            "To ask about a soccer tournament",
+            "To invite him to visit a summer camp",
+            "To ask to join the team next season"
+          ],
+          "skill": "purpose",
+          "why": "Priya says the camp wants 'a letter from someone who knows me' and asks, 'Could you write one?'"
+        },
+        {
+          "q": "What problem does the coach mention?",
+          "opts": [
+            "He will be busy until the deadline.",
+            "He does not know the student well.",
+            "He has never written such a letter.",
+            "He cannot find the camp's address."
+          ],
+          "skill": "detail",
+          "why": "The letter is needed by Wednesday, but he is 'away at a tournament until Wednesday', so he asks if the camp can wait until Friday."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between a student and an exchange program coordinator.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. I'm here to hand in my application for the exchange program in Seoul." },
+        { "voice": "uk_f1", "text": "Thanks. Let me see. Oh, there's only one reference letter here. We need two." },
+        { "voice": "us_m1", "text": "Really? The website said one letter." },
+        { "voice": "uk_f1", "text": "That's for the summer program. For a full semester, you need two." },
+        { "voice": "us_m1", "text": "Oh no. And the deadline's today, isn't it?" },
+        { "voice": "uk_f1", "text": "The application is due today, yes. But the second letter can arrive one week later, as long as your professor sends it to us directly." },
+        { "voice": "us_m1", "text": "That's a relief. I'll ask my history professor this afternoon." },
+        { "voice": "uk_f1", "text": "Good. And keep a copy of everything you hand in." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student have only one reference letter?",
+          "opts": [
+            "He followed the rule for a different program.",
+            "His professor forgot to write the second one.",
+            "He lost one of the letters on the way.",
+            "The coordinator gave him the wrong form."
+          ],
+          "skill": "inference",
+          "why": "He read that one letter was needed, but the coordinator explains that this rule is 'for the summer program'. He is applying for a full semester."
+        },
+        {
+          "q": "What does the coordinator allow the student to do?",
+          "opts": [
+            "Send the second letter a week after the deadline",
+            "Hand in the whole application next week",
+            "Apply for the summer program instead",
+            "Bring the second letter himself tomorrow"
+          ],
+          "skill": "detail",
+          "why": "The application is due today, but 'the second letter can arrive one week later' if the professor sends it directly."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus safety",
+      "context": "Listen to an announcement at the start of a class.",
+      "voice": "us_m1",
+      "text": "Good morning, everyone. I'm Officer Ruiz from Campus Safety. We're having a fire drill in this building at about ten thirty this morning. When you hear the alarm, stop what you're doing and leave your bags. Walk, don't run, to the nearest exit, and please don't use the elevators. Once you're outside, go to the parking lot across from the library and find your instructor, so that they can check that everyone is there. Stay in the parking lot until a safety officer tells you it's OK to go back inside.",
+      "questions": [
+        {
+          "q": "Where should students go after they leave the building?",
+          "opts": [
+            "To the parking lot opposite the library",
+            "To the main entrance of the library",
+            "To the Campus Safety office",
+            "To the nearest elevator"
+          ],
+          "skill": "detail",
+          "why": "Officer Ruiz says, 'go to the parking lot across from the library'. Students should not use the elevators at all."
+        },
+        {
+          "q": "Why should students find their instructor outside?",
+          "opts": [
+            "So the instructor can make sure no one is missing",
+            "So the instructor can give back their bags",
+            "So the class can continue in another room",
+            "So the instructor can explain the next drill"
+          ],
+          "skill": "detail",
+          "why": "Students find their instructor 'so that they can check that everyone is there'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "swimming pool",
+      "context": "Listen to an announcement at a campus swimming pool.",
+      "voice": "us_f2",
+      "text": "Hello, swimmers. I need to correct an announcement we made earlier. This morning, we said the pool would close at six tonight for a swim team practice. That was a mistake. The practice is tomorrow, not today, so tonight the pool will stay open until nine, as usual. Tomorrow, though, the pool will close at six. Also, please remember that the lanes on the left are for fast swimmers. If you prefer to swim slowly, use the lanes on the right. Thank you.",
+      "questions": [
+        {
+          "q": "What was wrong with the earlier announcement?",
+          "opts": [
+            "It gave the wrong day for the team practice.",
+            "It gave the wrong time for the pool opening.",
+            "It said the left lanes were for slow swimmers.",
+            "It said the pool would be closed all day."
+          ],
+          "skill": "detail",
+          "why": "The earlier announcement said the practice was tonight, but 'the practice is tomorrow, not today'."
+        },
+        {
+          "q": "When will the pool close tomorrow?",
+          "opts": [
+            "At six",
+            "At nine",
+            "At noon",
+            "At ten"
+          ],
+          "skill": "detail",
+          "why": "The lifeguard says, 'Tomorrow, though, the pool will close at six', because of the swim team practice."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "making plans",
+      "text": "I'm swamped this week. Any chance we could push our meeting back to Monday?",
+      "opts": ["Fine by me. Same time?", "Sure, I pushed it already.", "I'll swim with you this week.", "It was a very long meeting."],
+      "skill": "inference",
+      "why": "'Swamped' means very busy, and 'push back' means move to a later time. 'Fine by me. Same time?' agrees and checks a detail. The others misuse 'push' and 'swamped'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "everyday requests",
+      "text": "You couldn't give me a hand with these boxes, could you?",
+      "opts": ["Sure, where do they need to go?", "No, I couldn't find the box.", "My hands are cold today.", "I handed them in on time."],
+      "skill": "purpose",
+      "why": "'You couldn't give me a hand, could you?' is a polite request for help. Agreeing and asking where the boxes go responds to it; the others play on 'hand' and 'boxes'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "I wouldn't count on the shuttle being on time today.",
+      "opts": ["Then I'll leave a bit earlier.", "Thanks, it's always so punctual.", "I counted three of them.", "Yes, I'll count them now."],
+      "skill": "inference",
+      "why": "'I wouldn't count on it' is a warning that the shuttle will probably be late. Planning to leave earlier is a sensible reaction. Praising its punctuality ignores the warning."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "exams",
+      "text": "Honestly, I wish the professor would just tell us what's on the final.",
+      "opts": ["Me too, but then it'd be too easy.", "She told me it's on Monday.", "I wish I could come to the party.", "Honestly, I already passed it."],
+      "skill": "inference",
+      "why": "The speaker is expressing frustration about not knowing the exam content. Agreeing while seeing the professor's reason responds to that feeling. 'It's on Monday' takes 'on the final' as a question about the date."
+    },
+    {
+      "type": "conversation", "topic": "group work",
+      "context": "Listen to a conversation between two students in a study group.",
+      "turns": [
+        { "voice": "au_f1", "text": "So for the presentation, I was thinking we each take one energy source. I'll do solar, you do wind, and Ravi and Hana split the rest." },
+        { "voice": "us_m1", "text": "I see the logic, but then we'll end up with four mini-presentations that don't really connect." },
+        { "voice": "au_f1", "text": "Well, what's the alternative? We've only got ten days." },
+        { "voice": "us_m1", "text": "We could divide it by task instead. One person does research, one does slides, one writes the comparison, one does the conclusion." },
+        { "voice": "au_f1", "text": "The trouble is, whoever does the slides can't start until the research is done. They'd be sitting around for a week." },
+        { "voice": "us_m1", "text": "Fair point. How about a mix? We each research one source, but then one person builds all the slides, so it hangs together." },
+        { "voice": "au_f1", "text": "That I can live with. Who's doing the slides, though?" },
+        { "voice": "us_m1", "text": "I don't mind. I've got the most free time next week." },
+        { "voice": "au_f1", "text": "Then it's settled. I'll set up a shared folder tonight." }
+      ],
+      "questions": [
+        {
+          "q": "What is the man's main concern about the woman's first plan?",
+          "opts": [
+            "The separate parts might not fit together as a whole.",
+            "Ten days would not be enough time to research four topics.",
+            "Ravi and Hana would have to do more work than the others.",
+            "Nobody in the group knows enough about wind energy."
+          ],
+          "skill": "detail",
+          "why": "He worries they will 'end up with four mini-presentations that don't really connect'. It is the woman who points out that they have only ten days."
+        },
+        {
+          "q": "What does the woman mean when she says, \"That I can live with\"?",
+          "opts": [
+            "She accepts the compromise the man has suggested.",
+            "She would prefer to keep her own plan unchanged.",
+            "She is willing to make all of the slides herself.",
+            "She thinks the plan will need more than ten days."
+          ],
+          "skill": "inference",
+          "why": "After the man suggests a mix of their two ideas, she agrees and moves on to who will make the slides. The expression shows acceptance, even if it is not her ideal plan."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "printing services",
+      "context": "Listen to a conversation between a student and a print shop employee.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi. I need fifty copies of this poster for a conference, in color, on glossy paper." },
+        { "voice": "uk_f1", "text": "Sure. When do you need them?" },
+        { "voice": "us_m2", "text": "Tomorrow morning, if possible." },
+        { "voice": "uk_f1", "text": "We can do that. Just so you know, glossy posters at this size are four dollars each." },
+        { "voice": "us_m2", "text": "Four dollars? So two hundred in total? That's more than my department will cover." },
+        { "voice": "uk_f1", "text": "Can I ask how you're using them? Are they all going up on walls?" },
+        { "voice": "us_m2", "text": "Actually, only one goes on the display board. The rest are for people to take away." },
+        { "voice": "uk_f1", "text": "Then you could print one glossy poster for the board and do the others as normal color pages. Those are about forty cents each." },
+        { "voice": "us_m2", "text": "Oh, that makes much more sense. Let's do that." },
+        { "voice": "uk_f1", "text": "Great. They'll be ready by nine tomorrow." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man change his order?",
+          "opts": [
+            "His first plan would cost more than his budget allows.",
+            "The shop cannot finish glossy posters by tomorrow.",
+            "The conference organizers asked for smaller handouts.",
+            "He realizes that he needs fewer than fifty copies."
+          ],
+          "skill": "detail",
+          "why": "Fifty glossy posters would cost two hundred dollars, which is 'more than my department will cover'. The shop says it can meet the deadline, and he still needs fifty copies."
+        },
+        {
+          "q": "Why does the employee ask how the posters will be used?",
+          "opts": [
+            "She suspects that most copies do not need to be glossy.",
+            "She needs to know which size of paper to order.",
+            "She wants to check that the conference allows posters.",
+            "She thinks the design has too much text to read."
+          ],
+          "skill": "function",
+          "why": "Her question reveals that only one poster will be displayed, which lets her suggest printing the take-away copies more cheaply as normal color pages."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "music", "title": "Why Music Moves Us",
+      "context": "Listen to part of a talk in a music class.",
+      "voice": "uk_m1",
+      "text": "Why does a piece of music with no words at all bring some people to tears? It's a surprisingly hard question, and I want to give you two of the more convincing answers. The first has to do with expectation. As we listen, our brains are constantly predicting what comes next: the next note, the next beat, where the melody is heading. When a composer confirms those predictions, we feel a sense of things settling into place. But when they delay the note we're waiting for, or slip in a chord we didn't see coming, tension builds, and its release can be intensely satisfying. In a sense, the composer is playing a game with our predictions. The second answer has to do with the human voice. Think about how someone sounds when they're sad. They speak slowly and quietly, in a fairly low, narrow range. Excited speech is the opposite: fast, loud, jumping up and down. Now, music that listeners describe as sad tends to share those features of sad speech, and joyful music shares the features of excited speech. So part of what we hear in music may be an echo of emotional speech. I should add a word of caution, though. Some associations, like the idea that minor keys sound sad, seem to be at least partly learned, and listeners from different musical traditions don't always agree. So the emotional power of music probably comes from a mix of biology and culture, not from one or the other.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Possible explanations for why music causes emotional reactions",
+            "Methods composers use to make their melodies easier to remember",
+            "Differences between the music of different cultures",
+            "Ways in which singing differs from ordinary speech"
+          ],
+          "skill": "main_idea",
+          "why": "The professor sets out to answer why wordless music moves people and offers two explanations, expectation and resemblance to emotional speech, before adding that culture also plays a role."
+        },
+        {
+          "q": "According to the professor, what happens when a composer delays a note that listeners expect?",
+          "opts": [
+            "Listeners feel a tension that is pleasant when it is released.",
+            "Listeners lose track of the melody and stop paying attention.",
+            "Listeners begin to predict the following notes more accurately.",
+            "Listeners hear the music as sadder than it really is."
+          ],
+          "skill": "detail",
+          "why": "He says that when a composer delays the expected note, 'tension builds, and its release can be intensely satisfying'."
+        },
+        {
+          "q": "Why does the professor describe the way sad people speak?",
+          "opts": [
+            "To suggest that sad music copies features of emotional speech",
+            "To show that sad songs are usually sung by low voices",
+            "To explain why sad people prefer listening to slow music",
+            "To argue that speech is a kind of music in itself"
+          ],
+          "skill": "function",
+          "why": "He describes sad speech as slow, quiet and low, then says sad music 'tends to share those features', supporting the idea that music echoes emotional speech."
+        },
+        {
+          "q": "What does the professor imply about the idea that minor keys sound sad?",
+          "opts": [
+            "It may depend on the music a listener has grown up with.",
+            "It has been proven false by recent research on the brain.",
+            "It is the most reliable rule in the study of music.",
+            "It explains the emotional effect of music better than speech does."
+          ],
+          "skill": "inference",
+          "why": "He says such associations 'seem to be at least partly learned' and that listeners from different traditions 'don't always agree', so a listener's musical background matters. He does not say the idea is false."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "economics", "title": "Nudges",
+      "context": "Listen to part of a talk in an economics class.",
+      "voice": "us_f2",
+      "text": "Traditional economics assumes that people weigh their options carefully and pick whatever's best for them. If that were true, the way choices are presented wouldn't matter much. But it does. Take retirement savings. Many employers offer a savings plan, and in the past, workers had to fill in a form to join. Lots of people meant to do it and simply never got round to it. When some companies switched the default, so that new workers were enrolled automatically unless they chose to leave, the share of workers in the plan went up dramatically. Nobody was forced to save. The options were exactly the same. Only the starting point had changed. That's what we call a nudge: a change in the way choices are arranged that steers people in one direction without taking any option away and, this is important, without changing the costs much. So a ban isn't a nudge. A big tax isn't a nudge either. Putting fruit at eye level in a school cafeteria, on the other hand, is. Now, not everyone's a fan. Critics ask who gets to decide which direction is the right one. If a government or a company can steer us this easily, they argue, the steering had better be open and easy to refuse. Defenders reply that there's no neutral way to design a choice. Something has to be the default, so it might as well be a helpful one.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How the presentation of choices can influence decisions, and the debate it raises",
+            "Why workers should start saving for retirement as early as possible",
+            "How governments use taxes and bans to change people's behavior",
+            "Why traditional economics is no longer taught in most universities"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that the way choices are presented matters, defines a nudge with examples, and then presents critics' and defenders' views."
+        },
+        {
+          "q": "What changed in the retirement plans the professor describes?",
+          "opts": [
+            "Workers became members unless they decided to leave.",
+            "Workers received extra money for joining the plan.",
+            "Workers were no longer allowed to leave the plan.",
+            "Workers had to fill in a longer form to join."
+          ],
+          "skill": "detail",
+          "why": "Companies 'switched the default, so that new workers were enrolled automatically unless they chose to leave'. She stresses that nobody was forced to save."
+        },
+        {
+          "q": "Based on the talk, which of these would the professor most likely call a nudge?",
+          "opts": [
+            "Listing the healthiest meal first on a restaurant menu",
+            "Charging a large fee for every plastic bag at a store",
+            "Making it illegal to sell sugary drinks near schools",
+            "Paying people a large reward for walking to work"
+          ],
+          "skill": "inference",
+          "why": "A nudge changes how options are arranged without removing any or changing costs much, like putting fruit at eye level. A large fee, a ban and a large reward all change costs or remove options."
+        },
+        {
+          "q": "Why does the professor mention that \"something has to be the default\"?",
+          "opts": [
+            "To present the defenders' answer to the critics",
+            "To show that defaults are always chosen by governments",
+            "To argue that most defaults are harmful to people",
+            "To explain why workers did not join savings plans"
+          ],
+          "skill": "function",
+          "why": "After the critics' objection, she gives the defenders' reply: there is no neutral way to design a choice, so the default might as well be helpful."
+        }
+      ]
+    }
+  ]
+}

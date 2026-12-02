@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "sign languages",
+      "text": "Sign languages are complete languages, not simple systems of gestures. Each one [has] its own grammar and vocabulary, and [they] are not based on the spoken language [of] the same country. For example, British [and] American Sign Language are very [different], even though English is spoken in [both] countries. Signers use their hands, but facial [expressions] and body movements also carry [meaning]. Like spoken languages, sign languages [change] over time and [develop] regional varieties.",
+      "why": [
+        "Present-tense verb for the singular subject 'each one', followed by 'its own grammar'.",
+        "Plural subject pronoun referring back to sign languages, before the verb 'are'.",
+        "'The spoken language of the same country' — 'of' links the language to the country.",
+        "'British and American Sign Language' — two languages joined, matching the plural verb 'are'.",
+        "Adjective after 'very'; the point is that the two languages are not alike, even though both countries speak English.",
+        "'In both countries' — refers to the two countries just named.",
+        "'Facial expressions' is the fixed phrase for movements of the face; plural to match 'carry'.",
+        "Noun after 'carry'; signs and expressions carry meaning.",
+        "Plural verb for 'sign languages' followed by 'over time'.",
+        "Second verb joined by 'and'; languages develop regional varieties."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "coastal erosion",
+      "text": "Coastlines are constantly being reshaped by the sea. Waves [carry] sand and small stones, and [when] they strike a cliff, these [pieces] act like sandpaper. Over [time], the base of the cliff is [worn] away, and the rock above [it] eventually collapses. Soft rocks such as clay erode [much] faster than hard rocks like granite. As a [result], some coasts can lose [several] meters of land in a single [year], while others barely change.",
+      "why": [
+        "Plural verb for 'waves' with the object 'sand and small stones'; waves move, or carry, material.",
+        "Conjunction introducing the time clause 'when they strike a cliff'.",
+        "Plural noun after 'these'; it refers back to the sand and small stones.",
+        "Fixed expression 'over time', meaning gradually.",
+        "Past participle in the passive 'is worn away'.",
+        "Object pronoun after 'above'; it refers to the base of the cliff.",
+        "'Much' strengthens the comparative 'faster'.",
+        "Fixed expression 'as a result', introducing a consequence.",
+        "Quantifier before the plural 'meters'; more than two but not a great many.",
+        "A unit of time after 'in a single'; it contrasts with coasts that barely change."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "equipment rental",
+      "title": "Instructions attached to a rented tent",
+      "body": "# Outdoor Rentals: Tent Care Instructions\nThank you for renting a tent from the Recreation Center. Please follow these steps so that the next renter receives it in good condition.\n- Never cook or use a heater inside the tent. The fabric can melt.\n- Do not pack the tent away while it is wet. If it rains during your trip, set it up at home and let it dry completely before you return it.\n- Shake out any sand and leaves, but do not wash the tent in a machine.\n- Return all poles and pegs in the green bag.\n**Tents returned damp will be charged a $15 drying fee. Missing pegs cost $2 each.**",
+      "questions": [
+        {
+          "q": "A renter's camping trip ends in heavy rain. What should the renter do before returning the tent?",
+          "opts": [
+            "Put the tent up at home until it is dry",
+            "Wash the tent in a machine to remove the mud",
+            "Pay the drying fee when renting the next tent",
+            "Bring it back right away in the green bag"
+          ],
+          "skill": "detail",
+          "why": "The instructions say that if it rains, the renter should 'set it up at home and let it dry completely' before returning it. Machine washing is not allowed, and the fee is a charge for damp tents, not a choice."
+        },
+        {
+          "q": "A renter returns a dry tent but has lost three pegs. How much will the renter most likely be charged?",
+          "opts": [
+            "Six dollars",
+            "Fifteen dollars",
+            "Twenty-one dollars",
+            "Nothing at all"
+          ],
+          "skill": "inference",
+          "why": "Missing pegs cost $2 each, so three pegs cost $6. The $15 drying fee applies only to damp tents, and this tent is dry."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "shopping",
+      "title": "Subject: RE: Wrong edition of my textbook",
+      "body": "From: Riverside Campus Bookstore\nTo: Kwame Mensah\n\nDear Kwame,\n\nThank you for letting us know about your order. You are right: you ordered the 5th edition of Principles of Microeconomics, but we sent you the 4th edition. We apologize for the mistake.\n\nThe correct book is now in stock, and you have two choices. You can bring the 4th edition to the store and exchange it at the service counter, or we can mail the new book to you. If you choose mail, please send the old book back using the prepaid label attached to this email. Either way, please keep the receipt from your original order.\n\nWe have also added a $10 credit to your bookstore account.\n\nBest regards,\nLin Feng\nCustomer Service",
+      "questions": [
+        {
+          "q": "Why did Lin Feng write to Kwame?",
+          "opts": [
+            "To answer his complaint about an incorrect item",
+            "To tell him that his book is no longer available",
+            "To remind him to return a book that he borrowed",
+            "To advertise the newest edition of a textbook"
+          ],
+          "skill": "purpose",
+          "why": "The email thanks Kwame for 'letting us know about your order', agrees that the wrong edition was sent, and explains how to fix it. The correct book is in stock, so it is still available."
+        },
+        {
+          "q": "What must Kwame do if he wants the new book sent to him by mail?",
+          "opts": [
+            "Return the wrong edition with the label provided",
+            "Use his ten-dollar credit to pay for the postage",
+            "Take his receipt to the store's service counter",
+            "Place a new order for the 5th edition online"
+          ],
+          "skill": "detail",
+          "why": "If he chooses mail, he must 'send the old book back using the prepaid label'. Postage is already paid, and the service counter is for in-store exchanges."
+        },
+        {
+          "q": "What can be inferred about the bookstore?",
+          "opts": [
+            "It accepts that the error was its own fault.",
+            "It believes Kwame chose the wrong edition himself.",
+            "It has stopped selling the 4th edition.",
+            "It charges customers for mailing books."
+          ],
+          "skill": "inference",
+          "why": "The store writes 'You are right', apologizes for the mistake, and adds a credit to his account, showing it takes responsibility. The label is prepaid, so mailing costs the customer nothing."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "computer science",
+      "title": "Counting in Twos",
+      "text": "Most people count using the decimal system, which has ten digits, from 0 to 9. When we run out of digits, we add a new column on the left: after 9 comes 10, meaning one ten and no ones. Each column is worth ten times as much as the column to its right.\n\nComputers use a different system called binary, which has only two digits, 0 and 1. The idea of columns is exactly the same, but each column is worth twice as much as the one to its right. Reading from the right, the columns stand for ones, twos, fours, eights, and so on. The binary number 101, for instance, means one four, no twos, and one one, which equals five.\n\nWhy would machines use such a limited system? The answer lies in their hardware. A computer's memory is made of billions of tiny electronic switches, and a switch has only two reliable states: on or off. Distinguishing ten different levels of electricity would be far more difficult and would lead to frequent errors. Two states, by contrast, are easy to tell apart, even when a signal is weak or slightly disturbed. A single binary digit is called a bit, and groups of eight bits, known as bytes, are used to store letters, numbers, and images.",
+      "questions": [
+        {
+          "q": "According to the passage, what happens in the decimal system after the digit 9 is used?",
+          "opts": [
+            "A new column is started on the left.",
+            "The count goes back to 0 with no other change.",
+            "A tenth digit is added to the system.",
+            "The value of the right-hand column is doubled."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says that 'when we run out of digits, we add a new column on the left', so 9 is followed by 10. No new digit is created."
+        },
+        {
+          "q": "How is binary similar to the decimal system?",
+          "opts": [
+            "In both, a digit's value depends on its column.",
+            "Both systems use the same number of digits.",
+            "Both were designed for electronic machines.",
+            "In both, each column is worth ten times more."
+          ],
+          "skill": "relationship",
+          "why": "The passage says 'the idea of columns is exactly the same' in binary; only the multiplier changes from ten to two. Binary has two digits, not ten."
+        },
+        {
+          "q": "Based on the passage, what is the value of the binary number 110?",
+          "opts": [
+            "Six",
+            "Three",
+            "Five",
+            "One hundred ten"
+          ],
+          "skill": "inference",
+          "why": "Reading from the right, the columns are ones, twos and fours, so 110 means one four, one two and no ones: six. Reading it as a decimal number gives one hundred ten, which is the trap."
+        },
+        {
+          "q": "The word \"reliable\" in the passage is closest in meaning to",
+          "opts": [
+            "dependable",
+            "electrical",
+            "separate",
+            "temporary"
+          ],
+          "skill": "vocabulary",
+          "why": "A switch has two reliable states, meaning states that can be trusted to be read correctly every time, unlike ten levels that would cause errors."
+        },
+        {
+          "q": "Why does the author mention a signal that is \"weak or slightly disturbed\"?",
+          "opts": [
+            "To show an advantage of using only two states",
+            "To explain why computers often store bytes incorrectly",
+            "To describe how a switch is turned on and off",
+            "To suggest that decimal computers would be faster"
+          ],
+          "skill": "function",
+          "why": "The author says two states are easy to tell apart 'even when a signal is weak or slightly disturbed', which shows why binary is more dependable than ten levels. The passage does not say computers often make errors."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "experimental archaeology",
+      "title": "Testing the Past by Doing",
+      "text": "Archaeologists usually study objects that people left behind long ago, such as tools, pots, and the remains of buildings. These objects show what people made, but they rarely show how things were made or used. To answer such questions, some researchers turn to experimental archaeology, in which they rebuild ancient objects and try them out.\n\nA common example involves stone tools. A researcher may shape a blade from flint using only stones and pieces of antler, as early humans did. By using the copy to cut meat or wood, the researcher can learn how long the blade stays sharp. The tiny marks left on its edge can also be compared with the marks on real ancient blades. If the patterns match, the original tool was probably used for the same task.\n\nOther experiments are much larger. Teams have built houses using ancient methods and then lived in them, or moved heavy stones with ropes and wooden rollers to see how many workers a monument might have required.\n\nSuch experiments cannot prove exactly what happened in the past. Ancient people may have had skills and tricks that modern researchers do not know. However, the experiments can show which explanations are possible and which are unrealistic.",
+      "questions": [
+        {
+          "q": "According to the passage, what is a limitation of the objects that archaeologists find?",
+          "opts": [
+            "They seldom reveal how they were produced.",
+            "They are usually too damaged to be identified.",
+            "They are mostly made of stone or flint.",
+            "They are found only near old buildings."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says the objects 'rarely show how things were made or used'. Damage and location are not mentioned, and stone is only one material in the list."
+        },
+        {
+          "q": "The word \"remains\" in the passage is closest in meaning to",
+          "opts": [
+            "parts that are left",
+            "original plans",
+            "decorations",
+            "main entrances"
+          ],
+          "skill": "vocabulary",
+          "why": "The remains of buildings are the parts still left after the rest has disappeared, which fits the idea of objects 'left behind long ago'."
+        },
+        {
+          "q": "What can be inferred about a copied blade whose edge marks look different from those on an ancient blade?",
+          "opts": [
+            "It was likely used for another job than the original.",
+            "It was made from the wrong kind of stone.",
+            "It stayed sharp for longer than the original.",
+            "It was shaped by a researcher with little skill."
+          ],
+          "skill": "inference",
+          "why": "If the patterns match, the tools were probably used for the same task, so marks that do not match suggest a different task. The passage does not link the marks to the type of stone or to skill."
+        },
+        {
+          "q": "Why does the author mention ropes and wooden rollers?",
+          "opts": [
+            "To give an example of a large-scale experiment",
+            "To explain how early humans shaped their blades",
+            "To show that ancient houses were built quickly",
+            "To prove exactly how one monument was built"
+          ],
+          "skill": "function",
+          "why": "Paragraph 3 begins 'Other experiments are much larger' and gives moving heavy stones as an example. The last paragraph says experiments 'cannot prove exactly what happened'."
+        },
+        {
+          "q": "What is the author's view of experimental archaeology?",
+          "opts": [
+            "It helps test ideas but cannot give certain answers.",
+            "It has completely replaced the study of real ancient objects.",
+            "It is too expensive to use for large projects.",
+            "It has shown how most monuments were built."
+          ],
+          "skill": "attitude",
+          "why": "The author says experiments 'cannot prove exactly what happened' but 'can show which explanations are possible and which are unrealistic' — a positive but limited view."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "desalination",
+      "text": "Desalination is the process of removing salt from seawater. Many dry [countries] use it to [make] drinking water. In one common [method], seawater is pushed [through] a very thin filter. Water [passes] through the filter, [but] the salt cannot. The [salty] water that is left over is [returned] to the sea. Desalination needs a [lot] of energy, so the water it produces is [often] expensive.",
+      "why": [
+        "Plural noun after 'many dry'; whole countries use desalination.",
+        "Base verb after 'use it to'; desalination is used to make, or produce, drinking water.",
+        "Noun after 'one common'; a method is a way of doing something.",
+        "Preposition of movement: water is pushed through a filter, from one side to the other.",
+        "Verb for the singular subject 'water'; it passes through the filter.",
+        "Conjunction showing contrast: water can go through, but salt cannot.",
+        "Adjective describing the water left behind, which now contains the salt.",
+        "Past participle in the passive 'is returned to the sea'.",
+        "Fixed expression 'a lot of'.",
+        "Adverb of frequency before the adjective 'expensive'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "making plans",
+      "title": "Text messages between two friends",
+      "body": "Aisha: Hi Tomás! Are we still going to the farmers' market at 10 tomorrow?\nTomás: I'm so sorry. My shift at the café got moved. I have to work until 12.\nAisha: No problem. The market is open until 2. Can we go at 12:30 instead?\nTomás: Yes. Can Mia still come?\nAisha: I'm not sure. I'll text her about the new time now.\nTomás: Great. I'll bring some bags for the vegetables.\nAisha: Perfect. See you tomorrow!",
+      "questions": [
+        {
+          "q": "Why does Tomás need to change the plan?",
+          "opts": [
+            "His work hours have changed.",
+            "He forgot about the market.",
+            "The market closes at noon.",
+            "He lost his shopping bags."
+          ],
+          "skill": "detail",
+          "why": "Tomás writes that his shift at the café 'got moved' and he must work until 12. The market is open until 2, and he plans to bring bags."
+        },
+        {
+          "q": "What will Aisha do next?",
+          "opts": [
+            "Message a friend",
+            "Go to the café",
+            "Call the market",
+            "Buy some bags"
+          ],
+          "skill": "prediction",
+          "why": "When Tomás asks whether Mia can still come, Aisha says, 'I'll text her about the new time now.'"
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "housing",
+      "title": "Advertisement on a student housing website",
+      "body": "# Room for Rent: 5 Minutes from Campus\nFurnished room in a quiet three-bedroom house on Elm Street.\n- $550 per month, including water and internet\n- Electricity bill shared by the three renters\n- Shared kitchen and bathroom\n- Bike storage in the garage (no car parking)\nAvailable from August 1. Minimum stay: 6 months. Sorry, no pets.\nWe are looking for a quiet, non-smoking student. Text Hana at 555-0182 to arrange a visit.",
+      "questions": [
+        {
+          "q": "What is included in the monthly rent?",
+          "opts": [
+            "Internet service",
+            "A parking space",
+            "All electricity costs",
+            "A private bathroom"
+          ],
+          "skill": "detail",
+          "why": "The rent includes 'water and internet'. Electricity is shared separately, the bathroom is shared, and there is no car parking."
+        },
+        {
+          "q": "Which student would this room most likely suit?",
+          "opts": [
+            "One who rides a bike to class",
+            "One who drives to campus daily",
+            "One who wants a room for the summer",
+            "One who has a pet cat"
+          ],
+          "skill": "inference",
+          "why": "The house has bike storage but no car parking. A summer stay is shorter than the six-month minimum, and pets are not allowed."
+        },
+        {
+          "q": "What should someone do to see the room?",
+          "opts": [
+            "Send Hana a text",
+            "Visit on August 1",
+            "Call the housing office",
+            "Email the other renters"
+          ],
+          "skill": "detail",
+          "why": "The advertisement says, 'Text Hana at 555-0182 to arrange a visit.' August 1 is the date the room becomes available."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "Polynesian navigation",
+      "text": "Long before the compass reached the Pacific, Polynesian sailors crossed thousands of kilometers of open ocean. Navigators [relied] on the points at which particular stars [rose] and set on the horizon. During the day, they [observed] the direction of ocean swells, [which] keep a steady pattern [across] great distances. Birds that [return] to land each evening and clouds that [gather] above islands [indicated] that land was [near], even [before] it could be seen.",
+      "why": [
+        "Past-tense verb followed by 'on'; 'rely on' means depend on.",
+        "Past-tense verb paired with 'and set'; stars rise and set on the horizon.",
+        "Past-tense verb with the object 'the direction'; navigators watched the swells carefully.",
+        "Relative pronoun introducing extra information about the swells.",
+        "Preposition before 'great distances'; the pattern stays steady over a wide area.",
+        "Verb followed by 'to land each evening'; seabirds fly back to land at night.",
+        "Verb for clouds that collect above islands.",
+        "Past-tense main verb for the long subject 'birds ... and clouds', followed by a 'that' clause; these signs showed that land was close.",
+        "Adjective after 'was'; land was close by.",
+        "Conjunction of time: land could be detected before it became visible."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "art history",
+      "title": "When the Camera Took Over the Portrait",
+      "text": "Before the nineteenth century, a painted portrait was the only way to preserve a person's appearance, and it was costly. Wealthy families commissioned oil paintings, while people of more modest means might buy a small miniature painted on ivory or a simple silhouette cut from paper.\n\nThe arrival of photography in 1839 changed this market remarkably quickly. Within a few decades, a photographic portrait cost a fraction of the price of even a modest painting, and studios opened in towns across Europe and North America. Many miniature painters found that their customers had disappeared; some abandoned the trade, while others found work coloring photographs by hand.\n\nYet the camera did not make portrait painting obsolete. Instead, it pushed painters to reconsider what their art could offer. Because a photograph could record a face with mechanical accuracy, an exact likeness became less impressive as a selling point. Some artists emphasized qualities the early camera struggled to capture, such as rich color, visible brushwork, and a sense of the sitter's character. Painters also began using photographs as tools, studying them in the studio so that sitters no longer had to pose for hours. In this sense, photography became both a rival and an assistant.",
+      "questions": [
+        {
+          "q": "According to the passage, how did people with limited money obtain portraits before photography?",
+          "opts": [
+            "They bought smaller or simpler pictures.",
+            "They paid photographers to copy oil paintings.",
+            "They painted their own family miniatures.",
+            "They shared the cost of an oil painting with neighbors."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says people 'of more modest means might buy a small miniature painted on ivory or a simple silhouette cut from paper'. Photography did not yet exist."
+        },
+        {
+          "q": "What can be inferred about the miniature painters who began coloring photographs?",
+          "opts": [
+            "They found a new use for their existing skills.",
+            "They earned more money than they had as painters.",
+            "They believed photographs were better art.",
+            "They had never worked on ivory before."
+          ],
+          "skill": "inference",
+          "why": "Painters who had lost customers found work coloring photographs by hand, applying their painting skills to the new medium. Nothing is said about their income or opinions."
+        },
+        {
+          "q": "The word \"obsolete\" in the passage is closest in meaning to",
+          "opts": [
+            "no longer needed",
+            "more difficult",
+            "less colorful",
+            "very expensive"
+          ],
+          "skill": "vocabulary",
+          "why": "The camera 'did not make portrait painting obsolete' — painting continued to have a purpose, so it did not become unnecessary."
+        },
+        {
+          "q": "Why did an exact likeness become \"less impressive as a selling point\"?",
+          "opts": [
+            "A camera could now provide one easily.",
+            "Customers wanted portraits that flattered them.",
+            "Painters had less time to study faces.",
+            "Photographs were less accurate than paintings."
+          ],
+          "skill": "relationship",
+          "why": "The passage links the two ideas with 'because': a photograph could record a face 'with mechanical accuracy', so accuracy alone no longer made a painting special."
+        },
+        {
+          "q": "Which statement best summarizes the effect of photography on painting described in the passage?",
+          "opts": [
+            "It took business from painters but led them to new strengths.",
+            "It quickly ended the careers of almost all portrait painters.",
+            "It had little effect, since the rich still bought oil paintings.",
+            "It made painted portraits more accurate than ever before."
+          ],
+          "skill": "main_idea",
+          "why": "Paragraph 2 describes lost customers, and paragraph 3 explains how painters emphasized color, brushwork and character and used photos as tools: 'both a rival and an assistant'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "Are you coming to the study session tonight?",
+      "pre": "I", "chunks": ["can't,", "since my", "shift ends", "late tonight"], "post": ".",
+      "sentence": "I can't, since my shift ends late tonight.",
+      "focus": "reason clause with 'since'",
+      "why": "The short answer 'I can't' comes first, followed by a clause with 'since' giving the reason; 'since my shift' is the subject of 'ends'."
+    },
+    {
+      "prompt": "How did you track down that article?",
+      "pre": "A librarian", "chunks": ["showed me", "how to", "search", "the database"], "post": ".",
+      "extra": ["searching"],
+      "sentence": "A librarian showed me how to search the database.",
+      "focus": "show + object + how to + base verb",
+      "why": "'Show someone how to do something' uses the base verb after 'how to', so the -ing form 'searching' cannot be used."
+    },
+    {
+      "prompt": "Why is the gym closed this week?",
+      "pre": "The floor", "chunks": ["is being", "replaced", "after", "the flood"], "post": ".",
+      "alt": [["after", "the flood", "is being", "replaced"]],
+      "sentence": "The floor is being replaced after the flood.",
+      "focus": "present continuous passive",
+      "why": "The present continuous passive is 'is being' + past participle. The time phrase 'after the flood' follows the verb."
+    },
+    {
+      "prompt": "Do you know when the exam results come out?",
+      "pre": "Nobody", "chunks": ["seems", "to know", "when they", "will be", "posted"], "post": ".",
+      "sentence": "Nobody seems to know when they will be posted.",
+      "focus": "embedded question with a future passive",
+      "why": "'Seem' is followed by a to-infinitive. Inside the embedded question, the subject 'they' comes before the verb 'will be posted', as in a statement."
+    },
+    {
+      "prompt": "Was the hike as difficult as you expected?",
+      "pre": "It was", "chunks": ["far", "harder", "than", "any of us", "had imagined"], "post": ".",
+      "sentence": "It was far harder than any of us had imagined.",
+      "focus": "intensified comparative; past perfect after 'than'",
+      "why": "'Far' strengthens the comparative 'harder'. The past perfect 'had imagined' refers to expectations held before the hike."
+    },
+    {
+      "prompt": "Has the landlord fixed your heater yet?",
+      "pre": "Not yet. He", "chunks": ["keeps", "promising", "to send", "someone over"], "post": ".",
+      "extra": ["to promise"],
+      "sentence": "Not yet. He keeps promising to send someone over.",
+      "focus": "keep + -ing; promise + to-infinitive",
+      "why": "'Keep' takes the -ing form, so 'to promise' is wrong. 'Promise' is then followed by a to-infinitive, 'to send someone over'."
+    },
+    {
+      "prompt": "Why are you looking for a new research position?",
+      "pre": "The project", "chunks": ["I", "was hired", "for", "has", "lost its funding"], "post": ".",
+      "sentence": "The project I was hired for has lost its funding.",
+      "focus": "reduced relative clause with a final preposition",
+      "why": "The relative pronoun is left out, so 'I was hired for' follows 'the project' directly, with the preposition at the end. The main verb 'has lost' comes after the whole subject."
+    },
+    {
+      "prompt": "Do you think I should have asked for an extension?",
+      "pre": "If you", "chunks": ["had asked", "earlier,", "she", "would probably", "have agreed"], "post": ".",
+      "sentence": "If you had asked earlier, she would probably have agreed.",
+      "focus": "third conditional with adverb placement",
+      "why": "An unreal past condition takes the past perfect in the if-clause and 'would have' + past participle in the main clause. 'Probably' goes after 'would'."
+    },
+    {
+      "prompt": "Was the museum busy on Sunday?",
+      "pre": "Never", "chunks": ["have I", "seen", "so many", "people", "in one gallery"], "post": ".",
+      "extra": ["I have"],
+      "sentence": "Never have I seen so many people in one gallery.",
+      "focus": "negative inversion after 'Never'",
+      "why": "When a sentence begins with 'Never', the auxiliary comes before the subject ('have I'), so 'I have' is incorrect here."
+    },
+    {
+      "prompt": "What made you apply for the internship?",
+      "pre": "", "chunks": ["Encouraged by", "my advisor,", "I", "applied", "on the", "last day"], "post": ".",
+      "alt": [["Encouraged by", "my advisor,", "on the", "last day", "I", "applied"]],
+      "sentence": "Encouraged by my advisor, I applied on the last day.",
+      "focus": "reduced adverbial clause with a past participle",
+      "why": "'Encouraged by my advisor' replaces 'Because I was encouraged by my advisor'. The participle phrase comes first, ends with a comma, and shares its subject 'I' with the main clause."
+    }
+  ],
+  "email": {
+    "scenario": "Last summer you worked as a program assistant at the Riverside Science Center, where you helped run science workshops for children. Your supervisor there was Ms. Ortega. You are now applying for a job as a group leader at a summer camp, and the application asks for a reference from a previous employer. Write an email to Ms. Ortega.",
+    "to": "Ms. Ortega",
+    "subject_hint": "Reference request",
+    "bullets": [
+      "Remind her who you are and what work you did",
+      "Explain what job you are applying for and why you are asking her",
+      "Ask whether she agrees and give her the details she needs"
+    ],
+    "keywords": [
+      ["worked", "program assistant", "last summer", "science center", "workshops", "children", "remember"],
+      ["applying", "position", "group leader", "camp", "role", "experience", "best placed"],
+      ["willing", "reference", "would you", "contact", "deadline", "by", "send", "résumé"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Reference request for a summer camp position\n\nDear Ms. Ortega,\n\nI hope you are well. I worked as a program assistant at the Riverside Science Center last summer, mainly helping with the weekday workshops for children aged eight to twelve.\n\nI am now applying for a position as a group leader at Lakeview Summer Camp. The role involves planning activities and supervising young campers, so I believe you are the person best placed to comment on my work with children.\n\nWould you be willing to act as a reference for me? If so, the camp would contact you by email, and references are due by March 15. I would be happy to send you the job description and my updated résumé.\n\nThank you very much for considering this.\n\nBest regards,\nDaniel Mensah",
+    "why_effective": [
+      "The first paragraph quickly reminds the supervisor who the writer is, with the job title, the place and the time.",
+      "It connects the new job to the old one, explaining why this particular person is the right referee.",
+      "The request is a polite question ('Would you be willing...?') rather than an assumption that she will agree.",
+      "It gives the practical details she needs: how she will be contacted and the deadline.",
+      "Offering the job description and résumé makes it easier for her to say yes."
+    ],
+    "phrases": [
+      "I hope you are well.",
+      "I worked as ... at ... last summer.",
+      "I am now applying for a position as ...",
+      "I believe you are the person best placed to comment on ...",
+      "Would you be willing to act as a reference for me?",
+      "I would be happy to send you ...",
+      "Thank you very much for considering this."
+    ],
+    "pitfalls": [
+      "Assuming the supervisor remembers you and skipping the reminder of who you are",
+      "Asking for the reference without giving the deadline or how the employer will contact her",
+      "Writing too casually ('Hey, can you be my reference?') to someone you no longer work with"
+    ]
+  },
+  "discussion": {
+    "course": "Public Health",
+    "professor": "Doctor Haddad",
+    "prof_post": "This week we are looking at how governments try to influence what people eat and drink. Several countries now tax sugary drinks, hoping that higher prices will reduce consumption and, over time, rates of obesity and tooth decay. Critics argue that such taxes fall hardest on low-income families and treat adults like children. Should governments tax sugary drinks? Why or why not?",
+    "students": [
+      {
+        "name": "Mei",
+        "post": "I support the tax. Sugary drinks add a lot of sugar to people's diets without making them feel full, so they are an easy place to start. When the price goes up, people buy less, especially young people who have little money. The revenue can also pay for health programs, so the benefit is doubled."
+      },
+      {
+        "name": "Lucas",
+        "post": "I'm against it. A tax like this punishes everyone, including people who only have a soda now and then, and it costs poor families the most. People can simply switch to sweets or other snacks, so I doubt that health improves much. I would rather see better teaching about nutrition, starting in schools."
+      }
+    ],
+    "keywords": ["tax", "sugary drinks", "price", "revenue", "low-income", "consumption", "alternative", "health", "soda", "nutrition"],
+    "sample": "I think a tax on sugary drinks is justified, but only if the money is spent in a way that answers Lucas's concern. He is right that the tax takes a bigger share of a poor family's budget. However, those same families often have the least access to dentists and healthy food, so they also gain the most if consumption falls. The key, in my view, is what happens to the revenue. If it simply disappears into general government spending, the tax really does feel like a punishment. If it pays for free water fountains in schools or cheaper fruit in local shops, people get a real alternative instead of just a higher price. In my hometown, the council put water stations in parks a few years ago, and my younger cousins started carrying bottles instead of buying soda. A tax combined with options like that seems fairer than prices or education alone.",
+    "why_effective": [
+      "The opening sentence takes a clear position but adds a condition, which makes it more precise than a simple yes.",
+      "It names Lucas, accepts the part of his argument that is true, and then turns it around.",
+      "It adds a new idea that neither student developed: the fairness of the tax depends on how the revenue is used.",
+      "A short personal example from the writer's hometown makes the argument concrete.",
+      "The last sentence returns to the question and compares the writer's view with both classmates' positions."
+    ],
+    "vocab": [
+      { "term": "revenue", "meaning": "money that a government receives, for example from taxes" },
+      { "term": "consumption", "meaning": "the amount of something that people use, eat or drink" },
+      { "term": "fall hardest on", "meaning": "affect one group more than others" },
+      { "term": "a share of the budget", "meaning": "the part of the available money that something takes" },
+      { "term": "a real alternative", "meaning": "another option that people can actually use" },
+      { "term": "treat adults like children", "meaning": "make choices for grown people as if they could not decide for themselves" },
+      { "term": "justified", "meaning": "having good reasons to support it" }
+    ],
+    "structure_tip": "Give a position with a condition → accept one point from a classmate by name → explain your new idea → support it with a short real example → close by answering the question directly.",
+    "pitfalls": [
+      "Repeating Mei's points about price and revenue without adding anything new",
+      "Discussing healthy eating in general instead of whether a tax is a good policy",
+      "Taking no clear side because both students seem partly right"
+    ]
+  }
+}

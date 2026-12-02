@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "animal behavior",
+      "text": "Honeybees share information about food through movement. When a worker [finds] a rich patch of [flowers], she returns [to] the hive and [performs] a pattern known as the waggle [dance]. The angle of her [body] shows the direction of the food in [relation] to the sun, [while] the length of the dance tells [other] bees how far they must fly. In this [way], a single bee can guide hundreds of others.",
+      "why": [
+        "Verb needed after the subject 'a worker'; third-person singular 'finds' matches 'returns'.",
+        "Bees collect food from flowers; plural noun after 'a patch of'.",
+        "'Return to' a place is the fixed pattern.",
+        "Second verb joined by 'and' to 'returns'; you 'perform' a pattern or dance.",
+        "'Waggle dance' is the name of the pattern; a noun is needed.",
+        "'The angle of her body' — a noun that can have an angle.",
+        "Fixed expression 'in relation to'.",
+        "Conjunction contrasting two pieces of information: the angle shows one thing, while the length shows another.",
+        "'Other bees' — the bees that are watching the dancer.",
+        "Fixed expression 'in this way'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "history of technology",
+      "text": "The printing press changed how knowledge spread across Europe. Before its [invention], books were copied [by] hand, which made [them] rare and expensive. Once printers [could] produce hundreds of copies [quickly], prices fell and [more] people learned to [read]. New ideas in science and philosophy [traveled] from city to city within [weeks] rather than years. Many historians [believe] this technology prepared the way for modern education.",
+      "why": [
+        "Noun after the possessive 'its'; the press was an invention.",
+        "Fixed expression 'by hand'.",
+        "Object pronoun referring to the plural noun 'books'.",
+        "Modal verb before the base verb 'produce', in the past.",
+        "Adverb describing how copies were produced; it explains why prices fell.",
+        "Quantifier before 'people'; lower prices meant a larger number of readers.",
+        "'Learned to' + base verb; cheaper books led people to read.",
+        "Past-tense verb for the subject 'new ideas', followed by 'from city to city'.",
+        "A unit of time shorter than 'years'.",
+        "Plural verb after 'many historians', followed by a clause giving their opinion."
+      ],
+      "alt": { "6": ["most"] }
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "library services",
+      "title": "Notice posted in a university library",
+      "body": "# Group Study Rooms: New Booking Rules\nStarting October 1, all group study rooms on the third floor must be reserved online. Walk-in use will no longer be possible.\n- Reserve up to 7 days ahead on the library website\n- Maximum of 2 hours per group per day\n- A group must have at least 3 students\n- Rooms not claimed within 15 minutes of the start time will be released to other students\nQuestions? Ask at the Information Desk.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the notice?",
+          "opts": [
+            "To explain a change in how students obtain study rooms",
+            "To announce that new study rooms have opened on the third floor",
+            "To remind students that study rooms are for quiet individual work",
+            "To invite students to give opinions about library services"
+          ],
+          "skill": "purpose",
+          "why": "The notice introduces 'new booking rules': from October 1 rooms must be reserved online and walk-in use ends. It does not mention new rooms, individual work, or feedback."
+        },
+        {
+          "q": "A group reserves a room for 2:00 p.m. but arrives at 2:20 p.m. What will most likely happen?",
+          "opts": [
+            "Another group may already be using the room.",
+            "The group will be allowed to stay until 4:20 p.m.",
+            "The group will have to pay a late fee at the Information Desk.",
+            "The group will lose the right to book rooms for 7 days."
+          ],
+          "skill": "inference",
+          "why": "Rooms not claimed within 15 minutes are released to other students, so after 20 minutes the room may have been given away. No fee or ban is mentioned, and the 2-hour limit would not be extended."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "buying and selling",
+      "title": "Text messages between two students",
+      "body": "Maya: Hey, are you still coming to pick up the desk today?\nLeo: Yes! But my class ended late. Can I come at 6 instead of 4?\nMaya: I leave for work at 5:30. My roommate Priya will be home, though.\nLeo: Great. Does she know which desk it is?\nMaya: I'll put a note on it. It's the white one in the hallway. Bring someone to help. It's heavier than it looks.\nLeo: Will do. I'll send you the $40 tonight.\nMaya: Perfect. Thanks!",
+      "questions": [
+        {
+          "q": "Why does Leo ask to come at a different time?",
+          "opts": [
+            "His class finished later than he expected.",
+            "He has to go to work at 5:30.",
+            "He needs time to find someone with a car.",
+            "He wants to meet Maya's roommate first."
+          ],
+          "skill": "detail",
+          "why": "Leo writes 'my class ended late' and asks to come at 6 instead of 4. It is Maya, not Leo, who leaves for work at 5:30."
+        },
+        {
+          "q": "What will Maya probably do before she leaves home?",
+          "opts": [
+            "Label the desk so that it can be identified",
+            "Move the desk out to the street",
+            "Collect the payment from Priya",
+            "Call Leo to confirm his address"
+          ],
+          "skill": "prediction",
+          "why": "Because Maya will be out when Leo arrives, she says 'I'll put a note on it' so that the right desk is clear. The desk stays in the hallway, and Leo will send the money later."
+        },
+        {
+          "q": "What does Maya advise Leo to do?",
+          "opts": [
+            "Come with another person",
+            "Pay before he arrives",
+            "Arrive earlier than 5:30",
+            "Measure the hallway first"
+          ],
+          "skill": "detail",
+          "why": "Maya says 'Bring someone to help. It's heavier than it looks,' which means he should not come alone."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "environmental science",
+      "title": "Urban Heat Islands",
+      "text": "Cities are often several degrees warmer than the countryside around them. Scientists call this pattern the urban heat island effect, and it has become more noticeable as cities have grown.\n\nThe main cause is the material that cities are made of. Dark surfaces such as asphalt roads and tar roofs absorb sunlight during the day and release the stored heat slowly after sunset. As a result, the difference between city and rural temperatures is usually greatest at night, not at noon. In addition, tall buildings block the wind that would otherwise carry warm air away, and engines and air conditioners add heat of their own.\n\nVegetation works in the opposite direction. Trees shade the ground, and their leaves give off water vapor, which cools the surrounding air in the same way that sweat cools the skin. Neighborhoods with few trees can therefore be much hotter than leafy districts in the same city.\n\nFor this reason, many city governments now plant street trees, paint roofs white, and install gardens on top of buildings. These measures are relatively cheap, and they can lower the demand for electricity during heat waves.",
+      "questions": [
+        {
+          "q": "What is the passage mainly about?",
+          "opts": [
+            "Why cities are warmer than nearby areas and how the problem can be reduced",
+            "How rising temperatures are forcing people to leave large cities",
+            "Why modern building materials are cheaper than traditional ones",
+            "How scientists measure temperature differences between regions"
+          ],
+          "skill": "main_idea",
+          "why": "The passage defines the heat island effect, explains its causes (dark surfaces, blocked wind, machines), shows how vegetation cools, and ends with measures cities take. The other options are not discussed."
+        },
+        {
+          "q": "According to the passage, when is the temperature difference between a city and the countryside usually largest?",
+          "opts": [
+            "After dark",
+            "At midday",
+            "On windy days",
+            "During heavy rain"
+          ],
+          "skill": "detail",
+          "why": "Paragraph 2 states that stored heat is released slowly after sunset, so the difference 'is usually greatest at night, not at noon'."
+        },
+        {
+          "q": "The word \"release\" in the passage is closest in meaning to",
+          "opts": [
+            "give off",
+            "take in",
+            "hold back",
+            "cut down"
+          ],
+          "skill": "vocabulary",
+          "why": "Surfaces absorb (take in) sunlight by day and then release, or give off, the stored heat after sunset. 'Take in' is the opposite process."
+        },
+        {
+          "q": "Why does the author mention sweat?",
+          "opts": [
+            "To help readers understand how trees cool the air",
+            "To show that people suffer more in cities than in the countryside",
+            "To explain why air conditioners are used so widely",
+            "To suggest that city residents should spend more time in parks"
+          ],
+          "skill": "function",
+          "why": "The author compares water vapor from leaves cooling the air to sweat cooling the skin — a familiar comparison that clarifies the cooling process."
+        },
+        {
+          "q": "What can be inferred about roofs that are painted white?",
+          "opts": [
+            "They take in less heat from the sun than dark roofs do.",
+            "They last longer than roofs covered in tar.",
+            "They are more expensive than rooftop gardens.",
+            "They are effective only in neighborhoods with many trees."
+          ],
+          "skill": "inference",
+          "why": "The passage says dark surfaces absorb sunlight and cause heating, and lists white roofs among the solutions. It follows that white roofs absorb less heat. Cost comparisons and durability are not discussed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "archaeology and agriculture",
+      "title": "From Wild Grass to Wheat",
+      "text": "About ten thousand years ago, people in the Middle East began to grow wheat instead of simply gathering it. This change did not happen in a single season. It was a slow process in which humans, without planning to, reshaped a wild plant.\n\nWild wheat has a useful habit: when its seeds are ripe, the head of the plant breaks apart and the seeds fall to the ground. This allows the plant to spread, but it is inconvenient for people, because much of the grain is lost before it can be collected. Occasionally, however, a plant has a small genetic difference that keeps its seeds attached to the stem. In nature such plants are at a disadvantage. Their seeds do not scatter, so few of them grow the following year.\n\nEarly farmers changed this situation. When they cut the stalks, they naturally brought home more seeds from the plants that had held on to them. Part of that harvest was saved and planted. Year after year, the seed-holding type became more common in the fields, until it replaced the wild form. Wheat had become dependent on people, and people on wheat.",
+      "questions": [
+        {
+          "q": "According to the passage, why was wild wheat difficult for people to gather?",
+          "opts": [
+            "Many of its seeds dropped before they could be collected.",
+            "Its seeds were too small to be worth collecting.",
+            "It grew only in places far from human settlements.",
+            "Its stalks were too hard to cut with early tools."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 2 explains that the ripe head breaks apart, so 'much of the grain is lost before it can be collected'. Seed size, location and tools are not mentioned."
+        },
+        {
+          "q": "The word \"scatter\" in the passage is closest in meaning to",
+          "opts": [
+            "spread out",
+            "dry up",
+            "break open",
+            "grow back"
+          ],
+          "skill": "vocabulary",
+          "why": "Seeds that stay attached 'do not scatter' — they are not spread over the ground, which is why few new plants grow."
+        },
+        {
+          "q": "What can be inferred about seed-holding wheat plants before farming began?",
+          "opts": [
+            "They made up only a small share of all wheat plants.",
+            "They produced more seeds than other wheat plants.",
+            "They were the type that people preferred to eat.",
+            "They grew mainly in places where the soil was poor."
+          ],
+          "skill": "inference",
+          "why": "Such plants appeared only 'occasionally' and were 'at a disadvantage' because few of their seeds grew the next year, so they must have been rare in the wild."
+        },
+        {
+          "q": "How did harvesting cause the seed-holding type to become more common?",
+          "opts": [
+            "Farmers unintentionally collected and replanted more of its seeds.",
+            "Farmers carefully chose the tallest plants to grow each year.",
+            "Farmers destroyed wild plants that dropped their seeds.",
+            "Farmers moved the plants to fields with better soil."
+          ],
+          "skill": "relationship",
+          "why": "Cutting stalks 'naturally' brought home more seeds from plants that held them, and part of that harvest was planted. The passage stresses this happened 'without planning to', so deliberate choosing or destroying is wrong."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Ordinary harvesting slowly turned wild wheat into a crop that needs people.",
+            "Early farmers invented new tools in order to collect more grain.",
+            "Wild wheat disappeared because the climate of the Middle East changed.",
+            "Wheat was the first plant that humans learned to use as food."
+          ],
+          "skill": "main_idea",
+          "why": "The passage describes a slow, unplanned process in which harvesting and replanting changed wheat until it 'had become dependent on people'. Tools, climate and 'first food' are not discussed."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "earth science",
+      "text": "Water on Earth is always moving. Heat from the sun [turns] water in oceans and lakes [into] a gas called water vapor. The vapor [rises] into the sky, where the [air] is cold. There it [forms] tiny drops, and these drops [make] clouds. When the drops become [too] heavy, they fall [as] rain or snow. The water then [runs] into rivers and flows [back] to the sea, and the cycle begins again.",
+      "why": [
+        "Verb for the singular subject 'heat'; 'turn something into something' is the pattern.",
+        "Preposition completing 'turns water ... into a gas'.",
+        "Verb for 'the vapor'; gas moves up, so it 'rises into the sky'.",
+        "'The air is cold' — what is found high in the sky.",
+        "Verb for the subject 'it' (the vapor): vapor forms drops.",
+        "Plural verb for 'these drops'; drops make clouds.",
+        "'Too heavy' — heavier than the air can hold, so they fall.",
+        "'Fall as rain or snow' — in the form of.",
+        "Verb for 'the water'; water runs into rivers.",
+        "'Flows back to the sea' — returns to where it started."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "campus events",
+      "title": "Flyer on a campus notice board",
+      "body": "# Free Bike Check-Up Day\n**Saturday, May 10, from 10 a.m. to 2 p.m.**\n**In front of the Student Center**\nIs your bike ready for spring? Volunteers from the Cycling Club will:\n- pump up your tires\n- check your brakes\n- oil your chain\nNo appointment needed. Just bring your bike and your student card.\nSorry, we cannot do bigger repairs at this event, but we can tell you where to go.",
+      "questions": [
+        {
+          "q": "What is the purpose of the flyer?",
+          "opts": [
+            "To tell students about a free service for their bicycles",
+            "To ask students to join the Cycling Club",
+            "To advertise used bicycles for sale",
+            "To explain new rules for parking bicycles"
+          ],
+          "skill": "purpose",
+          "why": "The flyer announces a 'Free Bike Check-Up Day' where volunteers do simple maintenance. It does not ask for members, sell bikes, or mention parking."
+        },
+        {
+          "q": "What will probably happen if a student brings a bike with a broken wheel?",
+          "opts": [
+            "The volunteers will suggest a place that can fix it.",
+            "The volunteers will repair it for a small fee.",
+            "The student will be asked to make an appointment.",
+            "The student will be asked to leave the bike overnight."
+          ],
+          "skill": "inference",
+          "why": "A broken wheel is a 'bigger repair', which the volunteers cannot do, 'but we can tell you where to go'. Fees, appointments and leaving the bike are not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "sports and fitness",
+      "title": "Subject: Your gym membership ends soon",
+      "body": "From: Campus Fitness\nTo: Sam Rivera\n\nDear Sam,\n\nYour Campus Fitness membership will end on June 30. If you renew before June 15, you will pay $60 for the summer instead of the regular price of $75.\n\nYou can renew at the front desk or on our website. Please note that the pool will be closed for cleaning from July 1 to July 7. All other areas will stay open.\n\nSee you at the gym!\nThe Campus Fitness Team",
+      "questions": [
+        {
+          "q": "Why did Campus Fitness send this email?",
+          "opts": [
+            "To encourage Sam to continue his membership",
+            "To tell Sam that the gym is raising its prices",
+            "To inform Sam that his payment was late",
+            "To invite Sam to try the swimming pool"
+          ],
+          "skill": "purpose",
+          "why": "The email says the membership 'will end on June 30' and explains how and when to renew, with a discount for renewing early."
+        },
+        {
+          "q": "How can Sam pay less for the summer?",
+          "opts": [
+            "By renewing in the first half of June",
+            "By renewing on the website instead of at the desk",
+            "By choosing a membership without the pool",
+            "By waiting until after July 7"
+          ],
+          "skill": "detail",
+          "why": "Renewing 'before June 15' costs $60 instead of $75. The price is the same online or at the desk, and no pool-free option is offered."
+        },
+        {
+          "q": "What will happen in the first week of July?",
+          "opts": [
+            "Members will not be able to swim.",
+            "The whole gym will be closed.",
+            "The front desk will move to a new place.",
+            "Summer memberships will go on sale."
+          ],
+          "skill": "detail",
+          "why": "The pool 'will be closed for cleaning from July 1 to July 7', while 'all other areas will stay open'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "geology",
+      "text": "The surface of the Earth is broken into enormous plates of rock. These plates [float] on a hotter, softer [layer] beneath them and [move] only a few centimeters [each] year. Where two plates [collide], the crust may fold [upward] and create mountain [ranges]. Where they [separate], molten rock rises to [fill] the gap. Most earthquakes and volcanoes [occur] along these boundaries, which explains why they are concentrated in narrow zones.",
+      "why": [
+        "Plural verb for 'these plates'; solid plates float on softer material.",
+        "Noun after the adjectives 'hotter, softer'; the Earth is made of layers.",
+        "Second verb joined by 'and' to 'float'; plates move a few centimeters.",
+        "'Each year' — a rate per year.",
+        "Verb for 'two plates'; mountains form where plates crash together.",
+        "Direction in which the crust folds to make mountains.",
+        "Collocation 'mountain ranges'.",
+        "Verb contrasting with 'collide': plates moving apart leave a gap.",
+        "'Rises to' + base verb; molten rock fills the gap.",
+        "Plural verb for 'earthquakes and volcanoes'; a formal word for 'happen'."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "evolutionary biology",
+      "title": "Borrowed Warnings",
+      "text": "Many poisonous animals advertise their danger. The bright bands of a coral snake or the yellow and black stripes of a wasp tell predators that an attack would be a mistake. A bird that has once been stung is unlikely to try again, so both predator and prey benefit from the signal.\n\nSome harmless species take advantage of this arrangement. Hoverflies, for example, cannot sting, yet their striped bodies closely resemble those of wasps. Biologists call this Batesian mimicry, after the nineteenth-century naturalist Henry Bates, who first described it in Amazonian butterflies. The mimic gains protection without paying the cost of producing poison.\n\nThe strategy has a limit, however. It works only while predators continue to associate the pattern with a bad experience. If mimics become too numerous compared with the dangerous species they copy, a young bird is more likely to meet a harmless insect first and learn the wrong lesson. The warning then loses its value for everyone, including the truly dangerous model. For this reason, successful mimics tend to remain less common than the animals they imitate.",
+      "questions": [
+        {
+          "q": "What is the passage mainly about?",
+          "opts": [
+            "How harmless animals gain safety by copying dangerous ones, and what restricts this strategy",
+            "How predators learn to tell poisonous insects apart from harmless ones",
+            "Why poisonous animals are usually more colorful than other animals",
+            "How a nineteenth-century naturalist discovered new butterfly species"
+          ],
+          "skill": "main_idea",
+          "why": "Paragraph 1 sets up warning signals, paragraph 2 explains mimicry by harmless species, and paragraph 3 explains its limit. Bates is mentioned only briefly, and the passage does not say predators can tell mimics apart."
+        },
+        {
+          "q": "According to the passage, what advantage does a hoverfly have compared with a wasp?",
+          "opts": [
+            "It is protected without having to make poison.",
+            "It is able to fly faster than its predators.",
+            "It can sting without being harmed itself.",
+            "It is avoided by wasps as well as by birds."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 2: 'The mimic gains protection without paying the cost of producing poison.' Hoverflies cannot sting, and speed is not mentioned."
+        },
+        {
+          "q": "The word \"resemble\" in the passage is closest in meaning to",
+          "opts": [
+            "look like",
+            "live near",
+            "compete with",
+            "hide from"
+          ],
+          "skill": "vocabulary",
+          "why": "Hoverflies' striped bodies resemble — look like — those of wasps, which is why predators confuse them."
+        },
+        {
+          "q": "Why does the author mention \"a young bird\" in the third paragraph?",
+          "opts": [
+            "To show how the warning signal could stop working",
+            "To explain why young birds are the main predators of wasps",
+            "To argue that birds learn more quickly than other predators",
+            "To give an example of an animal that imitates others"
+          ],
+          "skill": "function",
+          "why": "The young bird illustrates the limit: if it meets a harmless mimic first, it learns that the pattern is safe, and the warning 'loses its value'."
+        },
+        {
+          "q": "What would most likely happen in a region where hoverflies became far more common than wasps?",
+          "opts": [
+            "Birds would attack striped insects more often.",
+            "Wasps would gradually lose their stripes.",
+            "Hoverflies would begin to produce poison.",
+            "Birds would stop eating insects of any kind."
+          ],
+          "skill": "inference",
+          "why": "If mimics outnumber the model, predators learn 'the wrong lesson' — that stripes are safe — so attacks on striped insects, including wasps, would increase. The passage does not suggest changes in the insects' bodies."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are volunteering at a beach clean-up. Listen to the team leader and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Grab a bag and some gloves.",
+      "Please stay away from the cliffs.",
+      "If you find anything sharp, call me over straight away.",
+      "Put plastic in the blue bags and glass in the green ones.",
+      "Anyone who's working near the rocks needs to keep an eye on the tide.",
+      "Fishing line is really dangerous for seabirds, so pick up every piece you can find.",
+      "When we've finished, we'll weigh everything we've collected and send the results to the city council."
+    ]
+  },
+  "interview": {
+    "topic": "Money and saving",
+    "voice": "uk_f1",
+    "intro": "Hello, and thanks for agreeing to take part. Our team is studying how young people handle their money, so I'd like to ask you a few questions about spending and saving.",
+    "questions": [
+      {
+        "q": "To start with, could you tell me how you usually keep track of the money you spend in a typical week?",
+        "function": "personal experience",
+        "model": "Honestly, I keep it quite simple. I use the banking app on my phone, because it shows every payment I make with my card. Every Sunday evening, I look through the list and check how much I spent on food, transport and going out. If I spent too much, I try to cook at home more the next week. I also keep a small amount of cash for emergencies, but I don't use it much. This system isn't perfect, but it helps me notice where my money goes, and it only takes about ten minutes a week.",
+        "stronger": "I'm not someone who writes everything down in a notebook, but I do have a routine. Almost all my payments go through my card, so every Sunday evening I open my banking app and scroll through the week. The app sorts things into categories, which is handy, and I can see straight away if, say, takeaway coffees have crept up again. When that happens, I set myself a small rule for the next week, like bringing a flask from home. It's a pretty light-touch system, maybe ten minutes a week, but it means I'm rarely surprised at the end of the month, and that's really the whole point for me.",
+        "tips": [
+          "Describe a real routine: when you check, what tool you use and what you look for.",
+          "Add one specific example of a change you make after checking.",
+          "Finish by saying why the habit works for you."
+        ]
+      },
+      {
+        "q": "When you have a bit of extra money, do you prefer to save it or to spend it on something you enjoy? Why?",
+        "function": "preference",
+        "model": "I usually prefer to save it. When I have extra money, for example from a birthday or extra hours at work, I put most of it into my savings account. The main reason is that it makes me feel safe. Last year my laptop broke just before exams, and because I had savings, I could buy a new one immediately. However, I don't save everything. I usually keep a small part to spend on something fun, like a concert ticket or a meal with friends. So I'd say I save most of it, but I still enjoy a little.",
+        "stronger": "I'd say I'm mostly a saver, though not an extreme one. My rule of thumb is that about three quarters of any unexpected money goes straight into savings, and the rest I'm allowed to enjoy. What convinced me was an experience last year: my laptop died the week before my exams, and because I had something put aside, I could replace it the same day instead of panicking. That feeling of security is worth more to me than most things I could buy. At the same time, saving every penny would make life pretty joyless, so treating myself to a concert or a nice dinner now and then keeps me motivated to stick to the plan.",
+        "tips": [
+          "State your preference in the first sentence.",
+          "Support it with one short personal story that shows the benefit.",
+          "Show balance by mentioning when you do spend, then return to your main preference."
+        ]
+      },
+      {
+        "q": "A lot of young adults say nobody ever taught them how to budget. In your opinion, should managing money be a required subject in secondary school?",
+        "function": "opinion",
+        "model": "Yes, I think it should be required. Many students leave school without knowing how to make a budget, how interest works or why credit cards can be dangerous. Then they have to learn these things through mistakes, which can be expensive. Some people say parents should teach this, and that is a good idea, but not every family talks about money at home. If it is a school subject, every student gets the same basic knowledge. It doesn't need to be a big course. A few practical lessons each year, with real examples, would make a big difference.",
+        "stronger": "I'm strongly in favour of it. At the moment, a lot of people only learn how interest or credit cards work after they've already made an expensive mistake, which seems like the worst possible way to learn. You could argue that families should handle this, and ideally they would, but money is still a bit of a taboo topic in many homes, and some parents aren't confident about it themselves. Making it part of the school curriculum is the only way to guarantee that everyone gets the basics. And I don't mean a dry theory course. Something hands-on, like planning a monthly budget for a first apartment, would stick with students far better than memorising definitions.",
+        "tips": [
+          "Give a clear yes or no first, then your main reason.",
+          "Mention the obvious alternative (families teaching it) and explain why it is not enough.",
+          "Suggest what the lessons should look like to make your answer concrete."
+        ]
+      },
+      {
+        "q": "In many countries cash is disappearing, and people pay with phones and cards instead. How do you think this change might affect the way people spend and save in the future?",
+        "function": "prediction",
+        "model": "I think it will probably make people spend more, at least at first. When you pay with cash, you can see the money leaving your hand, so you notice it. With a phone, paying is so fast and easy that it doesn't feel like real money. On the other hand, digital payments also create a record of everything we buy. In the future, I think apps will use this information to warn people when they are spending too much or to save small amounts automatically. So in the long run, the change could actually help people save, if they use these tools.",
+        "stronger": "I suspect the short-term effect will be more spending. There's something about handing over physical notes that makes you feel the cost, whereas tapping a phone is almost weightless; it doesn't register as real money in the same way. But I think the long-term picture could be more positive. Every digital payment leaves a record, and apps are already getting better at turning that data into useful nudges, like warning you that you've spent twice your usual amount on food, or rounding up each purchase and saving the difference. So whether the cashless world makes us better or worse with money will depend less on the technology itself and more on whether people actually switch those tools on.",
+        "tips": [
+          "This is a prediction: use language like 'I suspect', 'probably' and 'in the long run'.",
+          "Consider both a negative and a positive effect before reaching a conclusion.",
+          "Give one specific example of how technology could change behaviour."
+        ]
+      }
+    ]
+  }
+}

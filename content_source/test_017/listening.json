@@ -1,0 +1,801 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "family events",
+      "text": "Weren't you supposed to be at your sister's graduation this weekend?",
+      "opts": ["It got pushed back to next month, actually.", "Yes, I graduated from there two years ago, actually.", "She's supposed to phone me tonight.", "No, it was a really long weekend."],
+      "skill": "inference",
+      "why": "The speaker is surprised to see the listener and wants to know why they are not at the graduation. Explaining that it was postponed answers the real question; the other replies pick up 'graduation', 'supposed to' and 'weekend'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "laboratory",
+      "text": "I've read this paragraph five times, and it still isn't sinking in.",
+      "opts": ["Want me to have a go at explaining it?", "The sink in the lab is blocked again, I'm afraid.", "It's paragraph five, on page two.", "I wrote five paragraphs last night."],
+      "skill": "inference",
+      "why": "'It isn't sinking in' means the speaker cannot understand it. Offering to explain responds to that problem; the other replies play on 'sink', 'paragraph' and 'five'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus facilities",
+      "text": "Is it just me, or is the projector really blurry today?",
+      "opts": ["It's not just you. I can barely read the slides.", "It's just me today. The others are away.", "The project is due next week, I believe.", "Yes, I watched a film last night."],
+      "skill": "inference",
+      "why": "'Is it just me, or...?' invites agreement. The fitting reply agrees and adds that the slides are hard to read. The others take 'just me' literally, confuse 'projector' with 'project', or change the subject."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "coursework",
+      "text": "Do you mind if I record today's seminar on my phone?",
+      "opts": ["Not at all, as long as it's just for you.", "Yes, my phone's fully charged and ready, thanks.", "I don't mind seminars in the morning.", "Today's seminar is in Room Nine."],
+      "skill": "purpose",
+      "why": "'Do you mind if...?' asks permission, and 'Not at all' grants it with a reasonable condition. The other replies respond to 'phone', 'seminar' and 'today' rather than the request."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "campus facilities",
+      "text": "The coffee machine on the third floor has finally been fixed.",
+      "opts": ["Great, that saves me a trip downstairs.", "I'll come and repair it this afternoon.", "The third floor is closed for cleaning.", "It was fixed to the wall with screws."],
+      "skill": "inference",
+      "why": "The speaker shares good news. The natural reply welcomes it and explains why it helps. The machine is already repaired, and 'fixed to the wall' misuses the word 'fixed'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "administration",
+      "text": "You'll need to get your form signed by the head of department first.",
+      "opts": ["Do you know where her office is?", "I signed up for the course already.", "Yes, the form was very long indeed.", "The department's first meeting is Monday."],
+      "skill": "purpose",
+      "why": "The speaker gives an instruction. Asking where to find the head of department is a practical follow-up. The other replies echo 'signed', 'form' and 'first'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "course selection",
+      "text": "I'm thinking of dropping the advanced seminar.",
+      "opts": ["Really? I thought you were enjoying it.", "Be careful not to drop anything heavy on your feet.", "The seminar room is in the basement.", "I think it's advanced enough already."],
+      "skill": "inference",
+      "why": "To 'drop' a course is to stop taking it. Expressing surprise is a natural response to this news; the other replies use 'drop', 'seminar' and 'advanced' in unrelated ways."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "job search",
+      "text": "So, did the interview go as badly as you feared?",
+      "opts": ["Not at all. They want a second interview.", "It's going to be held next Monday morning.", "I went by train, so the trip was quick.", "Yes, I feel exactly the same way about it."],
+      "skill": "inference",
+      "why": "The question assumes the interview is over and asks how it went. 'Not at all' rejects the fear and gives good news. The interview cannot be next Monday, and the trip is not what was asked about."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "making plans",
+      "text": "Let's grab some lunch after class. My treat.",
+      "opts": ["That's kind of you. I'll get the next one.", "No, the class is actually right after lunch today.", "I grabbed it before it hit the floor.", "I treated myself to a new jacket."],
+      "skill": "purpose",
+      "why": "'My treat' means the speaker will pay. A grateful acceptance with an offer to pay next time fits. The other replies misuse 'grab' and 'treat' or confuse the timing."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "everyday requests",
+      "text": "I don't suppose you've got a spare pen I could use?",
+      "opts": ["Here, keep it. I've got plenty.", "Yes, I suppose I could do that.", "I spent the whole day in the library.", "It's in the spare room upstairs."],
+      "skill": "purpose",
+      "why": "'I don't suppose you've got...?' is a polite, indirect request. Handing over a pen meets it. The other replies echo 'suppose', 'spare' and the sound of 'pen' in 'spent'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "They've closed the main bridge for repairs, so all the buses are taking the long way round.",
+      "opts": ["Then we'd better leave a bit earlier.", "I closed it behind me, don't worry.", "The repairs to my bike cost a fortune.", "Yes, I took a bus there once."],
+      "skill": "inference",
+      "why": "The speaker means the journey will take longer. Planning to leave earlier is the sensible reaction. The others echo 'closed', 'repairs' and 'buses' without responding to the problem."
+    },
+    {
+      "type": "conversation", "topic": "social life",
+      "context": "Listen to a conversation between two students at a bus stop.",
+      "turns": [
+        { "voice": "au_f1", "text": "Jonah! Heading home already? I'm off to the language exchange at the Corner Cafe tonight. Why don't you come?" },
+        { "voice": "us_m2", "text": "Thanks, but my Spanish is pretty rusty. I'd just sit there not understanding a thing." },
+        { "voice": "au_f1", "text": "That's kind of the point. You're paired with someone who speaks Spanish and wants to practice English. Half the time you're speaking English anyway." },
+        { "voice": "us_m2", "text": "Hmm, I don't know. I've got a quiz on Friday." },
+        { "voice": "au_f1", "text": "It only runs from six to seven. You'd be home by half past." },
+        { "voice": "us_m2", "text": "And it's free?" },
+        { "voice": "au_f1", "text": "Totally. You just buy a drink. Besides, your quiz is for Spanish, isn't it?" },
+        { "voice": "us_m2", "text": "Okay, fair point. That's actually not a bad way to study." },
+        { "voice": "au_f1", "text": "Exactly. And the number nine stops right outside." },
+        { "voice": "us_m2", "text": "Alright, you've talked me into it. But if I'm totally lost, I'm leaving early." }
+      ],
+      "questions": [
+        {
+          "q": "Why is the man unwilling to go at first?",
+          "opts": [
+            "He doubts that his Spanish is good enough.",
+            "He thinks the event will finish too late.",
+            "He does not want to pay to get in.",
+            "He has already arranged to meet someone."
+          ],
+          "skill": "detail",
+          "why": "He says his Spanish is 'pretty rusty' and he would not understand anything. The event ends at seven and is free, and he has no other plans."
+        },
+        {
+          "q": "Why does the woman point out that the man's quiz is for Spanish?",
+          "opts": [
+            "To show that the evening could help him prepare",
+            "To suggest he should study at home instead",
+            "To find out whether he has studied enough",
+            "To remind him that the quiz is on Friday"
+          ],
+          "skill": "function",
+          "why": "She turns his reason for staying home into a reason to go: practicing Spanish is useful for a Spanish quiz. He agrees that it is 'not a bad way to study'."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "housing",
+      "context": "Listen to a conversation between a tenant and his landlord.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, Fiona. Just to let you know, I'm planning to stay another year. I'll drop off the renewal form sometime next month." },
+        { "voice": "uk_f1", "text": "Oh, I'm glad you're staying, Rahul. But next month might be too late." },
+        { "voice": "us_m1", "text": "Really? My lease doesn't end until the end of June." },
+        { "voice": "uk_f1", "text": "That's right, but the lease says you have to give me sixty days' notice either way. So I need the form by the first of May." },
+        { "voice": "us_m1", "text": "The first of May? That's this Friday." },
+        { "voice": "uk_f1", "text": "I'm afraid so. If I haven't heard by then, I'm allowed to start advertising the flat." },
+        { "voice": "us_m1", "text": "I had no idea. I must have skimmed that part. I'll fill it in tonight." },
+        { "voice": "uk_f1", "text": "Lovely. Just slip it under my door. And the rent's staying the same this year." },
+        { "voice": "us_m1", "text": "That's a relief. Thanks for the heads-up." }
+      ],
+      "questions": [
+        {
+          "q": "What does the man find out during the conversation?",
+          "opts": [
+            "His form is due much sooner than he believed.",
+            "His lease actually ends at the end of May.",
+            "His rent will rise when he renews the lease.",
+            "He has to give notice in person, not in writing."
+          ],
+          "skill": "detail",
+          "why": "He planned to hand in the form next month, but sixty days' notice means it is due on the first of May, 'this Friday'. The lease ends in June, and the rent is unchanged."
+        },
+        {
+          "q": "What may the landlord do if the form has not arrived by Friday?",
+          "opts": [
+            "Begin looking for someone else to rent the flat",
+            "Raise the rent for the following year",
+            "End the man's current lease straight away",
+            "Charge the man a fee for being late"
+          ],
+          "skill": "detail",
+          "why": "She says, 'I'm allowed to start advertising the flat', meaning she can look for a new tenant. She says the rent is staying the same."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "printing services",
+      "context": "Listen to a conversation between a student and an employee at a print shop.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. I picked up this poster about an hour ago, but there are pale stripes running across the whole thing. I didn't notice until I unrolled it." },
+        { "voice": "au_m1", "text": "Oh, I see what you mean. I'm really sorry about that. It looks like one of the ink heads was clogged." },
+        { "voice": "us_f1", "text": "I'm presenting it at a conference at two o'clock, so I'm kind of panicking." },
+        { "voice": "au_m1", "text": "Totally understandable. Let me clean the printer and run it again right now. It'll take about twenty minutes." },
+        { "voice": "us_f1", "text": "Do I have to pay for it again?" },
+        { "voice": "au_m1", "text": "No, of course not. That one's on us. And this time I'll check it before I roll it up." },
+        { "voice": "us_f1", "text": "Thank you. Should I wait here?" },
+        { "voice": "au_m1", "text": "Feel free to grab a coffee next door. I'll text you the moment it's ready." },
+        { "voice": "us_f1", "text": "Perfect. My number's on the order." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's problem?",
+          "opts": [
+            "Her poster has a printing fault on it.",
+            "Her poster was printed at the wrong size.",
+            "Her order was given to another customer.",
+            "The shop cannot finish her order today."
+          ],
+          "skill": "main_idea",
+          "why": "She complains that 'there are pale stripes running across the whole thing', which the employee blames on a clogged ink head."
+        },
+        {
+          "q": "What does the employee offer to do?",
+          "opts": [
+            "Reprint the poster for free and contact her",
+            "Refund her so she can print it somewhere else",
+            "Take the poster to the conference by two",
+            "Print a smaller copy while the printer is fixed"
+          ],
+          "skill": "detail",
+          "why": "He will run the poster again, says 'That one's on us', and promises to text her when it is ready. No refund or delivery is offered."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "air travel",
+      "context": "Listen to an announcement at an airport gate.",
+      "voice": "us_f2",
+      "text": "Good afternoon. This is an announcement for passengers on Pacific Coast Airlines flight two eighty-one to Vancouver. Because of a technical issue with a cargo door on the original aircraft, we'll be using a different plane this afternoon. That aircraft is parked at gate fourteen, so please make your way there now. It's at the far end of this terminal, about a ten-minute walk. Boarding will begin at five fifteen, forty minutes later than planned, although we hope to make up some of that time in the air. Passengers who requested a wheelchair should speak to the staff here at gate nine, and we'll take you over by cart.",
+      "questions": [
+        {
+          "q": "Why has the departure gate changed?",
+          "opts": [
+            "The flight will use a replacement aircraft.",
+            "Gate nine is needed for an earlier flight.",
+            "Part of the terminal is under repair.",
+            "The first plane has too few seats."
+          ],
+          "skill": "detail",
+          "why": "A cargo door problem means 'we'll be using a different plane', and that plane is parked at gate fourteen. The terminal and seating are not mentioned."
+        },
+        {
+          "q": "What should passengers who need a wheelchair do?",
+          "opts": [
+            "Stay and speak to staff at the current gate",
+            "Walk to gate fourteen as soon as they can",
+            "Board the aircraft before five fifteen",
+            "Call the airline to reserve a cart"
+          ],
+          "skill": "detail",
+          "why": "They 'should speak to the staff here at gate nine', who will take them to the new gate by cart."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "examinations",
+      "context": "Listen to an announcement made before an exam.",
+      "voice": "uk_m1",
+      "text": "Good morning, everyone. Before we begin, a quick word about timing. The clock on the back wall has stopped, and unfortunately the projector we normally use to display the time isn't working either. So instead, I'll write the time remaining on the whiteboard at the front every fifteen minutes, and I'll give a spoken warning when there are ten minutes left. Please don't use your phones to check the time. They must stay switched off in your bags under your desks. If you have an ordinary wristwatch, you may take it off and place it on the desk in front of you. Smartwatches, however, must go in your bag along with your phone.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To explain how students will keep track of time",
+            "To warn students that the exam will start late",
+            "To ask students to report any broken equipment",
+            "To tell students where they should sit for the exam"
+          ],
+          "skill": "purpose",
+          "why": "Because the clock and projector are not working, the invigilator explains how the time remaining will be shown and which watches may be used. Phones are mentioned only as part of this."
+        },
+        {
+          "q": "What are students allowed to do?",
+          "opts": [
+            "Put an ordinary watch on their desk",
+            "Wear a smartwatch if it is switched off",
+            "Look at their phones when warned",
+            "Leave a silent phone on the desk"
+          ],
+          "skill": "detail",
+          "why": "An 'ordinary wristwatch' may be placed on the desk. Smartwatches must go in the bag, and phones must stay switched off."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "recreation",
+      "context": "Listen to an announcement at a campus swimming pool.",
+      "voice": "au_f1",
+      "text": "Hi, everyone, sorry to interrupt your swim. Just a reminder for anyone in the early-morning lap swim group. Places for next term have to be renewed by this Friday at five p.m. You can do that at the front desk or on the recreation website, and it's the same price as this term. Any places that haven't been renewed by then will be offered to people on the waiting list, and at the moment there are more than forty names on it. So if you miss the deadline, realistically, you won't get back in until the summer. Okay, that's all. Enjoy the rest of your swim, and please remember, no diving in the shallow end.",
+      "questions": [
+        {
+          "q": "What is the lifeguard mainly reminding swimmers about?",
+          "opts": [
+            "A deadline for keeping their places in a group",
+            "An increase in the price of lap swimming",
+            "A new rule about diving into the pool",
+            "A waiting list for a summer program"
+          ],
+          "skill": "main_idea",
+          "why": "The reminder is that places in the early-morning group 'have to be renewed by this Friday'. The price is unchanged, and the diving rule is only a final comment."
+        },
+        {
+          "q": "What does the lifeguard imply about swimmers who miss the deadline?",
+          "opts": [
+            "They are unlikely to get a place for months.",
+            "They can renew online later for an extra fee.",
+            "They will go to the top of the waiting list.",
+            "They will be moved to an afternoon group."
+          ],
+          "skill": "inference",
+          "why": "Places will go to a waiting list of more than forty people, so 'you won't get back in until the summer'. No late fee or alternative group is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "chemistry", "title": "Why Salt Melts Ice",
+      "context": "Listen to part of a talk in a chemistry class.",
+      "voice": "us_m2",
+      "text": "Okay, so it's that time of year when the trucks are out spreading salt on the roads. But have you ever stopped to ask why salt melts ice? It's not because salt is warm, obviously, and it isn't a reaction that gives off a lot of heat. What's going on is more subtle. Picture the surface of a piece of ice at exactly zero degrees Celsius. Even there, there's a thin film of liquid water. And at that temperature, two things are happening at the same rate. Water molecules are breaking free of the ice, and other molecules are rejoining it. It's a balance. Now sprinkle on some salt. The salt dissolves in that film and splits into ions, and those ions get in the way. They make it harder for water molecules to lock back into the crystal. Molecules are still leaving the ice, though, so the balance tips toward melting. Here's the interesting part. What matters is how many particles are dissolved, not what they are. In principle, sugar would work too, just far less efficiently. That's why some cities switch to calcium chloride on really cold days. Each unit splits into three ions instead of two. And that matters, because once you get below about minus ten degrees, ordinary rock salt works so slowly that it's, well, not much use at all.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How dissolved salt upsets a balance at the surface of ice",
+            "Why many cities have stopped putting rock salt on roads",
+            "How salt produces heat when it comes into contact with ice",
+            "Why every piece of ice is covered by a thin film of water"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that molecules leave and rejoin ice at equal rates and that dissolved ions slow the rejoining, so melting wins. He says salt does not work by producing heat."
+        },
+        {
+          "q": "According to the professor, what do the ions from the salt do?",
+          "opts": [
+            "They make it harder for water to rejoin the ice.",
+            "They break the crystals of ice apart directly.",
+            "They raise the temperature of the liquid film.",
+            "They help molecules leave the ice more quickly."
+          ],
+          "skill": "detail",
+          "why": "The ions 'make it harder for water molecules to lock back into the crystal', while molecules keep leaving at the same rate."
+        },
+        {
+          "q": "Why does the professor mention sugar?",
+          "opts": [
+            "To stress that the number of particles counts, not their type",
+            "To suggest a cheaper alternative to salt for winter roads",
+            "To show that only salts are able to lower the melting point",
+            "To explain why calcium chloride is too expensive for cities"
+          ],
+          "skill": "function",
+          "why": "Right after saying 'What matters is how many particles are dissolved, not what they are', he notes that sugar would work too, only less efficiently."
+        },
+        {
+          "q": "What can be inferred about calcium chloride?",
+          "opts": [
+            "It can still be useful when rock salt barely works.",
+            "It dissolves into fewer particles than rock salt does.",
+            "It is spread by most cities throughout the winter.",
+            "It works only when the ice is at exactly zero degrees."
+          ],
+          "skill": "inference",
+          "why": "It splits into three ions instead of two and is used 'on really cold days', below the point where rock salt is 'not much use at all'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "biology", "title": "Why Zebras Have Stripes",
+      "context": "Listen to part of a talk in a biology class.",
+      "voice": "uk_f1",
+      "text": "Right, so let's tackle one of biology's favourite puzzles. Why do zebras have stripes? Over the years, people have proposed, oh, at least half a dozen explanations. One popular idea was camouflage. But think about it. On open grassland, a black and white animal is hardly invisible, and lions, which hunt mostly at dusk and at night, probably can't make out the stripes from very far away anyway. Another idea is that the stripes help zebras stay cool. The evidence for that has been, let's say, mixed. The explanation with the strongest support at the moment is a bit surprising: flies. Africa has a lot of biting flies, and some of them carry serious diseases. Zebras, it turns out, get bitten far less than you'd expect. In one study, researchers put striped coats on horses and filmed the flies around them. The flies approached the striped horses just as often as the plain ones, but they failed to slow down properly and land. They'd sort of bump into the coat or fly straight past. So the stripes seem to interfere with the way flies judge their landing. Now, I should add a word of caution. That doesn't mean stripes evolved for one reason only. Several pressures may have worked together. But if I had to bet, I'd bet on the flies.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Competing explanations for zebra stripes and the best supported one",
+            "How lions manage to hunt zebras on the open African grassland",
+            "Why biting flies spread diseases among horses and zebras",
+            "How zebras manage to stay cool in the heat of the day"
+          ],
+          "skill": "main_idea",
+          "why": "The professor reviews camouflage and cooling, then presents the fly explanation as the one with 'the strongest support at the moment'. Lions and cooling are only parts of the discussion."
+        },
+        {
+          "q": "Why does the professor doubt the camouflage explanation?",
+          "opts": [
+            "Zebras are easy to spot, and lions may not see stripes from afar.",
+            "Zebras live mainly in thick forest rather than on grassland.",
+            "Lions hunt only in the middle of the day, when it is bright.",
+            "Stripes make zebras look much larger than they really are."
+          ],
+          "skill": "detail",
+          "why": "She says a black and white animal on grassland 'is hardly invisible' and that lions 'probably can't make out the stripes from very far away'. Lions hunt mostly at dusk and at night."
+        },
+        {
+          "q": "What happened in the study with the horses?",
+          "opts": [
+            "Flies had trouble landing on the striped coats.",
+            "Flies stayed well away from the striped horses.",
+            "Flies landed more often on the striped horses.",
+            "Flies were drawn to the plain horses' smell."
+          ],
+          "skill": "detail",
+          "why": "The flies approached the striped horses as often as the plain ones 'but they failed to slow down properly and land'."
+        },
+        {
+          "q": "What is the professor's attitude toward the fly explanation?",
+          "opts": [
+            "She favors it but thinks other factors may also be involved.",
+            "She believes it has now been proved beyond any doubt.",
+            "She finds it less convincing than the cooling explanation.",
+            "She thinks it applies to horses but not to zebras."
+          ],
+          "skill": "attitude",
+          "why": "She would 'bet on the flies' but adds a caution that stripes may not have evolved 'for one reason only' and that several pressures may have worked together."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "entertainment",
+      "text": "Where's the best place to buy fresh fruit around here?",
+      "opts": ["There's a market behind the station.", "It's about two dollars a kilo.", "I usually have an apple at lunch.", "Yes, it's very fresh today."],
+      "skill": "purpose",
+      "why": "'Where...?' asks for a place, and only the market reply gives one. The others give a price, talk about the listener's own habits, or answer a yes/no question."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "everyday requests",
+      "text": "Would you like me to help you set up the chairs?",
+      "opts": ["Thanks. Could you start with the back row?", "No, thanks. I really don't like chairs very much.", "I set my alarm for six.", "They came from the hall next door."],
+      "skill": "purpose",
+      "why": "The speaker is offering help. Thanking them and saying where to start accepts the offer. 'Would you like me to' is an offer, not a question about likes, and the others echo 'set up' and 'chairs'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "shopping",
+      "text": "How late is the bakery on King Street open tonight?",
+      "opts": ["Until seven, I think.", "It's right next to the bank.", "The bread there is lovely.", "Yes, I was late tonight."],
+      "skill": "purpose",
+      "why": "'How late...?' asks for a closing time. Only 'Until seven' gives one. The others give a place, comment on the bread, or misuse 'late'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "classes",
+      "text": "Sorry to keep you waiting. My last class ran over.",
+      "opts": ["No problem. I've only just got here myself.", "I ran all the way here as well, you know.", "My next class is at four.", "I'll keep it for you, then."],
+      "skill": "purpose",
+      "why": "The speaker is apologizing. The polite reply accepts the apology and reassures them. The other replies pick up 'ran', 'class' and 'keep'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "coursework",
+      "text": "Did you manage to print the handout for tomorrow's class?",
+      "opts": ["Not yet. The library printer was broken.", "I'll manage on my own, thanks.", "Tomorrow's class starts at nine.", "I handed it in last week."],
+      "skill": "purpose",
+      "why": "The question is whether the handout has been printed. 'Not yet' answers it and gives a reason. The others echo 'manage', 'class' and 'hand' without answering."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "shopping",
+      "text": "Can I pay by card here?",
+      "opts": ["Of course. Just tap it on the reader.", "I'll pay you back as soon as I get paid next week.", "The card is on the kitchen table.", "Yes, I play cards on Fridays."],
+      "skill": "purpose",
+      "why": "The customer asks whether card payment is accepted. The shop assistant says yes and explains how. The others misuse 'pay' and 'card'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "technology",
+      "text": "My laptop won't turn on this morning.",
+      "opts": ["Have you tried charging it?", "Turn left at the next corner.", "I'll turn the essay in later.", "It's on the desk by the window."],
+      "skill": "inference",
+      "why": "The speaker has a problem. Suggesting a possible solution is the helpful reply. The others use 'turn' in different senses or say where something is."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "Which bus goes to the airport from here?",
+      "opts": ["The number twelve, from across the street.", "It takes about an hour to get there, I think.", "I flew there last summer.", "The airport is always busy."],
+      "skill": "purpose",
+      "why": "'Which bus...?' asks for a particular bus, and only the reply naming the number twelve answers it. The others give a time or talk about the airport."
+    },
+    {
+      "type": "conversation", "topic": "cafeteria",
+      "context": "Listen to a conversation between a student and a cafeteria manager.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, are you the manager? I'm new here, and I'm not sure what to get. What would you recommend?" },
+        { "voice": "us_m2", "text": "Sure. Do you eat meat, or are you vegetarian?" },
+        { "voice": "us_f2", "text": "Vegetarian. And I don't want to spend more than about eight dollars." },
+        { "voice": "us_m2", "text": "Then the soup and bread deal is great. It's six dollars, and the lentil soup is really popular." },
+        { "voice": "us_f2", "text": "Sounds good. Is it filling, though? I have classes all afternoon." },
+        { "voice": "us_m2", "text": "Hmm, maybe not. In that case, try the rice bowl with beans and vegetables. It's seven fifty." },
+        { "voice": "us_f2", "text": "Perfect. Where do I get it?" },
+        { "voice": "us_m2", "text": "At the counter on the left. And next time, you can order ahead on our app to skip the line." },
+        { "voice": "us_f2", "text": "Great, I'll download it tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the manager change his recommendation?",
+          "opts": [
+            "The woman needs a meal that will keep her full.",
+            "The lentil soup has already sold out today.",
+            "The woman says she does not like lentils.",
+            "The soup and bread cost more than eight dollars."
+          ],
+          "skill": "detail",
+          "why": "She asks if the soup is filling because she has classes all afternoon, and he says 'maybe not' before suggesting the rice bowl."
+        },
+        {
+          "q": "What can students do with the cafeteria's app?",
+          "opts": [
+            "Order their food before they arrive",
+            "Pay less for vegetarian meals",
+            "See which soups are most popular",
+            "Find out exactly where each of the food counters is"
+          ],
+          "skill": "detail",
+          "why": "The manager says students can 'order ahead on our app to skip the line'."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "museum visit",
+      "context": "Listen to a conversation between a student and a museum guide.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi, I'd like to see the new ocean exhibit. Is there a tour?" },
+        { "voice": "au_f1", "text": "There is. A guided tour starts in ten minutes. It's free, and our guides are great, but it lasts about an hour and a half." },
+        { "voice": "us_m1", "text": "Oh, that's a bit long. I have to meet a friend at three." },
+        { "voice": "au_f1", "text": "Then you might prefer an audio guide. It costs five dollars, but you can go at your own speed and skip anything you like." },
+        { "voice": "us_m1", "text": "Does the audio guide cover the whole exhibit?" },
+        { "voice": "au_f1", "text": "Yes, every room. The only thing you'd miss is the chance to ask questions." },
+        { "voice": "us_m1", "text": "That's fine. I'll take the audio guide." },
+        { "voice": "au_f1", "text": "Great. Could you leave your student card with us until you bring it back?" },
+        { "voice": "us_m1", "text": "No problem. Here you are." }
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't the man join the guided tour?",
+          "opts": [
+            "It would take longer than the time he has.",
+            "It costs more than he wants to spend.",
+            "There are no places left on it today.",
+            "It does not visit every room."
+          ],
+          "skill": "detail",
+          "why": "The tour lasts an hour and a half, and he has to meet a friend at three. The tour is free, and it is the audio guide that costs money."
+        },
+        {
+          "q": "According to the guide, what is an advantage of the guided tour?",
+          "opts": [
+            "Visitors can ask questions as they go.",
+            "Visitors can skip rooms they do not like.",
+            "It leaves every ten minutes all day.",
+            "It comes with a free audio guide."
+          ],
+          "skill": "detail",
+          "why": "With the audio guide, 'the only thing you'd miss is the chance to ask questions', so being able to ask questions is the tour's advantage."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports center",
+      "context": "Listen to an announcement in a campus gym.",
+      "voice": "us_m1",
+      "text": "Hello, everyone. This is an announcement about tonight's beginners' yoga class. The class will still start at six thirty, but it's moving from Studio Two to the main hall on the ground floor. Studio Two is closed today because some water came through the ceiling, and the floor needs time to dry. Unfortunately, the yoga mats are stored in that studio, so please bring your own mat or a large towel tonight. The class should be back in Studio Two by next week. Thank you, and sorry for the trouble.",
+      "questions": [
+        {
+          "q": "Why is the yoga class moving?",
+          "opts": [
+            "Water has got into the usual room.",
+            "Too many people have signed up.",
+            "The main hall has better mats.",
+            "The teacher cannot use the stairs."
+          ],
+          "skill": "detail",
+          "why": "Studio Two is closed 'because some water came through the ceiling, and the floor needs time to dry'."
+        },
+        {
+          "q": "What should people bring to the class tonight?",
+          "opts": [
+            "A mat of their own or a big towel",
+            "A bottle of water to drink",
+            "A ticket bought at the front desk",
+            "Indoor shoes for the main hall"
+          ],
+          "skill": "detail",
+          "why": "The mats are stored in the closed studio, 'so please bring your own mat or a large towel tonight'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "museum visit",
+      "context": "Listen to a tour guide speaking to a group outside a museum.",
+      "voice": "au_m1",
+      "text": "Okay, everyone, before we go in, just one thing. The museum's lift isn't working today, so the only way up to the dinosaur gallery on the second floor is by the stairs. There are about forty steps. If anyone would rather not climb them, that's no problem at all. Just let me know, and the front desk will give you a free ticket to come back another day, once the lift is fixed. We'll start on the ground floor with the ocean room, then go upstairs at about eleven. Please stay close to me, because it gets busy in there.",
+      "questions": [
+        {
+          "q": "What problem does the guide mention?",
+          "opts": [
+            "The lift in the museum is not working.",
+            "The dinosaur gallery is closed today.",
+            "The ocean room is too crowded to enter.",
+            "The group has arrived later than planned."
+          ],
+          "skill": "detail",
+          "why": "The guide says, 'The museum's lift isn't working today', so the second floor can be reached only by the stairs."
+        },
+        {
+          "q": "What can visitors who do not want to climb the stairs do?",
+          "opts": [
+            "Get a free ticket to come back another day",
+            "Wait in the ocean room until eleven",
+            "Use a different lift at the back",
+            "Watch a short film about the dinosaur gallery instead"
+          ],
+          "skill": "detail",
+          "why": "They should tell the guide, and 'the front desk will give you a free ticket to come back another day'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "exams",
+      "text": "I'd take that rumor about the final being cancelled with a pinch of salt.",
+      "opts": ["Fair enough. I'll keep revising, then.", "I'd rather have it without salt, thanks.", "The final was rumored to be quite easy.", "Yes, I took that course last spring."],
+      "skill": "inference",
+      "why": "To take something 'with a pinch of salt' is to doubt it. The speaker is warning that the exam probably will happen, so continuing to study is the sensible reaction."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "housing",
+      "text": "Of all the weeks to have your kitchen redone, you went for exam week.",
+      "opts": ["Tell me about it. I've been living on sandwiches.", "Thanks, I picked the colors myself last month.", "My exams were redone last week.", "The kitchen's on the second floor."],
+      "skill": "inference",
+      "why": "The remark means the timing was as bad as it could be. The fitting reply agrees ruefully and describes the inconvenience. 'Thanks' treats it as a compliment, and the others echo 'redone' and 'kitchen'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "student government",
+      "text": "I'm not sure the committee will go for your proposal as it stands.",
+      "opts": ["Then I'd better make the budget more convincing.", "They're going there on Friday, I believe.", "It's been standing there for weeks.", "I proposed it to them last Tuesday."],
+      "skill": "inference",
+      "why": "To 'go for' something is to accept it, and 'as it stands' means in its present form. Revising the proposal answers the warning; the others misread 'go' and 'stands'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "course selection",
+      "text": "Next time I offer to cook for twelve people, stop me.",
+      "opts": ["Was it that stressful? It all tasted great.", "Sure, I'll invite twelve more next time.", "I stopped by the shop on my way here.", "Twelve o'clock suits me fine."],
+      "skill": "inference",
+      "why": "The speaker is complaining about how hard the evening was, not really giving an instruction. A sympathetic reply with a compliment fits. Inviting more people would do the opposite of what the speaker wants."
+    },
+    {
+      "type": "conversation", "topic": "career planning",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "us_f1", "text": "Thanks for squeezing me in. Remember the internship at Larkspur Design? They emailed this morning. They've scrapped their whole summer program." },
+        { "voice": "uk_m1", "text": "Oh no. Did they say why?" },
+        { "voice": "us_f1", "text": "Something about restructuring. And it's April, so pretty much every other deadline has come and gone. I'm back to square one." },
+        { "voice": "uk_m1", "text": "Not necessarily. Have you looked at the research assistant posts here on campus?" },
+        { "voice": "us_f1", "text": "I assumed those were only for science students." },
+        { "voice": "uk_m1", "text": "Most are, but the School of Architecture wants someone to design the graphics for a public exhibition. That's right up your street." },
+        { "voice": "us_f1", "text": "Is it paid? I was counting on the Larkspur salary for rent." },
+        { "voice": "uk_m1", "text": "It is, though probably a bit less than a private firm. Applications close on Friday, so I wouldn't sit on it." },
+        { "voice": "us_f1", "text": "Okay. I'll update my portfolio tonight and send it off tomorrow." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the student go to see the counselor?",
+          "opts": [
+            "A summer position she was relying on has been cancelled.",
+            "She wants advice on choosing between two internships.",
+            "She needs help preparing for an interview at a firm.",
+            "Her application for a research post has been rejected."
+          ],
+          "skill": "main_idea",
+          "why": "Larkspur Design has 'scrapped their whole summer program', leaving her without the internship and salary she was counting on."
+        },
+        {
+          "q": "What does the counselor mean when he says he \"wouldn't sit on it\"?",
+          "opts": [
+            "She should apply without delay.",
+            "She should ask for a higher salary.",
+            "She should not reject the post too quickly.",
+            "She should keep the news to herself."
+          ],
+          "skill": "inference",
+          "why": "He says it right after 'Applications close on Friday'. To 'sit on' something is to delay acting on it, so he is telling her to apply soon, which she then plans to do."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "health services",
+      "context": "Listen to a conversation between a student and a receptionist at the campus health center.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'd like to book an appointment with a doctor. My wrist's been aching for a couple of weeks, I think from all the typing." },
+        { "voice": "uk_f1", "text": "Let me have a look. I'm afraid the earliest doctor's appointment is on the twentieth, so just over two weeks away." },
+        { "voice": "us_m2", "text": "Oh, that's ages. Is there anything quicker you'd suggest?" },
+        { "voice": "uk_f1", "text": "Honestly, for something like that, I'd try the physiotherapy drop-in first. They see a lot of students with typing strain." },
+        { "voice": "us_m2", "text": "Don't I need a referral from a doctor for that?" },
+        { "voice": "uk_f1", "text": "Not if you're a student. It runs on Tuesday and Thursday mornings, and your student health plan covers it." },
+        { "voice": "us_m2", "text": "Tomorrow's Thursday, isn't it? What time does it open?" },
+        { "voice": "uk_f1", "text": "Eight thirty. Get there early, though, because the queue builds up fast. And if they think you need a doctor, they can get you seen sooner." },
+        { "voice": "us_m2", "text": "Brilliant. I'll be there first thing." }
+      ],
+      "questions": [
+        {
+          "q": "What does the receptionist recommend?",
+          "opts": [
+            "Using a physiotherapy service that needs no booking",
+            "Waiting two weeks for an appointment with a doctor",
+            "Asking a doctor to write a referral letter first",
+            "Resting the wrist and stopping typing for a while"
+          ],
+          "skill": "detail",
+          "why": "She suggests 'the physiotherapy drop-in', which students can use without a referral. The doctor's appointment is the slow option he wants to avoid."
+        },
+        {
+          "q": "What will the man most likely do next?",
+          "opts": [
+            "Arrive at the drop-in early on Thursday morning",
+            "Book the doctor's appointment on the twentieth",
+            "Phone his health plan to check his coverage",
+            "Wait until next Tuesday to visit the clinic"
+          ],
+          "skill": "prediction",
+          "why": "He realizes tomorrow is Thursday, hears that it opens at eight thirty and that he should come early, and says he will be there 'first thing'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "sociology", "title": "Migration Networks",
+      "context": "Listen to part of a talk in a sociology class.",
+      "voice": "au_m1",
+      "text": "Alright, let's pick up where we left off. Last time we looked at the economic reasons people migrate: wages, jobs, that sort of thing. But here's a puzzle those reasons can't solve on their own. Why do people from one particular region so often end up in the same foreign city, sometimes on the same few streets, when plenty of other places offer similar wages? The answer most sociologists give is networks. And by networks, I mean ties of family, friendship, or simply coming from the same town. Think about what it takes to move abroad for the first time. You need to know where the jobs are, find somewhere to live, deal with paperwork, maybe learn a language. That's expensive and risky. But if your cousin went three years ago, she can tell you which employers are hiring, put you up for a few weeks, and show you how things work. So each person who moves makes the move cheaper for the next. It's a bit like a path across a field. The first walker has to push through long grass, but everyone after flattens it a little more. Now, here's the key consequence. Once a network is in place, migration can carry on even after the original economic reasons have faded, because the path is already there. That said, networks have a downside. They tend to channel newcomers into the same narrow range of jobs, which can be hard to move beyond.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How personal ties shape where migrants go and keep migration going",
+            "Why wages abroad matter more to migrants than distance from home",
+            "How governments try to control the number of people who migrate",
+            "Why most migrants eventually decide to return to their home towns"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that networks of family and friends lower the cost of moving, concentrate migrants in particular places and allow migration to continue. Governments and returning home are not discussed."
+        },
+        {
+          "q": "Why does the professor mention a path across a field?",
+          "opts": [
+            "To illustrate how each migrant makes moving easier for later ones",
+            "To describe the routes migrants used before modern transport",
+            "To suggest that the earliest migrants made dangerous journeys",
+            "To show that migration networks slowly disappear over time"
+          ],
+          "skill": "function",
+          "why": "The analogy follows 'each person who moves makes the move cheaper for the next': the first walker struggles, and each later walker flattens the grass a little more."
+        },
+        {
+          "q": "What does the professor imply about economic explanations of migration?",
+          "opts": [
+            "They cannot fully explain why migrants cluster in certain places.",
+            "They have now been abandoned by most sociologists.",
+            "They apply only to people who are moving for the first time.",
+            "They explain why migration stops as soon as wages fall."
+          ],
+          "skill": "inference",
+          "why": "He says wages and jobs leave 'a puzzle those reasons can't solve on their own': why people from one region end up in the same city. He adds to these explanations rather than rejecting them."
+        },
+        {
+          "q": "What disadvantage of networks does the professor mention?",
+          "opts": [
+            "They can limit the kinds of work newcomers end up doing.",
+            "They make housing more expensive for new arrivals.",
+            "They pass on outdated information about employers.",
+            "They discourage newcomers from learning the language."
+          ],
+          "skill": "detail",
+          "why": "Networks 'tend to channel newcomers into the same narrow range of jobs, which can be hard to move beyond'."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "agriculture and food science", "title": "One Plant, Many Teas",
+      "context": "Listen to part of a talk in a food science class.",
+      "voice": "uk_m1",
+      "text": "So today, the history of tea, which, as you'll see, is really a story about one plant and a lot of processing. Every true tea, whether it's green, black or oolong, comes from a single species, Camellia sinensis. Herbal teas, strictly speaking, aren't tea at all. The difference between green and black tea isn't the plant. It's what happens after the leaves are picked. For green tea, the leaves are heated soon after harvest, which stops them from oxidizing. For black tea, they're rolled and left to oxidize, which darkens them and changes the flavor. The plant is native to the area where China, India and Myanmar meet, and people in China were drinking tea long before it reached anywhere else. By the eighth century, there was even a whole book devoted to it, written by a scholar called Lu Yu. Europe came late. Dutch traders brought tea back in the early sixteen hundreds, and over the following century it became Britain's national drink. That created a problem, though. Britain was buying huge quantities from China, which controlled both the plants and the know-how. So, in the eighteen forties, the East India Company sent a Scottish botanist, Robert Fortune, into China to collect plants and learn how the leaves were processed. He also brought back experienced Chinese tea workers, and their skills turned out to be just as important as the plants. Within a few decades, India had become a major supplier in its own right.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How one plant became different teas and spread to new regions",
+            "Why herbal teas are healthier than green or black varieties",
+            "How a botanist first discovered the tea plant in India",
+            "Why tea became more popular in Britain than it was in China"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that all true teas come from one plant and differ in processing, then traces tea from China to Europe and India. Fortune collected plants in China; he did not discover them in India."
+        },
+        {
+          "q": "Why does the professor mention herbal teas?",
+          "opts": [
+            "To make clear what does and does not count as true tea",
+            "To show that tea was first drunk as a kind of medicine",
+            "To compare their flavor with that of black and green tea",
+            "To explain how oxidation changes the taste of a drink"
+          ],
+          "skill": "function",
+          "why": "Right after saying every true tea comes from one species, he adds that herbal teas 'aren't tea at all', clarifying the definition."
+        },
+        {
+          "q": "According to the professor, what makes black tea different from green tea?",
+          "opts": [
+            "Its leaves are left to oxidize after picking.",
+            "It comes from a different species of plant.",
+            "Its leaves are heated soon after harvest.",
+            "It is grown in India rather than in China."
+          ],
+          "skill": "detail",
+          "why": "For black tea the leaves 'are rolled and left to oxidize'. Heating soon after harvest is the method for green tea, and both come from the same plant."
+        },
+        {
+          "q": "Why did the East India Company most likely send Robert Fortune to China?",
+          "opts": [
+            "To reduce Britain's reliance on tea from China",
+            "To write a book about the culture of Chinese tea",
+            "To trade British goods directly for Chinese tea",
+            "To find out where the tea plant had first grown"
+          ],
+          "skill": "inference",
+          "why": "The professor presents Britain's dependence on China, which 'controlled both the plants and the know-how', as a problem; Fortune was sent to obtain both, and India later became a major supplier."
+        }
+      ]
+    }
+  ]
+}

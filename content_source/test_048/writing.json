@@ -1,0 +1,152 @@
+{
+  "build": [
+    {
+      "prompt": "Did you ever find out why the shuttle was so late this morning?",
+      "pre": "Apparently", "chunks": ["the driver", "had been", "told", "to wait", "for a", "connecting train"], "post": ".",
+      "sentence": "Apparently the driver had been told to wait for a connecting train.",
+      "focus": "past perfect passive followed by an infinitive",
+      "why": "'Had been told' is the past perfect passive, showing the instruction came before the delay. 'Tell someone to do something' becomes 'be told to do something' in the passive."
+    },
+    {
+      "prompt": "What did the TA want to know at the start of the tutorial?",
+      "pre": "She asked", "chunks": ["whether", "any of us", "had managed", "to finish", "the problem set"], "post": ".",
+      "sentence": "She asked whether any of us had managed to finish the problem set.",
+      "focus": "embedded yes/no question in reported speech",
+      "why": "A reported yes/no question uses 'whether' + statement word order, with no auxiliary before the subject. 'Manage' is followed by a to-infinitive."
+    },
+    {
+      "prompt": "Why is everyone talking about the new dean?",
+      "pre": "She's", "chunks": ["the first", "woman", "to be", "appointed", "to the post"], "post": ".",
+      "sentence": "She's the first woman to be appointed to the post.",
+      "focus": "passive infinitive after 'the first'",
+      "why": "After 'the first' + noun, an infinitive replaces a relative clause ('the first woman who has been appointed'). Because she did not appoint herself, the infinitive is passive: 'to be appointed'."
+    },
+    {
+      "prompt": "Are you taking the seminar on climate policy this term?",
+      "pre": "I", "chunks": ["would have", "signed up", "if it", "hadn't clashed", "with my lab"], "post": ".",
+      "extra": ["didn't clash"],
+      "sentence": "I would have signed up if it hadn't clashed with my lab.",
+      "focus": "third conditional",
+      "why": "An unreal past condition uses 'if' + past perfect ('hadn't clashed') with 'would have' + past participle in the main clause. The simple past 'didn't clash' would not match 'would have signed up'."
+    },
+    {
+      "prompt": "Is the reading for Thursday very long?",
+      "pre": "The chapter", "chunks": ["assigned", "for Thursday", "is", "shorter", "than", "it looks"], "post": ".",
+      "sentence": "The chapter assigned for Thursday is shorter than it looks.",
+      "focus": "reduced relative clause; comparative with a clause",
+      "why": "'Assigned for Thursday' is a reduced relative clause ('which was assigned'), placed directly after the noun. The comparison 'shorter than it looks' uses a full clause after 'than'."
+    },
+    {
+      "prompt": "Why is it so hard to interpret the survey results?",
+      "pre": "Having", "chunks": ["collected", "the responses", "online,", "we", "can't be sure", "who", "filled them in"], "post": ".",
+      "sentence": "Having collected the responses online, we can't be sure who filled them in.",
+      "focus": "perfect participle clause; embedded wh-clause",
+      "why": "'Having collected...' is a reduced clause whose subject must be the subject of the main clause, 'we'. 'Who filled them in' is an embedded question used as the object of 'be sure'."
+    },
+    {
+      "prompt": "So how did you end up missing the last train home?",
+      "pre": "Had", "chunks": ["I", "checked", "the timetable", "properly,", "I wouldn't", "have missed it"], "post": ".",
+      "sentence": "Had I checked the timetable properly, I wouldn't have missed it.",
+      "focus": "inverted third conditional",
+      "why": "In formal English 'if I had checked' can become 'had I checked', with 'had' before the subject. The main clause uses 'wouldn't have' + past participle for the unreal past result."
+    },
+    {
+      "prompt": "How did the debate tournament go last weekend?",
+      "pre": "No sooner", "chunks": ["had we", "qualified", "for the final", "than", "we were drawn", "against", "last year's champions"], "post": ".",
+      "extra": ["we had"],
+      "sentence": "No sooner had we qualified for the final than we were drawn against last year's champions.",
+      "focus": "inversion after 'no sooner ... than'",
+      "why": "When 'no sooner' begins a sentence, the past perfect auxiliary comes before the subject ('had we qualified'), and the second event is introduced by 'than', not 'when'. 'We had' would leave the sentence without inversion."
+    },
+    {
+      "prompt": "What did you think of the visiting speaker's talk?",
+      "pre": "Seldom", "chunks": ["have I", "heard", "anyone", "explain", "something so", "complicated", "so clearly"], "post": ".",
+      "extra": ["I have"],
+      "alt": [["have I", "heard", "anyone", "explain", "so clearly", "something so", "complicated"]],
+      "sentence": "Seldom have I heard anyone explain something so complicated so clearly.",
+      "focus": "negative inversion; bare infinitive after 'hear'",
+      "why": "A restrictive adverb such as 'seldom' at the start requires inversion: 'have I heard', not 'I have heard'. 'Hear someone do something' takes the bare infinitive 'explain'."
+    },
+    {
+      "prompt": "Why does the archive let so few people in at once?",
+      "pre": "Such", "chunks": ["is", "the fragility", "of the", "documents", "that only", "two readers", "are admitted"], "post": "at a time.",
+      "sentence": "Such is the fragility of the documents that only two readers are admitted at a time.",
+      "focus": "inversion with 'such ... that'; complex noun phrase",
+      "why": "In the emphatic pattern 'Such is + noun phrase + that', the verb 'is' comes before the long subject 'the fragility of the documents'. The that-clause gives the result, with a passive verb."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking Introductory Organic Chemistry. The midterm exam is in ten days, and you are finding reaction mechanisms very difficult, especially working out where the electrons move. The teaching assistant, Tomás Ibarra, holds office hours on Tuesday and Thursday afternoons, but you work at the campus bookstore at those times. Write an email to Tomás.",
+    "to": "Tomás Ibarra",
+    "subject_hint": "Extra help with mechanisms before the midterm",
+    "bullets": [
+      "Explain exactly what you are finding difficult",
+      "Ask for a specific kind of extra help",
+      "Explain why office hours do not work for you and suggest other times"
+    ],
+    "keywords": [
+      ["mechanism", "mechanisms", "electrons", "arrows", "difficult", "struggling", "confused", "understand"],
+      ["help", "meet", "meeting", "practice problems", "go through", "explain", "review", "examples"],
+      ["office hours", "work", "shift", "bookstore", "tuesday", "thursday", "available", "free"]
+    ],
+    "register": "semi-formal",
+    "sample": "Subject: Extra help with mechanisms before the midterm\n\nDear Tomás,\n\nI'm in your Thursday lab section, and I'm writing because I'm struggling with reaction mechanisms before the midterm. I can follow the examples in lectures, but when I try a new problem on my own, I can't work out where the electrons should move, so my arrows end up in the wrong places.\n\nWould it be possible to meet for about thirty minutes so that I could go through two or three practice problems with you? Seeing you work through my mistakes would help me much more than rereading my notes.\n\nUnfortunately, I work at the campus bookstore during your Tuesday and Thursday office hours. I'm free on Monday or Wednesday after three, or any time on Friday morning.\n\nThank you very much for your time.\n\nBest regards,\nLeila Moradi",
+    "why_effective": [
+      "The first paragraph pins down the exact difficulty (following electrons when solving new problems) instead of saying only that chemistry is hard.",
+      "The request is specific and modest: a thirty-minute meeting to work through practice problems.",
+      "It explains the clash with office hours politely and offers several concrete alternative times, which makes it easy for the TA to say yes.",
+      "The tone is respectful but not stiff, which suits a teaching assistant."
+    ],
+    "phrases": [
+      "I'm writing because I'm struggling with ...",
+      "I can follow ..., but when I try ... on my own, I can't ...",
+      "Would it be possible to meet for about ... ?",
+      "Unfortunately, I work at ... during your office hours.",
+      "I'm free on ... or any time on ...",
+      "Thank you very much for your time."
+    ],
+    "pitfalls": [
+      "Saying only 'I don't understand anything' without naming the specific problem",
+      "Complaining about the office hours instead of simply explaining the clash",
+      "Forgetting to propose any alternative times"
+    ]
+  },
+  "discussion": {
+    "course": "Astronomy and Society",
+    "professor": "Doctor Lindahl",
+    "prof_post": "This week we have looked at the budgets of national space agencies. Supporters say space exploration drives technology, inspires young people and teaches us about our own planet. Critics answer that the same money could do more good if it were spent on problems here on Earth, such as poverty, health or climate change. What is your view? Is space exploration worth what it costs? Explain your reasoning.",
+    "students": [
+      {
+        "name": "Haruto",
+        "post": "I think it is worth it. Weather satellites and satellite navigation both came out of space programs, and we use them every day. Many inventions are only possible because engineers are pushed to solve extreme problems. If we stopped exploring space, we would lose a powerful source of new technology."
+      },
+      {
+        "name": "Amara",
+        "post": "I disagree. When millions of people do not have clean water, sending robots to Mars seems like the wrong priority. Governments have limited budgets, and every dollar spent on a rocket is a dollar not spent on hospitals or schools. Exploration can wait until we have fixed more urgent problems."
+      }
+    ],
+    "keywords": ["space exploration", "cost", "budget", "satellites", "technology", "priorities", "climate", "earth", "private companies", "research"],
+    "sample": "I believe space exploration is worth its cost, but mainly for a reason neither classmate mentioned: it is one of our best tools for studying Earth itself. Satellites measure sea levels, track melting ice and show where forests are being cleared, and much of what we know about climate change depends on that data. So I would answer Amara that space spending and solving problems on Earth are not really opposites. That said, I agree with her that budgets are limited, and I am less convinced than Haruto by expensive crewed missions. Sending people to Mars costs far more than sending instruments, and the scientific return is not always greater. In my view, governments should keep funding Earth-observation satellites and robotic missions and leave the most expensive crewed projects for later.",
+    "why_effective": [
+      "The opening sentence states a clear position and announces a new argument that neither classmate raised.",
+      "It uses concrete examples (sea levels, melting ice, deforestation) to support the claim.",
+      "It engages with both classmates by name, partly answering Amara and partly qualifying Haruto's view.",
+      "It ends with a practical recommendation instead of simply repeating the opening."
+    ],
+    "vocab": [
+      { "term": "worth its cost", "meaning": "valuable enough to justify the money spent" },
+      { "term": "Earth observation", "meaning": "using satellites to collect information about the planet's surface and atmosphere" },
+      { "term": "crewed mission", "meaning": "a space journey with people on board" },
+      { "term": "scientific return", "meaning": "the amount of useful knowledge a project produces" },
+      { "term": "a wrong priority", "meaning": "something given more importance than it deserves" },
+      { "term": "not really opposites", "meaning": "two things that can exist or work together rather than compete" },
+      { "term": "That said,", "meaning": "a phrase used to add a point that limits what you have just said" }
+    ],
+    "structure_tip": "State a position with a new reason → support it with a concrete example → answer one classmate → qualify the other classmate's view → finish with a practical recommendation.",
+    "pitfalls": [
+      "Repeating Haruto's examples of satellite navigation without adding a new idea",
+      "Treating the question as all or nothing instead of distinguishing between kinds of missions",
+      "Listing many problems on Earth without explaining how they relate to space spending"
+    ]
+  }
+}

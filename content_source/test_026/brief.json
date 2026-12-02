@@ -1,0 +1,172 @@
+{
+ "number": 26,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "anthropology",
+     "topic": "kinship terms"
+    },
+    {
+     "discipline": "psychology",
+     "topic": "emotional intelligence"
+    }
+   ],
+   "daily": [
+    {
+     "format": "notice",
+     "subject": "a temporary closure for repairs"
+    },
+    {
+     "format": "notice",
+     "subject": "new rules for a shared space"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "music",
+     "topic": "tuning systems"
+    },
+    {
+     "discipline": "economics",
+     "topic": "the paradox of choice"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "philosophy",
+     "topic": "personal identity"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "safety or care instructions"
+    },
+    {
+     "format": "email",
+     "subject": "an invitation with a request to reply"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "physics",
+     "topic": "lenses and focus"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "environmental science",
+     "topic": "deforestation"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "customer and pharmacist",
+     "situation": "an appointment that has to be rearranged"
+    },
+    {
+     "speakers": "two members of a student club",
+     "situation": "a scheduling conflict that needs a compromise"
+    },
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "a problem with a payment or fee"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a campus gym announcement",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a department secretary over an intercom",
+     "content": "a deadline reminder with consequences"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "geography",
+     "topic": "why cities grow near rivers"
+    },
+    {
+     "discipline": "literature",
+     "topic": "the unreliable narrator"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and museum guide",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "a mistake that has to be corrected"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus gym announcement",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "a temporary closure and an alternative"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and registrar's assistant",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "student and campus security officer",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "linguistics",
+     "topic": "whistled languages"
+    },
+    {
+     "discipline": "geology",
+     "topic": "river deltas"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "tell the campus transport office about a recurring problem with the shuttle bus schedule",
+  "discussion": {
+   "course": "Communication Studies",
+   "question": "whether people communicate better or worse because of texting"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a volunteer at a community garden listening to the organizer",
+  "interview_topic": "Environmental habits"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

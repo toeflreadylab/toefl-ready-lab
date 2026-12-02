@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Did you manage to register for the seminar in the end?",
+      "pre": "Yes, but", "chunks": ["only", "after", "waiting", "on hold", "for an hour"], "post": ".",
+      "extra": ["waited"],
+      "alt": [["only", "after", "waiting", "for an hour", "on hold"]],
+      "sentence": "Yes, but only after waiting on hold for an hour.",
+      "focus": "gerund after a preposition",
+      "why": "A preposition such as 'after' is followed by an -ing form, so 'waiting' is needed, not 'waited'. 'Only' comes before the time expression it limits."
+    },
+    {
+      "prompt": "Why did you pick that apartment on Elm Street?",
+      "pre": "It's", "chunks": ["the only one", "I could find", "that", "allows", "pets"], "post": ".",
+      "sentence": "It's the only one I could find that allows pets.",
+      "focus": "two relative clauses after one noun",
+      "why": "The reduced relative clause 'I could find' (with 'that' omitted) comes first, and the clause with the subject relative pronoun 'that allows pets' follows it."
+    },
+    {
+      "prompt": "Do you know where the ethics seminar is being held today?",
+      "pre": "No, I'll ask", "chunks": ["whether", "it has", "been moved", "to another", "room"], "post": ".",
+      "sentence": "No, I'll ask whether it has been moved to another room.",
+      "focus": "embedded yes/no question with a present perfect passive",
+      "why": "An embedded yes/no question uses 'whether' followed by statement word order. The present perfect passive is 'has been' + past participle."
+    },
+    {
+      "prompt": "Was the chemistry final as hard as you expected?",
+      "pre": "It was", "chunks": ["far", "less difficult", "than", "I had", "feared"], "post": ".",
+      "sentence": "It was far less difficult than I had feared.",
+      "focus": "comparative of inferiority with an intensifier",
+      "why": "'Far' strengthens the comparative 'less difficult', and the past perfect 'had feared' refers to the time before the exam."
+    },
+    {
+      "prompt": "Have you eaten at the new dining hall yet?",
+      "pre": "Not yet, but", "chunks": ["it's", "supposed", "to be", "much better", "than", "the old one"], "post": ".",
+      "sentence": "Not yet, but it's supposed to be much better than the old one.",
+      "focus": "be supposed to + comparative",
+      "why": "'Be supposed to' reports what people say and is followed by a base verb. 'Much' strengthens the comparative 'better', and 'than' introduces the comparison."
+    },
+    {
+      "prompt": "What did your advisor recommend for next year?",
+      "pre": "She recommended", "chunks": ["that I", "take", "the statistics course", "before", "my final year"], "post": ".",
+      "extra": ["takes"],
+      "sentence": "She recommended that I take the statistics course before my final year.",
+      "focus": "subjunctive after a verb of recommendation",
+      "why": "After 'recommend that', formal English uses the base form of the verb for every subject, so 'that I take', not 'takes'."
+    },
+    {
+      "prompt": "What's the hardest part of your research project?",
+      "pre": "What I find", "chunks": ["most challenging", "is", "keeping track of", "all the", "sources"], "post": ".",
+      "sentence": "What I find most challenging is keeping track of all the sources.",
+      "focus": "wh-cleft sentence",
+      "why": "In a wh-cleft, the 'what' clause acts as the subject, followed by 'is' and the focused information, here a gerund phrase."
+    },
+    {
+      "prompt": "How did the professor react to your thesis proposal?",
+      "pre": "", "chunks": ["Having read", "the first draft,", "she asked", "me to", "narrow", "the focus"], "post": ".",
+      "sentence": "Having read the first draft, she asked me to narrow the focus.",
+      "focus": "perfect participle clause",
+      "why": "'Having read' shows an action completed before the main clause, and its subject is the same as the main subject, 'she'. 'Ask someone to' is followed by a base verb."
+    },
+    {
+      "prompt": "Why didn't you come on the department hiking trip?",
+      "pre": "Had I", "chunks": ["known", "about it", "earlier,", "I would", "have gone"], "post": ".",
+      "sentence": "Had I known about it earlier, I would have gone.",
+      "focus": "inverted third conditional",
+      "why": "'Had I known' replaces 'If I had known' by inverting the subject and auxiliary. The result clause uses 'would have' + past participle."
+    },
+    {
+      "prompt": "Is the reading load heavy in your history seminar?",
+      "pre": "Never", "chunks": ["have I", "been assigned", "so many", "articles", "in a single week"], "post": ".",
+      "extra": ["I have"],
+      "sentence": "Never have I been assigned so many articles in a single week.",
+      "focus": "negative inversion",
+      "why": "When a sentence starts with the negative adverb 'Never', the auxiliary comes before the subject ('have I'), so 'I have' is wrong here."
+    }
+  ],
+  "email": {
+    "scenario": "You borrowed two books from the university library for a sociology assignment. They were due on March 10. You returned them that evening using the return box outside the main entrance, because the desk had already closed. This week you noticed an overdue fine of $18 on your library account. Write an email to the library's circulation desk.",
+    "to": "Circulation Desk, Hollis Library",
+    "subject_hint": "Overdue fine on my account",
+    "bullets": [
+      "Explain the fine and why you think it was charged by mistake",
+      "Ask the library to check its records and remove the fine",
+      "Ask how to avoid a similar problem in the future"
+    ],
+    "keywords": [
+      ["fine", "overdue", "returned", "return box", "due date", "mistake", "error", "on time"],
+      ["check", "records", "remove", "cancel", "waive", "reconsider", "look into", "evidence"],
+      ["future", "avoid", "after closing", "in person", "receipt", "advice", "policy", "next time"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Overdue fine on my account\n\nDear Circulation Staff,\n\nI am writing about an overdue fine of $18 that appeared on my library account this week. It relates to two sociology books that were due on March 10. However, I returned both books on the evening of March 10, using the return box outside the main entrance, because the desk had already closed.\n\nI suspect the books were not scanned until a day or two later. Would it be possible to check when they were taken out of the box and remove the fine? I took a photo of the books just before I returned them, and I would be happy to send it.\n\nFinally, could you tell me whether items left in the box after closing time count as returned on time? I would like to avoid this problem in the future.\n\nThank you for your help.\n\nKind regards,\nMei Lin Tan",
+    "why_effective": [
+      "The first paragraph states the problem and the key facts (amount, books, dates) so the staff can find the record quickly.",
+      "It explains politely why the fine seems wrong instead of simply complaining.",
+      "The request is specific and offers evidence that supports it.",
+      "The final question looks ahead, showing that the writer wants to follow the rules.",
+      "The tone stays formal and calm throughout, which makes a positive reply more likely."
+    ],
+    "phrases": [
+      "I am writing about ...",
+      "It relates to ...",
+      "I suspect that ...",
+      "Would it be possible to ...?",
+      "I would be happy to send it.",
+      "I would like to avoid this problem in the future."
+    ],
+    "pitfalls": [
+      "Accusing the library staff of carelessness, which makes the email sound hostile",
+      "Leaving out the dates, so the staff cannot check the claim",
+      "Forgetting the third point and asking nothing about future returns"
+    ]
+  },
+  "discussion": {
+    "course": "Sports Science",
+    "professor": "Doctor Haddad",
+    "prof_post": "This week we have been looking at the economics of professional sport. Top athletes in popular sports now earn far more than doctors, teachers or scientists, and their salaries keep rising. Some people see this as unfair, given how much those other jobs contribute to society. Others say athletes simply earn what the market will pay. What do you think? Are professional athletes overpaid? Why or why not?",
+    "students": [
+      {
+        "name": "Lucia",
+        "post": "I think they are overpaid. A nurse saves lives every day, but she earns a tiny fraction of what a football star makes for playing ninety minutes a week. Those huge salaries also push up ticket prices, so ordinary fans end up paying for them. A society's pay should reflect what really matters."
+      },
+      {
+        "name": "Jamal",
+        "post": "I don't agree. Athletes bring in enormous amounts of money through television rights, sponsorship and ticket sales, so their pay is just their share of that income. If they earned less, the money would go to club owners instead. Also, most careers last only a few years, and many players never reach the top."
+      }
+    ],
+    "keywords": ["salary", "market", "income", "career", "risk", "injury", "fans", "fair", "society", "value"],
+    "sample": "I lean toward Jamal's view, although I understand Lucia's frustration. Comparing an athlete with a nurse is natural, but salaries are not a measure of how valuable a job is to society. They depend on how much money a person's work generates and how many people can do it. Millions of people pay to watch a few hundred elite players, and almost nobody can replace them. There is another point that neither of my classmates mentioned: the risk of injury. Most footballers retire before they are thirty-five, and a single knee injury can end a career overnight, often for someone with no other qualifications. High pay during a short career is partly compensation for that uncertainty. That said, I agree with Lucia that society should value nurses more. However, the solution is to pay them better, not to pay athletes less.",
+    "why_effective": [
+      "The position is clear from the first sentence, and it acknowledges both classmates by name.",
+      "It explains why the nurse comparison is misleading, using a simple economic idea rather than emotion.",
+      "It adds a new reason, the risk of injury, supported by a concrete example.",
+      "The concession to Lucia makes the argument sound balanced, and the final sentence turns it into a constructive conclusion."
+    ],
+    "vocab": [
+      { "term": "lean toward a view", "meaning": "tend to agree with an opinion without being completely certain" },
+      { "term": "generate money", "meaning": "produce income" },
+      { "term": "elite players", "meaning": "the best players at the highest level" },
+      { "term": "compensation", "meaning": "money paid to make up for a difficulty or loss" },
+      { "term": "uncertainty", "meaning": "a situation in which the future is not known" },
+      { "term": "sponsorship", "meaning": "money a company pays to be connected with a person or event" },
+      { "term": "a fraction of", "meaning": "a small part of" }
+    ],
+    "structure_tip": "Take a side and name the classmate you agree with → explain why the opposing comparison is weak → add a new reason with a specific example → make a fair concession → end with a clear final sentence.",
+    "pitfalls": [
+      "Repeating Jamal's point about television income without adding a new argument",
+      "Giving only an emotional reaction ('it's crazy') with no reason or example",
+      "Inventing precise salary figures that cannot be supported"
+    ]
+  }
+}

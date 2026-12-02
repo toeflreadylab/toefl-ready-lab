@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "archaeology",
+      "text": "Stonehenge is a prehistoric monument on Salisbury Plain in southern England. Its [earliest] stage, a circular ditch and bank, [was] dug roughly five thousand years [ago]. The [famous] giant sarsen stones were [raised] several centuries later, while the [smaller] bluestones were brought [from] the Preseli Hills in Wales, more than two hundred kilometres away. The monument is [aligned] with the sunrise at the summer solstice, [which] suggests that its builders [followed] the yearly movements of the sun closely.",
+      "why": [
+        "Superlative after 'Its' before 'stage': the first phase of building.",
+        "Singular past passive 'was dug' agreeing with 'stage'.",
+        "'Five thousand years ago' — time expression looking back from now.",
+        "Adjective before 'giant sarsen stones'; these stones are what the monument is known for.",
+        "Passive participle after 'were': the stones were lifted upright.",
+        "Comparative adjective contrasting the bluestones with the 'giant' sarsens.",
+        "'Brought from' a place: preposition marking the starting point.",
+        "Pattern 'be aligned with': the monument points toward the sunrise.",
+        "Relative pronoun referring back to the whole previous clause.",
+        "Past tense verb with 'builders' as subject; they watched and tracked the sun."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "technology",
+      "text": "Noise-cancelling headphones reduce unwanted sound by producing sound of their own. A tiny microphone on [each] ear cup picks [up] noise from the surroundings, [and] a chip then creates a sound [wave] that is its exact [opposite]. When the two waves [meet], their peaks and troughs cancel [out], so the listener [hears] far less of the original noise. The method [works] best for steady, low sounds such as the hum of an aircraft engine, and [much] less well for sudden voices.",
+      "why": [
+        "Determiner before the singular noun 'ear cup': every one of the two cups.",
+        "Phrasal verb 'pick up', meaning to detect a sound.",
+        "Conjunction joining two clauses that describe steps in sequence.",
+        "Collocation 'sound wave'; the later phrase 'the two waves' confirms it.",
+        "The created wave is the reverse of the noise; 'exact opposite' is a fixed phrase.",
+        "Plural verb for 'the two waves'; they come together.",
+        "Phrasal verb 'cancel out', meaning to remove each other's effect.",
+        "Present-tense verb for 'the listener', describing what reaches the ear.",
+        "Singular verb for 'the method'; 'works best for' describes effectiveness.",
+        "Adverb in the comparison 'much less well for sudden voices'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "campus recreation",
+      "title": "Notice posted at the entrance to the campus pool",
+      "body": "# Halvorsen Pool: Weekday Hours Are Changing\nFrom Monday 6 October, the pool will open at 6:30 a.m. instead of 7:00 a.m. on weekdays, following requests from students with early classes. To make this possible, weekday evening sessions will now end at 8:30 p.m. rather than 9:30 p.m.\n- Weekend hours (9:00 a.m.–5:00 p.m.) stay the same.\n- As before, the lap lanes are reserved for the swim team from 3:00 to 5:00 p.m. on Tuesdays and Thursdays.\n- Last entry is 30 minutes before closing time.\nQuestions? Ask at the front desk or email aquatics@halvorsen.edu.",
+      "questions": [
+        {
+          "q": "Why is the pool changing its weekday opening time?",
+          "opts": [
+            "Students with morning lectures asked for it.",
+            "The swim team needs the lap lanes earlier.",
+            "Too few people were swimming in the evening.",
+            "The weekend timetable has been made shorter."
+          ],
+          "skill": "detail",
+          "why": "The earlier opening is 'following requests from students with early classes'. The swim team's reserved hours are unchanged, and weekend hours 'stay the same'."
+        },
+        {
+          "q": "A student wants to swim on a Wednesday evening after the change. What is the latest time she can go in?",
+          "opts": [
+            "8:00 p.m.",
+            "8:30 p.m.",
+            "9:00 p.m.",
+            "5:00 p.m."
+          ],
+          "skill": "inference",
+          "why": "Weekday sessions now end at 8:30 p.m., and the last entry is 30 minutes before closing, so she must enter by 8:00 p.m. 9:00 p.m. would have been the last entry under the old hours."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "volunteering",
+      "title": "Memo to food pantry volunteers",
+      "body": "# MEMO\nTo: Saturday volunteers, Riverside Community Pantry\nFrom: Amara Okonkwo, Volunteer Coordinator\nRe: Recording donations\n\nStarting this Saturday, donations will no longer be written in the paper logbook. Instead, please record each delivery on the tablet at the receiving table. Enter the donor's name, the type of food and the weight shown on the floor scale. If a donor prefers to stay anonymous, type \"Walk-in\" in the name field.\nThe tablet saves automatically, so there is no need to press Submit after each entry. However, **do** sign out of your volunteer profile at the end of your shift; otherwise the next person's entries will appear under your name.\nPlease leave the old logbooks on the shelf. We still need them to complete last year's records.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the memo?",
+          "opts": [
+            "To introduce a new way of logging donations",
+            "To ask volunteers to weigh food more carefully",
+            "To announce that the paper logbooks will be thrown out",
+            "To explain how volunteers should sign up for shifts"
+          ],
+          "skill": "purpose",
+          "why": "The memo explains that donations will now be recorded on a tablet instead of in the paper logbook. The logbooks are to be kept, not thrown out."
+        },
+        {
+          "q": "What should a volunteer do when a donor does not want to give a name?",
+          "opts": [
+            "Enter a standard label in place of the name",
+            "Leave the name field empty and press Submit",
+            "Write the donor's details in the paper logbook",
+            "Ask the coordinator to complete the entry later"
+          ],
+          "skill": "detail",
+          "why": "For anonymous donors, volunteers should 'type \"Walk-in\" in the name field'. There is no Submit step, and the logbook is no longer used for new donations."
+        },
+        {
+          "q": "What problem could occur if a volunteer forgets to sign out of the tablet?",
+          "opts": [
+            "Someone else's work would be credited to that volunteer.",
+            "The entries made during that shift would not be saved.",
+            "The tablet would refuse to record any further donations.",
+            "The donors' names would be copied into last year's records."
+          ],
+          "skill": "inference",
+          "why": "If a volunteer stays signed in, 'the next person's entries will appear under your name', so another volunteer's records would be attributed to them. Entries are saved automatically, so nothing is lost."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "history",
+      "title": "The Long Road to the Modern Bicycle",
+      "text": "The first machine recognisable as a bicycle appeared in 1817, when the German inventor Karl Drais built a wooden frame with two wheels set one behind the other. It had no pedals: riders sat astride it and pushed against the ground with their feet, gliding forward between strides. The device attracted attention, but it was heavy and impractical on rough roads, and the fashion soon faded.\n\nIn the 1860s, French makers attached pedals directly to the front wheel. Because one turn of the pedals produced exactly one turn of that wheel, the only way to travel farther with each stroke was to make the wheel bigger. The result, by the 1870s, was the high-wheeler, whose front wheel could reach the height of a rider's chest. Riders perched far above the ground, and a sudden stop could throw them over the handlebars.\n\nThe decisive change came in the 1880s with the so-called safety bicycle. A chain linked the pedals to the rear wheel, and because the front gear was larger than the rear one, each turn of the pedals spun the wheel several times. Both wheels could therefore be the same modest size. Air-filled tyres soon softened the ride, and by the 1890s cycling had become a popular form of transport for women as well as men.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, how did riders make Drais's machine move?",
+          "opts": [
+            "By pushing off the ground with their feet",
+            "By turning pedals fixed to the front wheel",
+            "By pulling on a chain linked to the rear wheel",
+            "By letting it roll down slopes in the road"
+          ],
+          "skill": "detail",
+          "why": "The machine 'had no pedals': riders 'pushed against the ground with their feet'. Pedals and chains came in later decades."
+        },
+        {
+          "q": "According to paragraph 2, why did the front wheels of pedal bicycles grow so large?",
+          "opts": [
+            "A larger wheel went farther for each turn of the pedals.",
+            "A larger wheel handled rough roads better than a small one.",
+            "Riders wanted to sit high above other road users.",
+            "The pedals could not be fitted to a small front wheel."
+          ],
+          "skill": "relationship",
+          "why": "Since one pedal turn gave exactly one wheel turn, 'the only way to travel farther with each stroke was to make the wheel bigger'. Rough roads were a problem for Drais's machine, not the reason for big wheels."
+        },
+        {
+          "q": "The word \"decisive\" in the passage is closest in meaning to",
+          "opts": [
+            "crucial",
+            "unexpected",
+            "costly",
+            "gradual"
+          ],
+          "skill": "vocabulary",
+          "why": "The safety bicycle was the change that settled the bicycle's basic form, so 'decisive' means crucial or of the greatest importance."
+        },
+        {
+          "q": "What can be inferred about the name \"safety bicycle\"?",
+          "opts": [
+            "It contrasted the new design with the riskier high-wheeler.",
+            "It referred to brakes that were first added to its rear wheel.",
+            "It showed that the bicycle was meant mainly for women riders.",
+            "It came from the air-filled tyres that protected the rider."
+          ],
+          "skill": "inference",
+          "why": "The passage has just described how high-wheeler riders sat high up and could be thrown over the handlebars; a bicycle with two modest wheels removed that danger. Brakes are not mentioned, and tyres came 'soon' after the safety bicycle."
+        },
+        {
+          "q": "Which statement best summarises the passage?",
+          "opts": [
+            "The way pedal power reached the wheels shaped the bicycle's design.",
+            "The bicycle was invented in France and later improved in Germany.",
+            "Air-filled tyres were the most important step in the bicycle's history.",
+            "High-wheelers stayed more popular than safety bicycles until the 1890s."
+          ],
+          "skill": "main_idea",
+          "why": "The passage follows how the drive changed — feet, pedals on the front wheel, then a chain with gears — and how each change altered the machine's shape. Drais was German and the pedal makers French, so the order in the second statement is reversed."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "art history",
+      "title": "Art Without a Gallery",
+      "text": "Street art is a broad label for images made in public space, often without the permission of the owner of the wall. Its modern history is usually traced to New York in the 1970s, when young people covered subway cars with stylised versions of their nicknames, known as tags. In the following decades, artists borrowed techniques from graphic design, such as stencils and printed paper posters pasted onto walls, which allowed a detailed picture to be put up in minutes.\n\nBecause it occupies streets rather than galleries, street art addresses an audience that never chose to look at it. Supporters argue that this is exactly its value: it brings images to people who might never enter a museum, and it can turn a neglected wall into a local landmark. Critics reply that painting someone else's property without consent is vandalism, however skilful the result.\n\nStreet art is also unusually short-lived. Rain fades it, other artists paint over it, and cleaning crews scrub it away. Many artists accept this, and some even treat disappearance as part of the work. Ironically, as certain artists have become famous, pieces have occasionally been cut out of walls and sold at auction, a practice the artists have often condemned because it returns the work to the private market it was meant to escape.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what was the advantage of stencils and pasted posters?",
+          "opts": [
+            "They let an artist put up a detailed image quickly.",
+            "They made it legal to work on other people's walls.",
+            "They protected the images from rain and cleaning.",
+            "They allowed artists to sign their work with tags."
+          ],
+          "skill": "detail",
+          "why": "These techniques 'allowed a detailed picture to be put up in minutes'. Nothing suggests they made the work legal or longer-lasting."
+        },
+        {
+          "q": "Why does the author point out that street art's audience \"never chose to look at it\"?",
+          "opts": [
+            "To introduce a feature that supporters and critics judge differently",
+            "To explain why most street artists prefer to work at night",
+            "To suggest that museums attract a wider audience than streets do",
+            "To show that the public has generally disliked street art"
+          ],
+          "skill": "function",
+          "why": "The next sentences show supporters praising this very feature ('this is exactly its value') while critics object to painting property without consent. The author does not claim the public dislikes it."
+        },
+        {
+          "q": "The word \"neglected\" in the passage is closest in meaning to",
+          "opts": [
+            "uncared-for",
+            "forbidden",
+            "well-known",
+            "newly built"
+          ],
+          "skill": "vocabulary",
+          "why": "A neglected wall is one nobody looks after; street art can turn such a wall into a landmark."
+        },
+        {
+          "q": "What can be inferred about artists who treat disappearance as part of their work?",
+          "opts": [
+            "They do not expect or need their pieces to last.",
+            "They deliberately paint over other artists' pieces.",
+            "They ask cleaning crews to remove their images.",
+            "They prefer to sell their work before it fades."
+          ],
+          "skill": "inference",
+          "why": "If vanishing is part of the work, these artists accept, even welcome, its short life. Painting over others' work is listed only as one cause of disappearance, not as their practice."
+        },
+        {
+          "q": "According to the passage, why have artists often objected when their pieces are cut out of walls and sold?",
+          "opts": [
+            "It puts work made for the public back into private hands.",
+            "The pieces are usually damaged when they are removed.",
+            "The artists receive none of the money from the sale.",
+            "It makes their work illegal after it has been sold."
+          ],
+          "skill": "relationship",
+          "why": "The artists object 'because it returns the work to the private market it was meant to escape'. Damage and payment may be real concerns, but the passage does not give them as the reason."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "climate and weather",
+      "text": "A sea breeze is a wind that blows from the sea toward the land on warm, sunny days. In the [morning], the land heats up [faster] than the water does. The air [above] the ground warms, expands and [rises], and cooler air [from] over the sea moves in to [replace] it. This [breeze] is usually strongest in the [afternoon] and often [brings] welcome relief to coastal towns. At [night], the pattern reverses and a land breeze blows out to sea.",
+      "why": [
+        "Time of day when the sun begins to heat the land: 'In the morning'.",
+        "Comparative before 'than': land warms more quickly than water.",
+        "Preposition of position: the air over the ground.",
+        "Third verb in the list with 'warms, expands': warm air goes up.",
+        "'From over the sea' tells where the cooler air comes from.",
+        "Infinitive of purpose: the cool air takes the place of the rising air.",
+        "Noun after 'This' referring back to the sea breeze.",
+        "Time of day when heating is greatest; follows 'in the'.",
+        "Singular verb for 'This breeze'; 'bring relief' is a collocation.",
+        "'At night' contrasts with the daytime pattern and explains the reversal."
+      ],
+      "alt": { "3": ["about"] }
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "campus events",
+      "title": "Post in a student social media group",
+      "body": "Tomasz W. posted in Ashford Students\nWent to the Lantern Night Market behind the Arts Building last night and loved it! About thirty stalls: dumplings, handmade jewellery, secondhand books. Most food is under $6. Tip: bring cash, because only a few stalls take cards. It got really crowded after 8, so go early if you hate queues. It's on again next Friday from 6 to 10 p.m. — the last one this term!",
+      "questions": [
+        {
+          "q": "What does Tomasz suggest that readers do?",
+          "opts": [
+            "Arrive early to avoid long lines",
+            "Bring a card to pay at the stalls",
+            "Buy food before coming to the market",
+            "Go after 8 p.m. when prices drop"
+          ],
+          "skill": "detail",
+          "why": "He writes, 'It got really crowded after 8, so go early if you hate queues.' He recommends cash, not cards, because few stalls accept cards."
+        },
+        {
+          "q": "What is true about the Lantern Night Market?",
+          "opts": [
+            "It will be held once more this term.",
+            "It takes place inside the Arts Building.",
+            "Every stall there sells food or drinks.",
+            "Most of its food costs more than $6."
+          ],
+          "skill": "detail",
+          "why": "It is 'on again next Friday' and that is 'the last one this term'. It is behind, not inside, the Arts Building, and there are jewellery and book stalls too."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "student services",
+      "title": "Advertisement on a campus notice board",
+      "body": "# Bike Trouble? Call Rafael!\nI'm a third-year engineering student, and I've been fixing bikes for six years.\n- Flat tyre: $10 (plus the cost of a new inner tube if needed)\n- Brake or gear adjustment: $15\n- Full check-up: $30\nI come to you! I work anywhere on the main campus, Monday to Friday after 4 p.m. and all day Sunday. Text me on 555-0148 to book. Sorry, no electric bikes.",
+      "questions": [
+        {
+          "q": "What is special about Rafael's service?",
+          "opts": [
+            "He does repairs where the customer is.",
+            "He sells new and used bicycles.",
+            "He repairs bikes for free on Sundays.",
+            "He teaches students to fix their own bikes."
+          ],
+          "skill": "detail",
+          "why": "He writes, 'I come to you!' and works anywhere on the main campus. He does not sell bikes or work for free."
+        },
+        {
+          "q": "On which day is Rafael NOT available?",
+          "opts": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Friday"
+          ],
+          "skill": "inference",
+          "why": "He works Monday to Friday after 4 p.m. and all day Sunday, so Saturday is the only day he does not work."
+        },
+        {
+          "q": "A student's electric bike has a flat tyre. What will most likely happen if she texts Rafael?",
+          "opts": [
+            "He will say that he cannot help her.",
+            "He will charge her $10 for the repair.",
+            "He will ask her to bring the bike to him.",
+            "He will book her for a full check-up."
+          ],
+          "skill": "inference",
+          "why": "The advertisement ends, 'Sorry, no electric bikes,' so he does not repair them, whatever the problem."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "zoology",
+      "text": "Sloths have long been described as the sleepiest of all mammals. Early reports, [based] largely on animals kept in zoos, [claimed] that they slept for [up] to twenty hours a day. [However], when researchers later [fitted] wild sloths with small recording [devices], they found that the animals slept [closer] to ten hours. Captivity, with [its] steady [food] supply and the [absence] of predators, may simply encourage longer rest.",
+      "why": [
+        "Participle in 'based on': the reports relied on zoo animals.",
+        "Past reporting verb followed by a 'that' clause.",
+        "Fixed expression 'up to' meaning 'as many as'.",
+        "Contrast connector: the later findings disagree with the early reports.",
+        "Past verb with 'with': researchers attached equipment to the sloths.",
+        "Plural noun after 'recording': small pieces of equipment.",
+        "'Closer to ten hours' — a comparative showing the figure is nearer ten.",
+        "Possessive determiner referring to 'Captivity'.",
+        "'Food supply' collocation; captive animals are fed regularly.",
+        "Noun after 'the' and before 'of': there are no predators in a zoo."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "medicine and health",
+      "title": "Why Sleep?",
+      "text": "Sleep is an odd behaviour to have survived evolution. A sleeping animal cannot feed, mate or watch for predators, yet virtually every animal that has been studied closely shows some form of it. Whatever sleep accomplishes, then, must be valuable enough to outweigh those risks. Researchers have proposed several explanations, and they are not mutually exclusive.\n\nOne long-standing idea is that sleep conserves energy, since metabolism slows when activity stops. The saving, however, turns out to be modest, hardly enough on its own to justify hours of vulnerability. More attention now goes to what sleep does for the brain. Experiments in mice suggest that during sleep the spaces between brain cells widen, allowing fluid to flush away waste products that build up during waking hours. Sleep also appears to help consolidate memories: material learned shortly before a night's rest is generally recalled better than material learned before an equal period spent awake.\n\nA further proposal is that sleep recalibrates the connections between neurons. Learning strengthens these connections throughout the day, and if they were never scaled back, the brain would become costlier to run and less able to register new information. On this view, sleep is less a period of rest than a nightly maintenance shift.",
+      "questions": [
+        {
+          "q": "Why does the author mention that a sleeping animal cannot feed, mate or watch for predators?",
+          "opts": [
+            "To stress that sleep must bring benefits large enough to justify its costs",
+            "To show that animals which sleep less tend to survive longer",
+            "To explain why some animals have lost the need to sleep",
+            "To argue that sleep evolved mainly as a way of hiding"
+          ],
+          "skill": "function",
+          "why": "The risks are listed to set up the conclusion that whatever sleep does 'must be valuable enough to outweigh those risks'. The passage says virtually every animal studied sleeps, so no animal is said to have lost the need."
+        },
+        {
+          "q": "What does the author suggest about the idea that sleep conserves energy?",
+          "opts": [
+            "It cannot explain sleep on its own.",
+            "It has been disproved by research on mice.",
+            "It is now the most widely accepted theory.",
+            "It applies only to animals with a slow metabolism."
+          ],
+          "skill": "inference",
+          "why": "The saving is 'modest, hardly enough on its own to justify hours of vulnerability', so the idea is incomplete rather than false. The mouse experiments concern waste removal, not energy."
+        },
+        {
+          "q": "According to paragraph 2, what happens in the brains of sleeping mice?",
+          "opts": [
+            "Gaps between cells widen so that waste can be washed out.",
+            "Brain cells shrink because they use less energy during sleep.",
+            "Fluid stops moving so that the cells can rest completely.",
+            "New connections form between cells that were active that day."
+          ],
+          "skill": "detail",
+          "why": "Experiments suggest 'the spaces between brain cells widen, allowing fluid to flush away waste products'. Changes in connections belong to the separate proposal in paragraph 3."
+        },
+        {
+          "q": "The word \"consolidate\" in the passage is closest in meaning to",
+          "opts": [
+            "strengthen",
+            "erase",
+            "compare",
+            "divide"
+          ],
+          "skill": "vocabulary",
+          "why": "Material learned before sleep is 'recalled better', so sleep makes memories firmer — it strengthens them."
+        },
+        {
+          "q": "What does the author imply by calling sleep \"a nightly maintenance shift\"?",
+          "opts": [
+            "The brain is doing necessary work while the body is still.",
+            "The brain needs fewer hours of sleep as it grows older.",
+            "Sleep allows the brain to stop using energy completely.",
+            "People who work at night have more trouble learning."
+          ],
+          "skill": "inference",
+          "why": "The phrase contrasts sleep with 'a period of rest': on this view the brain is actively scaling back connections to keep itself efficient. Nothing is said about age or night workers."
+        }
+      ]
+    }
+  ]
+}

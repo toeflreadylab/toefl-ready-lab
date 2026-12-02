@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Where is the new student center?",
+      "pre": "It's", "chunks": ["right", "next to", "the main", "library"], "post": ".",
+      "sentence": "It's right next to the main library.",
+      "focus": "prepositional phrase of place",
+      "why": "'Right' strengthens the preposition 'next to', which is followed by the noun phrase 'the main library' (article + adjective + noun)."
+    },
+    {
+      "prompt": "Did you finish the reading for tomorrow?",
+      "pre": "", "chunks": ["I", "haven't", "started", "it", "yet"], "post": ".",
+      "extra": ["didn't"],
+      "sentence": "I haven't started it yet.",
+      "focus": "present perfect negative with 'yet'",
+      "why": "'Yet' goes at the end of a negative present perfect sentence: subject + haven't + past participle + object + yet. 'Didn't' cannot be followed by the participle 'started'."
+    },
+    {
+      "prompt": "Why were you late for class?",
+      "pre": "The bus", "chunks": ["that", "I usually", "take", "was", "cancelled"], "post": ".",
+      "sentence": "The bus that I usually take was cancelled.",
+      "focus": "relative clause",
+      "why": "The relative clause 'that I usually take' comes directly after the noun it describes, 'the bus'; the main verb 'was cancelled' follows the whole subject."
+    },
+    {
+      "prompt": "Do you know when the bookstore opens?",
+      "pre": "I'm not sure", "chunks": ["what time", "it", "opens", "on", "weekends"], "post": ".",
+      "extra": ["does"],
+      "sentence": "I'm not sure what time it opens on weekends.",
+      "focus": "embedded question",
+      "why": "In an embedded question the word order is the same as in a statement (what time + subject + verb), so the auxiliary 'does' is not used."
+    },
+    {
+      "prompt": "How do you like your new roommate?",
+      "pre": "", "chunks": ["She's", "much", "friendlier", "than", "I expected"], "post": ".",
+      "sentence": "She's much friendlier than I expected.",
+      "focus": "comparative with intensifier",
+      "why": "'Much' comes before the comparative adjective to strengthen it, and 'than' introduces what she is compared with."
+    },
+    {
+      "prompt": "Should I email the professor about my grade?",
+      "pre": "It would be", "chunks": ["better", "to talk", "to her", "in", "person"], "post": ".",
+      "sentence": "It would be better to talk to her in person.",
+      "focus": "it + be + adjective + infinitive",
+      "why": "After 'It would be better' we use the infinitive 'to talk'; 'talk to someone' takes the person next, and the fixed phrase 'in person' comes last."
+    },
+    {
+      "prompt": "What happens if we miss the registration deadline?",
+      "pre": "If you", "chunks": ["register", "late,", "you", "have to", "pay a fee"], "post": ".",
+      "extra": ["registered"],
+      "sentence": "If you register late, you have to pay a fee.",
+      "focus": "zero conditional",
+      "why": "For a general rule, both clauses use the present simple: If + present, present. 'Registered' would be a past form and does not match 'have to'."
+    },
+    {
+      "prompt": "Is the science building far from here?",
+      "pre": "It", "chunks": ["takes", "about", "ten minutes", "to walk", "there"], "post": ".",
+      "sentence": "It takes about ten minutes to walk there.",
+      "focus": "it takes + time + infinitive",
+      "why": "The pattern is 'It takes' + length of time + infinitive. 'About' comes before the number, and 'there' follows the verb of movement."
+    },
+    {
+      "prompt": "Did you enjoy the guest lecture?",
+      "pre": "Yes, it was", "chunks": ["the most", "interesting", "talk", "I've", "ever heard"], "post": ".",
+      "sentence": "Yes, it was the most interesting talk I've ever heard.",
+      "focus": "superlative + present perfect",
+      "why": "A superlative ('the most interesting' + noun) is often followed by a present perfect clause with 'ever' to mean 'in my whole life'."
+    },
+    {
+      "prompt": "Why is the lab closed today?",
+      "pre": "The equipment", "chunks": ["is", "being", "repaired", "by", "a technician"], "post": ".",
+      "extra": ["repairing"],
+      "sentence": "The equipment is being repaired by a technician.",
+      "focus": "present continuous passive",
+      "why": "The present continuous passive is 'is being' + past participle; the person doing the action follows 'by'. 'Repairing' would make the equipment the one doing the repair."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking an introductory biology course. Last Tuesday you missed a lab session because of a medical appointment that could not be moved. A lab report based on that session is due next week. Write an email to your lab instructor, Professor Alvarez.",
+    "to": "Professor Alvarez",
+    "subject_hint": "Missed lab session",
+    "bullets": [
+      "Explain why you missed the lab session",
+      "Ask how you can make up the work",
+      "Say when you are available"
+    ],
+    "keywords": [
+      ["missed", "absent", "appointment", "medical", "doctor", "unable to attend", "apologize", "sorry"],
+      ["make up", "catch up", "complete", "another section", "alternative", "office hours", "lab report", "possible"],
+      ["available", "free", "monday", "tuesday", "wednesday", "thursday", "friday", "afternoon", "morning"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Missed lab session on Tuesday\n\nDear Professor Alvarez,\n\nI am a student in your Tuesday biology lab, and I am writing to apologize for missing last week's session. I had a medical appointment that morning which I was unable to reschedule.\n\nI know that the lab report due next week is based on that experiment, so I would like to ask whether there is any way I could make up the work. For example, I could join another lab section or come in during your office hours to complete it.\n\nI am free on Wednesday after 2 p.m. and all day Friday. If neither time is convenient, I would be happy to arrange another.\n\nThank you for your understanding.\n\nSincerely,\nJordan Lee",
+    "why_effective": [
+      "The first paragraph identifies the writer and states the purpose immediately, so the professor knows why the email was sent.",
+      "Each of the three required points has its own short paragraph, which makes the email easy to scan.",
+      "The request is polite and indirect ('I would like to ask whether there is any way...') and offers two realistic solutions instead of leaving all the work to the professor.",
+      "The availability is specific (day and time) and includes a flexible alternative.",
+      "The greeting, closing and tone are consistently formal, which suits an email to an instructor."
+    ],
+    "phrases": [
+      "I am writing to apologize for ...",
+      "... which I was unable to reschedule",
+      "I would like to ask whether there is any way I could ...",
+      "make up the work",
+      "If neither time is convenient, I would be happy to ...",
+      "Thank you for your understanding."
+    ],
+    "pitfalls": [
+      "Giving a long, detailed excuse and leaving no time for the request or the available times",
+      "Saying only 'I am free next week' without naming specific days or times",
+      "Using an informal greeting such as 'Hey' or forgetting to sign the email"
+    ]
+  },
+  "discussion": {
+    "course": "Introduction to Education",
+    "professor": "Doctor Okafor",
+    "prof_post": "This week we are looking at how schools prepare young people for adult life. Some high schools now require every student to complete a number of hours of volunteer work in the community before graduating. Supporters say this teaches responsibility. Critics reply that required volunteering is not really volunteering at all. What is your view? Should high schools require community service for graduation? Why or why not?",
+    "students": [
+      {
+        "name": "Claire",
+        "post": "I think it's a good requirement. A lot of students are focused only on grades and never see how other people in their town live. Community service gives them real experience, and it also looks good on university and job applications. Even students who complain at first usually learn something."
+      },
+      {
+        "name": "Tomas",
+        "post": "I disagree. If you force someone to help, they are not learning generosity. They are just following another school rule. Many students also have part-time jobs or look after younger brothers and sisters, so extra hours are a real burden for them. Schools should encourage volunteering, not demand it."
+      }
+    ],
+    "keywords": ["community service", "volunteer", "require", "responsibility", "experience", "graduate", "burden", "choice", "encourage", "skills"],
+    "sample": "In my view, high schools should require a small amount of community service. I understand Tomas's point that forced volunteering is a contradiction, but I think the name matters less than the experience. Many teenagers have never visited a food bank or a seniors' home, and they will not go unless someone gives them a push. When I was sixteen, my school sent us to help at a local library for twenty hours. I expected to be bored, yet I ended up tutoring younger children and kept doing it after the requirement ended. Without that rule, I would never have discovered that I enjoy teaching. Of course, the requirement should be flexible, so that students can choose an activity that fits their interests and schedule. If it is designed this way, I believe it opens doors rather than punishing anyone.",
+    "why_effective": [
+      "The position is stated clearly in the first sentence.",
+      "It responds directly to a classmate (Tomas) and explains why his objection is not decisive, instead of ignoring it.",
+      "It adds a new idea that neither student mentioned: many teenagers would never try volunteering without a push, and a personal example shows the long-term effect.",
+      "It answers the strongest counter-argument (burden on busy students) with a practical condition: flexibility.",
+      "Linking words ('but', 'yet', 'of course', 'if') make the reasoning easy to follow without sounding mechanical."
+    ],
+    "vocab": [
+      { "term": "a contradiction", "meaning": "a combination of ideas that cannot both be true" },
+      { "term": "give someone a push", "meaning": "encourage someone to do something they would not do alone" },
+      { "term": "end up doing something", "meaning": "finally do something that you did not plan" },
+      { "term": "a burden", "meaning": "something difficult that you have to carry or deal with" },
+      { "term": "flexible", "meaning": "able to change to suit different people or situations" },
+      { "term": "open doors", "meaning": "create new opportunities" },
+      { "term": "a requirement", "meaning": "something that you must do according to a rule" }
+    ],
+    "structure_tip": "State your position → respond to one classmate → give a new reason with a specific example → add a condition or answer an objection → close with a one-sentence conclusion.",
+    "pitfalls": [
+      "Repeating Claire's reasons in different words without adding a new idea",
+      "Writing only general statements ('volunteering is good for society') with no example",
+      "Spending the whole response summarizing the two students instead of giving your own view"
+    ]
+  }
+}

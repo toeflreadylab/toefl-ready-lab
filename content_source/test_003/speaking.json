@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are attending a safety briefing before your first chemistry lab. Listen to the lab instructor and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Please put on your safety goggles.",
+      "Tie back long hair before you start.",
+      "Never taste or smell anything in the lab.",
+      "Keep your bags under the bench, away from the walkway.",
+      "If you spill a chemical, tell me before you clean it up.",
+      "Broken glass goes in the yellow container that's next to the sink, never the trash.",
+      "When the experiment is finished, wash your hands and make sure all the gas taps are turned off."
+    ]
+  },
+  "interview": {
+    "topic": "Daily routines",
+    "voice": "us_f2",
+    "intro": "Thanks for agreeing to take part in our survey on how students organize their day. I'll ask you four questions about your daily routine. Please speak as naturally as you can.",
+    "questions": [
+      {
+        "q": "To begin with, could you describe a typical weekday morning for you? What do you usually do before you start work or classes?",
+        "function": "personal experience",
+        "model": "On a typical weekday, I get up at about half past six. The first thing I do is drink a glass of water and open the window, because fresh air helps me wake up. Then I take a quick shower and make breakfast, usually eggs and toast with tea. While I'm eating, I check my schedule for the day and read my messages. I leave home at around seven forty-five and walk to the campus, which takes twenty minutes. I like walking because it gives me time to think. So my mornings are simple, but they're always the same.",
+        "stronger": "My weekday mornings are pretty predictable, to be honest. The alarm goes off at six thirty, and I try not to hit snooze, although I don't always succeed. Before anything else, I open the window and stretch for five minutes, which wakes me up better than coffee does. After a shower, I make something quick, usually eggs on toast, and while I'm eating I go through my calendar so nothing takes me by surprise later. I'm out the door by a quarter to eight. It's a twenty-minute walk to campus, and I actually treasure that time, because it's the only part of the day when nobody expects anything from me.",
+        "tips": [
+          "Tell the morning in time order and use sequence words: 'the first thing', 'then', 'while', 'after that'.",
+          "Use the present simple for habits, with adverbs such as 'usually' and 'always'.",
+          "Give a reason for one or two of your habits so the answer is more than a list."
+        ]
+      },
+      {
+        "q": "Thank you. Some people do their most important tasks early in the day, and others prefer the evening. Which do you prefer, and why?",
+        "function": "preference",
+        "model": "I definitely prefer to do important tasks in the morning. My mind is fresh after a night's sleep, so I can concentrate more easily and I make fewer mistakes. For example, when I have to write an essay, I start at eight o'clock, and I can usually finish a page in an hour. In the evening, the same page takes me twice as long because I'm tired and I keep looking at my phone. Another advantage is that I feel relaxed for the rest of the day, since the hardest job is already done. So mornings work best for me.",
+        "stronger": "I'm very much a morning person when it comes to anything demanding. My concentration is at its best in the first few hours of the day, before messages and small jobs start piling up. Last semester, for instance, I had a long report to write, and I got into the habit of working on it from eight to ten, before my first class. I got more done in those two hours than in a whole evening. There's a psychological benefit as well. Once the hardest task is out of the way, the rest of the day feels lighter. Evenings, for me, are for easy things, like tidying my notes or planning tomorrow.",
+        "tips": [
+          "Choose one option in your first sentence; do not say 'both are good'.",
+          "Compare the two times of day directly ('twice as long', 'more done in two hours than in a whole evening').",
+          "One short example from your own studies is more convincing than several general reasons."
+        ]
+      },
+      {
+        "q": "Many people today say their days are too busy and that they have no free time. Do you think people's daily routines have become too full? Why or why not?",
+        "function": "opinion",
+        "model": "Yes, I think many people's routines have become too full. One reason is technology. Because of smartphones, people answer work emails at home, in the evening and even on weekends, so work never really ends. Another reason is that people try to do too many activities. For instance, some of my classmates study, have a part-time job and also belong to two or three clubs, and they always look tired. Of course, being busy can be a good thing, because it means you have goals. But if there's no time to rest or see friends, I think the routine is not healthy.",
+        "stronger": "On the whole, yes, I think they have, though partly by our own choice. Technology has blurred the line between work and free time. A generation ago, when you left the office, work stayed there. Now it follows you home in your pocket. On top of that, there's a kind of social pressure to look busy, as if a full calendar proved that you were successful. I see it among my classmates, who pile clubs and part-time jobs on top of their courses and then wonder why they're exhausted. I wouldn't say being busy is bad in itself. The trouble starts when there's no empty space left in the day, because that's when people recover and think.",
+        "tips": [
+          "The question is about people in general, so move beyond your own day: talk about society, work or technology.",
+          "Give two causes and link them clearly ('One reason is ...', 'On top of that ...').",
+          "A short concession ('being busy is not bad in itself') shows balance, but keep your main opinion clear."
+        ]
+      },
+      {
+        "q": "Some people say that following a fixed routine every day makes life more productive, while others feel it makes life dull. What do you think are the advantages and disadvantages of a strict routine?",
+        "function": "evaluation",
+        "model": "I think a strict routine has both good and bad sides. The main advantage is that you save time and energy. If you always study at the same hour, you don't need to decide every day, and it becomes a habit. A routine also helps you sleep better. On the other hand, the disadvantage is that life can become boring, and you may miss chances. For example, if a friend invites you somewhere suddenly, you might say no because it's not in your plan. In my opinion, the best solution is a routine for weekdays and more freedom on weekends.",
+        "stronger": "I'd say a strict routine is a useful servant but a poor master. The big advantage is that it removes a lot of small decisions. If I know I study from nine to eleven, I don't waste energy arguing with myself about when to start, and over time it becomes automatic. The downside is rigidity. People who plan every hour can find it surprisingly stressful when something unexpected happens, and they may turn down opportunities, a last-minute trip, say, simply because it wasn't in the plan. So for me it's about balance. I'd keep the fixed points that really matter, like sleep and study hours, and leave the rest of the day open enough for a surprise.",
+        "tips": [
+          "The question asks for both sides, so give at least one advantage and one disadvantage, each with a reason.",
+          "Signal the change of side clearly: 'On the other hand', 'The downside is ...'.",
+          "End with your own judgment or a compromise rather than stopping after the disadvantage."
+        ]
+      }
+    ]
+  }
+}

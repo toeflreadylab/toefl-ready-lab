@@ -1,0 +1,157 @@
+{
+  "build": [
+    {
+      "prompt": "Did you enjoy the field trip to the wetlands?",
+      "pre": "Yes, it was", "chunks": ["the most", "interesting", "trip", "I've", "been on"], "post": "this year.",
+      "sentence": "Yes, it was the most interesting trip I've been on this year.",
+      "focus": "superlative + relative clause with present perfect",
+      "why": "The superlative 'the most interesting' comes before the noun 'trip', and the reduced relative clause 'I've been on' follows it, ending with its preposition."
+    },
+    {
+      "prompt": "Why are you leaving the party so early?",
+      "pre": "I", "chunks": ["have to", "pick up", "my brother", "from", "the airport"], "post": ".",
+      "extra": ["picking"],
+      "sentence": "I have to pick up my brother from the airport.",
+      "focus": "have to + base verb; phrasal verb",
+      "why": "'Have to' is followed by the base form (pick up), not the -ing form. The object follows the phrasal verb, and 'from the airport' gives the place."
+    },
+    {
+      "prompt": "Have you chosen a topic for your research project yet?",
+      "pre": "Not yet, but", "chunks": ["I'm", "hoping", "to settle", "on one", "by Friday"], "post": ".",
+      "extra": ["settling"],
+      "alt": [["by Friday", "I'm", "hoping", "to settle", "on one"]],
+      "sentence": "Not yet, but I'm hoping to settle on one by Friday.",
+      "focus": "hope + infinitive; phrasal verb 'settle on'",
+      "why": "'Hope' is followed by an infinitive (to settle), not an -ing form. 'Settle on' means choose, and the time phrase 'by Friday' goes at the end."
+    },
+    {
+      "prompt": "Do you know where the seminar is being held now?",
+      "pre": "I have no idea", "chunks": ["where", "they've", "moved", "it", "to"], "post": ".",
+      "extra": ["did"],
+      "sentence": "I have no idea where they've moved it to.",
+      "focus": "embedded question",
+      "why": "In an embedded question the word order is statement order (they've moved it), so the auxiliary 'did' is not used. The preposition 'to' stays at the end."
+    },
+    {
+      "prompt": "Who encouraged you to apply for the exchange program?",
+      "pre": "It was", "chunks": ["my advisor", "who", "suggested", "that I", "apply"], "post": ".",
+      "sentence": "It was my advisor who suggested that I apply.",
+      "focus": "cleft sentence; suggest + that + base verb",
+      "why": "'It was X who...' puts emphasis on the person. After 'suggest that' + subject, the verb is in the base form (apply)."
+    },
+    {
+      "prompt": "Is the new science building open yet?",
+      "pre": "No, it", "chunks": ["won't", "be", "completed", "until", "next spring"], "post": ".",
+      "extra": ["completing"],
+      "sentence": "No, it won't be completed until next spring.",
+      "focus": "future passive with 'not ... until'",
+      "why": "The building is completed by someone else, so the passive 'be completed' is needed. 'Not ... until' shows the time when the situation will change."
+    },
+    {
+      "prompt": "What did the coach say after the match?",
+      "pre": "He asked", "chunks": ["us", "why", "we hadn't", "practiced", "the new plays"], "post": ".",
+      "sentence": "He asked us why we hadn't practiced the new plays.",
+      "focus": "reported question with past perfect",
+      "why": "A reported question uses statement order after the question word (why we hadn't practiced). The past perfect shows that the practice should have happened earlier."
+    },
+    {
+      "prompt": "Should I take the bus or walk to the stadium?",
+      "pre": "You'd", "chunks": ["better", "take", "the bus,", "because", "it's starting", "to rain"], "post": ".",
+      "extra": ["taking"],
+      "sentence": "You'd better take the bus, because it's starting to rain.",
+      "focus": "had better + base verb",
+      "why": "'Had better' ('d better) is followed by the base verb (take), not the -ing form. 'Because' introduces the reason, and 'start' is followed here by an infinitive."
+    },
+    {
+      "prompt": "Did you manage to see the meteor shower last night?",
+      "pre": "No, I wish", "chunks": ["I", "had", "stayed up", "a little", "later"], "post": ".",
+      "sentence": "No, I wish I had stayed up a little later.",
+      "focus": "wish + past perfect",
+      "why": "To express regret about the past, 'wish' is followed by the past perfect (had stayed up). 'A little' modifies the comparative 'later'."
+    },
+    {
+      "prompt": "Why did you decide to study at this university?",
+      "pre": "It's", "chunks": ["the only one", "I applied to", "that offers", "a degree", "in marine biology"], "post": ".",
+      "sentence": "It's the only one I applied to that offers a degree in marine biology.",
+      "focus": "two relative clauses modifying one noun",
+      "why": "'The only one' is modified first by a reduced relative clause (I applied to) and then by a 'that' clause stating what makes it special."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking Introduction to Microeconomics with Professor Haddad. You have just been selected for the university debate team, which will compete in a national tournament in another city next week. Because of the tournament, you will miss Thursday's class, when a short quiz is planned. Write an email to Professor Haddad.",
+    "to": "Professor Haddad",
+    "subject_hint": "Missing Thursday's class for a debate tournament",
+    "bullets": [
+      "Explain why you will miss the class",
+      "Ask how you can keep up with the material",
+      "Suggest a way to make up the quiz"
+    ],
+    "keywords": [
+      ["miss", "absent", "debate", "tournament", "competition", "team", "selected", "away"],
+      ["keep up", "catch up", "fall behind", "notes", "chapters", "material", "readings", "cover"],
+      ["quiz", "make up", "office hours", "another time", "retake", "available", "earlier", "later"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Missing Thursday's class for a debate tournament\n\nDear Professor Haddad,\n\nI am writing to let you know that I will miss our class next Thursday. I have been selected for the university debate team, and we will be competing in the national tournament in Montreal from Wednesday to Saturday.\n\nI would like to make sure I do not fall behind. Could you tell me which chapters you plan to cover that day? I will also ask a classmate to share their notes with me.\n\nI understand there is a short quiz on Thursday. Would it be possible for me to take it during your office hours on the following Monday, or at another time that suits you?\n\nThank you for your understanding.\n\nBest regards,\nSofia Ramirez",
+    "why_effective": [
+      "The purpose of the email is stated in the first sentence, followed immediately by a clear and acceptable reason.",
+      "It shows responsibility by asking about the content of the class and mentioning a classmate's notes, rather than only asking for permission.",
+      "The quiz is handled with a concrete suggestion and a polite alternative, which makes it easy for the professor to say yes.",
+      "Each paragraph covers one task, so the professor can see at a glance that all three points have been addressed.",
+      "The tone is formal and respectful but not stiff, with an appropriate greeting and closing."
+    ],
+    "phrases": [
+      "I am writing to let you know that ...",
+      "I have been selected for ...",
+      "I would like to make sure I do not fall behind.",
+      "Could you tell me which ... you plan to cover?",
+      "I understand there is ...",
+      "Would it be possible for me to ...?",
+      "Thank you for your understanding."
+    ],
+    "pitfalls": [
+      "Forgetting to mention the quiz, or simply asking to be excused from it instead of proposing a way to make it up",
+      "Giving the reason so briefly ('I have an event') that the absence sounds unimportant",
+      "Writing in a casual tone ('Hey, I can't come Thursday') to a professor"
+    ]
+  },
+  "discussion": {
+    "course": "Environmental Science",
+    "professor": "Doctor Abernathy",
+    "prof_post": "This week we have been looking at different strategies for protecting endangered species. Zoos often describe themselves as centers for conservation: they run breeding programs, fund research and teach millions of visitors about wildlife. Critics reply that keeping wild animals in enclosures does more for ticket sales than for nature, and that the money would be better spent protecting habitats. Overall, do zoos help or harm wildlife conservation? Why?",
+    "students": [
+      {
+        "name": "Priya",
+        "post": "I think zoos help, mainly because of breeding programs. Some animals, like the Arabian oryx and the California condor, survived only because a few individuals were bred in captivity and later returned to the wild. Without zoos, there would have been no population left to save. Habitats matter, of course, but sometimes the animals need rescuing first."
+      },
+      {
+        "name": "Mateo",
+        "post": "I'm more critical. Success stories like the oryx are rare, and most animals in zoos will never be released. Many large animals, such as elephants, seem stressed in small enclosures. If our goal is conservation, I believe the money should go directly to protecting forests and grasslands, so that animals can survive where they actually belong."
+      }
+    ],
+    "keywords": ["zoo", "conservation", "breeding program", "captivity", "habitat", "endangered", "education", "enclosure", "release", "funding"],
+    "sample": "In my view, zoos can help conservation, but only when they act as partners of habitat protection rather than replacements for it. Mateo is right that most zoo animals will never be released, but I think he overlooks the role zoos play in raising money and interest. Protecting a forest costs a great deal, and that money often comes from people who first cared about an animal after seeing it up close. When I was about twelve, I watched a keeper talk about red pandas, and afterwards my class raised money for a reserve that protects their habitat. A documentary would not have had the same effect on us. That said, I agree that some species, like elephants, need far more space than most zoos can offer. Zoos should keep animals that do well in captivity and send a fixed share of their income to projects in the wild.",
+    "why_effective": [
+      "The opening sentence takes a clear but qualified position, defining when zoos are helpful.",
+      "It responds directly to Mateo, accepting part of his point before explaining what he has missed.",
+      "It adds a new idea that neither classmate raised: zoos create the public interest and money that habitat protection depends on.",
+      "A short personal example makes the argument concrete and believable without inventing statistics.",
+      "The conclusion offers a practical proposal that links both sides of the debate."
+    ],
+    "vocab": [
+      { "term": "a breeding program", "meaning": "a planned effort to help animals in captivity have young" },
+      { "term": "in captivity", "meaning": "kept in a zoo or enclosure rather than living freely" },
+      { "term": "reintroduce / return to the wild", "meaning": "release animals into their natural home" },
+      { "term": "habitat protection", "meaning": "keeping the natural places where animals live safe from damage" },
+      { "term": "up close", "meaning": "from a very short distance" },
+      { "term": "overlook", "meaning": "fail to notice or consider something" },
+      { "term": "a fixed share", "meaning": "a set part or percentage of a total amount" }
+    ],
+    "structure_tip": "State a qualified position → respond to one classmate by name → add a new idea → support it with a short personal example → finish with a practical proposal.",
+    "pitfalls": [
+      "Describing what zoos are like without saying whether they help or harm conservation",
+      "Repeating Priya's breeding-program argument without adding anything new",
+      "Using dramatic, unsupported claims or invented statistics about animal numbers"
+    ]
+  }
+}

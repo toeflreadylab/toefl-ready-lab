@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a new volunteer at the reception desk of a hospital. Listen to your supervisor and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Welcome to the front desk.",
+      "Visitors sign in on this tablet.",
+      "Visiting hours end at eight o'clock every evening.",
+      "If someone asks for directions, the map is under the counter.",
+      "Patients who are being discharged should wait in the lounge by the main doors.",
+      "Flowers aren't allowed on some wards, so check the list before you send them up.",
+      "If you're ever unsure how to answer a question, it's always better to ask a nurse than to guess."
+    ]
+  },
+  "interview": {
+    "topic": "Creativity",
+    "voice": "us_m2",
+    "intro": "Thanks for taking part in our study on creativity in everyday life. I'm going to ask you a few questions about your own experiences and opinions. Please answer as fully as you can.",
+    "questions": [
+      {
+        "q": "To start with, could you tell me about something creative you do in your free time, and how often you get to do it?",
+        "function": "personal experience",
+        "model": "In my free time, I like drawing, especially quick sketches of people and buildings. I usually carry a small notebook with me, so I draw two or three times a week, often on the bus or in a cafe. It started when I was in high school, because an art teacher encouraged me to keep a sketchbook. Now it's a way for me to relax after studying all day. I'm not a professional, and many of my drawings aren't very good, but I enjoy the process. It also makes me look more carefully at the places around me.",
+        "stronger": "The main creative thing I do is sketching. I always keep a pocket-sized notebook in my bag, so whenever I've got ten spare minutes, on the bus or waiting for a friend, I'll draw whatever's in front of me, usually people or old buildings. Realistically, that's two or three times a week, more during holidays. I picked up the habit in high school, when an art teacher told us that a sketchbook is a place for practice, not for perfect pictures. That idea really stuck with me. So I don't worry if a drawing goes wrong. Honestly, the biggest benefit is that it forces me to slow down and actually notice my surroundings.",
+        "tips": [
+          "Answer both parts: name the activity and say how often you do it.",
+          "Add one detail about how the habit started so the answer has a small story.",
+          "Finish with what the activity gives you, such as relaxation or attention to detail."
+        ]
+      },
+      {
+        "q": "Do you find it easier to come up with new ideas on your own or when you're working with other people? Why?",
+        "function": "preference",
+        "model": "I find it easier to come up with ideas with other people. When I work alone, I often get stuck on my first idea and can't see other possibilities. In a group, someone says something unexpected, and that gives me a new direction. For example, last semester my classmates and I had to design a poster for a campus event. My own idea was quite boring, but after we talked for twenty minutes, we had a much more original concept. However, I like to think alone first, so I have something to bring to the group.",
+        "stronger": "For me, the best ideas come out of conversation, although I need a bit of time alone first. If I work entirely on my own, I tend to fall in love with my first idea and stop looking for alternatives. Other people break that pattern. Someone asks a strange question, or misunderstands me in a useful way, and suddenly there's a new angle. Last semester, for instance, our group had to design a campaign for a recycling project. My original plan was safe and predictable, but twenty minutes of bouncing ideas around produced something far more memorable. So my ideal process is a short period of thinking by myself, followed by a lively discussion with others.",
+        "tips": [
+          "State your preference clearly at the start, then explain the reason.",
+          "Use a short, real example from a class, job or club.",
+          "A brief 'however' or 'although' shows a balanced view without changing your answer."
+        ]
+      },
+      {
+        "q": "Some people think schools focus too much on getting the right answer and not enough on creativity. Do you agree with that view?",
+        "function": "opinion",
+        "model": "Yes, I mostly agree. In many schools, students are trained to find one correct answer for exams, so they become afraid of making mistakes. For example, in my high school, we rarely had projects where we could choose our own topic or method. I think this is a problem, because in real life many problems have more than one solution. Of course, students still need basic knowledge and accurate skills. But teachers could include more open questions and projects. That way students would learn the facts and also learn to think in new ways.",
+        "stronger": "I largely agree, although I don't think it has to be either one or the other. The trouble is that most assessment rewards a single correct answer, so students quickly learn that the safest strategy is to avoid risks. In my own school, almost every assignment had a model answer, and anything unusual tended to lose marks. That's a pity, because outside school, most real problems are messy and have several reasonable solutions. Having said that, creativity depends on knowledge. You can't invent a new approach in chemistry without understanding the basics. So I'd keep the core content but add more open-ended projects, where the process matters as much as the final result.",
+        "tips": [
+          "Give a clear position, even if you add a qualification.",
+          "Support the opinion with an example from your own education.",
+          "Suggest a practical change rather than only criticizing schools."
+        ]
+      },
+      {
+        "q": "As computers become able to write music, create images and tell stories, do you think human creativity will become more valuable or less valuable in the future? Why?",
+        "function": "prediction",
+        "model": "I think human creativity will become more valuable, not less. Computers can already produce pictures and songs very quickly, so these things will become cheap and common. Because of that, people will probably pay more attention to work that clearly comes from a real person with real experiences. For example, people still go to live concerts even though recorded music is everywhere. Also, someone has to decide what the computer should make and whether the result is good. So I believe creative people will still be needed, but their role may change.",
+        "stronger": "My guess is that it'll become more valuable, but in a different way. When software can generate a decent song or illustration in seconds, that kind of output stops being rare, and things that aren't rare lose their price. What stays scarce is the human part: a point of view shaped by real experience, and the judgment to know what's worth making. Look at live music. Recordings have been everywhere for a century, yet people still pay a lot to see a performer in person. I also think the role of creative people will shift toward directing and choosing rather than producing every detail. So the work changes, but the need for genuine human imagination doesn't disappear.",
+        "tips": [
+          "Make a clear prediction in the first sentence.",
+          "Use an analogy from the past, such as recorded music, to support the prediction.",
+          "Show how the role of people might change instead of giving a simple yes or no."
+        ]
+      }
+    ]
+  }
+}

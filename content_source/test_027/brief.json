@@ -1,0 +1,172 @@
+{
+ "number": 27,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "computer science",
+     "topic": "the Turing test"
+    },
+    {
+     "discipline": "archaeology",
+     "topic": "the Rosetta Stone"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "a reminder about a deadline or renewal"
+    },
+    {
+     "format": "memo",
+     "subject": "a new procedure for staff or volunteers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "technology",
+     "topic": "the history of the internet"
+    },
+    {
+     "discipline": "history",
+     "topic": "ancient Egyptian writing"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "art history",
+     "topic": "the color blue in art"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "a weekly timetable of club activities"
+    },
+    {
+     "format": "text_messages",
+     "subject": "roommates dividing chores"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "climate and weather",
+     "topic": "the urban rain effect"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "zoology",
+     "topic": "cooperative hunting in orcas"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "one speaker is reluctant and is persuaded"
+    },
+    {
+     "speakers": "customer and pharmacist",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a club president at a meeting",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a lab instructor before an experiment",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a campus safety officer",
+     "content": "a new rule with an exception"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "medicine and health",
+     "topic": "how exercise affects the brain"
+    },
+    {
+     "discipline": "astronomy",
+     "topic": "how astronomers find exoplanets"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and housing officer",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "student and exchange program coordinator",
+     "situation": "one speaker is reluctant and is persuaded"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "a correction of earlier information"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and academic advisor",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "passenger and train station agent",
+     "situation": "a scheduling conflict that needs a compromise"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "chemistry",
+     "topic": "food preservation"
+    },
+    {
+     "discipline": "biology",
+     "topic": "why some birds migrate at night"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the registrar about switching from one course section to another",
+  "discussion": {
+   "course": "Human Geography",
+   "question": "whether people are better off living in large cities or small towns"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a helper at a science fair for children listening to the organizer",
+  "interview_topic": "Technology at home"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

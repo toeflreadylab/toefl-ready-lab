@@ -1,0 +1,172 @@
+{
+ "number": 21,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "psychology",
+     "topic": "the mere exposure effect"
+    },
+    {
+     "discipline": "music",
+     "topic": "musical notation"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a workshop or event"
+    },
+    {
+     "format": "webpage",
+     "subject": "a product or service comparison"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "economics",
+     "topic": "supply and demand"
+    },
+    {
+     "discipline": "philosophy",
+     "topic": "Occam's razor"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "physics",
+     "topic": "energy conservation"
+    }
+   ],
+   "daily": [
+    {
+     "format": "advertisement",
+     "subject": "a service offered by a student (tutoring, repairs)"
+    },
+    {
+     "format": "text_messages",
+     "subject": "roommates dividing chores"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "environmental science",
+     "topic": "noise pollution"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "geography",
+     "topic": "map projections"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "student and housing officer",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "one speaker changes their mind after new information"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a campus shuttle driver",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "an airport gate announcement",
+     "content": "an upcoming event with conditions for joining"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "literature",
+     "topic": "the sonnet"
+    },
+    {
+     "discipline": "linguistics",
+     "topic": "constructed languages"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and academic advisor",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "one speaker asks for advice and gets an unexpected suggestion"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a cafeteria announcement",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and academic advisor",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "student and department secretary",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "geology",
+     "topic": "glaciers carving valleys"
+    },
+    {
+     "discipline": "computer science",
+     "topic": "machine learning"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "request accommodation from the exam office because two of your exams are at the same time",
+  "discussion": {
+   "course": "Architecture",
+   "question": "whether old buildings should be preserved or replaced"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a volunteer at a campus food bank listening to the coordinator",
+  "interview_topic": "Teamwork"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

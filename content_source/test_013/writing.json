@@ -1,0 +1,153 @@
+{
+  "build": [
+    {
+      "prompt": "Where can I get a parking permit?",
+      "pre": "You can", "chunks": ["buy one", "online", "or at", "the security office"], "post": ".",
+      "sentence": "You can buy one online or at the security office.",
+      "focus": "modal + base verb; 'or' joining two places",
+      "why": "'Can' is followed by a base verb (buy). 'Online' and 'at the security office' are two options joined by 'or', and the tile 'or at' must come directly before the second option."
+    },
+    {
+      "prompt": "Do you know where the bookstore is?",
+      "pre": "Sorry, I", "chunks": ["have", "no idea", "where", "the bookstore", "is"], "post": ".",
+      "sentence": "Sorry, I have no idea where the bookstore is.",
+      "focus": "embedded question after 'have no idea'",
+      "why": "'Have no idea' can be followed by a wh- clause. Inside that embedded question, the subject comes before the verb (the bookstore is), not after it."
+    },
+    {
+      "prompt": "Which history section did you choose?",
+      "pre": "I signed up", "chunks": ["with", "the professor", "who", "wrote", "our textbook"], "post": ".",
+      "sentence": "I signed up with the professor who wrote our textbook.",
+      "focus": "defining relative clause with 'who'",
+      "why": "'Sign up with' someone is followed by the person. The relative pronoun 'who' comes straight after 'the professor' and acts as the subject of 'wrote'."
+    },
+    {
+      "prompt": "Is the seminar room free this afternoon?",
+      "pre": "No, it's", "chunks": ["already", "been", "booked", "by", "the chess club"], "post": ".",
+      "extra": ["booking"],
+      "sentence": "No, it's already been booked by the chess club.",
+      "focus": "present perfect passive with 'already'",
+      "why": "'It's' here is 'it has', so the passive is 'has been + past participle' (booked). 'Already' goes between 'has' and 'been', and 'by' introduces who did the booking."
+    },
+    {
+      "prompt": "How was the new cafe on Main Street?",
+      "pre": "The coffee was", "chunks": ["much", "better", "than", "I", "expected"], "post": ".",
+      "sentence": "The coffee was much better than I expected.",
+      "focus": "comparative with 'much' + 'than' clause",
+      "why": "'Much' strengthens a comparative and comes before it (much better). 'Than' then introduces a clause with its own subject and verb: 'I expected'."
+    },
+    {
+      "prompt": "Would you take the job in Vancouver?",
+      "pre": "If", "chunks": ["the pay", "were", "higher,", "I", "would", "accept it"], "post": ".",
+      "extra": ["will"],
+      "sentence": "If the pay were higher, I would accept it.",
+      "focus": "second conditional",
+      "why": "For an imagined present situation, the 'if' clause uses the past form (were) and the main clause uses 'would' + base verb. 'Will' belongs to real, likely conditions, so it is not used."
+    },
+    {
+      "prompt": "What did the librarian want to know?",
+      "pre": "She asked", "chunks": ["me", "whether", "I had", "renewed", "my library card"], "post": ".",
+      "extra": ["had I"],
+      "sentence": "She asked me whether I had renewed my library card.",
+      "focus": "reported yes/no question with 'whether'",
+      "why": "A reported yes/no question uses 'whether' (or 'if') followed by normal statement order: 'I had renewed'. Question order such as 'had I' is not used after 'asked me whether'."
+    },
+    {
+      "prompt": "Why did you quit the debate team?",
+      "pre": "I", "chunks": ["stopped", "going", "because", "the meetings", "kept", "running late"], "post": ".",
+      "sentence": "I stopped going because the meetings kept running late.",
+      "focus": "verbs followed by gerunds: 'stop' and 'keep'",
+      "why": "'Stop + -ing' means to give up an activity (stopped going), and 'keep + -ing' means to do something repeatedly (kept running late). 'Because' introduces the reason clause."
+    },
+    {
+      "prompt": "Are you happy with your schedule this term?",
+      "pre": "Not really. I", "chunks": ["wish", "I", "didn't have", "classes", "on Friday afternoons"], "post": ".",
+      "sentence": "Not really. I wish I didn't have classes on Friday afternoons.",
+      "focus": "'wish' + past simple for a present situation",
+      "why": "To express regret about a present situation, 'wish' is followed by a clause in the past simple (I didn't have), even though the meaning is present."
+    },
+    {
+      "prompt": "Do you know why the lecture was cancelled?",
+      "pre": "Apparently, the professor", "chunks": ["had", "to fly", "to a conference", "that", "had been", "rescheduled"], "post": ".",
+      "sentence": "Apparently, the professor had to fly to a conference that had been rescheduled.",
+      "focus": "past perfect passive in a relative clause",
+      "why": "'Had to' + base verb expresses past obligation. The relative clause 'that had been rescheduled' uses the past perfect passive because the conference was moved by someone before the professor had to travel."
+    }
+  ],
+  "email": {
+    "scenario": "You eat lunch most days at Westbrook Dining Hall, the main cafeteria at your university. You are vegetarian. This term the cafeteria has offered only one vegetarian main dish each day, and it is often sold out by the time you arrive after your morning classes. Write an email to the dining services manager, Mr. Delgado.",
+    "to": "Mr. Delgado",
+    "subject_hint": "Vegetarian options at Westbrook Dining Hall",
+    "bullets": [
+      "Describe the problem with the vegetarian options",
+      "Explain how the problem affects you",
+      "Suggest two changes the cafeteria could make"
+    ],
+    "keywords": [
+      ["vegetarian", "option", "only one", "sold out", "limited", "choice", "dish", "menu"],
+      ["arrive", "class", "lunch", "nothing", "hungry", "off campus", "affect", "salad"],
+      ["suggest", "could", "second option", "larger quantity", "keep some", "would be helpful", "change", "add"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Vegetarian options at Westbrook Dining Hall\n\nDear Mr. Delgado,\n\nI am a second-year student who eats lunch at Westbrook Dining Hall most days. I am writing about the vegetarian options, which have become quite limited this term. There is usually only one vegetarian main dish, and it is often sold out by 12:30.\n\nBecause my classes finish at 12:15, I frequently arrive to find nothing I can eat except salad and bread. Several friends have had the same experience, and some now buy lunch off campus.\n\nI would like to suggest two changes. First, could the kitchen prepare more of the vegetarian dish, or keep some aside for later customers? Second, it would be very helpful to offer a second option, such as a bean or lentil dish, at least a few days a week.\n\nThank you for considering these ideas.\n\nKind regards,\nLeila Haddad",
+    "why_effective": [
+      "The first paragraph introduces the writer and states the problem with a precise detail (sold out by 12:30), so the complaint is concrete rather than vague.",
+      "The effect is explained through the writer's own timetable, and the mention of friends shows the problem is not just personal.",
+      "The two suggestions are clearly signposted with 'First' and 'Second' and are practical for a kitchen to carry out.",
+      "Polite forms such as 'could the kitchen...?' and 'it would be very helpful' keep the tone respectful while still asking for change."
+    ],
+    "phrases": [
+      "I am writing about ...",
+      "... which have become quite limited this term.",
+      "Because ..., I frequently arrive to find ...",
+      "Several friends have had the same experience.",
+      "I would like to suggest two changes.",
+      "It would be very helpful to ...",
+      "Thank you for considering these ideas."
+    ],
+    "pitfalls": [
+      "Sounding angry or accusing ('Your cafeteria ignores vegetarians') instead of describing the problem politely",
+      "Complaining without suggesting any specific changes",
+      "Giving only one suggestion when the task asks for two"
+    ]
+  },
+  "discussion": {
+    "course": "Philosophy of Technology",
+    "professor": "Doctor Nakamura",
+    "prof_post": "Over the past few weeks, we have discussed how machines and software are taking over tasks that people used to do, from supermarket checkouts to translation. In the past, new technology destroyed some jobs but created others that nobody could have imagined. Some economists believe the same thing will happen again. Others think this time is different, because machines can now do mental as well as physical work. Do you think automation will create more jobs than it destroys? Why or why not?",
+    "students": [
+      {
+        "name": "Aisha",
+        "post": "I'm optimistic. Two hundred years ago, most people worked on farms, and machines eventually replaced the great majority of those jobs. Yet today far more people are employed than ever before, in jobs like web design or physiotherapy that did not exist back then. I see no reason why artificial intelligence should break this pattern."
+      },
+      {
+        "name": "Lukas",
+        "post": "I'm less sure. In the past, workers who lost their jobs to machines could move into work that required thinking or communication. Now software can write reports, answer customers' questions and even help diagnose problems. If machines learn new tasks faster than people can retrain, there may simply be fewer jobs left for humans to move into."
+      }
+    ],
+    "keywords": ["automation", "jobs", "retraining", "skills", "workers", "machines", "artificial intelligence", "employment"],
+    "sample": "I think automation will probably create at least as many jobs as it destroys in the long run, so I mostly agree with Aisha. However, I believe the total number of jobs is the wrong thing to focus on. The real question is who gets the new jobs and how long the change takes. For example, I read that when cash machines spread, banks opened more branches, so the number of bank tellers did not fall for years. But their work changed a lot, from counting money to advising customers. Tellers who learned those skills did well, while others struggled. Lukas is right that speed matters, but I don't think it means work will disappear. It means governments and companies should invest much more in retraining, especially for older workers. Otherwise, the new jobs will exist, but the people who lost their old ones won't be able to fill them.",
+    "why_effective": [
+      "It states a clear position in the first sentence and links it to a classmate by name.",
+      "It adds a new angle that neither student raised: the problem is who gets the new jobs, not how many there are.",
+      "The bank teller example is concrete and shows that a job can survive while its content changes.",
+      "It responds to Lukas's point fairly, accepting part of it before explaining what it really implies.",
+      "It ends with a practical consequence (more investment in retraining), which gives the argument a clear conclusion."
+    ],
+    "vocab": [
+      { "term": "in the long run", "meaning": "over a long period of time, not immediately" },
+      { "term": "take over a task", "meaning": "start doing a job that someone else used to do" },
+      { "term": "retrain", "meaning": "learn new skills so that you can do a different job" },
+      { "term": "the transition", "meaning": "the period of change from one situation to another" },
+      { "term": "displaced workers", "meaning": "people who have lost their jobs because of changes such as new technology" },
+      { "term": "break a pattern", "meaning": "stop following the way things have usually happened" },
+      { "term": "routine tasks", "meaning": "work that is repeated in the same way and is easy to automate" }
+    ],
+    "structure_tip": "Give your position → name the classmate you mostly agree with → shift the focus to a new question → support it with one concrete example → respond to the other classmate → end with what should be done.",
+    "pitfalls": [
+      "Repeating Aisha's farming example instead of adding a new one",
+      "Discussing whether robots are good or bad in general rather than answering the question about jobs",
+      "Making confident predictions with invented statistics instead of reasoning from an example"
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "ecology",
+      "text": "Rewilding is an approach to conservation that aims to restore natural processes rather than manage every detail of a landscape. Instead [of] planting trees or [cutting] grass by hand, managers [may] reintroduce large animals [that] once lived in the [area]. Grazing cattle, wild horses [or] beavers then shape the land [through] their own [behavior], [creating] a patchwork of meadow, scrub [and] woodland. Supporters argue that such systems become richer in species and need less human effort over time.",
+      "why": [
+        "Fixed expression 'instead of' followed by a gerund (planting).",
+        "Gerund parallel to 'planting'; you cut grass, and the visible letters give 'cut-'.",
+        "Modal verb before the base form 'reintroduce'; three letters starting with 'm'.",
+        "Relative pronoun for 'large animals', introducing the clause 'once lived in the area'.",
+        "Noun after 'the'; the animals once lived in this place.",
+        "Conjunction completing the list 'cattle, wild horses or beavers'.",
+        "Preposition of means: the animals shape the land through what they do.",
+        "Noun after the possessive 'their own'; the animals' natural actions.",
+        "Participle clause describing the result of the animals' activity.",
+        "Conjunction joining the last item of the list 'meadow, scrub and woodland'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "architecture",
+      "text": "Before air conditioning, architects relied on natural ventilation to keep buildings comfortable. Warm air [rises], so openings placed high on a [wall] allow it to escape [while] cooler air enters [through] windows lower down. This is [known] as the stack effect. Breezes [can] also be used: windows on [opposite] sides of a building let [wind] pass straight through, a method called cross [ventilation]. Many modern designers [are] returning to these techniques because they reduce energy use.",
+      "why": [
+        "Present simple verb for the general fact about 'warm air'; warm air goes up.",
+        "Noun after 'high on a'; openings are placed high on a wall.",
+        "Conjunction showing that two things happen at the same time.",
+        "Preposition: air enters by passing through windows.",
+        "Passive 'is known as', used to give the name of something.",
+        "Modal before the passive 'be used'; three letters starting with 'c'.",
+        "Adjective before 'sides'; windows facing each other across the building.",
+        "Noun subject of 'pass'; the moving air from outside.",
+        "The technical term repeated from the first sentence: 'cross ventilation'.",
+        "Auxiliary for the present continuous with the plural subject 'designers'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "student services",
+      "title": "Advertisement on a residence hall notice board",
+      "body": "# Slow Laptop? Cracked Screen? Ask Tomás!\nI'm a third-year computer engineering student offering affordable laptop repairs right here in Ridgeway Hall.\n- Tune-up (remove unwanted programs, clean the fan, check the battery): $25\n- Screen replacement: $40 for labor, plus the cost of the part, which I order for you\n- Backup of your files before any repair: free\nMost tune-ups are done within 24 hours. Screen parts usually take 3–5 days to arrive.\nSorry, I don't work on tablets or phones.\nMessage me through the campus marketplace app to book a drop-off time. Payment is due when you pick up your laptop, and if I can't fix the problem, you pay nothing.",
+      "questions": [
+        {
+          "q": "A student's laptop screen is cracked. What will she have to pay Tomás?",
+          "opts": [
+            "A labor charge and the price of the new screen",
+            "$40 altogether, since the screen part is included",
+            "$65, because a tune-up is always done at the same time",
+            "$25 for the repair and nothing for the file backup"
+          ],
+          "skill": "detail",
+          "why": "A screen replacement costs '$40 for labor, plus the cost of the part'. The part is extra, not included, and $25 is the price of a tune-up."
+        },
+        {
+          "q": "What can be concluded by a student whose phone needs repairing?",
+          "opts": [
+            "She will need to find someone other than Tomás.",
+            "She should book a drop-off time through the app.",
+            "She will only pay if the repair is successful.",
+            "Her files will be copied before the work begins."
+          ],
+          "skill": "inference",
+          "why": "Tomás writes, 'Sorry, I don't work on tablets or phones.' Booking, payment and backup details apply only to the laptop repairs he does offer."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "transport",
+      "title": "Timetable posted at the campus shuttle stop",
+      "body": "# Northgate Campus Shuttle: Weekday Timetable\nLeaves Main Gate | Riverside Park-and-Ride | City Station\n7:00 a.m. | 7:15 a.m. | 7:40 a.m.\n8:30 a.m. | 8:45 a.m. | 9:10 a.m.\n12:15 p.m. | 12:30 p.m. | —\n5:20 p.m. | 5:35 p.m. | 6:00 p.m.\n- The 12:15 p.m. bus ends at Riverside and does not continue to City Station.\n- Students must show a valid student ID when boarding. Visitors pay $3 per trip in exact change.\n- Large suitcases are allowed on the 7:00 a.m. and 5:20 p.m. buses only.\n- No service on public holidays.",
+      "questions": [
+        {
+          "q": "Ayesha has a train at City Station at 9:30 a.m. and is taking a large suitcase. Which shuttle should she take?",
+          "opts": [
+            "The 7:00 a.m. bus",
+            "The 8:30 a.m. bus",
+            "The 12:15 p.m. bus",
+            "The 5:20 p.m. bus"
+          ],
+          "skill": "inference",
+          "why": "The 8:30 bus would arrive in time, but large suitcases are allowed only on the 7:00 and 5:20 buses, and only the 7:00 bus reaches the station before 9:30."
+        },
+        {
+          "q": "What is true about the 12:15 p.m. bus?",
+          "opts": [
+            "Riders heading for City Station cannot stay on it all the way.",
+            "It is the only bus of the day that accepts large suitcases.",
+            "It also runs on public holidays, unlike the other buses.",
+            "It takes longer than the other buses to reach Riverside."
+          ],
+          "skill": "detail",
+          "why": "The note says this bus 'ends at Riverside and does not continue to City Station'. Every bus takes fifteen minutes to reach Riverside, and there is no service at all on holidays."
+        },
+        {
+          "q": "A student's friend from out of town wants to ride the shuttle with her. What does the friend need?",
+          "opts": [
+            "The correct fare in cash",
+            "A student ID from the main office",
+            "A ticket bought online the day before",
+            "Nothing, as long as the student is with her"
+          ],
+          "skill": "detail",
+          "why": "Visitors 'pay $3 per trip in exact change'. No advance ticket is mentioned, and travelling with a student does not make the ride free."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "education",
+      "title": "Learning in the Galleries",
+      "text": "For much of the twentieth century, a school visit to a museum usually meant a guided tour. A guide led students from room to room, delivering facts about each object while the class listened. Over time, educators came to suspect that this approach had limits: because students were passive throughout, many recalled little of what they had heard.\n\nMany museums now favor what is called object-based or inquiry-based learning. Instead of beginning with information, the educator begins with a question. A group might spend ten minutes in front of a single painting, describing what they notice before being told anything about the artist. Other groups handle replicas of ancient tools or fossils and try to work out how they were used. The aim is to let students build an interpretation from evidence, much as a historian or a scientist would.\n\nThis method has its own difficulties. Open discussion takes time, so a class may see only a handful of objects in a visit that once covered an entire wing. Some teachers worry that important background knowledge is lost. Supporters reply that a visitor who has learned how to look closely can apply that skill in any gallery, long after particular facts are forgotten.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what was the weakness of the traditional guided tour?",
+          "opts": [
+            "Students listened without taking an active part.",
+            "Guides gave too little information about each object.",
+            "Tours moved through too few rooms to be worthwhile.",
+            "Classes spent most of the visit traveling between wings."
+          ],
+          "skill": "detail",
+          "why": "Educators suspected that 'because students were passive throughout, many recalled little'. The guide delivered plenty of facts, and the tour went 'from room to room'."
+        },
+        {
+          "q": "The word \"favor\" in the passage is closest in meaning to",
+          "opts": [
+            "prefer",
+            "criticize",
+            "examine",
+            "invent"
+          ],
+          "skill": "vocabulary",
+          "why": "Museums 'now favor' a newer approach instead of the guided tour, meaning they choose or prefer it."
+        },
+        {
+          "q": "What can be inferred from the fact that students handle replicas of tools and fossils?",
+          "opts": [
+            "The originals are probably too valuable or fragile to be touched.",
+            "Replicas teach students more than the original objects could.",
+            "Museums have stopped displaying the original tools and fossils.",
+            "Students find copies more interesting than genuine objects."
+          ],
+          "skill": "inference",
+          "why": "If students could freely handle the real objects, copies would not be needed, so the originals are presumably protected. The passage does not claim that replicas are better or that originals are no longer shown."
+        },
+        {
+          "q": "Why does the author mention a historian or a scientist?",
+          "opts": [
+            "To show that students are reasoning from evidence",
+            "To suggest that museum visits prepare students for those careers",
+            "To explain why museums now employ researchers as guides",
+            "To argue that students should read academic studies"
+          ],
+          "skill": "function",
+          "why": "Students 'build an interpretation from evidence, much as a historian or a scientist would'. The comparison describes how they think, not what jobs they will do."
+        },
+        {
+          "q": "According to paragraph 3, how do supporters respond to the concern that background knowledge is lost?",
+          "opts": [
+            "The skill of looking closely lasts longer than facts do.",
+            "Teachers can easily supply the facts before the visit.",
+            "Students now see more objects than on a guided tour.",
+            "The method is mainly intended for younger children."
+          ],
+          "skill": "detail",
+          "why": "Supporters say a visitor who has learned to look closely can use that skill 'long after particular facts are forgotten'. In fact, classes now see fewer objects, not more."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "business and marketing",
+      "title": "Why Customers Stay",
+      "text": "Businesses often speak of brand loyalty as if it were a single thing, but marketing researchers distinguish between at least two kinds. A customer who buys the same toothpaste every week may simply be acting out of habit. Asked why, she might struggle to give a reason, and if a rival brand were placed at eye level on the shelf, she could switch without a second thought. Researchers sometimes describe this behavior as inertia rather than loyalty.\n\nGenuine loyalty, by contrast, combines repeat buying with a positive attitude toward the brand. Such customers will go to another store when their favorite is out of stock, pay a somewhat higher price, and recommend the brand to friends. For a company, these customers are valuable not only for what they spend but also because winning a new customer usually costs more than keeping an existing one.\n\nLoyalty programs, which reward repeat purchases with points or discounts, are a common attempt to build this kind of relationship. Their effect is debated. Critics point out that when every competitor offers similar rewards, the programs mainly add costs, and customers learn to collect points from several brands at once, attaching themselves to none.",
+      "questions": [
+        {
+          "q": "Why does the author describe the customer who buys the same toothpaste every week?",
+          "opts": [
+            "To illustrate repeat buying without any real attachment",
+            "To show that most shoppers are loyal to everyday products",
+            "To explain why stores put popular brands at eye level",
+            "To argue that toothpaste makers spend too little on advertising"
+          ],
+          "skill": "function",
+          "why": "This customer buys out of habit, cannot explain why, and would switch easily, which researchers call 'inertia rather than loyalty'. The example is not a claim about most shoppers."
+        },
+        {
+          "q": "The word \"rival\" in the passage is closest in meaning to",
+          "opts": [
+            "competing",
+            "cheaper",
+            "familiar",
+            "local"
+          ],
+          "skill": "vocabulary",
+          "why": "A 'rival brand' is another company's product that competes with the one the customer usually buys."
+        },
+        {
+          "q": "According to paragraph 2, which behavior is a sign of genuine loyalty?",
+          "opts": [
+            "Going to a different shop when the brand is unavailable",
+            "Picking whichever product is easiest to reach on the shelf",
+            "Choosing the brand that currently has the lowest price",
+            "Collecting reward points from several competing brands"
+          ],
+          "skill": "detail",
+          "why": "Genuinely loyal customers 'will go to another store when their favorite is out of stock'. They are even willing to pay more, and reaching for what is at eye level describes habit."
+        },
+        {
+          "q": "What can be inferred about a company that loses a genuinely loyal customer?",
+          "opts": [
+            "It will probably have to spend more to replace that customer.",
+            "It loses only the money that this customer used to spend.",
+            "It can easily win the customer back with a small discount.",
+            "It will soon lose its habitual customers in the same way."
+          ],
+          "skill": "inference",
+          "why": "Such customers matter 'not only for what they spend' but because winning a new customer 'usually costs more than keeping an existing one'. So the loss is greater than the spending alone."
+        },
+        {
+          "q": "What does the author suggest about loyalty programs in a market where all competitors offer them?",
+          "opts": [
+            "They may fail to bind customers to any single brand.",
+            "They are the surest way to create a positive attitude.",
+            "They cost less to run than ordinary advertising does.",
+            "They make customers more likely to recommend brands."
+          ],
+          "skill": "inference",
+          "why": "Critics note that customers then 'collect points from several brands at once, attaching themselves to none', and the programs 'mainly add costs'. No comparison with advertising is made."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "anthropology",
+      "text": "Nomadic herders move their animals from place to place to find fresh grass and water. In many [dry] regions, the land cannot [support] large herds in one spot [for] long. Families [therefore] travel between summer [and] winter pastures, often [following] the same routes [every] year. They [carry] tents that can be [put] up and taken down [quickly]. Herding families in Mongolia, for example, may move their camp several times a year.",
+      "why": [
+        "Adjective before 'regions'; land with little rain cannot feed large herds.",
+        "Verb after 'cannot'; the land is unable to feed or 'support' the herds.",
+        "Preposition in the time expression 'for long'.",
+        "Linking adverb showing a result: because the land is poor, families travel.",
+        "Conjunction joining 'summer' and 'winter' pastures.",
+        "Participle: families travel 'following' the same routes.",
+        "Determiner in the time phrase 'every year'.",
+        "Verb for 'they'; herders take their tents with them.",
+        "Phrasal verb 'put up' (a tent), the opposite of 'take down'.",
+        "Adverb describing how the tents are put up and taken down."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "tutoring",
+      "title": "Advertisement on the language center board",
+      "body": "# Conversational Spanish with a Native Speaker\n¡Hola! I'm Valeria, a graduate student from Bogotá. I offer relaxed, one-on-one conversation practice for learners at any level.\n- 45-minute sessions in the Student Union café or online\n- $15 per session, or $50 for four sessions\n- First session at half price\nI don't teach grammar from a textbook. We just talk about everyday topics! Leave me a message on the language exchange website to arrange a time.",
+      "questions": [
+        {
+          "q": "What kind of help does Valeria offer?",
+          "opts": [
+            "Practice in speaking about everyday topics",
+            "Grammar lessons that follow a printed textbook",
+            "Help with writing course assignments",
+            "Translation of documents into Spanish"
+          ],
+          "skill": "detail",
+          "why": "Valeria offers 'conversation practice' and says, 'We just talk about everyday topics.' She says she does not teach grammar from a textbook."
+        },
+        {
+          "q": "How much does a new student pay for one first session?",
+          "opts": [
+            "$7.50",
+            "$15",
+            "$50",
+            "Nothing"
+          ],
+          "skill": "detail",
+          "why": "A session normally costs $15, and the first session is 'at half price', so it costs $7.50."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "shared housing",
+      "title": "Group chat between three roommates",
+      "body": "Priya: The kitchen is getting out of hand. Can we split the chores properly?\nJun: Good idea. I'll take the dishes on weekdays.\nAmara: I can clean the bathroom, but not this week. I've got two exams.\nPriya: No problem. I'll do the bathroom this week, and you can take over next Monday.\nAmara: Thanks! Then I'll take out the recycling for the whole month.\nJun: Who washes the dishes on weekends?\nPriya: Let's take turns. I'll start this Saturday.\nAmara: Perfect. I'll write the list and put it on the fridge tonight.",
+      "questions": [
+        {
+          "q": "Why does Priya start the conversation?",
+          "opts": [
+            "To organize how the housework is shared",
+            "To complain that Jun never washes the dishes",
+            "To ask Amara about her exams this week",
+            "To plan a party in the kitchen on Saturday"
+          ],
+          "skill": "purpose",
+          "why": "Priya says the kitchen is 'getting out of hand' and asks, 'Can we split the chores properly?' She does not blame Jun, who offers to do the weekday dishes."
+        },
+        {
+          "q": "Who will clean the bathroom this week?",
+          "opts": [
+            "Priya",
+            "Amara",
+            "Jun",
+            "Priya and Jun together"
+          ],
+          "skill": "detail",
+          "why": "Amara has exams, so Priya says, 'I'll do the bathroom this week,' and Amara will take over next Monday."
+        },
+        {
+          "q": "What will Amara do tonight?",
+          "opts": [
+            "Put a written chore list in the kitchen",
+            "Take the recycling out for the rest of the month",
+            "Wash the dishes left in the sink",
+            "Swap bathroom days with Priya"
+          ],
+          "skill": "detail",
+          "why": "Amara writes, 'I'll write the list and put it on the fridge tonight.' The recycling is her job for the whole month, not just tonight."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "psychology",
+      "text": "People form first impressions of strangers remarkably quickly. Studies [suggest] that observers judge how [trustworthy] a face looks after seeing [it] for only a fraction of a [second]. Longer exposure tends [to] increase their confidence [rather] than change the judgment [itself]. Such snap impressions are [often] inaccurate, yet they can [influence] decisions about hiring, voting [and] friendship. Some psychologists regard this speed as a shortcut that allowed people to decide rapidly whom to approach and whom to avoid.",
+      "why": [
+        "Reporting verb for 'studies', followed by a 'that' clause; research indicates a finding.",
+        "Adjective after 'how' describing what is judged about a face; 'trust-' is visible.",
+        "Pronoun referring back to 'a face', the object of 'seeing'.",
+        "Collocation 'a fraction of a second', a very short time.",
+        "Infinitive marker in the pattern 'tend to' + verb.",
+        "Fixed expression 'rather than', contrasting increasing confidence with changing the judgment.",
+        "Emphatic reflexive pronoun after 'the judgment': the judgment does not change.",
+        "Adverb of frequency between 'are' and 'inaccurate'.",
+        "Verb after 'can', taking 'decisions' as its object; impressions affect decisions.",
+        "Conjunction completing the list 'hiring, voting and friendship'."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "music",
+      "title": "The Notes Between the Keys",
+      "text": "Music students are often taught that the blues scale consists of six notes. Starting on C, it runs C, E-flat, F, F-sharp, G and B-flat before returning to C. Compared with the familiar major scale, it leaves out the second and sixth notes, lowers the third and seventh, and adds an extra note between the fourth and fifth. These altered pitches are commonly called blue notes, and they give the music its characteristic mixture of tension and melancholy.\n\nYet the tidy six-note version is something of a simplification. The blues grew out of African American musical traditions in the American South around the end of the nineteenth century, and it was shaped by singers and guitarists rather than by theorists. Performers frequently pitched a blue note somewhere between the major and minor forms of the third, or slid upward from one to the other. A guitarist can produce such in-between pitches by bending a string, and a singer can do so with the voice.\n\nA pianist cannot, since every key produces a fixed pitch. Blues pianists developed clever substitutes, such as striking the minor and major thirds almost together so that the clash suggests the missing note. The written scale, in other words, is an approximation of a practice that never fitted neatly on the page.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, how is the blues scale related to the major scale?",
+          "opts": [
+            "It drops two notes, flattens two others and inserts one more.",
+            "It raises the third and seventh notes and removes the fifth.",
+            "It adds six new notes between those of the major scale.",
+            "It is simply the major scale played starting from C."
+          ],
+          "skill": "detail",
+          "why": "The blues scale 'leaves out the second and sixth notes, lowers the third and seventh, and adds an extra note between the fourth and fifth'. The notes are lowered, not raised, and the fifth (G) remains."
+        },
+        {
+          "q": "The word \"characteristic\" in the passage is closest in meaning to",
+          "opts": [
+            "typical",
+            "pleasant",
+            "unexpected",
+            "complicated"
+          ],
+          "skill": "vocabulary",
+          "why": "The blue notes give the music its 'characteristic' mixture of tension and melancholy, that is, the quality that typically identifies it."
+        },
+        {
+          "q": "What does the author imply by calling the six-note version \"something of a simplification\"?",
+          "opts": [
+            "It leaves out pitches that performers actually used.",
+            "It is too difficult for most beginners to play well.",
+            "It was designed by theorists before the blues existed.",
+            "It contains more notes than blues musicians needed."
+          ],
+          "skill": "inference",
+          "why": "The author goes on to explain that performers pitched blue notes 'somewhere between' the written notes, so the six fixed notes miss part of real practice. The blues was shaped by performers, not created from a theorists' scale."
+        },
+        {
+          "q": "According to the passage, why can a guitarist play pitches that a pianist cannot?",
+          "opts": [
+            "A string can be bent to shift its pitch slightly.",
+            "A guitar has more strings than a piano has keys.",
+            "Guitarists learned the blues directly from singers.",
+            "A guitar is tuned to the blues scale rather than the major scale."
+          ],
+          "skill": "relationship",
+          "why": "A guitarist produces in-between pitches 'by bending a string', whereas on a piano 'every key produces a fixed pitch'. Tuning and the number of strings are not mentioned."
+        },
+        {
+          "q": "Why does the author mention pianists striking the minor and major thirds almost together?",
+          "opts": [
+            "To show how players imitated a pitch their instrument lacked",
+            "To give an example of a mistake that is common among beginners",
+            "To prove that the piano is entirely unsuited to playing the blues",
+            "To explain how the blues scale was first written down on paper"
+          ],
+          "skill": "function",
+          "why": "Because the piano cannot play in-between pitches, pianists struck two neighboring notes so that 'the clash suggests the missing note'. It is presented as a clever solution, not a mistake or a reason to avoid the piano."
+        }
+      ]
+    }
+  ]
+}

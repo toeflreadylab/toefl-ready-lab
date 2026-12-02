@@ -1,0 +1,157 @@
+{
+  "build": [
+    {
+      "prompt": "Do you want to join us at the film screening tonight?",
+      "pre": "I can't, because", "chunks": ["I have", "to finish", "my", "lab report"], "post": ".",
+      "sentence": "I can't, because I have to finish my lab report.",
+      "focus": "have to + base verb",
+      "why": "'Have to' expresses obligation and is followed by a base verb (finish). The possessive 'my' comes before the noun phrase 'lab report'."
+    },
+    {
+      "prompt": "Where did you get that jacket?",
+      "pre": "It", "chunks": ["was given", "to me", "by", "my older", "sister"], "post": ".",
+      "extra": ["gave"],
+      "alt": [["was given", "by", "my older", "sister", "to me"]],
+      "sentence": "It was given to me by my older sister.",
+      "focus": "passive with an indirect object",
+      "why": "The jacket is the subject, so the passive 'was given' is needed; the active form 'gave' does not fit. The receiver ('to me') comes before the agent ('by my older sister')."
+    },
+    {
+      "prompt": "Do you know when the library closes tonight?",
+      "pre": "I'm not sure", "chunks": ["what time", "it", "closes", "tonight"], "post": ".",
+      "extra": ["does"],
+      "sentence": "I'm not sure what time it closes tonight.",
+      "focus": "embedded question",
+      "why": "Inside an embedded question the word order is subject + verb (it closes), so the auxiliary 'does' used in direct questions is not needed."
+    },
+    {
+      "prompt": "Who's the woman giving the talk?",
+      "pre": "She's", "chunks": ["the researcher", "who", "designed", "the new", "campus garden"], "post": ".",
+      "sentence": "She's the researcher who designed the new campus garden.",
+      "focus": "defining relative clause",
+      "why": "The relative pronoun 'who' follows the noun it describes (the researcher) and acts as the subject of 'designed'."
+    },
+    {
+      "prompt": "How did the group presentation go?",
+      "pre": "It went", "chunks": ["much", "better", "than", "we had", "expected"], "post": ".",
+      "sentence": "It went much better than we had expected.",
+      "focus": "comparative with past perfect",
+      "why": "'Much' strengthens the comparative 'better', and 'than' introduces the comparison. The expectation came before the presentation, so the past perfect 'had expected' is used."
+    },
+    {
+      "prompt": "Should I take the later train to the conference?",
+      "pre": "If", "chunks": ["I were", "you,", "I would", "leave", "an hour earlier"], "post": ".",
+      "sentence": "If I were you, I would leave an hour earlier.",
+      "focus": "second conditional for advice",
+      "why": "'If I were you' uses 'were' for an imaginary situation, and the result clause uses 'would' + base verb to give advice."
+    },
+    {
+      "prompt": "Why did you quit the research assistant job?",
+      "pre": "I got", "chunks": ["tired", "of spending", "every evening", "in the lab"], "post": ".",
+      "extra": ["to spend"],
+      "alt": [["tired", "of spending", "in the lab", "every evening"]],
+      "sentence": "I got tired of spending every evening in the lab.",
+      "focus": "adjective + preposition + gerund",
+      "why": "'Tired of' is followed by a gerund because 'of' is a preposition, so 'to spend' cannot be used. 'Every evening' is the object of 'spending', so it comes directly after it."
+    },
+    {
+      "prompt": "What did your advisor want to know?",
+      "pre": "She asked me", "chunks": ["whether", "I had", "chosen", "my courses", "yet"], "post": ".",
+      "alt": [["whether", "I had", "yet", "chosen", "my courses"]],
+      "sentence": "She asked me whether I had chosen my courses yet.",
+      "focus": "reported yes/no question",
+      "why": "A reported yes/no question is introduced by 'whether' and uses statement order (I had chosen). The tense moves back to the past perfect after 'asked', and 'yet' goes at the end."
+    },
+    {
+      "prompt": "Is the new café near the station any good?",
+      "pre": "It's", "chunks": ["worth", "trying,", "although", "it can", "get", "quite crowded"], "post": ".",
+      "sentence": "It's worth trying, although it can get quite crowded.",
+      "focus": "worth + gerund; concession with although",
+      "why": "'Worth' is followed by an -ing form (trying). 'Although' introduces a contrasting clause, and 'get' + adjective describes a change of state."
+    },
+    {
+      "prompt": "Did you hear that the outdoor concert didn't go ahead?",
+      "pre": "Yes, it", "chunks": ["must", "have been", "cancelled", "because of", "the storm"], "post": ".",
+      "sentence": "Yes, it must have been cancelled because of the storm.",
+      "focus": "modal perfect passive for deduction",
+      "why": "'Must have been' + past participle expresses a confident guess about the past in the passive. 'Because of' is followed by a noun phrase (the storm), not a clause."
+    }
+  ],
+  "email": {
+    "scenario": "You live in Maple Court, a university residence. Your room is directly above the building's laundry room, and the washing machines and dryers often run until late at night. The noise makes it hard for you to sleep and study. You have heard that there may be empty rooms in other residence buildings. Write an email to Mr. Haddad at the Housing Office.",
+    "to": "Mr. Haddad",
+    "subject_hint": "Request to change rooms",
+    "bullets": [
+      "Say that you would like to change rooms",
+      "Explain the problem with your current room",
+      "Ask what you need to do next"
+    ],
+    "keywords": [
+      ["change rooms", "move", "transfer", "different room", "switch", "request"],
+      ["noise", "laundry", "machines", "sleep", "study", "late at night", "vibration"],
+      ["apply", "form", "process", "next step", "what i need to do", "office", "procedure"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Request to change rooms\n\nDear Mr. Haddad,\n\nI am a second-year student living in Room 104 of Maple Court, and I am writing to ask whether I could move to a different room this semester.\n\nMy room is directly above the laundry room, and the machines are often running until after midnight. The noise and vibration make it very difficult to sleep, and I have started going to the library late at night just to find a quiet place to study. I mentioned this to our residence assistant, but she explained that the laundry hours cannot be changed.\n\nI understand there may be empty rooms in other buildings. Could you please tell me whether a transfer is possible and what I need to do to apply? I would be happy to come to your office at any time.\n\nThank you for your help.\n\nBest regards,\nLeila Moradi",
+    "why_effective": [
+      "The first paragraph identifies the writer and states the request in one clear sentence.",
+      "The problem is explained with specific details (after midnight, noise and vibration) and its effect on sleep and study.",
+      "Mentioning that she has already spoken to the residence assistant shows she has tried to solve the problem first.",
+      "The closing request asks two precise questions, which makes the email easy to answer.",
+      "The tone stays polite and formal without sounding like a complaint."
+    ],
+    "phrases": [
+      "I am writing to ask whether I could ...",
+      "My room is directly above ...",
+      "... make it very difficult to ...",
+      "I mentioned this to ..., but ...",
+      "I understand there may be ...",
+      "Could you please tell me whether ... and what I need to do to ...?",
+      "I would be happy to come to your office at any time."
+    ],
+    "pitfalls": [
+      "Complaining about the noise at length without clearly asking to change rooms",
+      "Forgetting to ask about the process, so the reader does not know what reply is expected",
+      "Using an angry or demanding tone, which makes the housing staff less willing to help"
+    ]
+  },
+  "discussion": {
+    "course": "Art and Society",
+    "professor": "Doctor Varga",
+    "prof_post": "This week we have been looking at art in public spaces: murals, sculptures in parks and installations in train stations. Many cities set aside part of their budget for such works, and some require new public buildings to spend a small percentage of their cost on art. Critics argue that this money should go to services people actually need, such as housing or transport. Should governments spend public money on public art? Why or why not?",
+    "students": [
+      {
+        "name": "Amara",
+        "post": "I think they should. Public art is one of the few kinds of culture that everyone can enjoy for free, whatever their income. A mural or a sculpture can also give a neighborhood an identity and make people proud of where they live. That sense of pride is hard to measure, but it matters."
+      },
+      {
+        "name": "Diego",
+        "post": "I understand the appeal, but I don't think it's a priority. When a city has broken roads and long waiting lists for housing, spending thousands on a statue sends the wrong message. If businesses or private donors want to pay for art, that's great, but taxpayers' money should go to basic needs first."
+      }
+    ],
+    "keywords": ["public art", "budget", "taxpayers", "community", "mural", "priority", "neighborhood", "residents", "local artists"],
+    "sample": "I believe public money should be spent on public art, but only if local residents have a say in what is created. I agree with Amara that art can give a neighborhood an identity, and I also understand Diego's worry about priorities. However, the choice is not always between art and services. In my hometown, the city paid local artists to paint the grey walls of an underpass that people used to avoid at night. The murals cost very little compared with repairing a single road, but the area felt brighter and safer, and more people started walking through it. Residents voted on the designs, so they felt the project belonged to them. In my view, the real problem is not spending on art itself but spending on expensive works that nobody asked for. When art is affordable and involves the community, it becomes a public service too.",
+    "why_effective": [
+      "The opening sentence takes a clear position and adds a condition, which makes it more thoughtful than a simple yes.",
+      "It refers to both classmates by name and shows where it agrees with each.",
+      "It challenges the idea that art and services are opposites, a new point neither classmate made.",
+      "The underpass example is concrete and shows a practical benefit, not just a matter of taste.",
+      "The conclusion restates the position in a memorable way that links art to public services."
+    ],
+    "vocab": [
+      { "term": "set aside", "meaning": "keep money or time for a particular purpose" },
+      { "term": "have a say in", "meaning": "have the right to give an opinion that influences a decision" },
+      { "term": "a priority", "meaning": "something that is more important than other things and should be done first" },
+      { "term": "taxpayers' money", "meaning": "money that the government collects from people through taxes" },
+      { "term": "give a place an identity", "meaning": "make a place feel special and different from others" },
+      { "term": "belong to someone", "meaning": "(here) feel like it is truly theirs" },
+      { "term": "affordable", "meaning": "not too expensive for people or a city to pay for" }
+    ],
+    "structure_tip": "State a position with a condition → acknowledge both classmates → challenge the either-or choice → give one local example → conclude with the key condition.",
+    "pitfalls": [
+      "Describing your favourite artwork instead of discussing whether public money should pay for it",
+      "Repeating Amara's or Diego's reason without adding a new idea or example",
+      "Ignoring the cost question that the professor raises"
+    ]
+  }
+}

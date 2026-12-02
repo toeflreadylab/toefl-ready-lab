@@ -1,0 +1,172 @@
+{
+ "number": 5,
+ "tier": "intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "biology",
+     "topic": "the nitrogen cycle"
+    },
+    {
+     "discipline": "sociology",
+     "topic": "neighborhood change"
+    }
+   ],
+   "daily": [
+    {
+     "format": "receipt",
+     "subject": "an order confirmation with delivery details"
+    },
+    {
+     "format": "menu",
+     "subject": "a catering order form with conditions"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "crop rotation"
+    },
+    {
+     "discipline": "ecology",
+     "topic": "soil erosion and cover crops"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "architecture",
+     "topic": "skyscrapers and steel frames"
+    }
+   ],
+   "daily": [
+    {
+     "format": "receipt",
+     "subject": "an order confirmation with delivery details"
+    },
+    {
+     "format": "instructions",
+     "subject": "safety or care instructions"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "education",
+     "topic": "distance learning history"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "business and marketing",
+     "topic": "the history of advertising"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and museum guide",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "one speaker changes their mind after new information"
+    },
+    {
+     "speakers": "student and career counselor",
+     "situation": "an appointment that has to be rearranged"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a train station announcement",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a voicemail from a department office",
+     "content": "an upcoming event with conditions for joining"
+    },
+    {
+     "setting": "a campus gym announcement",
+     "content": "an opportunity with limited places"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "anthropology",
+     "topic": "play in childhood"
+    },
+    {
+     "discipline": "psychology",
+     "topic": "sleep and memory consolidation"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and coach",
+     "situation": "a recommendation is requested"
+    },
+    {
+     "speakers": "student and exchange program coordinator",
+     "situation": "a misunderstanding about a rule or deadline"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus safety officer",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "a correction of earlier information"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two students in a study group",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "student and print shop employee",
+     "situation": "one speaker changes their mind after new information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "music",
+     "topic": "why music evokes emotion"
+    },
+    {
+     "discipline": "economics",
+     "topic": "behavioral nudges"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "apologize to a professor for a late submission caused by a technical problem and ask what to do",
+  "discussion": {
+   "course": "Developmental Psychology",
+   "question": "whether competitive sports are good for young children"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student in a woodworking shop induction listening to the technician",
+  "interview_topic": "Friendship"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

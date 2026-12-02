@@ -1,0 +1,156 @@
+{
+  "build": [
+    {
+      "prompt": "Where did you leave the lab report?",
+      "pre": "I", "chunks": ["put it", "on", "your desk", "this morning"], "post": ".",
+      "alt": [["put it", "this morning", "on", "your desk"]],
+      "sentence": "I put it on your desk this morning.",
+      "focus": "word order: verb + object + place + time",
+      "why": "The object pronoun 'it' follows the verb directly. In English, a place phrase normally comes before a time phrase at the end of the sentence."
+    },
+    {
+      "prompt": "How was the guided tour of the old observatory?",
+      "pre": "It was", "chunks": ["far", "more informative", "than", "I'd", "imagined"], "post": ".",
+      "extra": ["most"],
+      "sentence": "It was far more informative than I'd imagined.",
+      "focus": "comparative with 'far' and 'than'",
+      "why": "'Far' strengthens a comparative adjective (far more informative). A comparative is followed by 'than', so the superlative 'most' cannot be used."
+    },
+    {
+      "prompt": "Why are you leaving so early?",
+      "pre": "I need", "chunks": ["to catch", "the last bus", "before", "it gets", "dark"], "post": ".",
+      "sentence": "I need to catch the last bus before it gets dark.",
+      "focus": "need + to-infinitive; time clause with 'before'",
+      "why": "'Need' is followed by a to-infinitive (to catch). After 'before', the present simple (it gets dark) refers to the future."
+    },
+    {
+      "prompt": "Has anyone heard when the internship offers will be announced?",
+      "pre": "Nobody", "chunks": ["seems", "sure", "when", "they're", "going to be", "released"], "post": ".",
+      "extra": ["are they"],
+      "sentence": "Nobody seems sure when they're going to be released.",
+      "focus": "embedded question with passive",
+      "why": "Inside an embedded question, the subject comes before the verb (when they're going to be released), so the question order 'are they' is wrong. 'Seem' can be followed directly by an adjective such as 'sure'."
+    },
+    {
+      "prompt": "Who is the woman giving the talk?",
+      "pre": "She's", "chunks": ["the researcher", "whose book", "we", "read", "last term"], "post": ".",
+      "sentence": "She's the researcher whose book we read last term.",
+      "focus": "relative clause with 'whose'",
+      "why": "'Whose' shows possession and is followed directly by the noun it owns (whose book). The rest of the clause then follows normal subject + verb order."
+    },
+    {
+      "prompt": "Have you finished your essay yet?",
+      "pre": "Not yet, but I", "chunks": ["should", "have it", "finished", "by", "tonight"], "post": ".",
+      "sentence": "Not yet, but I should have it finished by tonight.",
+      "focus": "have + object + past participle (completion)",
+      "why": "'Have it finished' means the task will be completed by a certain time. The object comes between 'have' and the past participle, and 'by' introduces the deadline."
+    },
+    {
+      "prompt": "Why didn't you apply for the scholarship?",
+      "pre": "I", "chunks": ["wish", "I had", "heard", "about it", "sooner"], "post": ".",
+      "extra": ["have"],
+      "sentence": "I wish I had heard about it sooner.",
+      "focus": "wish + past perfect (regret about the past)",
+      "why": "To express regret about the past, 'wish' is followed by the past perfect (I had heard). 'I wish I have heard' is not grammatical."
+    },
+    {
+      "prompt": "Is the new lab equipment working?",
+      "pre": "It", "chunks": ["has", "been", "installed,", "but", "nobody has", "tested it"], "post": "yet.",
+      "sentence": "It has been installed, but nobody has tested it yet.",
+      "focus": "present perfect passive and 'yet'",
+      "why": "'Has been installed' is the present perfect passive: someone installed it, and the result matters now. 'Yet' goes at the end of a negative present perfect clause."
+    },
+    {
+      "prompt": "What did the professor say about late work?",
+      "pre": "She", "chunks": ["told us", "that", "late essays", "would not", "be accepted"], "post": ".",
+      "extra": ["will"],
+      "sentence": "She told us that late essays would not be accepted.",
+      "focus": "reported speech with passive",
+      "why": "'Tell' needs a person as object (told us). After a past reporting verb, 'will not' usually becomes 'would not', followed by the passive 'be accepted'."
+    },
+    {
+      "prompt": "Why do you study in the library rather than at home?",
+      "pre": "I find", "chunks": ["it", "much easier", "to concentrate", "when", "everyone around me"], "post": "is working.",
+      "sentence": "I find it much easier to concentrate when everyone around me is working.",
+      "focus": "find + it + adjective + to-infinitive",
+      "why": "In 'find it easier to...', 'it' is an empty object that points forward to the infinitive 'to concentrate'. The 'when' clause then gives the condition."
+    }
+  ],
+  "email": {
+    "scenario": "You are a second-year student. The university has just published the final exam timetable, and you have discovered that two of your exams, Organic Chemistry and Statistics, are scheduled at exactly the same time on the same day. Write an email to the Examinations Office.",
+    "to": "Examinations Office",
+    "subject_hint": "Two exams at the same time",
+    "bullets": [
+      "Explain the problem with your exam timetable",
+      "Ask for a specific alternative arrangement",
+      "Say when you would be available"
+    ],
+    "keywords": [
+      ["clash", "same time", "timetable", "schedule", "both", "conflict", "overlap"],
+      ["alternative", "another date", "later", "reschedule", "arrangement", "possible", "request"],
+      ["available", "free", "any time", "flexible", "december", "date", "morning"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Exam timetable clash on 12 December\n\nDear Examinations Office,\n\nI am writing to report a clash in my exam timetable. According to the schedule published yesterday, my Organic Chemistry exam and my Statistics exam are both on Friday, 12 December, from 9 to 11 a.m., in different buildings.\n\nI would therefore like to request an alternative arrangement. Would it be possible for me to take one of the exams later that day, or on another date during the exam period? I have attached a copy of my timetable for reference.\n\nI am free at any time on 11, 13 and 15 December, so I can be quite flexible. Please let me know if you need a form or any further information from me.\n\nThank you for your help.\n\nYours faithfully,\nLucía Moreno",
+    "why_effective": [
+      "The first sentence states the purpose immediately, so the office knows what the email is about.",
+      "The clash is described precisely: both course names, the date, the time and the fact that the exams are in different buildings.",
+      "The request offers two concrete solutions (later the same day or another date) rather than simply asking the office to fix the problem.",
+      "Listing three specific available dates makes it easy for staff to find an alternative.",
+      "The tone is formal and polite, and the writer offers to provide any further documents."
+    ],
+    "phrases": [
+      "I am writing to report ...",
+      "According to the schedule published ...",
+      "I would therefore like to request ...",
+      "Would it be possible for me to ...?",
+      "I have attached a copy of ... for reference.",
+      "I am free at any time on ..., so I can be quite flexible.",
+      "Please let me know if you need any further information."
+    ],
+    "pitfalls": [
+      "Complaining about the timetable without naming the courses, date and time involved",
+      "Asking the office to 'sort it out' without suggesting any possible solution",
+      "Forgetting to give dates when you could take the rescheduled exam"
+    ]
+  },
+  "discussion": {
+    "course": "Architecture",
+    "professor": "Doctor Nakamura",
+    "prof_post": "This week we have been studying how cities change over time. Many towns contain old buildings that are expensive to maintain, difficult to heat and poorly suited to modern needs. Some people argue that these buildings are part of a community's identity and should be protected. Others believe that cities must make room for new, more efficient buildings, even if this means demolishing older ones. What is your view? Should old buildings generally be preserved or replaced? Why?",
+    "students": [
+      {
+        "name": "Farah",
+        "post": "I think we should preserve them whenever possible. Old buildings tell the story of a place, and once they are gone, they can never be brought back. In my city, the historic market square attracts visitors from all over the country, and many local shops depend on that tourism. A modern glass tower could be built anywhere."
+      },
+      {
+        "name": "Lucas",
+        "post": "I understand the emotional value, but I think cities have to prioritize people's needs. Where I live, there is a serious housing shortage, yet several old warehouses sit empty because they are protected. Replacing them with energy-efficient apartments would help hundreds of families and reduce heating costs. Buildings should serve the people living today."
+      }
+    ],
+    "keywords": ["preserve", "demolish", "heritage", "identity", "housing", "energy efficiency", "renovate", "reuse", "community", "history"],
+    "sample": "In my view, the choice is not really between preserving and replacing. Farah is right that historic buildings give a city its character, but Lucas makes a strong point about housing. I think the best solution is often a third option: keeping the old structure and changing what happens inside it. In my hometown, a nineteenth-century textile mill stood empty for years. Instead of demolishing it, the council converted it into a public library on the ground floor and forty apartments above. The thick brick walls were insulated, and new windows were fitted, so the building now uses far less energy than before. Local people kept a landmark they were proud of, and the town gained housing at the same time. Of course, not every building can be adapted like this, but I believe demolition should be the last resort, not the first.",
+    "why_effective": [
+      "The opening sentence reframes the question, which immediately signals an original position.",
+      "It refers to both classmates by name and accepts a valid point from each before adding something new.",
+      "The new idea, reusing an old building for a modern purpose, answers the concerns of both sides.",
+      "A concrete local example (the textile mill turned into a library and apartments) makes the argument convincing.",
+      "The conclusion admits a limitation and then restates the writer's position clearly."
+    ],
+    "vocab": [
+      { "term": "demolish", "meaning": "to completely destroy a building" },
+      { "term": "a landmark", "meaning": "a building or place that is easy to recognize and important to an area" },
+      { "term": "a housing shortage", "meaning": "a situation in which there are not enough homes for the people who need them" },
+      { "term": "convert something into", "meaning": "to change a building so that it can be used for a different purpose" },
+      { "term": "energy-efficient", "meaning": "using little energy to do its job" },
+      { "term": "the last resort", "meaning": "something you do only when every other option has failed" },
+      { "term": "character", "meaning": "the special qualities that make a place interesting and different" }
+    ],
+    "structure_tip": "Reframe or state your position → acknowledge a point from each classmate → introduce your new idea → support it with one specific example → admit a limitation and restate your view.",
+    "pitfalls": [
+      "Repeating Farah's or Lucas's argument in different words without adding a new reason",
+      "Describing a famous building at length instead of answering the professor's question",
+      "Giving a general opinion with no specific example to support it"
+    ]
+  }
+}

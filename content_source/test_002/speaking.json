@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are visiting a science museum on a guided tour. Listen to the guide and repeat what he says.",
+    "voice": "au_m1",
+    "sentences": [
+      "Welcome to the science museum.",
+      "Please stay together as a group.",
+      "This room shows how electricity is made and stored.",
+      "You're welcome to touch anything that has a green label.",
+      "If you'd like to try the experiment, please wait until the light turns blue.",
+      "The rocket engine that you see above us was built over fifty years ago.",
+      "Before we move on to the next hall, make sure you haven't left any bags or coats behind."
+    ]
+  },
+  "interview": {
+    "topic": "Food and cooking",
+    "voice": "au_f1",
+    "intro": "Thanks for agreeing to take part in our survey about the eating habits of students. I'd like to ask you a few questions about food and cooking. Please answer as fully as you can.",
+    "questions": [
+      {
+        "q": "To begin with, how often do you cook for yourself, and what kind of meals do you usually make?",
+        "function": "personal experience",
+        "model": "I cook for myself about four or five times a week, usually in the evening. I'm not a great cook, so I make simple meals that don't take long. For example, I often make rice with vegetables and chicken, or pasta with tomato sauce. On Sundays, I sometimes cook a big pot of soup, and then I eat it for two or three days. This saves me time and money. When I'm very busy with assignments, I just make a sandwich or eat in the cafeteria. So I cook quite often, but nothing complicated.",
+        "stronger": "I'd say I cook most evenings, probably five nights out of seven. I wouldn't call myself a skilled cook, so I stick to things that are quick and hard to get wrong, like stir-fried vegetables with rice, or pasta with whatever's in the fridge. What's helped a lot is cooking in bulk. On Sunday I'll make a big pot of lentil soup or curry, and that covers lunch for half the week. It's cheaper than eating out, and honestly it's one less decision to make when I'm tired. During exams, though, my standards drop, and I end up living on toast and cafeteria food.",
+        "tips": [
+          "Answer both parts of the question: say how often, then name two or three real dishes.",
+          "Use frequency expressions ('most evenings', 'about four times a week') instead of only 'sometimes'.",
+          "One small detail, such as cooking a big pot on Sunday, makes the answer sound personal."
+        ]
+      },
+      {
+        "q": "Thank you. Some people love trying food they've never eaten before, and others prefer dishes they already know. Which are you, and why?",
+        "function": "preference",
+        "model": "I'm definitely someone who likes trying new food. I think food is one of the best ways to learn about another culture. For example, last year my classmate from Ethiopia invited me to dinner, and we ate with our hands from one large plate. The taste was completely new for me, and I really enjoyed it. Of course, sometimes I try something and I don't like it, but that's not a big problem. I can always go back to my favorite dishes the next day. So I prefer new food, because it makes life more interesting.",
+        "stronger": "I'm firmly in the first group. I get a bit restless eating the same things, and I find that food is one of the easiest ways into another culture. Last year, for instance, a classmate from Ethiopia had a few of us over for dinner. Everything was served on one big flatbread, and we ate with our hands, which I'd never done before. The flavors were unlike anything I knew, slightly sour and quite spicy, and I loved it. Not every experiment works out, of course. I've ordered things I couldn't finish. But the worst that happens is one disappointing meal, whereas the best is a new favorite, so the risk seems worth it.",
+        "tips": [
+          "Choose one side in your first sentence; do not say 'both' and stop there.",
+          "Tell one short story about a specific meal, and describe how the food tasted.",
+          "Admit a small disadvantage and explain why it does not change your preference."
+        ]
+      },
+      {
+        "q": "These days, a lot of people order meals through delivery apps instead of cooking. Do you think this is a positive change in the way people eat?",
+        "function": "opinion",
+        "model": "I think it's partly positive, but overall I have some doubts. On the positive side, delivery apps are very convenient. If you finish work late, you can get a hot meal in thirty minutes, and you can choose from many restaurants. However, there are some problems. Delivered food is usually more expensive and less healthy than food you cook at home, because it has more oil and salt. Also, people may lose their cooking skills if they order every day. In my opinion, the apps are fine sometimes, for example once a week, but they shouldn't replace cooking.",
+        "stronger": "I have mixed feelings, but on the whole I'd say it's not a change for the better. I can see the appeal. When you get home exhausted at nine, having a hot meal arrive in half an hour feels like a small miracle, and the choice is enormous. The trouble is what happens when it becomes a habit. Restaurant food tends to be heavier on salt and oil than anything you'd make yourself, and the cost adds up surprisingly fast. A flatmate of mine checked his bank statement and found he'd spent more on delivery in a month than on groceries in three. So as an occasional treat, fine, but as a replacement for cooking, I think we lose more than we gain.",
+        "tips": [
+          "Give your overall judgment early ('on the whole', 'overall'), then support it.",
+          "Mention one real advantage before the disadvantages, so that your opinion sounds fair.",
+          "Talk about effects on health, money or skills, not about which app you use."
+        ]
+      },
+      {
+        "q": "Some people believe that traditional home cooking will slowly disappear as life gets busier. Do you think that's likely to happen, and would it matter if it did?",
+        "function": "prediction",
+        "model": "I don't think home cooking will disappear completely, but it will probably become less common. People work long hours, and ready meals are getting cheaper and better, so many people will cook less. However, food is connected to family and memory. For example, in my family, we always make a special rice dish for the new year, and I'm sure I will teach it to my own children. I think it would matter if these traditions were lost, because recipes carry a family's history. So everyday cooking may decrease, but cooking for special occasions will continue.",
+        "stronger": "I think it'll shrink rather than vanish. Realistically, when people are working long hours and a decent ready meal costs less than the ingredients, everyday cooking is going to decline. That trend's already visible. But I'd separate routine cooking from cooking that means something. In my family, there's a rice dish we only make at new year, and it takes most of a day. Nobody does it because it's efficient. We do it because my grandmother did, and I fully expect to pass it on. If that kind of cooking disappeared, I think it would matter a great deal, because a recipe is a piece of family history you can actually taste. So fewer weekday dinners, perhaps, but the dishes that matter will survive.",
+        "tips": [
+          "There are two questions here: make a prediction, then say whether it would matter.",
+          "Use language of probability ('will probably', 'is likely to', 'I doubt that') rather than stating the future as a fact.",
+          "A distinction, such as everyday cooking versus cooking for special occasions, gives a short answer real depth."
+        ]
+      }
+    ]
+  }
+}

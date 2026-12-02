@@ -1,0 +1,172 @@
+{
+ "number": 39,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "economics",
+     "topic": "price elasticity"
+    },
+    {
+     "discipline": "philosophy",
+     "topic": "the trolley problem"
+    }
+   ],
+   "daily": [
+    {
+     "format": "receipt",
+     "subject": "an order confirmation with delivery details"
+    },
+    {
+     "format": "menu",
+     "subject": "a cafe menu with special offers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "physics",
+     "topic": "how airplanes fly"
+    },
+    {
+     "discipline": "environmental science",
+     "topic": "environmental impact assessments"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "geography",
+     "topic": "the Amazon basin"
+    }
+   ],
+   "daily": [
+    {
+     "format": "schedule",
+     "subject": "exam or tutoring session times"
+    },
+    {
+     "format": "webpage",
+     "subject": "a product or service comparison"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "literature",
+     "topic": "science fiction's origins"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "linguistics",
+     "topic": "how children learn grammar"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and museum guide",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "a mistake that has to be corrected"
+    },
+    {
+     "speakers": "two members of a student club",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a club president at a meeting",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a voicemail from a department office",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "a career center workshop leader",
+     "content": "a correction of earlier information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "geology",
+     "topic": "the rock cycle"
+    },
+    {
+     "discipline": "computer science",
+     "topic": "bugs and debugging"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "tenant and landlord",
+     "situation": "a misunderstanding about a rule or deadline"
+    },
+    {
+     "speakers": "two members of a student club",
+     "situation": "a choice between two options with different advantages"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a voicemail from a department office",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a swimming pool lifeguard",
+     "content": "a service disruption and what to do"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two roommates",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "two roommates",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "archaeology",
+     "topic": "the Indus Valley cities"
+    },
+    {
+     "discipline": "technology",
+     "topic": "the refrigerator's impact"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the campus health center how to transfer your medical records",
+  "discussion": {
+   "course": "Psychology",
+   "question": "whether multitasking is a useful skill or a myth"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a participant in a field ecology trip listening to the professor",
+  "interview_topic": "Competition and cooperation"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

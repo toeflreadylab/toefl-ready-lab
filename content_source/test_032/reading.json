@@ -1,0 +1,413 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "geology",
+      "text": "Groundwater is water that fills the tiny spaces between grains of soil and rock below the surface. A layer of rock or sediment that [holds] enough of this water to [supply] wells is called an aquifer. Aquifers are [refilled] when rain or [melted] snow soaks down [through] the ground, a [process] known [as] recharge. Because this movement is [often] extremely slow, water pumped from [deep] aquifers may have fallen as rain [thousands] of years ago.",
+      "why": [
+        "Third-person singular verb after 'that' (referring to 'a layer'); the layer contains or stores water.",
+        "Base verb after 'enough of this water to'; an aquifer provides water for wells.",
+        "Past participle in the passive 'are refilled'; the sentence describes how aquifers get water back.",
+        "Adjective before 'snow'; snow that has turned to water can soak into the ground.",
+        "Preposition of movement: water soaks down through the ground.",
+        "Noun after 'a', summarizing the action just described; it is then named 'recharge'.",
+        "Fixed expression 'known as', introducing a technical term.",
+        "Adverb of frequency before 'extremely slow'.",
+        "Adjective before 'aquifers', contrasted implicitly with water near the surface; old water comes from far down.",
+        "Plural noun in the expression 'thousands of years ago'."
+      ],
+      "alt": { "1": ["hosts"] }
+    },
+    {
+      "type": "ctw",
+      "topic": "computer science",
+      "text": "Encryption is the process of converting readable information into a form that only authorized parties can understand. The original [message], known as plaintext, is [combined] with a secret value [called] a key, and the [result] appears to be meaningless [text]. Anyone who [intercepts] it sees only scrambled characters [unless] they possess the [correct] key. Modern systems [depend] on mathematical problems that would take even powerful computers [centuries] to solve by guessing.",
+      "why": [
+        "Noun after 'the original'; the information being sent is a message, also called plaintext.",
+        "Past participle in the passive 'is combined with'.",
+        "Past participle introducing a name: 'a secret value called a key'.",
+        "Noun after 'the'; what comes out of combining the message and the key.",
+        "Noun after 'meaningless'; encrypted writing looks like nonsense text.",
+        "Third-person singular verb after 'who'; someone who catches a message on its way intercepts it.",
+        "Conjunction meaning 'except if': the characters stay scrambled except for someone with the key.",
+        "Adjective before 'key'; only the right key unlocks the message.",
+        "Plural verb followed by 'on': systems depend on hard problems.",
+        "Plural noun of time: the problems would take hundreds of years to solve."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "campus events",
+      "title": "Flyer posted in a student union building",
+      "body": "# Repair Café: Saturday, February 8, 1–5 p.m.\nWestbrook Student Union, Room 118\nBring a lamp that flickers, a jacket with a broken zipper or a bike that won't change gear, and our volunteer fixers will help you mend it yourself. This is not a drop-off service: you stay with your item and do the work, with guidance.\n- **Electrical items:** sign-in closes at 3 p.m., as every repair must be safety-tested before you leave.\n- **Laptops and phones:** advice only. We do not open sealed devices.\n- Spare parts are sold at cost. Repairs are free, though donations keep the café running.\nNo booking needed. Arrivals after 4 p.m. may be turned away if the queue is long.",
+      "questions": [
+        {
+          "q": "What does the flyer make clear about people who come to the event?",
+          "opts": [
+            "They are expected to do the repair work themselves.",
+            "They can leave items with volunteers and collect them later.",
+            "They need to reserve a time slot before they arrive.",
+            "They will pay a fixed fee for each repair that is completed."
+          ],
+          "skill": "detail",
+          "why": "The flyer stresses that 'this is not a drop-off service': visitors stay with their item and 'do the work, with guidance'. No booking is needed, and repairs are free; only spare parts cost money."
+        },
+        {
+          "q": "A student wants help with a desk lamp that has stopped working. By what time should he arrive?",
+          "opts": [
+            "Three in the afternoon",
+            "Four in the afternoon",
+            "Five in the afternoon",
+            "One in the afternoon, when the event opens"
+          ],
+          "skill": "inference",
+          "why": "A lamp is an electrical item, and sign-in for electrical items 'closes at 3 p.m.' because of safety testing. Four o'clock is the general cut-off for other visitors, and even then only when the queue is long."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "social_post",
+      "topic": "entertainment",
+      "title": "Post in a local community group",
+      "body": "Priya Raman · 2 days ago\nWent to the Thursday preview of \"The Lighthouse Keeper's Daughter\" at the Old Mill Theatre on a whim, and I'm still thinking about it. The second half drags a little, and the set is basically three chairs and a ladder, but honestly the lead actor more than makes up for both. Previews are pay-what-you-can, so it's a cheap gamble.\nOne tip: the Mill doesn't take cards at the door, and the nearest cash machine is a ten-minute walk away. They also close the doors at 7:30 sharp, and latecomers wait until the interval.\nFinal weekend is March 14–16, regular tickets $18. Go before word gets out.",
+      "questions": [
+        {
+          "q": "What is Priya's overall opinion of the play?",
+          "opts": [
+            "Its main strength outweighs the faults she mentions.",
+            "It is worth seeing only because previews cost so little.",
+            "It would be excellent if the second half were removed.",
+            "It has an impressive set but a disappointing lead actor."
+          ],
+          "skill": "attitude",
+          "why": "She admits that the second half drags and the set is bare, but says the lead actor 'more than makes up for both', and she urges others to go even at the regular price. The set is described as minimal, not impressive."
+        },
+        {
+          "q": "Why does Priya mention the cash machine?",
+          "opts": [
+            "To advise readers to bring money with them",
+            "To complain that the theater is difficult to reach",
+            "To explain why she arrived late at the theater",
+            "To suggest a meeting place before the performance"
+          ],
+          "skill": "function",
+          "why": "Because the theater 'doesn't take cards at the door' and the nearest cash machine is ten minutes away, the remark is a practical hint to come with cash. She does not say she was late or that the theater is hard to find."
+        },
+        {
+          "q": "What does Priya imply when she writes \"Go before word gets out\"?",
+          "opts": [
+            "Tickets may be harder to get once more people hear about the show.",
+            "The ending of the play will be less surprising if others reveal it.",
+            "Ticket prices are likely to rise after the preview performances end.",
+            "The theater may decide to close the play before its final weekend."
+          ],
+          "skill": "inference",
+          "why": "'Word gets out' means news spreads. She expects the show to become popular, so seats may become scarce. Prices are already fixed at eighteen dollars, and nothing suggests the run will end early."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "archaeology",
+      "title": "What Radiocarbon Really Measures",
+      "text": "Radiocarbon dating, developed in the late 1940s, rests on a simple observation. A small fraction of the carbon in the atmosphere is carbon-14, a radioactive form produced when cosmic rays strike nitrogen high above the earth. Plants absorb it along with ordinary carbon during photosynthesis, and animals acquire it by eating plants, so living things carry roughly the same proportion as the air. At death, intake ceases, and the carbon-14 already present decays at a steady rate, with half disappearing about every 5,730 years. Measuring how much remains therefore indicates how long ago the organism died.\n\nThe method has limits that are easy to overlook. After around fifty thousand years, too little carbon-14 survives to be measured reliably. Moreover, the atmospheric proportion has not been perfectly constant, so raw results must be calibrated against records of known age, notably the annual rings of very old trees.\n\nA subtler point concerns what is actually being dated. The technique reveals when a material stopped taking in carbon, not when people used it. A beam cut from the heart of a long-lived tree may yield a date centuries earlier than the building it supported, because its inner rings formed long before the tree was felled. For this reason, archaeologists prefer short-lived materials such as seeds or twigs.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, why do living organisms contain carbon-14 in about the same proportion as the atmosphere?",
+          "opts": [
+            "They keep taking in carbon that ultimately comes from the air.",
+            "Cosmic rays strike their tissues as well as atmospheric nitrogen.",
+            "Their bodies turn some ordinary carbon into the radioactive form.",
+            "Carbon-14 decays far more slowly in living tissue than outside it."
+          ],
+          "skill": "detail",
+          "why": "Plants absorb carbon-14 during photosynthesis and animals obtain it by eating plants, so organisms constantly replace their carbon from the air's supply. Carbon-14 is produced from nitrogen in the atmosphere, not inside the body."
+        },
+        {
+          "q": "The word \"ceases\" in the passage is closest in meaning to",
+          "opts": [
+            "stops",
+            "slows",
+            "doubles",
+            "varies"
+          ],
+          "skill": "vocabulary",
+          "why": "When an organism dies it no longer takes in carbon, so intake stops; this is why the remaining carbon-14 can serve as a clock. 'Slows' is too weak, since nothing new is added."
+        },
+        {
+          "q": "Why does the author mention the annual rings of very old trees?",
+          "opts": [
+            "To identify a source used to correct raw radiocarbon results",
+            "To show that trees absorb more carbon-14 than other plants",
+            "To give an example of material too old to be dated",
+            "To explain why archaeologists avoid dating wooden beams"
+          ],
+          "skill": "function",
+          "why": "Because the proportion of carbon-14 in the air has varied, raw results 'must be calibrated against records of known age', and tree rings are named as such a record. The problem with beams is discussed separately, in the last paragraph."
+        },
+        {
+          "q": "What can be inferred about a radiocarbon date obtained from a beam in an old building?",
+          "opts": [
+            "It may point to a time well before the building was put up.",
+            "It is likely to be more precise than a date taken from seeds.",
+            "It shows when the building was last repaired or extended.",
+            "It cannot be calibrated, because the tree has been cut down."
+          ],
+          "skill": "inference",
+          "why": "The inner rings of a long-lived tree stopped taking in carbon long before the tree was felled, so the beam can give a date 'centuries earlier than the building it supported'. Seeds are preferred precisely because they avoid this problem."
+        },
+        {
+          "q": "Archaeologists want to date a hearth that was used for only one season. Which sample would they most likely prefer?",
+          "opts": [
+            "Charred grain found among the ashes",
+            "Charcoal from the trunk of a centuries-old oak",
+            "A polished stone blade with no organic traces",
+            "Animal bones about a hundred thousand years old"
+          ],
+          "skill": "inference",
+          "why": "Grain is short-lived, so it records roughly when the hearth was used. Old oak may give a much earlier date, stone contains no carbon from a living thing, and bones that old are beyond the method's limit of about fifty thousand years."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "technology",
+      "title": "More Than a Box",
+      "text": "The steel shipping container may be the least glamorous of major inventions: it is, after all, a box. Yet its spread from the mid-1950s onward reshaped world trade more thoroughly than many celebrated technologies.\n\nBefore containers, cargo traveled as \"break-bulk\": sacks, barrels and crates were loaded one at a time by teams of dockworkers. A ship could spend nearly as long in port as at sea, and goods that passed through many hands were often damaged or stolen. Sealed boxes that could be lifted straight from a truck or train onto a vessel eliminated most of that handling.\n\nThe box alone, however, accomplished little. Its value depended on redesigning everything around it, from cranes and ships to rail cars, and above all on agreement about size, since a container that fits one firm's equipment but not another's forfeits much of its advantage. Only after international standards emerged in the late 1960s could a box cross oceans and continents unopened.\n\nThe effects reached well beyond the waterfront. Cramped city-center docks lost business to new ports with space for cranes and storage, and cheaper freight made it practical to manufacture parts in one country and assemble them in another.",
+      "questions": [
+        {
+          "q": "Why does the author call the container \"the least glamorous of major inventions\"?",
+          "opts": [
+            "To contrast its plain nature with the size of its impact",
+            "To suggest that it was invented by people outside the industry",
+            "To argue that its importance has been greatly exaggerated",
+            "To explain why it took so long for shipping firms to adopt it"
+          ],
+          "skill": "function",
+          "why": "The remark that it is 'after all, a box' is immediately followed by 'Yet', and the claim that it reshaped trade more than many celebrated technologies. The author is stressing the gap between how ordinary it looks and how much it changed, not doubting its importance."
+        },
+        {
+          "q": "According to the second paragraph, what was one drawback of break-bulk shipping?",
+          "opts": [
+            "Ships sat in port for long periods while cargo was handled.",
+            "Sealed boxes were frequently broken open by thieves at sea.",
+            "Trucks and trains were unable to reach the docks at all.",
+            "Dockworkers refused to load sacks and barrels by hand."
+          ],
+          "skill": "detail",
+          "why": "Because items were loaded one at a time, 'a ship could spend nearly as long in port as at sea'. Theft affected loose goods passing through many hands, not sealed boxes, which came later."
+        },
+        {
+          "q": "The word \"forfeits\" in the passage is closest in meaning to",
+          "opts": [
+            "loses",
+            "doubles",
+            "conceals",
+            "justifies"
+          ],
+          "skill": "vocabulary",
+          "why": "A container that cannot be used with another company's equipment gives up much of its advantage; in other words, it loses it."
+        },
+        {
+          "q": "What does the third paragraph suggest about the success of the container?",
+          "opts": [
+            "It depended on changes made by many separate parties at once.",
+            "It came mainly from improvements in the steel used for boxes.",
+            "It was limited to firms that built their own cranes and ships.",
+            "It was achieved before any agreement on dimensions existed."
+          ],
+          "skill": "relationship",
+          "why": "The box 'alone accomplished little'; cranes, ships and rail cars had to be redesigned, and firms had to agree on a common size. Its full benefit came only after standards emerged in the late 1960s, not before."
+        },
+        {
+          "q": "What can be inferred about the old docks in city centers?",
+          "opts": [
+            "Their lack of space became a serious handicap once containers spread.",
+            "They were converted into factories where imported parts were assembled.",
+            "They had already been losing cargo to new ports before the 1950s.",
+            "They stayed busy because goods unloaded there were seldom stolen."
+          ],
+          "skill": "inference",
+          "why": "The docks are called 'cramped', and they lost business to ports 'with space for cranes and storage', which container shipping required. Nothing is said about factories on the old sites or about any earlier decline."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "history",
+      "text": "Ancient Greek theaters were usually built into the side of a hill. Rows of stone [seats] rose in a half circle [around] a flat area where the [chorus] sang and danced. A building [behind] this space served as a background and as a [place] where actors changed [costumes]. The curved shape of the [seating] helped sound to travel, [so] even people in the [back] rows could hear the [performers] clearly.",
+      "why": [
+        "Plural noun after 'rows of stone'; the audience sat on them.",
+        "Preposition: the seats formed a half circle surrounding the flat area.",
+        "Singular noun with 'the' for the group that sang and danced in Greek drama.",
+        "Preposition of place: the building stood at the back of the performance space.",
+        "Noun after 'a' followed by 'where', meaning a location.",
+        "Plural noun: actors changed their clothes for different roles.",
+        "Noun after 'the curved shape of the', referring back to the rows of seats.",
+        "Conjunction introducing a result.",
+        "Adjective before 'rows': the rows farthest from the stage.",
+        "Plural noun for the people on stage whom the audience wants to hear."
+      ],
+      "alt": { "3": ["choirs"] }
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "volunteer tutoring",
+      "title": "Memo to volunteer tutors",
+      "body": "To: All volunteer tutors, Learning Commons\nFrom: Hana Kobayashi, Tutoring Coordinator\nDate: October 3\nRe: Monthly tutor meeting moved\n\nThis month's tutor meeting will not take place in the Learning Commons on Wednesday as planned. Because the room is being repainted, we will meet on Thursday, October 10, at 4:30 p.m. in Room 312 of the Marsh Building. The meeting will be shorter than usual, about forty-five minutes.\n\nIf you cannot attend, please read the notes, which I will email on Friday, and send me any questions by the following Tuesday. Snacks will be provided.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the memo?",
+          "opts": [
+            "To give tutors a new day and room for a meeting",
+            "To ask tutors to help repaint the Learning Commons",
+            "To tell tutors that a meeting has been cancelled",
+            "To invite new volunteers to join the tutoring team"
+          ],
+          "skill": "purpose",
+          "why": "The memo explains that the meeting is moving from Wednesday in the Learning Commons to Thursday in the Marsh Building. It still takes place, so it has not been cancelled."
+        },
+        {
+          "q": "What should tutors who cannot come to the meeting do?",
+          "opts": [
+            "Read the emailed notes and send questions by Tuesday",
+            "Email the coordinator on Friday to explain their absence",
+            "Attend the next meeting in the Learning Commons instead",
+            "Go to Room 312 on Wednesday to collect the notes"
+          ],
+          "skill": "detail",
+          "why": "Tutors who miss it should read the notes the coordinator will email on Friday and send questions 'by the following Tuesday'. Friday is when the notes are sent, not when tutors must write."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "campus recreation",
+      "title": "Recreation Center website: Locker rentals",
+      "body": "# Locker Rentals: Frequently Asked Questions\n**How long can I rent a locker?**\nLockers are rented by term. Rentals end on the last day of exams, and anything left inside after that is removed.\n**How much does it cost?**\nA term rental costs $25. Members of university sports teams pay half price.\n**Can I share a locker?**\nYes, but only one person can be the renter, and that person is responsible for the locker and its contents.\n**What if I lose my key?**\nReport it at the front desk. A replacement key costs $10 and takes two working days to prepare.",
+      "questions": [
+        {
+          "q": "When does a locker rental end?",
+          "opts": [
+            "On the final day of the exam period",
+            "On the first day of the following term",
+            "Two working days after the key is returned",
+            "Whenever the renter decides to leave"
+          ],
+          "skill": "detail",
+          "why": "The page says rentals 'end on the last day of exams', after which anything left inside is removed."
+        },
+        {
+          "q": "A student reports a lost key on Monday morning. What can she expect?",
+          "opts": [
+            "She will be able to collect a new key on Wednesday.",
+            "She will receive a new key right away at no cost.",
+            "She will have to rent a different locker for the term.",
+            "She will be charged twenty-five dollars for the key."
+          ],
+          "skill": "inference",
+          "why": "A replacement key takes two working days, so a key reported on Monday will be ready on Wednesday. It costs ten dollars; twenty-five dollars is the price of a term rental."
+        },
+        {
+          "q": "What is true about sharing a locker?",
+          "opts": [
+            "One person has to take responsibility for it.",
+            "It is allowed only for members of sports teams.",
+            "Both students must pay the full rental price.",
+            "Each student receives a separate key at the desk."
+          ],
+          "skill": "detail",
+          "why": "Sharing is allowed, 'but only one person can be the renter', and that person is responsible for the locker. Sports teams are mentioned only in connection with the price."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "art history",
+      "text": "Art Nouveau was an international style that flourished from about 1890 to 1910. Its designers [rejected] the habit of imitating [historical] styles and looked [instead] to nature for inspiration. Long, [curving] lines modeled on plant stems, [vines] and waves appeared on everything [from] posters to staircases. The movement [sought] to erase the boundary [between] fine art and everyday objects, [although] its handcrafted pieces were often too [costly] for ordinary buyers.",
+      "why": [
+        "Past-tense verb with an object: the designers refused to follow the habit.",
+        "Adjective before 'styles': styles of the past, which were being imitated.",
+        "Adverb meaning 'as an alternative', contrasting nature with past styles.",
+        "Adjective describing lines that bend like stems and waves.",
+        "Plural noun in a list of natural forms with 'plant stems' and 'waves'.",
+        "Fixed pattern 'everything from X to Y'.",
+        "Past-tense verb followed by 'to': the movement tried to erase the boundary.",
+        "Preposition in 'the boundary between X and Y'.",
+        "Conjunction of concession: the pieces contradicted the aim of art for everyday life.",
+        "Adjective after 'too': expensive objects were beyond ordinary buyers."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "climate and weather",
+      "title": "Drought Written in Wood",
+      "text": "In regions where water rather than warmth limits growth, a tree's annual rings form an archive of past rainfall. A wet year tends to produce a wide band of new wood, a dry year a narrow one. Because any single tree also responds to local accidents, such as insect attack or the fall of a neighboring tree, researchers sample many trees and look for the pattern they share.\n\nWhere they sample matters as much as how many. Trees on rocky, well-drained slopes are favored, since there moisture is the factor that most consistently constrains growth. A tree beside a stream, by contrast, may say little about drought at all.\n\nBy matching sequences of wide and narrow rings in living trees with those in dead trunks and old building timbers, a technique known as crossdating, investigators have extended some records back more than a thousand years. The findings are sobering. In western North America, they reveal past droughts that lasted longer, and cut deeper, than any recorded by instruments. They also suggest that the river flows used in the 1920s to divide the Colorado River among several states came from one of the wettest stretches in centuries, so the shares promised were larger than the river can reliably supply.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, why do researchers sample many trees rather than one?",
+          "opts": [
+            "To separate effects peculiar to one tree from those of climate",
+            "To find the single tree whose rings are the widest and clearest",
+            "Because most trees form a ring only in unusually wet years",
+            "Because insects have damaged the rings of most older trees"
+          ],
+          "skill": "relationship",
+          "why": "Any single tree also reflects 'local accidents', so comparing many trees lets researchers find 'the pattern they share', which is the climate signal. Insect attack is one example of local noise, not a reason that most trees are unusable."
+        },
+        {
+          "q": "What can be inferred about a tree growing beside a stream?",
+          "opts": [
+            "Its growth may have little to do with how much rain falls.",
+            "It forms narrower rings than trees on rocky, dry slopes.",
+            "It is more likely than other trees to be attacked by insects.",
+            "Its rings are mainly useful for dating old building timbers."
+          ],
+          "skill": "inference",
+          "why": "Trees are chosen where moisture is the main limit on growth. A tree by a stream has a steady water supply, so dry years barely affect it, which is why it 'may say little about drought'."
+        },
+        {
+          "q": "The word \"constrains\" in the passage is closest in meaning to",
+          "opts": [
+            "limits",
+            "speeds",
+            "records",
+            "follows"
+          ],
+          "skill": "vocabulary",
+          "why": "On dry slopes, the amount of moisture is what holds growth back, that is, what limits it. The opening sentence uses 'limits' in the same sense."
+        },
+        {
+          "q": "By describing the findings as \"sobering,\" the author suggests that they",
+          "opts": [
+            "give reason for serious concern about water supplies",
+            "were less dramatic than researchers had first expected",
+            "show that modern droughts are the worst ever recorded",
+            "are still too uncertain to be taken seriously by planners"
+          ],
+          "skill": "attitude",
+          "why": "'Sobering' describes news that makes people more serious and worried. The findings show that past droughts were worse than any in the instrumental record and that water has been over-promised, which is the opposite of saying modern droughts are the worst."
+        },
+        {
+          "q": "What does the passage imply about the water shares agreed in the 1920s?",
+          "opts": [
+            "They rested on years that made the river look unusually generous.",
+            "They were reduced soon after crossdating revealed the mistake.",
+            "They were calculated from timbers found in old river towns.",
+            "They were fair at the time but became too small as states grew."
+          ],
+          "skill": "inference",
+          "why": "The flows used to divide the river came from 'one of the wettest stretches in centuries', so the shares exceed what the river can normally supply. The passage does not say the shares were changed, and they are too large, not too small."
+        }
+      ]
+    }
+  ]
+}

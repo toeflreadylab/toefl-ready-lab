@@ -1,0 +1,172 @@
+{
+ "number": 7,
+ "tier": "intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "art history",
+     "topic": "sculpture casting in bronze"
+    },
+    {
+     "discipline": "climate and weather",
+     "topic": "the ozone layer"
+    }
+   ],
+   "daily": [
+    {
+     "format": "memo",
+     "subject": "a change of meeting arrangements"
+    },
+    {
+     "format": "flyer",
+     "subject": "a workshop or event"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "zoology",
+     "topic": "the hearing of owls"
+    },
+    {
+     "discipline": "medicine and health",
+     "topic": "medical imaging"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "astronomy",
+     "topic": "the cosmic distance ladder"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "safety or care instructions"
+    },
+    {
+     "format": "text_messages",
+     "subject": "friends rearranging a meeting"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "chemistry",
+     "topic": "plastics and polymers"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "biology",
+     "topic": "regeneration in salamanders"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two roommates",
+     "situation": "a misunderstanding about a rule or deadline"
+    },
+    {
+     "speakers": "student and financial aid officer",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "patient and clinic receptionist",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus shuttle driver",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a campus radio bulletin",
+     "content": "a temporary closure and an alternative"
+    },
+    {
+     "setting": "an orientation leader to new students",
+     "content": "a service disruption and what to do"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "sociology",
+     "topic": "urbanization and community"
+    },
+    {
+     "discipline": "agriculture and food science",
+     "topic": "cold storage and trade"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "student and department secretary",
+     "situation": "a disagreement about how to divide work"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an exam invigilator before an exam",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a campus gym announcement",
+     "content": "a temporary closure and an alternative"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two students in a study group",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "student and department secretary",
+     "situation": "a request that is first refused, then an alternative is offered"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "ecology",
+     "topic": "island biogeography"
+    },
+    {
+     "discipline": "architecture",
+     "topic": "stilt houses"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "explain to a club president why you must step down from your role and offer to help in the transition",
+  "discussion": {
+   "course": "Agricultural Science",
+   "question": "whether people should eat mainly locally produced food"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new assistant in a geology rock lab listening to the technician",
+  "interview_topic": "Reading habits"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

@@ -1,0 +1,801 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "everyday requests",
+      "text": "Any chance you could keep an eye on my things while I step out to take this call?",
+      "opts": ["Sure, take your time. I'm not going anywhere.", "My eyes are fine, thanks. I had them tested.", "I'll call you back after the lecture.", "There's a good chance it'll rain later."],
+      "skill": "purpose",
+      "why": "'Keep an eye on' means watch over, so this is a request to guard the speaker's belongings. Agreeing and saying you will stay answers it. The other replies pick up 'eye', 'call' and 'chance' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "coursework",
+      "text": "I was hoping to borrow your notes from Tuesday's seminar, if that's all right.",
+      "opts": ["Sure. I'll send you photos of them tonight.", "Tuesday's fine. I'll be around after lunch.", "I hope so too. The seminar was brilliant.", "No, I didn't borrow anything from anyone."],
+      "skill": "purpose",
+      "why": "The speaker is asking politely to borrow notes. Agreeing and saying how they will be shared answers the request; the others react to 'Tuesday', 'hoping' and 'borrow'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "campus food",
+      "text": "The queue at the cafe is out the door again.",
+      "opts": ["Let's just grab something from the vending machine.", "Yes, somebody left the door open earlier.", "I queued for concert tickets last week.", "Out of coffee? That's pretty unusual."],
+      "skill": "inference",
+      "why": "The speaker implies that buying food at the cafe will take too long. Suggesting another option responds to that. The others take 'door' literally or mishear 'out'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "small talk",
+      "text": "You look like you've been up all night.",
+      "opts": ["Pretty much. I was finishing my lab report.", "Thanks. I got this jacket on sale.", "I live up on the top floor, actually.", "I'll look it up online tonight."],
+      "skill": "inference",
+      "why": "The remark means the listener looks very tired. The fitting reply admits it and gives the reason. The others treat it as a compliment or play on 'up' and 'look'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "office hours",
+      "text": "Is Professor Lindqvist's office hour still on, or did she cancel it?",
+      "opts": ["There's a note on her door moving it to Thursday.", "She teaches the economics course, I believe.", "It usually lasts about an hour, I think.", "I cancelled my gym membership last month."],
+      "skill": "inference",
+      "why": "The speaker wants to know whether the office hour is happening. A note moving it to Thursday answers indirectly: it is not on today. The others answer who, how long, or misuse 'cancel'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "transport",
+      "text": "I can't believe how much they're charging for parking this year.",
+      "opts": ["I know. I've switched to taking the bus.", "The car park's just behind the sports hall.", "You can charge your phone by the window.", "I believe the parking office opens at nine."],
+      "skill": "inference",
+      "why": "The speaker is complaining about the price. Sharing the complaint and mentioning a cheaper alternative fits. The others answer 'where' or play on 'charge' and 'believe'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "coursework",
+      "text": "Do you think you'll have time to proofread my essay before Friday?",
+      "opts": ["Should be fine, as long as I get it by Wednesday.", "I already handed mine in last Friday.", "Yes, it's an extremely long essay.", "Time really flies when you're busy."],
+      "skill": "purpose",
+      "why": "This is a request for help with a deadline. The reply agrees on a condition. The other replies mention an essay or time but do not answer the request."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "clubs",
+      "text": "Have you heard whether the hiking club's trip is going ahead this weekend?",
+      "opts": ["They're waiting to see what the weather does.", "Yes, I heard it was a really long hike.", "Go ahead of me. I'm still deciding.", "It's about ten kilometres from campus."],
+      "skill": "inference",
+      "why": "The speaker asks if the trip will happen. Saying the organisers are waiting on the weather means the decision has not been made yet. The others misuse 'heard' and 'go ahead' or give a distance."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "transport",
+      "text": "I'd offer you a ride, but my car's in the shop.",
+      "opts": ["No worries. I'll catch the shuttle.", "What did you end up buying there?", "Great, thanks. I'd love a ride.", "Your car still looks brand new."],
+      "skill": "inference",
+      "why": "'I'd offer you a ride, but...' means the speaker cannot give a ride because the car is being repaired. Accepting the ride misreads this, and 'in the shop' does not mean buying something."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "classroom",
+      "text": "Mind if I open a window? It's a bit stuffy in here.",
+      "opts": ["Go ahead. I was about to ask the same thing.", "No, I don't really mind my stuff in here.", "That window looks out over the car park.", "It's a bit far from here, to be honest."],
+      "skill": "purpose",
+      "why": "'Mind if I...?' asks for permission, and 'Go ahead' gives it, adding agreement that the room is stuffy. The others echo 'stuffy', 'window' and 'a bit'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "careers",
+      "text": "Weren't you supposed to be at your job interview by now?",
+      "opts": ["They pushed it back to two o'clock.", "I'm interviewing three students later on.", "Yes, now would suit me perfectly.", "I supposed so too, but nobody said."],
+      "skill": "inference",
+      "why": "The question expresses surprise that the listener is still here. Explaining that the interview was postponed accounts for it. The others confuse the roles or the meaning of 'supposed'."
+    },
+    {
+      "type": "conversation", "topic": "field trips",
+      "context": "Listen to a conversation between a student and a department secretary.",
+      "turns": [
+        { "voice": "us_f2", "text": "Hi, I'm just dropping off my signed course form for next term." },
+        { "voice": "uk_m1", "text": "Thanks. Oh, wait, you're Priya Nair? I was about to email you. A place has come up on the coastal fieldwork trip." },
+        { "voice": "us_f2", "text": "Really? I thought it was full. I was something like fifth on the waiting list." },
+        { "voice": "uk_m1", "text": "You were, but three people dropped out, and the two ahead of you have made other plans. So it's yours if you want it." },
+        { "voice": "us_f2", "text": "That's amazing. When is it again?" },
+        { "voice": "uk_m1", "text": "The last week of May. Five days on the coast, and the department covers the accommodation." },
+        { "voice": "us_f2", "text": "Hmm. I'm meant to start my summer job that week, though." },
+        { "voice": "uk_m1", "text": "Well, I need an answer by noon tomorrow. Otherwise it goes to the next person on the list." },
+        { "voice": "us_f2", "text": "Okay. I'll ring my manager tonight and see if I can start a week later." },
+        { "voice": "uk_m1", "text": "Sounds sensible. Just reply to my email either way." }
+      ],
+      "questions": [
+        {
+          "q": "What news does the secretary give the student?",
+          "opts": [
+            "A spot on a field trip has become available to her.",
+            "Her course form for next term was not signed correctly.",
+            "The fieldwork trip has been moved to a later week.",
+            "The department will no longer pay for accommodation."
+          ],
+          "skill": "main_idea",
+          "why": "He tells her, 'A place has come up on the coastal fieldwork trip,' because others dropped out. The dates and paid accommodation are simply facts about the trip."
+        },
+        {
+          "q": "What will the student probably do before replying to the secretary?",
+          "opts": [
+            "Ask her employer whether she can begin later",
+            "Accept the place on the trip by email at once",
+            "Give her place to the next student on the list",
+            "Find somewhere cheaper to stay on the coast"
+          ],
+          "skill": "prediction",
+          "why": "The trip clashes with her summer job, so she says she will 'ring my manager tonight and see if I can start a week later'. Her answer depends on that call."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "internships",
+      "context": "Listen to a conversation between a student and his internship supervisor.",
+      "turns": [
+        { "voice": "au_m1", "text": "Lauren, have you got a minute? I wanted some advice about what to focus on next term." },
+        { "voice": "us_f1", "text": "Of course. What are you thinking?" },
+        { "voice": "au_m1", "text": "Well, everyone here uses mapping software, so I thought I'd take the advanced course. It's pretty expensive, though." },
+        { "voice": "us_f1", "text": "Honestly, your mapping's already better than most of the office's. I wouldn't spend money on that." },
+        { "voice": "au_m1", "text": "Oh. So what would you suggest instead?" },
+        { "voice": "us_f1", "text": "Can I be frank? When you presented the bike lane survey on Monday, the findings were great, but you read straight from your notes, and nobody at the back could hear you." },
+        { "voice": "au_m1", "text": "Yeah. I was really nervous." },
+        { "voice": "us_f1", "text": "The university runs a free public speaking workshop on Thursday evenings. I'd sign up for that. Good analysis only gets you so far if you can't get it across." },
+        { "voice": "au_m1", "text": "Fair enough. I'll look into it tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the supervisor advise against the mapping course?",
+          "opts": [
+            "The student's mapping skills are already strong.",
+            "The office is planning to replace its mapping software.",
+            "The course is offered only on Thursday evenings.",
+            "The student would have to pay for it himself."
+          ],
+          "skill": "detail",
+          "why": "She says his mapping is 'already better than most of the office's', so the expensive course is unnecessary. Thursday evenings refers to the speaking workshop."
+        },
+        {
+          "q": "What does the supervisor suggest about the student's presentation on Monday?",
+          "opts": [
+            "Its content was good, but his delivery let it down.",
+            "It contained mistakes in the bike lane survey data.",
+            "It should have used more maps to show the findings.",
+            "It was too long for the time the office had given him."
+          ],
+          "skill": "inference",
+          "why": "She praises the findings but says he read from his notes and could not be heard. Her remark about getting analysis across confirms that the problem was how he presented it."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "financial aid",
+      "context": "Listen to a conversation between a student and a financial aid officer.",
+      "turns": [
+        { "voice": "au_f1", "text": "So you mentioned your laptop stopped working. Have you thought about applying to the technology fund?" },
+        { "voice": "us_m1", "text": "I saw it on the website, but I'd rather not. I don't want to take money from people who really need it." },
+        { "voice": "au_f1", "text": "I understand, but that's exactly what it's for. You can't do your coursework without a working computer." },
+        { "voice": "us_m1", "text": "Still, I'm not keen on borrowing more. My student loan's big enough already." },
+        { "voice": "au_f1", "text": "Oh, it isn't a loan. It's a grant. You don't pay anything back." },
+        { "voice": "us_m1", "text": "Really? I assumed there'd be a catch." },
+        { "voice": "au_f1", "text": "Only that you need a repair quote or a receipt. And this year's fund still has money left, which isn't always the case by spring." },
+        { "voice": "us_m1", "text": "Okay, in that case I'll apply. I can get a quote from the repair shop tomorrow." },
+        { "voice": "au_f1", "text": "Great. Bring it in, and I'll help you fill in the form." }
+      ],
+      "questions": [
+        {
+          "q": "What makes the student change his mind about applying?",
+          "opts": [
+            "Learning that the money does not have to be repaid",
+            "Hearing that few students have applied this year",
+            "Finding out that the officer will fix his laptop",
+            "Realising that his loan will not cover a new computer"
+          ],
+          "skill": "detail",
+          "why": "He objects that he does not want to borrow more, and agrees to apply once she explains, 'It's a grant. You don't pay anything back.'"
+        },
+        {
+          "q": "What will the student need to bring to the officer?",
+          "opts": [
+            "A document showing the cost of the repair",
+            "A letter explaining why he needs a computer",
+            "Proof that his student loan has been paid",
+            "The laptop itself so that it can be checked"
+          ],
+          "skill": "detail",
+          "why": "The only condition is 'a repair quote or a receipt', and he plans to get a quote from the repair shop and bring it in."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "conferences",
+      "context": "Listen to an announcement at the opening session of a conference.",
+      "voice": "us_m2",
+      "text": "Good morning, everyone, and welcome to the Northern Water Research Conference. Before we begin, one important change to the program. This afternoon's panel on river restoration was listed for two o'clock in the Cedar Room. Because so many of you have registered for it, we've moved it to this main hall, where there's space for everyone. To give the technical team time to set up the extra microphones, it'll now start at two fifteen rather than two. The poster session that was planned for this hall at that time will take place in the foyer instead. The printed program in your welcome bags hasn't been updated, so please make a note of this.",
+      "questions": [
+        {
+          "q": "Why has the river restoration panel been moved?",
+          "opts": [
+            "More people signed up than the first room could hold.",
+            "The Cedar Room's microphones were not working properly.",
+            "The poster session needed the Cedar Room that afternoon.",
+            "The panel's speakers asked for a later starting time."
+          ],
+          "skill": "detail",
+          "why": "It was moved 'because so many of you have registered for it' to a hall 'where there's space for everyone'. The later start gives the team time to set up microphones in the new room."
+        },
+        {
+          "q": "Why does the speaker ask listeners to make a note of the change?",
+          "opts": [
+            "Their printed schedules still show the old details.",
+            "The panel may be moved again later in the day.",
+            "Seats for the panel must be reserved in advance.",
+            "The poster session will not be announced again."
+          ],
+          "skill": "purpose",
+          "why": "He says 'The printed program in your welcome bags hasn't been updated', so attendees relying on it would go to the wrong place and time."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "student clubs",
+      "context": "Listen to an announcement by the president of a photography club.",
+      "voice": "uk_f1",
+      "text": "Right, before we finish tonight, a quick reminder about the end-of-year exhibition. Entries close at midnight this Friday. Each member can submit up to three photographs through the form on the club page. I know a few of you are still editing, but please don't leave it to the last minute, because the printer needs our final list first thing Saturday morning. Anything that arrives after the deadline won't be printed or hung in the gallery. We will, however, put late entries in the online album, so your work won't vanish completely. And if your files are too large to upload, bring them to me on a memory stick before Friday.",
+      "questions": [
+        {
+          "q": "What will happen to photographs submitted after Friday at midnight?",
+          "opts": [
+            "They will be shown online but not in the gallery.",
+            "They will be printed after the exhibition opens.",
+            "They will be returned to members on a memory stick.",
+            "They will be considered for next year's exhibition."
+          ],
+          "skill": "detail",
+          "why": "Late entries 'won't be printed or hung in the gallery', but they will go 'in the online album'. The memory stick is for files too large to upload."
+        },
+        {
+          "q": "Why can the deadline not be extended?",
+          "opts": [
+            "The printer needs the list early on Saturday.",
+            "The gallery is only available until Saturday.",
+            "The club page will close on Friday night.",
+            "The president is away over the weekend."
+          ],
+          "skill": "inference",
+          "why": "She warns members not to leave it late 'because the printer needs our final list first thing Saturday morning', which is why later entries cannot be included in print."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "library",
+      "context": "Listen to a bulletin on a campus radio station.",
+      "voice": "au_m1",
+      "text": "You're listening to Campus Radio, and here's some news for anyone who uses the library's group study rooms. From Monday, bookings move to a new online system, and the process is a little different. First, log in to the library website with your student number and choose a room and a time. You can book up to two hours a day. Next, you'll get a confirmation code by email. Then, when you arrive, type that code into the small screen beside the room door within fifteen minutes of your start time. If you don't, the system assumes you're not coming, and the room goes to the next person waiting. Simple, but don't forget that last step.",
+      "questions": [
+        {
+          "q": "What must students do when they arrive at a booked room?",
+          "opts": [
+            "Enter their code on a screen by the door",
+            "Show their confirmation email to a librarian",
+            "Log in to the library website once again",
+            "Scan their student card at the front desk"
+          ],
+          "skill": "detail",
+          "why": "On arrival, they must 'type that code into the small screen beside the room door'. Logging in to the website is the first step of booking, not of arriving."
+        },
+        {
+          "q": "What will probably happen to a group that arrives twenty minutes after its booking starts?",
+          "opts": [
+            "The room may already have been given to someone else.",
+            "The booking will be moved to a later time that day.",
+            "The group will be charged for the time it missed.",
+            "The group will be sent a new confirmation code."
+          ],
+          "skill": "inference",
+          "why": "The code must be entered within fifteen minutes; otherwise 'the room goes to the next person waiting'. Twenty minutes is past that limit."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "astronomy", "title": "Light Buckets",
+      "context": "Listen to part of a talk in an astronomy class.",
+      "voice": "us_m1",
+      "text": "Okay, so when people find out I teach astronomy, they almost always ask me how much my telescope magnifies. And I understand why, but it's really the wrong question. A telescope's main job isn't to make things bigger. It's to collect light. Most of what we want to study out there is incredibly faint, and your eye, with a pupil only about seven millimeters wide in the dark, simply doesn't catch enough of it. Think of a bucket standing out in the rain. A wider bucket catches more water in the same amount of time. A telescope's main lens or mirror works the same way, except that it's catching light. Now here's the part people find surprising. What matters is the area, not the width. So if you double the width, you don't get twice as much light. You get four times as much. Early telescopes used lenses, and for a while astronomers just kept making the lenses bigger. But a lens can only be held around its edge, because light has to pass through the middle, and a really large piece of glass starts to sag under its own weight. That's more or less why the biggest lens telescope ever built is only about a meter across. A mirror, on the other hand, can be supported across its whole back. Oh, and a bonus: since light bounces off the surface, the glass inside doesn't need to be perfect. So every large research telescope today uses a mirror.",
+      "questions": [
+        {
+          "q": "What is the main point of the talk?",
+          "opts": [
+            "A telescope's value lies mostly in how much light it gathers.",
+            "Modern telescopes magnify far more than the earliest ones did.",
+            "The human eye can see faint objects if it adjusts to the dark.",
+            "Lens telescopes give sharper images than mirror telescopes."
+          ],
+          "skill": "main_idea",
+          "why": "The professor says magnification is 'the wrong question' because a telescope's 'main job' is to collect light, and the rest of the talk builds on that. The comparison of lenses and mirrors concerns size, not sharpness."
+        },
+        {
+          "q": "Why does the professor mention a bucket standing in the rain?",
+          "opts": [
+            "To help students picture why a wider opening collects more",
+            "To explain how water damages the lenses of telescopes",
+            "To show that telescopes should be kept outside at night",
+            "To compare the weight of glass with the weight of water"
+          ],
+          "skill": "function",
+          "why": "A wider bucket catches more water, and a telescope's lens or mirror 'works the same way, except that it's catching light'. The bucket is an analogy for light gathering."
+        },
+        {
+          "q": "According to the professor, what happens when the width of a telescope's mirror is doubled?",
+          "opts": [
+            "It collects four times as much light.",
+            "It collects twice as much light.",
+            "It magnifies objects twice as much.",
+            "It becomes too heavy to support."
+          ],
+          "skill": "detail",
+          "why": "Because what matters is area, 'you don't get twice as much light. You get four times as much.'"
+        },
+        {
+          "q": "What can be inferred about why large research telescopes use mirrors rather than lenses?",
+          "opts": [
+            "Mirrors can be made far bigger without bending out of shape.",
+            "Mirrors were invented long after the first lenses were made.",
+            "Mirrors collect more light than lenses of the same width.",
+            "Mirrors are less expensive to buy than glass lenses are."
+          ],
+          "skill": "inference",
+          "why": "Large lenses sag because they can be held only at the edge, while a mirror 'can be supported across its whole back', so it can grow much larger. The professor says area, not the type of optic, decides how much light is collected."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "chemistry", "title": "Separating Mixtures with Paper",
+      "context": "Listen to part of a talk in a chemistry class.",
+      "voice": "au_f1",
+      "text": "Right, let's get to chromatography, which sounds intimidating but is something many of you probably did as children without knowing it. Here's the classic version. You take a strip of paper and put a dot of black marker ink near the bottom. Then you stand the strip in a shallow dish of water, so the water's below the dot. What happens? The water creeps up the paper, and as it passes the dot, it carries the ink with it. But here's the interesting bit. Black ink isn't really one substance. It's usually a mixture of dyes, and they don't all travel at the same speed. A dye that dissolves easily in the water and doesn't cling much to the paper races ahead. A dye that sticks to the paper fibers lags behind. After a few minutes, your black dot has spread into bands of blue, yellow, maybe pink. So that's the principle: a moving liquid, a surface that stays put, and substances that divide their time between the two. The technique goes back to the early twentieth century, when a Russian botanist, Mikhail Tsvet, used it to separate the colored pigments in plant leaves. Hence the name, which roughly means color writing. Ironically, most chromatography today doesn't involve color at all. Laboratories use it to detect pollutants in water, or to check what's really in a medicine, and many of those substances are completely invisible.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How chromatography separates the parts of a mixture",
+            "Why black ink is made from several different dyes",
+            "How a botanist discovered the pigments in leaves",
+            "Why many substances in medicines are invisible"
+          ],
+          "skill": "main_idea",
+          "why": "The professor uses the ink experiment to explain the principle of chromatography and then mentions its origin and uses. The ink, the botanist and medicines are parts of that explanation."
+        },
+        {
+          "q": "According to the professor, why does one dye move farther up the paper than another?",
+          "opts": [
+            "It clings less to the paper and travels with the water.",
+            "It is heavier and is pushed upward by the other dyes.",
+            "It was placed closer to the top of the paper strip.",
+            "It absorbs more light and so dries out more slowly."
+          ],
+          "skill": "detail",
+          "why": "A dye that 'dissolves easily in the water and doesn't cling much to the paper races ahead', while one that sticks to the fibers 'lags behind'."
+        },
+        {
+          "q": "Why does the professor describe the experiment with the marker and the strip of paper?",
+          "opts": [
+            "To illustrate the basic principle with a familiar example",
+            "To show how Tsvet first carried out his experiments",
+            "To warn students about a mistake that beginners make",
+            "To prove that colored ink is harmful to paper fibers"
+          ],
+          "skill": "function",
+          "why": "She says many students did it 'as children without knowing it' and then states, 'So that's the principle.' Tsvet worked with plant pigments, not marker ink."
+        },
+        {
+          "q": "What does the professor imply about the name chromatography?",
+          "opts": [
+            "It no longer describes most of the ways the method is used.",
+            "It was chosen because the method was first used on ink.",
+            "It is confusing because it comes from the Russian language.",
+            "It refers only to methods that use paper and water."
+          ],
+          "skill": "inference",
+          "why": "The name means 'color writing', yet 'most chromatography today doesn't involve color at all', so the name is now somewhat misleading. It came from plant pigments, not ink."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "directions",
+      "text": "Excuse me, which way is the campus post office?",
+      "opts": ["Go straight and turn left at the gym.", "It's shut on Sunday afternoons.", "I posted a parcel there on Monday.", "Yes, the campus is really big."],
+      "skill": "purpose",
+      "why": "'Which way...?' asks for directions. Only the reply that explains the route answers it; the others give a time, a past action or a comment."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "weather",
+      "text": "Did you remember to bring your umbrella today?",
+      "opts": ["No, I left it on the bus.", "Yes, I remember that day well.", "It'll be sunny tomorrow.", "I bought it for my brother."],
+      "skill": "purpose",
+      "why": "The question asks whether the listener has the umbrella. 'No, I left it on the bus' answers and explains. 'I remember that day' misuses 'remember'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "everyday requests",
+      "text": "Would you like some help carrying those books?",
+      "opts": ["Thanks, that would be great.", "I like books about history.", "They're from the library.", "He helped me yesterday."],
+      "skill": "purpose",
+      "why": "This is an offer of help, and the natural reply accepts it with thanks. The others react to the words 'like', 'books' and 'help'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "transport",
+      "text": "What time does the next shuttle leave?",
+      "opts": ["In about ten minutes.", "From the main gate.", "I took it this morning.", "It's free for students."],
+      "skill": "purpose",
+      "why": "'What time...?' asks when. Only 'In about ten minutes' gives a time; the others say where, when the speaker used it, or the price."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "study groups",
+      "text": "Thanks so much for lending me your calculator.",
+      "opts": ["No problem. Just bring it back by Friday.", "I'm not very good at maths, either.", "It was on sale at the bookstore.", "Yes, I counted them all twice."],
+      "skill": "purpose",
+      "why": "The speaker is thanking the listener for a favour. Accepting the thanks and saying when to return the calculator is the natural reply. The others pick up ideas linked to calculators without responding to the thanks."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "shopping",
+      "text": "Can I pay for this with my card?",
+      "opts": ["Of course. Just tap it here.", "It's a birthday card for my aunt.", "I paid for mine last week.", "No, I don't play cards."],
+      "skill": "purpose",
+      "why": "A customer asks about payment. The cashier's reply 'Just tap it here' gives permission and tells the customer what to do. The others misuse 'card' and 'pay'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "sports",
+      "text": "Why didn't you come to the football match on Saturday?",
+      "opts": ["I had to work all weekend.", "It starts at three o'clock.", "We won by two goals.", "I'll come next Saturday."],
+      "skill": "purpose",
+      "why": "'Why didn't you...?' asks for a reason. Only having to work gives one; the others give a time, a score or a future plan."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "laboratory",
+      "text": "The coffee machine in the lobby is broken again, isn't it?",
+      "opts": ["It is. Let's try the cafe across the road.", "No, the lobby is on the ground floor.", "I broke my phone screen last week.", "Yes, I had a coffee with Sam yesterday."],
+      "skill": "inference",
+      "why": "The speaker suspects the machine is not working. Agreeing and suggesting somewhere else to get coffee fits. The others pick up 'lobby', 'broken' and 'coffee'."
+    },
+    {
+      "type": "conversation", "topic": "bookstore",
+      "context": "Listen to a conversation between a student and a bookstore clerk.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. Is this the last copy of the Introduction to Psychology textbook?" },
+        { "voice": "uk_f1", "text": "Yes, I'm afraid it is. We've ordered more, but they won't arrive for two weeks." },
+        { "voice": "us_m1", "text": "Could you keep it for me until Friday? I get paid on Friday morning." },
+        { "voice": "uk_f1", "text": "We don't usually hold books, but I can if you pay a small deposit today. Five dollars." },
+        { "voice": "us_m1", "text": "Okay, I've got five dollars." },
+        { "voice": "uk_f1", "text": "And you'll need to collect it by twelve o'clock on Friday. After that, it goes back on the shelf." },
+        { "voice": "us_m1", "text": "That's fine. I'll come straight after my morning class." },
+        { "voice": "uk_f1", "text": "Great. Can I have your name and phone number?" },
+        { "voice": "us_m1", "text": "Sure. It's Daniel Osei, and my number's on this card." }
+      ],
+      "questions": [
+        {
+          "q": "What does the student ask the clerk to do?",
+          "opts": [
+            "Save a book for him for a few days",
+            "Order a new copy of a textbook for him",
+            "Give him a discount on a used book",
+            "Call him when more copies arrive"
+          ],
+          "skill": "main_idea",
+          "why": "He asks, 'Could you keep it for me until Friday?' because he gets paid that morning. The store has already ordered more copies."
+        },
+        {
+          "q": "What must the student do so that the clerk will hold the book?",
+          "opts": [
+            "Pay five dollars now",
+            "Pay the full price now",
+            "Come back on Thursday",
+            "Show his class schedule"
+          ],
+          "skill": "detail",
+          "why": "The clerk says she can hold it 'if you pay a small deposit today. Five dollars.' He must then collect it by noon on Friday."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "travel",
+      "context": "Listen to a conversation between two friends who are packing for a trip.",
+      "turns": [
+        { "voice": "au_f1", "text": "Okay, tent, sleeping bags, stove. I think we've got everything for the weekend." },
+        { "voice": "us_m2", "text": "Wait, where are the tent poles? This bag only has the pegs in it." },
+        { "voice": "au_f1", "text": "Oh no. Didn't they come with the tent?" },
+        { "voice": "us_m2", "text": "They should have. My cousin lent it to me. Maybe he kept the poles somewhere else." },
+        { "voice": "au_f1", "text": "Can you call him?" },
+        { "voice": "us_m2", "text": "I just tried. He isn't answering. He's at work until six." },
+        { "voice": "au_f1", "text": "But our bus leaves at four. We can't wait for him." },
+        { "voice": "us_m2", "text": "There's an outdoor shop in the village near the campsite. I think they rent out camping gear." },
+        { "voice": "au_f1", "text": "Good idea. Let's phone them now and check they have poles that fit." }
+      ],
+      "questions": [
+        {
+          "q": "What is the problem?",
+          "opts": [
+            "Part of the tent is missing.",
+            "Their bus has been cancelled.",
+            "The cousin wants his tent back.",
+            "The campsite is fully booked."
+          ],
+          "skill": "main_idea",
+          "why": "The man notices that the bag 'only has the pegs' and the tent poles are not there."
+        },
+        {
+          "q": "What will the speakers probably do next?",
+          "opts": [
+            "Call a shop near the campsite",
+            "Wait for the cousin to finish work",
+            "Take a later bus to the village",
+            "Buy a new tent in the village"
+          ],
+          "skill": "prediction",
+          "why": "They cannot wait until six because the bus leaves at four, so the woman says, 'Let's phone them now,' meaning the outdoor shop."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "train station",
+      "context": "Listen to an announcement at a train station.",
+      "voice": "us_f1",
+      "text": "Attention, please. This is a reminder that the ticket office at Millbrook Station will close at eight p.m. tonight for repairs. If you are travelling tomorrow morning, please buy your ticket before eight, or use the ticket machines on platform one. The machines accept cards only. Passengers who board a train without a ticket will have to pay a penalty fare of twenty dollars. The ticket office will open again at six thirty tomorrow morning. Thank you.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To say the ticket office is closing early tonight",
+            "To tell passengers that ticket prices are going up",
+            "To explain that platform one is closed for repairs",
+            "To announce that the machines no longer take cards"
+          ],
+          "skill": "main_idea",
+          "why": "The speaker reminds passengers that the ticket office 'will close at eight p.m. tonight for repairs' and explains how to get a ticket. It is the office, not the platform, that is being repaired."
+        },
+        {
+          "q": "What will happen to a passenger who gets on a train without a ticket?",
+          "opts": [
+            "He or she will have to pay extra.",
+            "He or she will be asked to leave the train.",
+            "He or she can buy a ticket from the driver.",
+            "He or she can pay at the office the next day."
+          ],
+          "skill": "detail",
+          "why": "Passengers without a ticket 'will have to pay a penalty fare of twenty dollars'."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trips",
+      "context": "Listen to a field trip leader speaking on a bus.",
+      "voice": "uk_m1",
+      "text": "Okay, everyone, listen up for a moment. We'll arrive at the nature reserve in about ten minutes. There's a new rule at the reserve this year: no food on the walking trails, because the animals have started taking it from visitors. So please leave your lunches here on the bus. We'll all eat together in the picnic area at twelve thirty. The only exception is water. You can carry a water bottle with you on the trails. Also, stay with your group leader at all times. The bus leaves again at three o'clock sharp.",
+      "questions": [
+        {
+          "q": "Why are visitors not allowed to take food on the trails?",
+          "opts": [
+            "Animals have been taking food from people.",
+            "The picnic area is the only place to eat.",
+            "Visitors have been leaving litter on the trails.",
+            "The bus will bring lunch to the picnic area."
+          ],
+          "skill": "detail",
+          "why": "The leader says the rule exists 'because the animals have started taking it from visitors'."
+        },
+        {
+          "q": "What are the students allowed to carry on the trails?",
+          "opts": [
+            "Water bottles",
+            "Small snacks",
+            "Their lunches",
+            "Picnic blankets"
+          ],
+          "skill": "detail",
+          "why": "'The only exception is water. You can carry a water bottle with you on the trails.' Lunches stay on the bus."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "campus facilities",
+      "text": "I wouldn't bank on the buses running to time while it's snowing like this.",
+      "opts": ["Fair point. I'll set off half an hour early.", "The bank's just past the bus stop.", "Snow makes the campus look lovely.", "Great, so they'll be early, then."],
+      "skill": "inference",
+      "why": "'I wouldn't bank on...' means 'don't rely on it'; the speaker expects the buses to be late. Deciding to leave early fits. Concluding the buses will be early reverses the meaning."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "exams",
+      "text": "Talk about cutting it close. The exam starts in two minutes!",
+      "opts": ["I know. My bus broke down halfway here.", "Sure. What would you like to talk about?", "I'm getting my hair cut after the exam.", "Could you close the door behind you?"],
+      "skill": "inference",
+      "why": "'Talk about cutting it close' comments that the listener has arrived with almost no time to spare. Explaining the delay fits. The others take 'talk', 'cutting' and 'close' literally."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "course selection",
+      "text": "You're not seriously thinking of switching majors in your final year, are you?",
+      "opts": ["I'm weighing it up. My heart's just not in engineering.", "No, I switched the lights off on my way out.", "Seriously, the final exam is in May.", "I think my major has the most students."],
+      "skill": "inference",
+      "why": "The speaker is surprised the listener might change majors so late. The reply admits considering it and gives a reason. 'Switched the lights off' misreads 'switching'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "campus events",
+      "text": "I'd have gone to the talk if anyone had bothered to tell me about it.",
+      "opts": ["It wasn't well advertised. They only posted it online.", "I'm so glad you enjoyed the talk.", "I told you all about it after the talk.", "Anyone can go if they want to, I think."],
+      "skill": "inference",
+      "why": "The speaker did not go and complains that nobody told her. The fitting reply agrees the event was poorly publicised. 'Glad you enjoyed it' wrongly assumes she attended."
+    },
+    {
+      "type": "conversation", "topic": "internships",
+      "context": "Listen to a conversation between a student and his internship supervisor.",
+      "turns": [
+        { "voice": "us_m2", "text": "Doctor Haddad, could I ask you something? Would it be possible to work from home on Tuesdays and Thursdays this term?" },
+        { "voice": "uk_f1", "text": "What's prompting that?" },
+        { "voice": "us_m2", "text": "I've got a seminar at three on both days, and the commute out here eats up nearly an hour each way." },
+        { "voice": "uk_f1", "text": "I see the problem, but I'm afraid remote days are a non-starter in this lab. Half your job is running the samples, and they can't exactly come home with you." },
+        { "voice": "us_m2", "text": "Right. I suppose not." },
+        { "voice": "uk_f1", "text": "What I could do is shift your hours. If you came in at seven on those days instead of nine, you'd be out the door by one." },
+        { "voice": "us_m2", "text": "Seven's early, but that would actually leave time for lunch before the seminar." },
+        { "voice": "uk_f1", "text": "And the lab's dead quiet at that hour, so you'd have the centrifuge to yourself." },
+        { "voice": "us_m2", "text": "Then let's give it a go. Should I put it in writing?" },
+        { "voice": "uk_f1", "text": "Just drop me an email, and I'll update the rota." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the supervisor turn down the student's original request?",
+          "opts": [
+            "Much of his work has to be done in the lab itself.",
+            "His seminar is too far away from the laboratory.",
+            "Other interns have already asked for the same days.",
+            "He has not been working at the lab for long enough."
+          ],
+          "skill": "detail",
+          "why": "She says remote days are 'a non-starter' because 'half your job is running the samples, and they can't exactly come home with you'."
+        },
+        {
+          "q": "Why does the supervisor mention that the lab is quiet early in the morning?",
+          "opts": [
+            "To point out a further benefit of her proposal",
+            "To warn him that he will be working alone and unsupervised",
+            "To explain why the lab cannot open any earlier",
+            "To suggest that he could finish his seminar work there"
+          ],
+          "skill": "function",
+          "why": "After he accepts that the early start would leave time for lunch, she adds that he would 'have the centrifuge to yourself', another reason the new schedule would suit him."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "study resources",
+      "context": "Listen to a conversation between two classmates after a lecture.",
+      "turns": [
+        { "voice": "us_f2", "text": "Kwame, you seemed to follow all that game theory stuff. I was completely lost after the first twenty minutes." },
+        { "voice": "uk_m1", "text": "Only because I'd read around it beforehand. The textbook chapter's pretty dense." },
+        { "voice": "us_f2", "text": "So what did you read? I need something that'll get me up to speed before the problem set's due." },
+        { "voice": "uk_m1", "text": "Skip the textbook for now. There's a short book in the library that walks you through the prisoner's dilemma with everyday examples." },
+        { "voice": "us_f2", "text": "Is it heavy going?" },
+        { "voice": "uk_m1", "text": "Not at all. I got through it in a weekend. The only catch is it leaves out the maths, so you'll still need the lecture slides for the problem set." },
+        { "voice": "us_f2", "text": "That's fine. It's the ideas I'm missing, not the equations." },
+        { "voice": "uk_m1", "text": "Then it's exactly what you need. I'll text you the title tonight." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the woman ask the man for a recommendation?",
+          "opts": [
+            "She wants to understand the topic before an assignment is due.",
+            "She missed the lecture and needs to copy his notes.",
+            "She cannot find the textbook chapter in the library.",
+            "She wants to read ahead before the next lecture begins."
+          ],
+          "skill": "purpose",
+          "why": "She was 'completely lost' and needs something to 'get me up to speed before the problem set's due'."
+        },
+        {
+          "q": "Why is the woman not worried about the book's limitation?",
+          "opts": [
+            "Her difficulty is with the concepts, not the calculations.",
+            "She plans to borrow the man's notes on the mathematics.",
+            "The problem set does not include any equations.",
+            "She already understands the lecture slides very well."
+          ],
+          "skill": "inference",
+          "why": "The book leaves out the maths, but she says, 'It's the ideas I'm missing, not the equations.' The man says she will still need the slides for the problem set, so it does involve maths."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "biology", "title": "Living Light in the Deep",
+      "context": "Listen to part of a talk in a marine biology class.",
+      "voice": "au_m1",
+      "text": "So, picture yourself a kilometer down in the ocean. No sunlight reaches you, and yet it isn't completely dark, because a large majority of the animals living out in open water down there can make their own light. That's bioluminescence. Chemically, it's a reaction in which a compound is oxidized with the help of an enzyme, and the energy comes out as light rather than heat. And notice that most of this light is blue. Why blue? Because blue light travels farthest through seawater. Red gets absorbed within a few meters. Now, what's the light for? A few uses. Some fish have rows of lights along their bellies. That sounds like the last thing you'd want if you're trying not to be eaten, right? But from below, a predator looks up and sees faint light from the surface. A dark belly would stand out as a silhouette, so the fish matches that glow and basically vanishes. Then there's what's been called the burglar alarm. Certain tiny plankton flash when something grabs them. The flash doesn't save that particular plankton cell, mind you, but it lights up the attacker for anything bigger that's hunting nearby. And my favorite trick: a few dragonfish produce red light. Since red barely travels down there, most animals can't see it, but the dragonfish can. It's like having a searchlight no one else knows you're using.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How and why deep-sea animals produce their own light",
+            "Why sunlight does not reach the bottom of the ocean",
+            "How predators in the deep sea find plankton to eat",
+            "Why most fish in the deep sea have very dark bellies"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains briefly what bioluminescence is, why it is mostly blue, and then describes several ways animals use it."
+        },
+        {
+          "q": "According to the professor, why is most deep-sea bioluminescence blue?",
+          "opts": [
+            "Blue light can travel the farthest through seawater.",
+            "Blue is the only color the chemical reaction can make.",
+            "Blue light is the hardest for predators to detect.",
+            "Blue light gives off less heat than red light does."
+          ],
+          "skill": "detail",
+          "why": "He says, 'Blue light travels farthest through seawater. Red gets absorbed within a few meters.'"
+        },
+        {
+          "q": "How does the flash of certain plankton help them, according to the burglar alarm idea?",
+          "opts": [
+            "It draws larger hunters toward the creature attacking them.",
+            "It startles the attacker so that the cell can escape.",
+            "It warns nearby plankton to hide from the predator.",
+            "It makes the plankton too bright for predators to eat."
+          ],
+          "skill": "relationship",
+          "why": "The flash 'doesn't save that particular plankton cell' but 'lights up the attacker for anything bigger that's hunting nearby', like an alarm that brings help against a burglar."
+        },
+        {
+          "q": "What can be inferred about the dragonfish's red light?",
+          "opts": [
+            "It lets the fish see prey without being noticed itself.",
+            "It is brighter than the blue light of other species.",
+            "It travels farther in seawater than any other color.",
+            "It attracts other dragonfish during the breeding season."
+          ],
+          "skill": "inference",
+          "why": "Most animals cannot see red light, but the dragonfish can, so it works like 'a searchlight no one else knows you're using': it can spot prey while staying hidden."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "sociology", "title": "The Logic of Red Tape",
+      "context": "Listen to part of a talk in a sociology class.",
+      "voice": "uk_f1",
+      "text": "Now, nobody has ever been described as a fun bureaucrat. The word bureaucracy has become almost an insult, a byword for red tape and endless forms. But I'd like you to set that aside for a moment, because the German sociologist Max Weber, writing in the early twentieth century, saw bureaucracy as one of the defining achievements of modern society. Think about what he meant. In a bureaucracy, jobs are specialized, there's a clear chain of command, decisions follow written rules, and people are hired for their qualifications rather than their family connections. And crucially, it's impersonal. When you apply for a passport, the official isn't supposed to care whether she likes you. Same form, same rules, same outcome for everybody. That's what makes the system predictable, and, in principle, fair. So why the bad reputation? Well, Weber himself was uneasy. He worried that rational organization could become a kind of iron cage, trapping people in routines they no longer questioned. And a few decades later, the American sociologist Robert Merton pointed out a subtler problem. Officials trained to follow rules precisely can start treating the rules as the goal, rather than as tools for reaching a goal. You've probably met this. The form gets rejected because you used blue ink instead of black, even though everyone can read it perfectly well. So the very features that make bureaucracy fair can, taken too far, make it absurd.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the talk?",
+          "opts": [
+            "To show that bureaucracy has real strengths as well as built-in risks",
+            "To argue that bureaucracies should be replaced by smaller organizations",
+            "To compare how Germany and the United States run their governments",
+            "To explain how passport applications are processed in modern states"
+          ],
+          "skill": "main_idea",
+          "why": "The professor presents Weber's view of bureaucracy as an achievement, then the dangers he and Merton saw, concluding that the same features make it fair and, taken too far, absurd."
+        },
+        {
+          "q": "According to the professor, why does impersonality matter in a bureaucracy?",
+          "opts": [
+            "It means everyone is treated by the same rules.",
+            "It allows officials to make decisions more quickly.",
+            "It keeps officials from becoming friends with each other.",
+            "It lets officials choose the rules that suit each case."
+          ],
+          "skill": "detail",
+          "why": "With the passport example she explains: 'Same form, same rules, same outcome for everybody. That's what makes the system predictable, and, in principle, fair.'"
+        },
+        {
+          "q": "Why does the professor mention a form rejected for being filled in with blue ink?",
+          "opts": [
+            "To illustrate rules being followed for their own sake",
+            "To show that officials often make careless mistakes",
+            "To explain why forms must be written in black ink",
+            "To suggest that Weber's iron cage was a real place"
+          ],
+          "skill": "function",
+          "why": "It follows Merton's point that officials can treat 'the rules as the goal, rather than as tools'. The form is perfectly readable, so rejecting it serves no real purpose."
+        },
+        {
+          "q": "What is the professor's attitude toward bureaucracy?",
+          "opts": [
+            "She thinks its strengths can turn into weaknesses.",
+            "She believes its bad reputation is fully deserved.",
+            "She considers it too old-fashioned to study seriously.",
+            "She sees it as fair only when officials like the applicant."
+          ],
+          "skill": "attitude",
+          "why": "She asks students to set aside its reputation and explains its value, yet ends by saying 'the very features that make bureaucracy fair can, taken too far, make it absurd'. Her view is balanced."
+        }
+      ]
+    }
+  ]
+}

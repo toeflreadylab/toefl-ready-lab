@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking a beginners' sailing lesson. Listen to the instructor and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Grab a life jacket from the rack.",
+      "Clip it up nice and snug.",
+      "Step into the middle of the boat, not the edge.",
+      "Hold the tiller lightly, and don't jerk it around.",
+      "If the sail starts flapping, pull the rope in slowly until it stops.",
+      "Whoever's sitting at the front keeps an eye out for other boats nearby.",
+      "When we turn and the boom swings across, duck your head and shift to the other side together."
+    ]
+  },
+  "interview": {
+    "topic": "Risk-taking",
+    "voice": "uk_m1",
+    "intro": "Hello, and thanks for helping with our study on how people make decisions under uncertainty. I'm going to ask you a few questions about taking risks. There are no right or wrong answers, so just tell me what you really think.",
+    "questions": [
+      {
+        "q": "To start with, would you describe yourself as someone who likes taking risks, or do you usually play it safe? Can you give me an everyday example?",
+        "function": "personal experience",
+        "model": "I'd say I usually play it safe, at least in everyday life. For example, when I travel somewhere, I always leave much earlier than I need to, because I hate the idea of missing a train or a flight. My friends sometimes laugh at me for waiting at the station for forty minutes. I'm also careful with money. I check prices and reviews before I buy anything expensive. But I don't think I'm completely afraid of risks. If something is really important to me, I'm willing to try it. I just like to plan first.",
+        "stronger": "On the whole, I'm a cautious person, though I'd say it depends on what's at stake. In small, everyday things I definitely play it safe. A good example is food. When I go to a restaurant I've been to before, I order the same dish almost every time, because I know I'll enjoy it, and my friends tease me about it constantly. On the other hand, when it comes to bigger decisions, I can surprise people. I moved to another city for university without knowing anyone there, which was a real leap for me. So I suppose I'm careful with the little things so that I have the energy for the occasional big risk.",
+        "tips": [
+          "Answer the either-or question directly in your first sentence.",
+          "Give one specific everyday example, such as travel, food or money.",
+          "A short contrast ('but when it comes to bigger decisions...') makes the answer more interesting."
+        ]
+      },
+      {
+        "q": "Tell me about a time you took a risk that turned out well, or badly. What made you decide to take it?",
+        "function": "explanation",
+        "model": "A couple of years ago, I applied for a summer job at a hotel in another country. It was a risk because my language skills weren't very good, and I'd never lived away from my family. I decided to do it because I wanted to become more independent, and I knew I would regret it if I didn't try. The first few weeks were hard. I made lots of mistakes with guests and felt homesick. But by the end of the summer my speaking had improved a lot, and I felt much more confident. So it turned out well.",
+        "stronger": "The biggest risk I've taken was switching my major in my second year, from accounting to environmental science. On paper it made no sense. Accounting led to a secure job, and I was getting good grades. But I'd started volunteering at a river clean-up project, and I realized I was far more interested in that work than in anything I was studying. What finally pushed me was a conversation with an older student, who told me she'd stayed in a subject she disliked and regretted it. I lost almost a year of credits, which was painful. Still, I've never once wished I'd stayed, so I'd call it a risk that paid off.",
+        "tips": [
+          "Tell the story in order: the situation, why it was risky, why you decided, and the result.",
+          "The question asks what made you decide, so give a clear reason or turning point.",
+          "Use past tenses consistently and finish with a short evaluation."
+        ]
+      },
+      {
+        "q": "Some people believe schools protect children too much from risk, for example by banning games like climbing trees. Is that a fair criticism, in your view?",
+        "function": "opinion",
+        "model": "I partly agree. Of course schools must keep children safe, and parents expect that. But I think some rules go too far. When children climb trees or play rough games, they learn about their own limits. If they fall and get a small scratch, they learn to be more careful next time. If they are never allowed to try anything risky, they may become less confident, or they may take bigger risks later when nobody is watching. So I think schools should allow some physical risk, but with sensible supervision.",
+        "stronger": "Broadly speaking, yes, I think that criticism has a point. I understand why schools are cautious. Nobody wants to be blamed when a child gets hurt. But a bit of risk is how children learn to judge danger for themselves. A child who climbs a tree is constantly making small decisions: is this branch strong enough, how high is too high? Take that away and you don't remove risk from their lives. You just postpone their first lessons in handling it to an age when the consequences are bigger, like riding a bike in traffic. So I'd rather see schools manage risk than try to eliminate it, with adults nearby but not hovering over every move.",
+        "tips": [
+          "State whether you agree, disagree or partly agree before giving reasons.",
+          "Show that you understand the other side, such as schools' fear of accidents.",
+          "Explain what children actually learn from small risks; one clear example is enough."
+        ]
+      },
+      {
+        "q": "Looking ahead, do you think young people today will become more willing or less willing to take risks, for instance with their careers? Why?",
+        "function": "prediction",
+        "model": "I think young people will become more willing to take risks with their careers. In the past, many people stayed in one company for their whole life, but now jobs change very quickly. Because of this, young people know that no job is completely safe, so trying something new doesn't feel as risky. Also, the internet makes it easier to start a small business or work freelance. However, high housing costs might make some people more careful, because they need a stable income. Overall, though, I believe they'll take more risks than their parents did.",
+        "stronger": "It's hard to say, because I can see two forces pulling in opposite directions. On one hand, the idea of a safe career has almost disappeared. If even a stable job can vanish, then starting your own project or changing fields doesn't look as reckless as it once did, and the internet has made those moves cheaper to try. On the other hand, young people face very high rents and student debt, and when you're under that kind of pressure, a regular salary looks very attractive. My guess is that we'll see more risk-taking, but of a cautious kind: people keeping a steady job while building something on the side, rather than quitting everything to chase one dream.",
+        "tips": [
+          "Make a clear prediction, even if you also mention factors on the other side.",
+          "Give reasons linked to real changes, such as technology, the job market or living costs.",
+          "Use phrases for speculating, such as 'My guess is that...' or 'I suspect...'."
+        ]
+      }
+    ]
+  }
+}

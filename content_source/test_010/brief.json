@@ -1,0 +1,172 @@
+{
+ "number": 10,
+ "tier": "intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "chemistry",
+     "topic": "the chemistry of baking"
+    },
+    {
+     "discipline": "biology",
+     "topic": "the gut microbiome"
+    }
+   ],
+   "daily": [
+    {
+     "format": "email",
+     "subject": "an invitation with a request to reply"
+    },
+    {
+     "format": "advertisement",
+     "subject": "a part-time job opening"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "sociology",
+     "topic": "changing family structures"
+    },
+    {
+     "discipline": "agriculture and food science",
+     "topic": "drought-resistant crops"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "ecology",
+     "topic": "coral bleaching"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "steps to register or apply for something"
+    },
+    {
+     "format": "schedule",
+     "subject": "a shuttle bus or ferry timetable"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "architecture",
+     "topic": "earthquake-resistant buildings"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "education",
+     "topic": "the Montessori method"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two students at a bus stop",
+     "situation": "a problem with a payment or fee"
+    },
+    {
+     "speakers": "customer and bank clerk",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "student and academic advisor",
+     "situation": "an appointment that has to be rearranged"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "a correction of earlier information"
+    },
+    {
+     "setting": "a professor at the start of a lecture",
+     "content": "an opportunity with limited places"
+    },
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "a service disruption and what to do"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "business and marketing",
+     "topic": "packaging design"
+    },
+    {
+     "discipline": "anthropology",
+     "topic": "the origins of music"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and IT help desk worker",
+     "situation": "a plan must change because of unexpected news"
+    },
+    {
+     "speakers": "student and teaching assistant",
+     "situation": "a plan must change because of unexpected news"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "an airport gate announcement",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a train station announcement",
+     "content": "a service disruption and what to do"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and cafeteria manager",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "a mistake that has to be corrected"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "psychology",
+     "topic": "the placebo effect"
+    },
+    {
+     "discipline": "music",
+     "topic": "minimalism in music"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a professor for an extension on an assignment after a family obligation",
+  "discussion": {
+   "course": "Ethics",
+   "question": "whether it is acceptable to keep animals as pets"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student at a library research workshop listening to the librarian",
+  "interview_topic": "Living with roommates"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

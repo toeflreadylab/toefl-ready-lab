@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a graduate student moving into a shared office in the Kessler Building. Listen to the building manager and repeat what he says.",
+    "voice": "uk_m1",
+    "sentences": [
+      "Welcome to the third floor.",
+      "You'll sit at the corner desk.",
+      "The kitchen is shared by everyone on this floor.",
+      "Please label any food you leave in the fridge.",
+      "The printer near the stairs needs your student card before it'll work.",
+      "If the heating's too high, you can turn it down on the panel by the door.",
+      "Before you leave each evening, make sure the windows are closed, because the cleaners come in very early."
+    ]
+  },
+  "interview": {
+    "topic": "Choosing a career",
+    "voice": "uk_f1",
+    "intro": "Hello, and thanks for taking part in our study on how young people make decisions about work. I'll ask you four questions about choosing a career. Just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "To start with, what kind of job would you like to have in the future, and when did you first become interested in it?",
+        "function": "personal experience",
+        "model": "I'd like to work as an environmental engineer, especially in water treatment. I first became interested in it when I was about fifteen. There was a problem with the water supply in my town, and for a few weeks we had to boil all our drinking water. I remember wondering how clean water actually gets to our homes, so I started reading about it. Later, in high school, I really enjoyed chemistry and math, and I realized that engineering combines both. So now I'm studying it at university, and I still find it interesting.",
+        "stronger": "I'm hoping to become an environmental engineer, ideally working on water treatment. Funnily enough, I can point to the exact moment the interest started. When I was about fifteen, our town's water supply was contaminated, and for nearly a month we had to boil every drop we drank. It made me realize how much we take clean water for granted, and I started reading everything I could find about how it's treated. Then in high school I discovered that I genuinely enjoyed chemistry and math, and engineering seemed like the place where the two meet. So that's what I'm studying now, and, if anything, I'm more excited about it than when I started.",
+        "tips": [
+          "Answer both parts: the job and when the interest began.",
+          "A short personal story makes the answer easy to develop and easy to remember.",
+          "Use past tenses for the story and the present for your current plans."
+        ]
+      },
+      {
+        "q": "Thanks. When you choose a career, would you rather follow your personal interests or pick a job that pays well? Why?",
+        "function": "preference",
+        "model": "I'd rather follow my interests, as long as the job pays enough to live comfortably. The main reason is that we spend so many hours at work. If I didn't enjoy my job, I think I'd feel tired and unhappy most of the time, even with a high salary. For example, my uncle is a lawyer and earns a lot, but he often says he's bored and counts the days until the weekend. On the other hand, I know money is important, especially if you have a family. So I'd look for something I love that also has a reasonable income.",
+        "stronger": "Given the choice, I'd go with my interests, though I'd want a salary that covers the basics without constant worry. The way I see it, work takes up such a huge part of your life that being bored by it would cost more than any pay rise could make up for. My uncle's a good example. He's a corporate lawyer and very well paid, but he openly admits he spends most weeks waiting for Friday. That's not the life I want. Having said that, I don't think it has to be one or the other. Plenty of careers combine real interest with decent pay, and I'd rather aim for one of those than treat it as a straight choice.",
+        "tips": [
+          "State your preference in the first sentence, then give a reason.",
+          "A brief example of someone you know makes your reason more convincing.",
+          "It's fine to add a condition, such as 'as long as it pays enough', to show balance."
+        ]
+      },
+      {
+        "q": "Some people think schools should help students choose a career much earlier, for example by the age of fourteen. Would that be a sensible approach, in your view?",
+        "function": "opinion",
+        "model": "I don't think it's a good idea to make students choose a career at fourteen. At that age, most people don't know themselves very well yet, and their interests change a lot. When I was fourteen, I wanted to be a pilot, and now I'm studying engineering. However, I do think schools should help students explore different jobs earlier. For example, they could invite people from different professions to talk to classes, or organize short work visits. That way, students get information without feeling forced to decide. The final choice can come later, when they're more mature.",
+        "stronger": "I'd say it's a good idea to start the conversation early, but not to expect a decision. Fourteen-year-olds change their minds constantly, and that's healthy. I was completely set on being a pilot at that age, and it lasted about a year. If schools push students to commit too soon, they risk locking them into paths they'll later regret, or making them feel like failures when they change direction. What schools could do much better is exposure. Bringing in professionals to talk honestly about their jobs, or arranging a few days of work shadowing, would give students real information. So, earlier exploration, absolutely, but the actual choice should come later.",
+        "tips": [
+          "Separate the two ideas in the question: helping students early and making them choose early.",
+          "Suggest what schools could do instead, so your answer is constructive rather than only critical.",
+          "Use your own experience at fourteen as quick, natural evidence."
+        ]
+      },
+      {
+        "q": "Finally, many people today change careers several times during their lives. Do you think this will become even more common in the future, and is it a good thing?",
+        "function": "prediction",
+        "model": "Yes, I think it will become more common. Technology is changing very quickly, so some jobs will disappear and new ones will appear. People will probably need to retrain more than once. For example, many office tasks are already done by software, so workers have to learn new skills. I think this is mostly a good thing, because people can try different kinds of work and avoid getting bored. But it can also be stressful, especially for older workers. So governments and companies should offer cheap training courses to help people move from one career to another.",
+        "stronger": "I'm fairly sure it will, mainly because technology is reshaping work faster than ever. Tasks that used to fill whole careers, like data entry or basic bookkeeping, are increasingly handled by software, so people will have little choice but to retrain, possibly several times. Whether that's a good thing depends a lot on support. For someone young and curious, switching fields could be energizing; you get to reinvent yourself. But for a fifty-year-old with a mortgage, starting again from scratch is frightening. So I'd say change itself isn't the problem. The real question is whether governments and employers will make retraining affordable and accessible, because without that, flexibility could easily turn into insecurity.",
+        "tips": [
+          "Answer both questions: whether it will become more common and whether it is good.",
+          "Use language of probability, such as 'I'm fairly sure' or 'people will probably', for predictions.",
+          "Distinguishing between groups, such as younger and older workers, gives a more balanced evaluation."
+        ]
+      }
+    ]
+  }
+}

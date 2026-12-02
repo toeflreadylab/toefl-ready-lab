@@ -1,0 +1,797 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "shared housing",
+      "text": "Have you seen my blue notebook? I'm sure I left it in here.",
+      "opts": ["Is it the one on the kitchen table?", "Yes, I've seen that film twice.", "Blue is my favorite color too.", "I'll leave in about five minutes."],
+      "skill": "inference",
+      "why": "The speaker is looking for a lost notebook. Asking whether it is the one on the kitchen table helps find it. The other replies only echo 'seen', 'blue' or 'left'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "weather",
+      "text": "Do you think it's going to rain this afternoon?",
+      "opts": ["The forecast says it probably will.", "It rained a lot last spring.", "Around two in the afternoon.", "No, I don't usually take the train."],
+      "skill": "inference",
+      "why": "The speaker wants a prediction about the weather. Reporting what the forecast says answers this. 'Around two' gives a time, and 'train' only sounds like 'rain'."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "library",
+      "text": "I'm sorry, but this part of the reading room is for silent study.",
+      "opts": ["Oh, sorry. We'll go outside to talk.", "Yes, I'm studying for a test.", "The reading is due on Monday.", "It's very quiet in that part."],
+      "skill": "purpose",
+      "why": "The speaker is politely asking people to stop talking. Apologizing and moving outside responds to that request. The other replies pick up 'study', 'reading' and 'silent'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "part-time work",
+      "text": "How long have you been working at the campus bookstore?",
+      "opts": ["Since last September.", "Until six o'clock tonight.", "It's a long walk from here.", "About fifteen dollars an hour."],
+      "skill": "purpose",
+      "why": "'How long have you been...' asks how much time has passed since something began. 'Since last September' gives the starting point. 'Until six' tells when today's shift ends."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "classes",
+      "text": "Could you save me a seat if you get to the lecture first?",
+      "opts": ["Sure, I'll keep the one next to me.", "I saved about fifty dollars.", "The lecture was first on the list.", "No, I haven't seen it yet."],
+      "skill": "purpose",
+      "why": "This is a request to keep a seat. Agreeing to keep the seat next to them accepts it. 'Save' here means 'keep for someone', not 'save money'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "campus facilities",
+      "text": "The coffee machine on the second floor is out of order again.",
+      "opts": ["There's another one by the elevators.", "I'll have a large coffee, please.", "Put them in order by date.", "Yes, I ordered it again."],
+      "skill": "inference",
+      "why": "'Out of order' means the machine is broken. Pointing to another machine solves the speaker's problem. The other replies misuse 'coffee' and 'order'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "offers",
+      "text": "Would you like me to walk you to the bus stop?",
+      "opts": ["Thanks, but my roommate's picking me up.", "The bus comes every ten minutes.", "I walked here this morning.", "It stopped working last week."],
+      "skill": "purpose",
+      "why": "This is an offer. The correct reply politely refuses and gives a reason. The other replies respond to 'bus', 'walk' and 'stop' without answering the offer."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "course choices",
+      "text": "I can't decide whether to take biology or chemistry next term.",
+      "opts": ["Which one fits your schedule better?", "I took it at nine o'clock.", "Next term starts in January.", "Chemistry was decided last year."],
+      "skill": "inference",
+      "why": "The speaker is unsure about a choice. Asking which course fits the schedule better helps the speaker decide. The others give unrelated times and dates."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus life",
+      "text": "Would you mind taking a quick photo of us in front of the fountain?",
+      "opts": ["Not at all. Just tell me when you're ready.", "Yes, the fountain was built last year.", "I took a photography class last term.", "It's right in front of the library."],
+      "skill": "purpose",
+      "why": "'Would you mind ...?' is a polite request, and 'Not at all' means the listener is happy to help. The other replies pick up 'fountain', 'photo' and 'in front of' without answering the request."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "coursework",
+      "text": "Is it all right if I hand in my essay a day late?",
+      "opts": ["You'd need to ask the professor.", "It's on the right after the library.", "The essay is two thousand words.", "Yes, it was a long day."],
+      "skill": "inference",
+      "why": "The speaker is asking for permission, probably from a classmate or assistant who cannot give it. Sending the speaker to the professor is the sensible reply. 'Right' in the question means 'acceptable', not a direction."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "making plans",
+      "text": "Let's meet in front of the library at noon.",
+      "opts": ["Could we make it twelve thirty instead?", "The library has three floors.", "Nice to meet you too.", "Yes, it's right in front of me."],
+      "skill": "inference",
+      "why": "The speaker suggests a time and place. Proposing a slightly later time is a natural response to a suggestion. 'Nice to meet you' is used when people are introduced."
+    },
+    {
+      "type": "conversation", "topic": "weekend trip",
+      "context": "Listen to a conversation between two friends.",
+      "turns": [
+        { "voice": "au_m1", "text": "So, are we still driving up to Cedar Lake on Saturday? I've already packed the tent." },
+        { "voice": "us_f2", "text": "About that. I was reading the park website last night. The campground's closed until Monday." },
+        { "voice": "au_m1", "text": "Closed? Why?" },
+        { "voice": "us_f2", "text": "They're repairing the water pipes. There's no drinking water, so there's no camping." },
+        { "voice": "au_m1", "text": "Well, we could bring our own water. It's only one night." },
+        { "voice": "us_f2", "text": "I thought of that, but the gate's locked to cars too. We'd have to walk in from the main road. That's about six kilometers." },
+        { "voice": "au_m1", "text": "With the tent and all the food? No, thanks. OK, forget this weekend. What about next Saturday?" },
+        { "voice": "us_f2", "text": "That works for me. And this Saturday we could just do the waterfall hike near town." },
+        { "voice": "au_m1", "text": "Good idea. I'll leave the tent packed, then." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man finally agree not to camp at Cedar Lake this weekend?",
+          "opts": [
+            "He does not want to carry the gear a long way.",
+            "He is worried there will be no water to drink.",
+            "He has heard that the weather will be bad.",
+            "He has to work on Saturday after all."
+          ],
+          "skill": "detail",
+          "why": "He first suggests bringing their own water, so the water problem does not stop him. He changes his mind when he hears they would have to walk six kilometers 'with the tent and all the food'."
+        },
+        {
+          "q": "What will the speakers probably do this Saturday?",
+          "opts": [
+            "Go on a short hike close to town",
+            "Drive to Cedar Lake for the day",
+            "Camp at a different campground",
+            "Stay home and plan another trip"
+          ],
+          "skill": "prediction",
+          "why": "The woman suggests 'the waterfall hike near town' for this Saturday, and the man says, 'Good idea.' The camping trip is moved to next Saturday."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "bad weather",
+      "context": "Listen to a conversation between two students waiting at a bus stop.",
+      "turns": [
+        { "voice": "us_f1", "text": "Ugh, it's really starting to pour. Daniel, could I borrow your umbrella when we get off? My apartment's ten minutes from the stop." },
+        { "voice": "uk_m1", "text": "Sorry, Lena, I'd lend it to you, but I need it myself. I've got a fifteen-minute walk on the other side." },
+        { "voice": "us_f1", "text": "Oh, right. Of course. I'll just run, then." },
+        { "voice": "uk_m1", "text": "Wait, I've got a rain jacket in my backpack. I brought it for cycling, but my bike's got a flat tire." },
+        { "voice": "us_f1", "text": "Are you sure? I don't want you to get wet." },
+        { "voice": "uk_m1", "text": "I've got the umbrella, so I'm fine. It might be a bit big on you, though." },
+        { "voice": "us_f1", "text": "That doesn't matter at all. Thanks. I'll bring it back to chemistry tomorrow." },
+        { "voice": "uk_m1", "text": "No rush. I won't need it till Friday, when the bike's fixed." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the man refuse the woman's first request?",
+          "opts": [
+            "He needs the item for his own walk home.",
+            "He has already lent it to another student.",
+            "He thinks the rain will stop very soon.",
+            "He left it at home that morning."
+          ],
+          "skill": "detail",
+          "why": "He says he needs the umbrella himself because he has 'a fifteen-minute walk on the other side'. He clearly has the umbrella with him."
+        },
+        {
+          "q": "When will the man need the jacket again?",
+          "opts": [
+            "After his bicycle has been repaired",
+            "Before their chemistry class tomorrow",
+            "As soon as they get off the bus",
+            "When he walks home this evening"
+          ],
+          "skill": "detail",
+          "why": "He says, 'I won't need it till Friday, when the bike's fixed', because he wears it for cycling. Tomorrow's class is only when the woman offers to return it."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "bicycle repair",
+      "context": "Listen to a conversation between a customer and an employee at a bicycle shop.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I'm here to pick up my bike. The name's Omar Haddad." },
+        { "voice": "au_f1", "text": "Right, the green one. We replaced both tires and the chain. That comes to eighty-five dollars." },
+        { "voice": "us_m2", "text": "Both tires? I only asked for the back one. The front tire's almost new. I bought it in May." },
+        { "voice": "au_f1", "text": "Oh dear. Let me check the order form. You're right, it says rear tire and chain. Someone must have mixed it up with another order." },
+        { "voice": "us_m2", "text": "So what happens now? I really don't want to pay for something I didn't need." },
+        { "voice": "au_f1", "text": "Of course not. And if you like, I can put your old front tire back on. It'll only take about ten minutes." },
+        { "voice": "us_m2", "text": "Actually, since the new one's already on, I'd rather keep it, as long as I'm not paying for it." },
+        { "voice": "au_f1", "text": "That's fine. So it's just the rear tire and the chain. Sixty dollars. Sorry about the mix-up." }
+      ],
+      "questions": [
+        {
+          "q": "What mistake did the shop make?",
+          "opts": [
+            "It replaced a tire that did not need changing.",
+            "It gave the man a bicycle that belonged to someone else.",
+            "It forgot to replace the chain on the man's bicycle.",
+            "It charged the man for a repair before finishing it."
+          ],
+          "skill": "detail",
+          "why": "The man asked only for a new back tire and chain, but the shop replaced 'both tires'. The order form confirms he asked for the rear tire only."
+        },
+        {
+          "q": "What does the man decide to do?",
+          "opts": [
+            "Keep the new front tire without paying for it",
+            "Have his old front tire put back on the bike",
+            "Pay the full price because the work is done",
+            "Leave the bike at the shop for ten more minutes"
+          ],
+          "skill": "detail",
+          "why": "The employee offers to put the old tire back, but the man says he would 'rather keep it, as long as I'm not paying for it'. She agrees and charges only sixty dollars."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "career services",
+      "context": "Listen to a workshop leader speaking at the end of a session in a career center.",
+      "voice": "uk_f1",
+      "text": "Before you go, I want to tell you about next week's practice interview day. It's on Wednesday, from one to five p.m., here in the Career Center. You'll have a twenty-minute interview with a real employer from the city, and then you'll get feedback. Places are limited to forty students, and there are two conditions. First, you need to have attended at least one of our workshops this term, so everyone in this room already qualifies. Second, you must upload a job application letter to the Career Center website by Monday at noon, because the employers want to read it before they meet you. Sign-up opens tomorrow morning.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To describe an event and explain who can take part",
+            "To give advice on writing a job application letter",
+            "To introduce an employer who will speak next week",
+            "To explain why a workshop has been moved to Wednesday"
+          ],
+          "skill": "purpose",
+          "why": "The speaker describes the practice interview day and lists the two conditions for joining. The letter is mentioned only as one of the conditions."
+        },
+        {
+          "q": "Why do students have to upload a letter by Monday?",
+          "opts": [
+            "The employers want to read it before the interviews.",
+            "The Career Center will correct it during the workshop.",
+            "Only the first forty letters will receive a place.",
+            "The website will close for sign-up on Monday afternoon."
+          ],
+          "skill": "detail",
+          "why": "The speaker says the letter is needed 'because the employers want to read it before they meet you'. The forty-student limit is not linked to the order of the letters."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports practice",
+      "context": "Listen to a coach speaking to a team before practice.",
+      "voice": "us_m1",
+      "text": "All right, team, listen up before we start. We've got the new fitness watches today, so here's how this works. First, pick up the watch with your number on it from the box by the door. Second, turn it on and wait until the screen shows a green heart. That means it's found your heartbeat. Don't start running before you see it, or the data won't be recorded. Third, we'll do the usual warm-up and then the sprints. When practice is over, take the watch off and put it back in the box. Please don't take it home. It has to charge overnight for tomorrow.",
+      "questions": [
+        {
+          "q": "What should players wait for before they start running?",
+          "opts": [
+            "A sign on the screen that the watch is working",
+            "The coach's signal to begin the sprints",
+            "A green light on the box by the door",
+            "Their heart rate to slow down after warming up"
+          ],
+          "skill": "detail",
+          "why": "Players must wait until 'the screen shows a green heart', which means the watch has found their heartbeat. Otherwise the data will not be recorded."
+        },
+        {
+          "q": "Why does the coach tell the players not to take the watches home?",
+          "opts": [
+            "The watches need to be charged for the next practice.",
+            "The watches are being given to another team tomorrow.",
+            "The players might forget to bring them back next time.",
+            "The coach needs to check every player's data tonight."
+          ],
+          "skill": "detail",
+          "why": "The coach says, 'It has to charge overnight for tomorrow.' No other team or data check is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "theater",
+      "context": "Listen to an announcement in a theater before a performance.",
+      "voice": "uk_m1",
+      "text": "Good evening, and welcome to tonight's performance of The Lantern Keeper. Before we begin, a few safety notes. In an emergency, please leave by the exit nearest your seat. These are marked with green signs on both sides of the hall. For safety reasons, bags and coats must not be left in the aisles, as they can block the way out. If yours doesn't fit under your seat, please take it to the cloakroom in the main lobby. There's no charge. Also, please be aware that the second half includes a short scene with stage smoke. It's completely harmless. The performance will begin in five minutes.",
+      "questions": [
+        {
+          "q": "What should audience members do with a bag that does not fit under their seat?",
+          "opts": [
+            "Leave it at a room in the lobby",
+            "Put it beside them in the aisle",
+            "Place it near one of the green signs",
+            "Keep it on their knees during the show"
+          ],
+          "skill": "detail",
+          "why": "The manager says to take it 'to the cloakroom in the main lobby'. Bags must not be left in the aisles because they can block the exits."
+        },
+        {
+          "q": "Why does the manager mention the stage smoke?",
+          "opts": [
+            "So that people will not be alarmed when they see it",
+            "So that people sitting near the stage can change seats",
+            "To explain why the second half starts five minutes late",
+            "To ask people to leave by the nearest exit if it appears"
+          ],
+          "skill": "function",
+          "why": "Right after a safety message, he warns about the smoke and adds that 'it's completely harmless', so the audience will not think it is a real emergency."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "zoology", "title": "How Elephants Keep in Touch",
+      "context": "Listen to part of a talk in a zoology class.",
+      "voice": "us_f2",
+      "text": "OK, so today we're going to talk about elephants, and specifically, how they keep in touch with each other. Now, when you think of elephant sounds, you probably imagine that loud trumpet call, right? Elephants do trumpet, usually when they're excited or alarmed. But most of their communication actually happens through something much quieter, at least to us. They make deep rumbling sounds, and many of these rumbles are so low that humans can't hear them at all. We call sounds like that infrasound. So why would an animal use sounds we can't even hear? Well, low sounds have a big advantage. They travel much farther than high sounds, because they aren't blocked as easily by trees and grass. A rumble can reach other elephants several kilometers away. That's really useful for animals that spread out over a large area to find food. And here's something surprising. Researchers think elephants may also pick up these rumbles through the ground. The sound causes tiny vibrations in the earth, and elephants seem to feel them through their feet. You'll sometimes see an elephant lean forward and lift one foot off the ground, as if it's listening. Oh, and one more thing. These calls seem to carry farthest in the cool, still air of the evening, so timing matters too.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How elephants use very low sounds to communicate",
+            "Why elephants trumpet when they are frightened",
+            "How elephants find food across large areas",
+            "Why humans cannot hear most animal sounds"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that most elephant communication uses deep rumbles, many too low for humans to hear, and describes how these sounds travel and are sensed. Trumpeting and finding food are minor points."
+        },
+        {
+          "q": "According to the professor, why can low sounds reach elephants far away?",
+          "opts": [
+            "Plants and other obstacles do not easily block them.",
+            "Elephants produce them much more loudly than trumpets.",
+            "They travel more quickly through the ground than air.",
+            "Other animals in the area are not able to hear them."
+          ],
+          "skill": "detail",
+          "why": "She says low sounds 'aren't blocked as easily by trees and grass', so they travel farther. She does not compare their loudness or speed."
+        },
+        {
+          "q": "Why does the professor mention an elephant lifting one foot?",
+          "opts": [
+            "To support the idea that elephants sense vibrations",
+            "To show how elephants signal that they are alarmed",
+            "To describe how elephants prepare to make a rumble",
+            "To explain how elephants avoid danger on the ground"
+          ],
+          "skill": "function",
+          "why": "Right after explaining that elephants may feel rumbles through their feet, she describes an elephant lifting a foot 'as if it's listening', which illustrates that idea."
+        },
+        {
+          "q": "What can be inferred about the trumpet call?",
+          "opts": [
+            "It is not the main way elephants communicate.",
+            "It travels farther than an elephant's rumble.",
+            "It is usually made in the cool of the evening.",
+            "It is too low for humans to hear clearly."
+          ],
+          "skill": "inference",
+          "why": "She says the trumpet is what people usually imagine, 'but most of their communication actually happens' through rumbles. The trumpet is loud and easy to hear."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "medicine and health", "title": "The Story of Penicillin",
+      "context": "Listen to part of a talk in a history of medicine class.",
+      "voice": "us_m2",
+      "text": "Let's move on to one of the most important discoveries in medicine, and, as you'll see, it started with a bit of luck. In nineteen twenty-eight, a Scottish scientist named Alexander Fleming was studying bacteria in his laboratory in London. Before going on holiday, he left several dishes of bacteria on his workbench. Now, he wasn't exactly the tidiest researcher. When he came back, he noticed that a mold had started growing on one of the dishes. And around the mold, there was a clear ring where the bacteria had died. Something the mold produced was killing them. Fleming called this substance penicillin. So that's the end of the story, right? Fleming finds penicillin, and everyone's cured? Actually, no. Fleming found it very hard to produce penicillin in useful amounts, and it was unstable, which means it broke down quickly. For about ten years, not much happened. Then, around nineteen forty, a team at Oxford University led by Howard Florey and Ernst Chain found a way to purify it and tested it on patients. The results were remarkable. Infections that had often been deadly could now be cured. Within a few years, factories were producing penicillin in huge quantities, and in nineteen forty-five, Fleming, Florey and Chain shared the Nobel Prize. So a discovery is often just the beginning. Turning it into something useful can take years of work by other people.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How a chance observation was slowly turned into a useful medicine",
+            "Why Alexander Fleming's laboratory methods were criticized",
+            "How factories learned to produce medicines in large amounts",
+            "Why bacteria became resistant to penicillin over time"
+          ],
+          "skill": "main_idea",
+          "why": "The professor follows penicillin from Fleming's lucky observation to the Oxford team's work that made it a real treatment, ending with the point that a discovery 'is often just the beginning'."
+        },
+        {
+          "q": "What did Fleming notice when he returned to his laboratory?",
+          "opts": [
+            "Bacteria near a mold on one dish had died.",
+            "Mold had spread across all of his dishes.",
+            "Bacteria had grown faster on the warm bench.",
+            "A dish of penicillin had been left uncovered."
+          ],
+          "skill": "detail",
+          "why": "He saw mold on one dish and 'a clear ring where the bacteria had died' around it. Penicillin was the name he later gave to the substance the mold produced."
+        },
+        {
+          "q": "According to the professor, why did Fleming's discovery not lead to a treatment right away?",
+          "opts": [
+            "The substance was hard to make in quantity and did not last.",
+            "Other scientists did not believe that his results were real.",
+            "Fleming moved on to study a different kind of bacteria.",
+            "Patients who were given penicillin became seriously ill."
+          ],
+          "skill": "detail",
+          "why": "Fleming 'found it very hard to produce penicillin in useful amounts, and it was unstable', so for about ten years 'not much happened'."
+        },
+        {
+          "q": "Why does the professor say that Fleming \"wasn't exactly the tidiest researcher\"?",
+          "opts": [
+            "To suggest that the discovery happened partly by accident",
+            "To explain why Fleming did not receive the Nobel Prize alone",
+            "To criticize the way laboratories were run in the nineteen twenties",
+            "To show that Fleming's results could not be trusted"
+          ],
+          "skill": "function",
+          "why": "Leaving dishes out on the bench allowed mold to grow on one of them, which is the 'bit of luck' the professor mentions at the start."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "errands",
+      "text": "Where can I buy stamps around here?",
+      "opts": ["There's a post office across the street.", "They cost about a dollar each.", "I bought some last week.", "Around five o'clock."],
+      "skill": "purpose",
+      "why": "'Where...?' asks for a place. Only the post office reply names one. The others give a price or a time."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "transport",
+      "text": "What time does the next train leave?",
+      "opts": ["In about twenty minutes.", "From platform two.", "It left yesterday.", "Yes, it's a fast train."],
+      "skill": "purpose",
+      "why": "'What time...?' asks for a time. 'In about twenty minutes' gives one. 'From platform two' answers 'where'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "everyday requests",
+      "text": "Can you help me carry these boxes?",
+      "opts": ["Sure, give me the heavy one.", "They're on the table.", "I carried it yesterday.", "These boxes are on sale."],
+      "skill": "purpose",
+      "why": "This is a request for help. 'Sure, give me the heavy one' agrees to help. The others repeat 'carry' and 'boxes'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "invitations",
+      "text": "Do you want to have dinner with us tonight?",
+      "opts": ["I'd love to. Where are you going?", "I usually have it at six.", "Yes, it's tonight.", "We're having pasta for lunch."],
+      "skill": "purpose",
+      "why": "This is an invitation. The correct reply accepts and asks for details. The others talk about dinner in general."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus life",
+      "text": "Is this the line for the bookstore?",
+      "opts": ["Yes, it starts behind that man.", "No, I'm reading it now.", "It's a very long book.", "I bought it online."],
+      "skill": "inference",
+      "why": "The speaker wants to know if they are waiting in the right place. The correct reply confirms and shows where the line begins."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "meetings",
+      "text": "I'm sorry I'm late.",
+      "opts": ["That's OK. We just started.", "It's late in the day.", "I'm sorry too.", "Yes, I'm on time."],
+      "skill": "purpose",
+      "why": "The speaker is apologizing. 'That's OK. We just started' accepts the apology and reassures them."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "eating out",
+      "text": "How much is a cup of tea here?",
+      "opts": ["Two dollars, I think.", "I'll have one, please.", "Just one sugar.", "Very much, thanks."],
+      "skill": "purpose",
+      "why": "'How much...?' asks for a price. Only 'Two dollars' gives one."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "transport",
+      "text": "Which bus goes to the hospital?",
+      "opts": ["Number nine, I think.", "It goes every hour.", "The hospital is very big.", "I took a taxi there."],
+      "skill": "purpose",
+      "why": "'Which bus...?' asks the listener to choose one bus. 'Number nine' names it. 'Every hour' answers 'how often'."
+    },
+    {
+      "type": "conversation", "topic": "banking",
+      "context": "Listen to a conversation between a customer and a bank clerk.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi. I'd like to take out some money, but I left my bank card at home." },
+        { "voice": "us_m1", "text": "That's OK. I can help you here at the counter. Do you have any photo ID with you?" },
+        { "voice": "us_f1", "text": "I have my student card. Is that OK?" },
+        { "voice": "us_m1", "text": "I'm sorry, we need a passport or a driver's license." },
+        { "voice": "us_f1", "text": "Oh. Well, my driver's license is in my car. It's just outside." },
+        { "voice": "us_m1", "text": "That's fine. Bring it in, and I can do it. But without your card, I can only give you up to three hundred dollars." },
+        { "voice": "us_f1", "text": "That's enough. I only need two hundred." },
+        { "voice": "us_m1", "text": "Great. I'll be right here when you come back." }
+      ],
+      "questions": [
+        {
+          "q": "What does the woman want to do?",
+          "opts": [
+            "Take out money without her bank card",
+            "Get a new bank card to replace hers",
+            "Open an account with her student card",
+            "Find out how much money she has"
+          ],
+          "skill": "main_idea",
+          "why": "She says she wants to 'take out some money' but left her bank card at home. She is not asking for a new card or account."
+        },
+        {
+          "q": "What will the woman probably do next?",
+          "opts": [
+            "Go and get her license from her car",
+            "Go home to look for her bank card",
+            "Show the clerk her student card again",
+            "Ask for three hundred dollars instead"
+          ],
+          "skill": "prediction",
+          "why": "The clerk needs a driver's license, and she says hers is in her car outside. The clerk says, 'Bring it in', and she only needs two hundred dollars."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "trip planning",
+      "context": "Listen to a conversation between two friends.",
+      "turns": [
+        { "voice": "us_f2", "text": "I booked our room at the hostel for the trip, but something's wrong." },
+        { "voice": "au_m1", "text": "Oh no. What happened?" },
+        { "voice": "us_f2", "text": "They took the money from my account twice. Ninety dollars, two times." },
+        { "voice": "au_m1", "text": "That's a lot of money. Did you call them?" },
+        { "voice": "us_f2", "text": "Not yet. Their phone line is only open in the morning." },
+        { "voice": "au_m1", "text": "Why don't you email them now, with a picture of your bank page?" },
+        { "voice": "us_f2", "text": "Good idea. I'll do that tonight." },
+        { "voice": "au_m1", "text": "And I'll pay you my half when they give the extra money back." },
+        { "voice": "us_f2", "text": "Thanks. That sounds fair." }
+      ],
+      "questions": [
+        {
+          "q": "What is the woman's problem?",
+          "opts": [
+            "She was charged two times for the room.",
+            "The hostel does not have any free rooms.",
+            "The room costs more than they planned.",
+            "She cannot find the hostel's phone number."
+          ],
+          "skill": "main_idea",
+          "why": "She says the hostel 'took the money from my account twice'. The room is booked, and the price itself is not the problem."
+        },
+        {
+          "q": "What does the man suggest?",
+          "opts": [
+            "Writing to the hostel and showing proof",
+            "Calling the hostel early tomorrow",
+            "Booking a different place to stay",
+            "Asking the bank to cancel the trip"
+          ],
+          "skill": "detail",
+          "why": "He suggests that she 'email them now, with a picture of your bank page'. The phone line is open only in the morning, which is why he suggests email."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "orientation",
+      "context": "Listen to an orientation leader speaking to new students.",
+      "voice": "au_f1",
+      "text": "Welcome, everyone. Before we start the campus tour, there's one quick change. The main cafeteria in Hall Building is closed this week, because they're painting the walls. So, for lunch today, we'll go to the Green Cafe instead. It's next to the sports center, about five minutes from here. Your free lunch ticket works there too, so please keep it somewhere safe. After lunch, we'll meet again in front of the sports center at one o'clock, and then we'll visit the library.",
+      "questions": [
+        {
+          "q": "Why is the main cafeteria closed?",
+          "opts": [
+            "It is being painted.",
+            "It is too small for the group.",
+            "It has no free lunch tickets left.",
+            "It is open only on weekends."
+          ],
+          "skill": "detail",
+          "why": "The leader says the cafeteria is closed 'because they're painting the walls'."
+        },
+        {
+          "q": "Where will the students meet after lunch?",
+          "opts": [
+            "Outside the sports center",
+            "Inside the Green Cafe",
+            "At the main cafeteria",
+            "In front of the library"
+          ],
+          "skill": "detail",
+          "why": "She says, 'we'll meet again in front of the sports center at one o'clock'. They will visit the library after that."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "field trip",
+      "context": "Listen to a field trip leader speaking to students on a bus.",
+      "voice": "us_m2",
+      "text": "OK, everyone, can I have your attention, please? I just got a call from the farm. The path down to the river is closed today, because last night's rain made it too muddy and slippery. So, instead of the river walk, we'll visit the farm's cheese room. You'll see how they make cheese, and you can taste some too. Please stay with your group the whole time. We'll arrive in about fifteen minutes, and the bus will leave the farm at three o'clock.",
+      "questions": [
+        {
+          "q": "What will the students do instead of the river walk?",
+          "opts": [
+            "Visit the place where cheese is made",
+            "Walk to the river by a different path",
+            "Stay on the bus until three o'clock",
+            "Go back to school in fifteen minutes"
+          ],
+          "skill": "detail",
+          "why": "The leader says that 'instead of the river walk, we'll visit the farm's cheese room'."
+        },
+        {
+          "q": "Why is the path to the river closed?",
+          "opts": [
+            "Rain has made it unsafe to walk on.",
+            "The farm is repairing the path today.",
+            "The river is too high to cross.",
+            "Another group is using it this morning."
+          ],
+          "skill": "detail",
+          "why": "The path is closed 'because last night's rain made it too muddy and slippery'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "invitations",
+      "text": "I'd come to the concert with you, but I'm completely swamped this week.",
+      "opts": ["No worries. Maybe next time, then.", "Great, I'll see you at the entrance.", "I'll bring the tickets on Friday.", "Yes, I went swimming last week."],
+      "skill": "inference",
+      "why": "'Swamped' means extremely busy, so the speaker is refusing the invitation. Accepting the refusal politely is the right reply. The other two replies about meeting and tickets wrongly treat it as a yes."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "campus facilities",
+      "text": "Don't tell me the printer's jammed again.",
+      "opts": ["Afraid so. I've called the technician.", "I won't tell anyone, I promise.", "I'd like some jam on my toast.", "It printed twenty pages yesterday."],
+      "skill": "inference",
+      "why": "'Don't tell me...' expresses annoyed disbelief, not a real request for silence. Confirming the bad news and saying help is coming is the natural reply."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "coursework",
+      "text": "You might want to double-check those figures before you send the report.",
+      "opts": ["Why? Did you spot a mistake?", "I've got two reports to send.", "Yes, the figures have doubled.", "I'll check out the book later."],
+      "skill": "inference",
+      "why": "'You might want to...' is a polite way of warning someone that something may be wrong. Asking whether the speaker noticed a mistake responds to that hint."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "travel",
+      "text": "Weren't you supposed to be on a plane to Denver by now?",
+      "opts": ["My flight got pushed back till tomorrow.", "I've never been to Denver, actually.", "The plane holds two hundred people.", "Right now I'm on the plane."],
+      "skill": "inference",
+      "why": "The speaker is surprised to see the listener still here. Explaining that the flight was 'pushed back', or delayed, accounts for this."
+    },
+    {
+      "type": "conversation", "topic": "study abroad",
+      "context": "Listen to a conversation between two students waiting at a bus stop.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hang on, I just got an email from Professor Tanaka. You're not going to believe this." },
+        { "voice": "au_f1", "text": "Good news or bad news?" },
+        { "voice": "us_m2", "text": "Good, I think. Somebody dropped out of the geology field course in Iceland, and I was next on the waiting list. The spot's mine if I want it." },
+        { "voice": "au_f1", "text": "Are you kidding? You've been talking about that trip all year. So what's the catch?" },
+        { "voice": "us_m2", "text": "I have to confirm by Friday, and it overlaps with the first two weeks of my summer job at the hardware store." },
+        { "voice": "au_f1", "text": "Couldn't you ask your manager to push your start date back? It's not as if they're short of staff in June." },
+        { "voice": "us_m2", "text": "True. She did say June's usually pretty quiet. I suppose it can't hurt to ask." },
+        { "voice": "au_f1", "text": "Exactly. And honestly, a chance like this doesn't come around twice." },
+        { "voice": "us_m2", "text": "You're right. I'll call her as soon as I get home, before I lose my nerve." }
+      ],
+      "questions": [
+        {
+          "q": "What is the man's problem?",
+          "opts": [
+            "An opportunity he wanted clashes with a work commitment.",
+            "He was not chosen for a course he had applied for.",
+            "He cannot afford the cost of a trip to Iceland.",
+            "His manager has refused to give him time off."
+          ],
+          "skill": "main_idea",
+          "why": "He has been offered a place on the field course, but 'it overlaps with the first two weeks of my summer job'. He has not yet asked his manager."
+        },
+        {
+          "q": "What does the woman imply about the man's job?",
+          "opts": [
+            "The store could probably manage without him for a while.",
+            "He should look for a better job for the summer.",
+            "The store will be especially busy in early June.",
+            "He should give up the job to go on the course."
+          ],
+          "skill": "inference",
+          "why": "She says 'it's not as if they're short of staff in June', meaning the store would not really need him then. She suggests delaying his start, not quitting."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "sports team",
+      "context": "Listen to a conversation between a student and her rowing coach.",
+      "turns": [
+        { "voice": "us_f1", "text": "Coach Bennett, have you got a minute? It's about the spring training camp." },
+        { "voice": "uk_m1", "text": "Sure, Mei. What's up?" },
+        { "voice": "us_f1", "text": "I meant to sign up last week, but by the time I got to the form, it said the camp was full." },
+        { "voice": "uk_m1", "text": "Yes, I'm afraid we've only got twelve beds at the lodge this year, half what we had last time. They went in a day." },
+        { "voice": "us_f1", "text": "Is there anything I can do? I really wanted the extra time on the water before the regional race." },
+        { "voice": "uk_m1", "text": "I could add your name to the waiting list, if you like. You'd be second. People do drop out, usually once exam dates come out." },
+        { "voice": "us_f1", "text": "Second isn't bad. When would I know?" },
+        { "voice": "uk_m1", "text": "By the end of the month. Meanwhile, the club boats are free on Saturday mornings, but you'd need to bring a partner." },
+        { "voice": "us_f1", "text": "I'll ask Sofia. She's been looking for extra practice too." }
+      ],
+      "questions": [
+        {
+          "q": "Why was the student unable to register for the camp?",
+          "opts": [
+            "The limited places had been taken very quickly.",
+            "She missed a meeting where the coach chose the team.",
+            "The camp is open only to students in the regional race.",
+            "She needed a partner before she could sign up."
+          ],
+          "skill": "detail",
+          "why": "The lodge has only twelve beds this year, and 'they went in a day', so the form showed the camp was full when she tried. A partner is needed only for the Saturday boats."
+        },
+        {
+          "q": "Why does the coach mention exam dates?",
+          "opts": [
+            "To explain when places on the list usually become free",
+            "To warn that the camp may clash with her exams",
+            "To suggest that she should focus on her studies instead",
+            "To explain why the lodge has fewer beds than last year"
+          ],
+          "skill": "function",
+          "why": "He says people 'do drop out, usually once exam dates come out', which tells her when someone ahead of her might leave and give her a chance."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "astronomy", "title": "Why Venus Is So Hot",
+      "context": "Listen to part of a talk in an astronomy class.",
+      "voice": "uk_f1",
+      "text": "Right, let's pick up where we left off. Venus. Now, if I asked you which planet has the hottest surface, most of you would probably say Mercury, since it's the closest to the Sun. Makes sense. But it's actually Venus, and by a wide margin. The surface sits at around four hundred and sixty degrees Celsius. That's hot enough to melt lead. So what's going on? The answer lies in its atmosphere. Venus is wrapped in an incredibly thick layer of gas, mostly carbon dioxide. If you stood on the surface, you'd feel a pressure about ninety times what we feel on Earth, a bit like being nearly a kilometer under the sea. Here's the twist, though. Venus is covered in bright clouds that reflect most of the sunlight straight back into space. So, in fact, less sunlight reaches the ground there than here. You'd expect it to be cooler, wouldn't you? The catch is that the sunlight which does get through warms the surface, and the surface then gives off heat. On Earth, a good share of that heat escapes into space. On Venus, all that carbon dioxide traps it. It's the greenhouse effect, taken to an extreme. And since the heat can't get out, it spreads around the whole planet, so the night side is about as hot as the day side. Mercury, with almost no atmosphere, can't hold on to its heat like that, which is why its night side gets bitterly cold.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why Venus's surface stays extremely hot even with little sunlight",
+            "Why Mercury is hotter than any other planet in the solar system",
+            "How scientists measure the temperature on the surface of planets",
+            "How the clouds of Venus formed from its thick atmosphere"
+          ],
+          "skill": "main_idea",
+          "why": "The professor explains that Venus has the hottest surface because its thick carbon dioxide atmosphere traps heat, even though its clouds reflect most sunlight. She says Mercury is not the hottest."
+        },
+        {
+          "q": "What does the professor say about the clouds on Venus?",
+          "opts": [
+            "They send most of the sunlight back into space.",
+            "They trap the heat that rises from the surface.",
+            "They are made mostly of heavy carbon dioxide.",
+            "They let more sunlight through than Earth's clouds."
+          ],
+          "skill": "detail",
+          "why": "She says the bright clouds 'reflect most of the sunlight straight back into space', so less sunlight reaches the ground than on Earth. It is the carbon dioxide, not the clouds, that traps the heat."
+        },
+        {
+          "q": "What can be inferred about Venus if its atmosphere were as thin as Mercury's?",
+          "opts": [
+            "Its night side would become much colder than its day side.",
+            "Its clouds would reflect even more sunlight into space.",
+            "Its surface pressure would rise to many times today's level.",
+            "It would remain the hottest planet by an even wider margin."
+          ],
+          "skill": "inference",
+          "why": "Without a thick atmosphere, heat could escape as it does on Mercury, 'which is why its night side gets bitterly cold'. The heat would no longer be spread evenly to the night side."
+        },
+        {
+          "q": "Why does the professor ask, \"You'd expect it to be cooler, wouldn't you?\"",
+          "opts": [
+            "To point out that a reasonable assumption turns out to be wrong",
+            "To check whether students remember the previous lesson",
+            "To suggest that scientists still disagree about the cause",
+            "To show that she is unsure of the temperature figure"
+          ],
+          "skill": "function",
+          "why": "After saying that less sunlight reaches Venus's surface than Earth's, she raises the natural expectation that it should be cooler, then explains 'the catch': the greenhouse effect makes it hotter."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "chemistry", "title": "How Ozone Forms",
+      "context": "Listen to part of a talk in a chemistry class.",
+      "voice": "us_m1",
+      "text": "OK, today, ozone. You've all heard of the ozone layer, but what is ozone, exactly? Well, the oxygen we breathe is made of molecules with two oxygen atoms. Ozone is a molecule with three, and that one extra atom makes a big difference. So how does it form? Most ozone is made high in the atmosphere, in a region called the stratosphere, roughly fifteen to thirty-five kilometers up. Up there, sunlight contains a lot of very energetic ultraviolet light. When that light hits an ordinary oxygen molecule, it can split it into two separate atoms. Single oxygen atoms are very reactive. They don't stay on their own for long, so each one quickly attaches itself to another oxygen molecule. Two plus one, and you've got ozone. Now, here's the clever part. Ozone absorbs ultraviolet light too, and when it does, it breaks apart. But the pieces can join up again and form new ozone. So the cycle keeps going, and every time it turns, ultraviolet light is absorbed instead of reaching the ground. That's what we mean when we say the ozone layer protects us. Ozone can also form near the ground, though, and that's a different story. In cities, gases from car exhaust react in strong sunlight and produce ozone right where we breathe, and at ground level it irritates the lungs. Same molecule, very different reputation. Good up high, bad nearby, as people sometimes put it.",
+      "questions": [
+        {
+          "q": "According to the professor, what happens first when strong ultraviolet light hits an oxygen molecule?",
+          "opts": [
+            "The molecule is split into two single atoms.",
+            "The molecule immediately joins with another one.",
+            "The molecule absorbs the light and becomes ozone.",
+            "The molecule falls toward the ground and breaks apart."
+          ],
+          "skill": "detail",
+          "why": "He says the light 'can split it into two separate atoms', and only then does each atom attach to another oxygen molecule to form ozone."
+        },
+        {
+          "q": "How does the ozone cycle protect life on Earth?",
+          "opts": [
+            "Ultraviolet light is absorbed again and again high above the ground.",
+            "Ozone falls to the ground and cleans the air in large cities.",
+            "Ozone blocks car exhaust from rising into the stratosphere.",
+            "Ozone turns harmful ultraviolet light into breathable oxygen."
+          ],
+          "skill": "relationship",
+          "why": "Ozone absorbs ultraviolet light, breaks apart and re-forms, so 'every time it turns, ultraviolet light is absorbed instead of reaching the ground'."
+        },
+        {
+          "q": "What can be inferred about ground-level ozone in cities?",
+          "opts": [
+            "It is likely to be worse on sunny days with heavy traffic.",
+            "It helps protect city residents from ultraviolet light.",
+            "It forms in the same way as ozone in the stratosphere.",
+            "It rises quickly and becomes part of the ozone layer."
+          ],
+          "skill": "inference",
+          "why": "City ozone forms when 'gases from car exhaust react in strong sunlight', so more traffic and stronger sunshine should produce more of it. He calls it 'a different story' from high-altitude ozone."
+        },
+        {
+          "q": "Why does the professor say \"Good up high, bad nearby\"?",
+          "opts": [
+            "To sum up how ozone's effect depends on where it is",
+            "To warn students not to go too high in the atmosphere",
+            "To show that ground-level ozone is more common than ozone above",
+            "To suggest that scientists disagree about whether ozone is harmful"
+          ],
+          "skill": "function",
+          "why": "The phrase follows 'Same molecule, very different reputation': ozone protects us in the stratosphere but irritates the lungs at ground level."
+        }
+      ]
+    }
+  ]
+}

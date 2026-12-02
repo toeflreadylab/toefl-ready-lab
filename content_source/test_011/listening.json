@@ -1,0 +1,801 @@
+{
+  "router": [
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "part-time work",
+      "text": "Would you mind watering my tomato plants while I'm away at the conference?",
+      "opts": ["Not at all. Just leave me a key.", "They've grown really well this summer.", "I'm presenting at the conference too.", "I'd mind the step on your way out."],
+      "skill": "purpose",
+      "why": "'Would you mind...?' is a request for a favor, and 'Not at all' means the listener is happy to do it; asking for a key shows they intend to help. The others comment on the plants or the conference, or play on the word 'mind'."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "campus facilities",
+      "text": "I thought the seminar room was supposed to be unlocked by now.",
+      "opts": ["The caretaker's on his way with the key.", "I thought it was a good seminar as well.", "It seats about twenty people, I believe.", "It's supposed to be warmer by now."],
+      "skill": "inference",
+      "why": "The speaker is complaining that the room is still locked. The fitting reply explains that someone is coming to open it. The other replies comment on the seminar, the size of the room or the weather."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "course selection",
+      "text": "How come you're not taking the statistics course this term?",
+      "opts": ["It clashes with my chemistry lab.", "I came by bus, actually.", "About three times a week.", "The term ends in December."],
+      "skill": "inference",
+      "why": "'How come...?' means 'Why...?'. Only the reply about a timetable clash gives a reason. 'I came by bus' misunderstands 'come', and the others answer 'how often' or 'when'."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "lost items",
+      "text": "You haven't seen a grey laptop charger lying around, have you?",
+      "opts": ["There's one on the windowsill.", "No, I charge mine overnight.", "The grey one costs more, I think.", "Yes, I've been lying down."],
+      "skill": "purpose",
+      "why": "The negative question with a tag is an indirect way of asking for help finding something. The helpful reply says where a charger can be seen. The others pick up 'charge', 'grey' and 'lying'."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "making plans",
+      "text": "I could really do with a coffee before this lecture starts.",
+      "opts": ["We've got ten minutes. Let's go.", "No thanks, I've already had two.", "I could do it after the lecture.", "It starts with a short quiz."],
+      "skill": "inference",
+      "why": "'I could do with' means 'I need' or 'I'd like'. The speaker is expressing a wish, not making an offer, so 'No thanks' does not fit. The natural reply suggests there is time to get one."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "coursework",
+      "text": "Is there any way I could swap my presentation slot with someone in week six?",
+      "opts": ["Ask Priya. She wanted a later date.", "The slots are about ten minutes each.", "Week six is when the essays are due.", "I swapped my phone for a newer one."],
+      "skill": "purpose",
+      "why": "The speaker wants to change presentation dates with a classmate. The helpful reply names someone who would probably agree to swap. The others give the length of a slot, mention a different deadline or play on 'swap'."
+    },
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "exams",
+      "text": "That was some exam, wasn't it?",
+      "opts": ["Tell me about it. I ran out of time.", "Yes, it was only some of them.", "It's next Tuesday at nine o'clock.", "No, I only took the one exam."],
+      "skill": "inference",
+      "why": "'That was some exam' means the exam was remarkable, here remarkably hard. 'Tell me about it' is an idiom showing strong agreement. The exam is over, so it cannot be 'next Tuesday'."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "transport",
+      "text": "Do you happen to know whether the shuttle runs on public holidays?",
+      "opts": ["I'd check the app. The times change.", "Yes, I usually go running on holidays.", "It happened on a Monday, I think.", "The next holiday is in two weeks."],
+      "skill": "inference",
+      "why": "The speaker wants information about the shuttle service. The reply does not know for certain but usefully suggests where to find out. The others misuse 'runs', 'happen' and 'holidays'."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "campus facilities",
+      "text": "I'm afraid the printer on this floor is out of toner again.",
+      "opts": ["Then I'll try the one downstairs.", "Don't be afraid. It's perfectly safe.", "Yes, it prints on both sides.", "It went out an hour ago."],
+      "skill": "inference",
+      "why": "'I'm afraid' here introduces bad news: the printer cannot be used. A sensible reply is to use a different printer. 'Don't be afraid' takes the phrase literally."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "careers",
+      "text": "Shall I put your name down for the careers fair, or would you rather wait?",
+      "opts": ["Go ahead. I can always cancel.", "Yes, the fair was really useful.", "I waited for almost an hour.", "Put it down on the table."],
+      "skill": "inference",
+      "why": "The speaker offers to sign the listener up now or let them wait. 'Go ahead' accepts the offer and adds a reason. The fair has not happened yet, and the other replies misuse 'wait' and 'put down'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "laboratory",
+      "text": "Sorry, is anyone using this microscope?",
+      "opts": ["Help yourself. I've just finished.", "It's used for looking at cells.", "No one is sorry about it.", "They sell used ones online."],
+      "skill": "purpose",
+      "why": "The question is really a request to use the microscope. 'Help yourself' gives permission and explains that it is free. The other replies treat 'using' and 'sorry' literally."
+    },
+    {
+      "type": "conversation", "topic": "gym membership",
+      "context": "Listen to a conversation between a student and a gym receptionist.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hi. I think I've been charged twice for my membership this month. There are two payments of thirty-five dollars on my bank statement." },
+        { "voice": "au_f1", "text": "Let me pull up your account. Okay, one of those is the monthly fee. The other is for the locker you rented." },
+        { "voice": "us_m1", "text": "A locker? I never asked for one." },
+        { "voice": "au_f1", "text": "It says here it was added when you signed up online. There's a box on the form that's ticked by default, unfortunately." },
+        { "voice": "us_m1", "text": "Well, nobody's ever given me a key." },
+        { "voice": "au_f1", "text": "Fair enough. Since the locker hasn't been used, I can cancel it and refund this month's charge." },
+        { "voice": "us_m1", "text": "Great. Will the money go back onto my card?" },
+        { "voice": "au_f1", "text": "It will, but it can take up to five working days. If it hasn't shown up by next Friday, come back and see me." },
+        { "voice": "us_m1", "text": "Will do. Thanks for sorting that out." }
+      ],
+      "questions": [
+        {
+          "q": "Why were two payments taken from the student's account?",
+          "opts": [
+            "A locker rental was added when he joined online.",
+            "The gym collected his monthly fee twice by mistake.",
+            "The price of membership went up during the month.",
+            "He was billed for a locker key that he had lost."
+          ],
+          "skill": "detail",
+          "why": "The receptionist explains that one payment is the monthly fee and the other is for a locker that 'was added when you signed up online' through a box ticked by default. It was not a double charge of the fee."
+        },
+        {
+          "q": "Why does the receptionist agree to give the money back?",
+          "opts": [
+            "The student has never had the use of the locker.",
+            "The online form has since been corrected by the gym.",
+            "The student complained within five working days.",
+            "Lockers are meant to be free during the first month."
+          ],
+          "skill": "inference",
+          "why": "After he says nobody gave him a key, she replies, 'Since the locker hasn't been used, I can cancel it and refund this month's charge.' Five working days is how long the refund takes, not a condition for getting it."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "internships",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "us_f2", "text": "So I've got two internship offers for the summer, and I honestly can't decide." },
+        { "voice": "uk_m1", "text": "That's a nice problem to have. What are they?" },
+        { "voice": "us_f2", "text": "One's at a big accounting firm downtown. It pays well, and the name would look good on my resume. The other's at a small nonprofit, and it's unpaid apart from a travel allowance." },
+        { "voice": "uk_m1", "text": "And what would you actually be doing in each?" },
+        { "voice": "us_f2", "text": "At the firm, mostly data entry, from what I hear. At the nonprofit, I'd be helping to run the budget, because there are only four staff." },
+        { "voice": "uk_m1", "text": "Well, employers do notice a well-known name. But in an interview, they'll ask what you did, not where you sat." },
+        { "voice": "us_f2", "text": "So you think the smaller one's better?" },
+        { "voice": "uk_m1", "text": "I think you should work out whether you can afford it first. If you can, the experience speaks for itself." },
+        { "voice": "us_f2", "text": "I'll go over my savings tonight." }
+      ],
+      "questions": [
+        {
+          "q": "According to the student, what is an advantage of the internship at the nonprofit?",
+          "opts": [
+            "She would be trusted with more demanding work.",
+            "She would earn enough to cover her summer costs.",
+            "She would be working for a well-known organization.",
+            "She would not have to travel far from her home."
+          ],
+          "skill": "detail",
+          "why": "At the nonprofit she would be 'helping to run the budget', whereas the firm offers 'mostly data entry'. The nonprofit is unpaid, and it is the firm that has the well-known name."
+        },
+        {
+          "q": "What does the counselor imply when he says that interviewers will ask \"what you did, not where you sat\"?",
+          "opts": [
+            "Real responsibility impresses more than a famous name.",
+            "Interviewers rarely read the company names on a resume.",
+            "The accounting firm may not give her a desk of her own.",
+            "She should describe both internships when she is interviewed."
+          ],
+          "skill": "inference",
+          "why": "He contrasts the tasks she performed ('what you did') with merely being at a prestigious place ('where you sat'), suggesting substantial experience counts for more. He has just said employers do notice names, so he is not claiming they ignore them."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "housing",
+      "context": "Listen to a conversation between a tenant and his landlord.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, Gloria, it's Devon from apartment three. I wanted to ask whether I could paint my bedroom. The white's looking pretty tired." },
+        { "voice": "uk_f1", "text": "Ah. I'm afraid I can't let tenants paint, Devon. The last time someone did, I had to pay a decorator to put it right." },
+        { "voice": "us_m2", "text": "I'd be careful, I promise. And I'd buy the paint myself." },
+        { "voice": "uk_f1", "text": "I don't doubt it, but it's the same rule for everyone." },
+        { "voice": "us_m2", "text": "Okay. It's just that the marks on the wall are kind of depressing." },
+        { "voice": "uk_f1", "text": "Tell you what. The whole building's due to be repainted anyway. I could ask the decorators to start with your flat, and you can pick from their color chart." },
+        { "voice": "us_m2", "text": "Really? That'd be even better. When are they coming?" },
+        { "voice": "uk_f1", "text": "They've penciled in the first week of April." },
+        { "voice": "us_m2", "text": "I can live with that. Thanks, Gloria." }
+      ],
+      "questions": [
+        {
+          "q": "Why does the landlord refuse the man's request?",
+          "opts": [
+            "An earlier tenant's painting cost her money to fix.",
+            "The bedroom walls were repainted only a few months ago.",
+            "The man is unwilling to pay for the paint himself.",
+            "The building's owner allows no color other than white."
+          ],
+          "skill": "detail",
+          "why": "She says, 'The last time someone did, I had to pay a decorator to put it right.' The man offers to buy the paint, and she herself later offers him a choice of colors."
+        },
+        {
+          "q": "What does the man mean when he says, \"I can live with that\"?",
+          "opts": [
+            "He is prepared to wait until April.",
+            "He intends to stay in the apartment for another year.",
+            "He no longer minds the marks on his bedroom wall.",
+            "He would still rather do the painting himself."
+          ],
+          "skill": "inference",
+          "why": "'I can live with that' means 'that is acceptable to me'. He says it in reply to the news that the decorators will come in the first week of April, so he is accepting the wait."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "library",
+      "context": "Listen to an announcement in a university library.",
+      "voice": "uk_m1",
+      "text": "Good afternoon, and welcome to the Aldridge Library. A reminder that, as of this week, hot food may no longer be eaten anywhere on the study floors, including the group study rooms. This follows a number of complaints about smells and spills. Cold snacks, and drinks in containers with lids, are still fine. The one exception to the new rule is the cafe area on the ground floor, where you're welcome to eat whatever you like. Staff will be walking the floors this week, and anyone with hot food will simply be asked to take it downstairs. Thank you for your cooperation.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the announcement?",
+          "opts": [
+            "To tell library users about a limit on eating in the building",
+            "To let library users know that the cafe has opened again",
+            "To ask library users to report spills on the study floors",
+            "To explain that drinks are now banned from the study rooms"
+          ],
+          "skill": "purpose",
+          "why": "The speaker reminds listeners that 'hot food may no longer be eaten anywhere on the study floors' and explains the exception. Drinks with lids are 'still fine', and the cafe is mentioned only as the place where hot food is allowed."
+        },
+        {
+          "q": "What will probably happen to a student who is found eating a hot meal in a group study room this week?",
+          "opts": [
+            "The student will be told to move to the cafe area.",
+            "The student will have to pay a small fine to the staff.",
+            "The student's library card will be taken away for a week.",
+            "The student will be asked to leave the building at once."
+          ],
+          "skill": "inference",
+          "why": "Anyone with hot food 'will simply be asked to take it downstairs', and the ground floor cafe area is the one place where hot food may be eaten. The word 'simply' shows there is no fine or other penalty."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus safety",
+      "context": "Listen to an announcement made at the start of a class.",
+      "voice": "us_f2",
+      "text": "Hi, everyone. I'm Officer Renata Silva from Campus Safety, and I'll only take a minute of your class. Next month we're running a free bicycle security workshop. You'll learn how to lock a bike properly, and everyone who attends gets a heavy-duty lock to keep, which normally sells for about forty dollars. Here's the catch. We only have thirty locks, so we only have thirty places. Sign-up opens tomorrow at noon on the Campus Safety website, and last year the places were gone within an hour. If you miss out, you can still join the waiting list, and we'll contact you if someone cancels.",
+      "questions": [
+        {
+          "q": "Why is the number of places at the workshop limited?",
+          "opts": [
+            "There are only enough free locks for thirty people.",
+            "The workshop room holds no more than thirty people.",
+            "Only one officer is available to teach the workshop.",
+            "The website can accept only thirty sign-ups an hour."
+          ],
+          "skill": "detail",
+          "why": "The officer says, 'We only have thirty locks, so we only have thirty places.' The limit comes from the number of locks to give away, not from the room or the staff."
+        },
+        {
+          "q": "What does the officer imply by mentioning what happened last year?",
+          "opts": [
+            "Students should register as soon as sign-up opens.",
+            "Fewer locks are being given away than last year.",
+            "Students who attended last year may not attend again.",
+            "The waiting list was not offered to students last year."
+          ],
+          "skill": "inference",
+          "why": "Saying that 'last year the places were gone within an hour' right after giving the opening time is a hint to sign up promptly at noon. She makes no comparison of numbers and sets no rule about returning students."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "sports center",
+      "context": "Listen to an announcement in a campus gym.",
+      "voice": "au_m1",
+      "text": "Attention, all members. This is a reminder that every locker in the changing rooms must be emptied by nine p.m. this Friday, when the term ends. On Saturday morning, staff will cut off any locks that are still in place. Whatever we find will be bagged and kept at the front desk for two weeks, and after that it will be donated to charity. If you're staying on campus over the break, you can keep your locker, but you need to fill in a short form at reception before Friday. Please don't leave it until the last minute. Thank you.",
+      "questions": [
+        {
+          "q": "What will happen to belongings that are left in lockers after Friday?",
+          "opts": [
+            "They will be held for a short period and then given away.",
+            "They will be thrown out by the staff on Saturday morning.",
+            "They will be posted to the owner's address on campus.",
+            "They will remain locked in place until the next term."
+          ],
+          "skill": "detail",
+          "why": "Items 'will be bagged and kept at the front desk for two weeks, and after that it will be donated to charity'. They are removed on Saturday, not thrown away, and the locks are cut off."
+        },
+        {
+          "q": "What should members do if they will be on campus during the break and want to keep using a locker?",
+          "opts": [
+            "Complete a form at reception before the deadline",
+            "Move their things to a locker beside the front desk",
+            "Buy a replacement lock from the staff on Saturday",
+            "Pay a fee to keep the locker for two more weeks"
+          ],
+          "skill": "detail",
+          "why": "Members staying over the break 'can keep your locker, but you need to fill in a short form at reception before Friday'. No fee, new lock or change of locker is mentioned."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "geology", "title": "Reading the Scars of Impact",
+      "context": "Listen to part of a talk in a geology class.",
+      "voice": "us_m1",
+      "text": "Today we're turning to impact craters, the scars left when a meteorite strikes a planet's surface. Now, here's a puzzle to start with. The Moon is covered in craters, thousands of them. Earth sits right next door and must have been hit at least as often. So where are ours? Well, the answer is that Earth is very good at erasing them. Rain and wind wear them down, sediment fills them in, and over long periods the movement of the plates recycles the crust altogether. The Moon has no weather and no moving plates, so its record survives. So how do geologists recognize an old crater when it's been worn almost flat? A round shape isn't enough. Volcanoes make round holes too. In fact, for years many geologists assumed that Meteor Crater in Arizona was volcanic. What settles the question is the rock itself. An impact produces pressures far beyond anything a volcano can generate, and that pressure leaves microscopic damage in grains of quartz. We call it shocked quartz. Find that, and you've found an impact. Oh, and one more thing. Don't expect to find the meteorite sitting in the hole. At those speeds, most of it is vaporized on impact, which, I should say, confused early investigators enormously.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "Why impact craters are scarce on Earth and how they are identified",
+            "How the craters on the Moon differ in shape from volcanoes on Earth",
+            "Why meteorites have struck the Moon far more often than Earth",
+            "How geologists work out the age of a crater from its rock"
+          ],
+          "skill": "main_idea",
+          "why": "The professor first explains why Earth has few visible craters (erosion, sediment, plate movement) and then how old craters are recognized (shocked quartz). He says Earth was hit at least as often as the Moon, and dating is not discussed."
+        },
+        {
+          "q": "According to the professor, why has the Moon kept its craters?",
+          "opts": [
+            "Nothing there wears away or renews the surface.",
+            "Its surface rock is much harder than the rock on Earth.",
+            "It is struck by larger meteorites than Earth is.",
+            "Its craters are too deep for sediment to fill them."
+          ],
+          "skill": "detail",
+          "why": "He says, 'The Moon has no weather and no moving plates, so its record survives' — the processes that erase craters on Earth are absent there."
+        },
+        {
+          "q": "Why does the professor mention volcanoes?",
+          "opts": [
+            "To explain why shape alone cannot prove an impact",
+            "To show that eruptions have destroyed most craters on Earth",
+            "To suggest that Meteor Crater was formed by two separate events",
+            "To compare the force of an eruption with that of moving plates"
+          ],
+          "skill": "function",
+          "why": "He says, 'A round shape isn't enough. Volcanoes make round holes too,' and gives Meteor Crater as a case that was misjudged. Volcanoes show why other evidence, shocked quartz, is needed."
+        },
+        {
+          "q": "What can be inferred about the early investigators of impact craters?",
+          "opts": [
+            "They expected a large meteorite to be lying in the crater.",
+            "They mistook shocked quartz for ordinary volcanic rock.",
+            "They believed the craters on the Moon were volcanic too.",
+            "They removed pieces of the meteorite before it was studied."
+          ],
+          "skill": "inference",
+          "why": "The professor warns, 'Don't expect to find the meteorite sitting in the hole,' because most of it is vaporized, and adds that this 'confused early investigators enormously'. They were confused because they expected to find it and could not."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "computer science", "title": "What the Cloud Really Is",
+      "context": "Listen to part of a talk in a computer science class.",
+      "voice": "uk_f1",
+      "text": "Right, let's talk about a term you've all heard and, I suspect, few of you could define: the cloud. First, let me clear up a misconception. The cloud isn't up in the sky, and it isn't some new kind of machine. It's simply other people's computers, thousands of them, housed in enormous buildings called data centers, which you reach over the internet. So why would a company rent computing power rather than own it? Think about electricity. A century or so ago, many factories ran their own generators. Today, hardly anyone does. You plug into the grid and pay for what you use. Cloud computing applies the same logic. Take an online shop. For most of the year, it needs modest capacity. Then, for a few days of holiday sales, traffic might be ten times higher. If the shop owned its servers, it would have to buy enough for the busiest day and leave most of them idle for the rest of the year. With the cloud, it scales up for a week and then back down. Of course, there's a trade-off. Your data now sits on machines you don't control, so if the provider has an outage, well, so do you. Convenience, in other words, comes at the price of dependence.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "What cloud computing is and why companies choose to rent it",
+            "How data centers are protected against a sudden loss of power",
+            "Why online shops sell far more during the holiday season",
+            "How the electricity grid made factory generators unnecessary"
+          ],
+          "skill": "main_idea",
+          "why": "The professor defines the cloud as other people's computers reached over the internet, then explains why renting capacity makes sense and what it costs in dependence. Electricity and the online shop are only illustrations."
+        },
+        {
+          "q": "Why does the professor talk about factories and generators?",
+          "opts": [
+            "To show that buying a shared supply can beat owning equipment",
+            "To show that data centers consume a great deal of electricity",
+            "To explain how the earliest computers in factories were powered",
+            "To argue that companies should start producing their own power"
+          ],
+          "skill": "function",
+          "why": "Factories once ran their own generators but now 'plug into the grid and pay for what you use', and 'cloud computing applies the same logic'. The comparison supports renting computing power instead of owning it."
+        },
+        {
+          "q": "According to the professor, what problem would the online shop have if it owned its servers?",
+          "opts": [
+            "Much of its equipment would sit unused for most of the year.",
+            "Its website would run more slowly during ordinary weeks.",
+            "Its servers would have to be replaced after each holiday season.",
+            "It would be unable to cope with any rise in traffic at all."
+          ],
+          "skill": "detail",
+          "why": "The shop 'would have to buy enough for the busiest day and leave most of them idle for the rest of the year'. It could handle the peak, but at the cost of wasted capacity."
+        },
+        {
+          "q": "What is the professor's attitude toward cloud computing?",
+          "opts": [
+            "It is practical, but relying on it carries a risk.",
+            "It is too unreliable for most companies to depend on.",
+            "It is safer than keeping data on machines you own.",
+            "It is a passing fashion that few people understand."
+          ],
+          "skill": "attitude",
+          "why": "She presents clear benefits (paying only for what you use) and then a cost: 'if the provider has an outage, well, so do you. Convenience... comes at the price of dependence.' Her view is balanced, not dismissive."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "lcr", "voice": "us_m1", "topic": "transport",
+      "text": "Excuse me, which platform does the airport train leave from?",
+      "opts": ["Platform four, over the bridge.", "It leaves every twenty minutes.", "I flew there last summer.", "Yes, I'm taking that train too."],
+      "skill": "purpose",
+      "why": "'Which platform...?' asks for a place. Only 'Platform four, over the bridge' gives one. The others talk about how often the train runs, a past trip, or answer yes or no."
+    },
+    {
+      "type": "lcr", "voice": "us_f2", "topic": "classes",
+      "text": "Have you already bought the textbook for this class?",
+      "opts": ["Not yet. I'm looking for a used one.", "Yes, the class is very good so far.", "It's in room twelve, I think.", "I bought a new bag last week."],
+      "skill": "purpose",
+      "why": "A yes or no question about buying the textbook is answered by 'Not yet', with a reason. The other replies are about the class, a room or a different purchase."
+    },
+    {
+      "type": "lcr", "voice": "uk_f1", "topic": "studying",
+      "text": "Do you want to stop and get something to eat?",
+      "opts": ["Sure. I'm really hungry.", "No, it didn't stop at all.", "I ate there this morning.", "It's easy to get there."],
+      "skill": "purpose",
+      "why": "'Do you want to...?' is a suggestion. 'Sure' accepts it, and being hungry is the reason. The others repeat 'stop', 'eat' and 'get' without answering the suggestion."
+    },
+    {
+      "type": "lcr", "voice": "au_m1", "topic": "small talk",
+      "text": "How long have you been waiting here?",
+      "opts": ["Only a few minutes.", "Until about six o'clock.", "It's two kilometers long.", "I'll wait over there."],
+      "skill": "purpose",
+      "why": "'How long have you been...?' asks about the length of time up to now. 'Only a few minutes' gives it. 'Until six' is about the future, and 'two kilometers' is a distance."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "coursework",
+      "text": "Your presentation was really interesting.",
+      "opts": ["Thanks. I was so nervous.", "Yes, I'm interested in it.", "It's tomorrow morning.", "You're welcome."],
+      "skill": "purpose",
+      "why": "The speaker is giving a compliment, and the natural reply is to say thanks. 'You're welcome' answers thanks, not praise, and the presentation has already happened."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "everyday requests",
+      "text": "Could you speak a little louder, please?",
+      "opts": ["Sorry. Is this better?", "Yes, I speak two languages.", "No, it's not very loud.", "Please speak to the manager."],
+      "skill": "purpose",
+      "why": "This is a polite request. The correct reply apologizes and checks that the new volume is all right."
+    },
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "directions",
+      "text": "What floor can I find the language lab on?",
+      "opts": ["The third, next to the elevators.", "It opens at eight in the morning.", "Yes, the floor was just cleaned.", "I study there every Monday."],
+      "skill": "purpose",
+      "why": "'Which floor...?' asks for a location inside a building. Only the reply naming the third floor gives one."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "exams",
+      "text": "I left my calculator at home, and the test is in an hour.",
+      "opts": ["I have a spare one you can use.", "The test was really hard for me.", "It takes an hour to get home.", "I counted them at home."],
+      "skill": "inference",
+      "why": "The speaker has a problem: no calculator for a test that starts soon. Offering to lend one solves it. The test has not happened yet, so it cannot have been hard."
+    },
+    {
+      "type": "conversation", "topic": "pharmacy",
+      "context": "Listen to a conversation between a customer and a pharmacist.",
+      "turns": [
+        { "voice": "us_f1", "text": "Hi, I'm here to pick up my allergy tablets. The name's Hannah Brooks." },
+        { "voice": "uk_m1", "text": "One moment. Yes, here they are. That's twelve dollars, please." },
+        { "voice": "us_f1", "text": "Thanks. Oh, and I wanted to ask about the flu shot. I guess I'm too late. My friend said the free ones ended last week." },
+        { "voice": "uk_m1", "text": "Not quite. The free clinic at the student center ended last week. Here at the pharmacy, flu shots are free for students until the end of November." },
+        { "voice": "us_f1", "text": "Oh, really? That's good news. Do I need an appointment?" },
+        { "voice": "uk_m1", "text": "No, just come in any weekday before five and bring your student card." },
+        { "voice": "us_f1", "text": "I don't have it with me today. I'll come back tomorrow morning." },
+        { "voice": "uk_m1", "text": "That's fine. We open at nine." }
+      ],
+      "questions": [
+        {
+          "q": "What did the woman believe about free flu shots before she spoke to the pharmacist?",
+          "opts": [
+            "They were no longer being offered.",
+            "They were only for university staff.",
+            "They had to be booked a week ahead.",
+            "They cost twelve dollars at the pharmacy."
+          ],
+          "skill": "detail",
+          "why": "She says, 'I guess I'm too late. My friend said the free ones ended last week.' The pharmacist corrects her: they are free at the pharmacy until the end of November."
+        },
+        {
+          "q": "Why will the woman come back tomorrow?",
+          "opts": [
+            "She does not have her student card today.",
+            "The pharmacy is going to close very soon.",
+            "Her allergy tablets are not ready yet.",
+            "Flu shots are given only in the morning."
+          ],
+          "skill": "detail",
+          "why": "She needs to bring her student card and says, 'I don't have it with me today. I'll come back tomorrow morning.' She has already received her tablets."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "career center",
+      "context": "Listen to a conversation between a student and a career counselor.",
+      "turns": [
+        { "voice": "us_m2", "text": "Hi, I had an appointment here yesterday, and I think I left a blue folder behind." },
+        { "voice": "au_f1", "text": "A blue folder? I haven't seen one in my office. What was in it?" },
+        { "voice": "us_m2", "text": "My resume and two reference letters. I need them for an interview on Friday." },
+        { "voice": "au_f1", "text": "Oh dear. Did you go anywhere else after our meeting?" },
+        { "voice": "us_m2", "text": "Just the computer room next door. I printed something there." },
+        { "voice": "au_f1", "text": "Then let's ask at the front desk. Things from the computer room usually end up in the lost and found box." },
+        { "voice": "us_m2", "text": "I hope so. I don't have other copies of the letters." },
+        { "voice": "au_f1", "text": "Well, if it isn't there, I can call your professors and ask them to email new ones." },
+        { "voice": "us_m2", "text": "Thank you. That would really help." },
+        { "voice": "au_f1", "text": "Come on, let's go and look." }
+      ],
+      "questions": [
+        {
+          "q": "What is the man looking for?",
+          "opts": [
+            "A folder of papers that he needs for an interview",
+            "A letter that one of his professors emailed to him",
+            "A resume that he printed in the computer room today",
+            "A box that he left at the front desk yesterday"
+          ],
+          "skill": "main_idea",
+          "why": "He thinks he left 'a blue folder' containing his resume and two reference letters, which he needs 'for an interview on Friday'."
+        },
+        {
+          "q": "What will the speakers probably do next?",
+          "opts": [
+            "Check the lost and found at the front desk",
+            "Telephone the man's professors for new letters",
+            "Print new copies in the computer room",
+            "Search the counselor's office once more"
+          ],
+          "skill": "prediction",
+          "why": "The counselor says, 'let's ask at the front desk', where the lost and found box is, and ends with 'let's go and look'. Calling the professors is only the plan if the folder is not there."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "airport",
+      "context": "Listen to an announcement at an airport gate.",
+      "voice": "us_f1",
+      "text": "Good morning, passengers. This is an announcement for everyone waiting at gates twenty to twenty-eight. The cafe beside gate twenty-two is closed this morning because of a problem with the water supply. We expect it to open again at about noon. Until then, you can buy food and drinks at the snack bar next to gate thirty, which is a three-minute walk from here. If you leave the gate area, please listen carefully for your boarding call. We are sorry for the inconvenience.",
+      "questions": [
+        {
+          "q": "Why is the cafe closed this morning?",
+          "opts": [
+            "There is a problem with its water.",
+            "It never opens before noon.",
+            "It is being moved to gate thirty.",
+            "It has run out of food and drinks."
+          ],
+          "skill": "detail",
+          "why": "The cafe is closed 'because of a problem with the water supply'. Noon is when it is expected to reopen today."
+        },
+        {
+          "q": "What are passengers who walk to the snack bar reminded to do?",
+          "opts": [
+            "Listen for the call to board their flight",
+            "Come back to the gate within three minutes",
+            "Show a boarding pass when they buy food",
+            "Take all their bags with them to gate thirty"
+          ],
+          "skill": "detail",
+          "why": "The speaker says, 'If you leave the gate area, please listen carefully for your boarding call.' Three minutes is how long the walk takes."
+        }
+      ]
+    },
+    {
+      "type": "announcement", "topic": "campus parking",
+      "context": "Listen to an announcement from a campus safety officer.",
+      "voice": "us_m1",
+      "text": "Hello, everyone. This is Officer Daniels from Campus Safety with a reminder about parking permits. All student parking permits for this year end on the last day of August. If you want to park on campus in September, you must buy a new permit before that date. You can do this online or at our office in Wells Hall. From the first of September, cars without a new permit will get a ticket of forty dollars. So please don't wait. Our office is open from nine to four, Monday to Friday.",
+      "questions": [
+        {
+          "q": "What is the announcement mainly about?",
+          "opts": [
+            "Getting a new parking permit before the old one ends",
+            "A change in the price of student parking permits",
+            "New opening hours for the office in Wells Hall",
+            "A campus parking lot that will close in September"
+          ],
+          "skill": "main_idea",
+          "why": "The officer reminds students that permits end on the last day of August and that they 'must buy a new permit before that date' to park in September."
+        },
+        {
+          "q": "What will happen to students who park on campus in September without a new permit?",
+          "opts": [
+            "They will have to pay a fine.",
+            "Their cars will be taken away.",
+            "They will lose their permit for a year.",
+            "They will get a warning by email."
+          ],
+          "skill": "detail",
+          "why": "'Cars without a new permit will get a ticket of forty dollars' — a ticket is a fine that the driver must pay."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "lcr", "voice": "uk_m1", "topic": "job applications",
+      "text": "I don't suppose you've got a minute to look over my cover letter?",
+      "opts": ["If it's quick. I've got class at two.", "No, I don't suppose so either.", "It took me a minute to cover it up.", "The letter came a minute ago."],
+      "skill": "purpose",
+      "why": "'I don't suppose you've got a minute...?' is a very tentative request for help. The appropriate reply agrees with a condition. 'I don't suppose so either' treats it as an opinion to agree with."
+    },
+    {
+      "type": "lcr", "voice": "us_f1", "topic": "group work",
+      "text": "So much for finishing the group project early.",
+      "opts": ["I know. Who'd have guessed the data was wrong?", "Great. Then we can all relax this weekend.", "It was so much work, but we finished early.", "How much did the project cost in the end?"],
+      "skill": "inference",
+      "why": "'So much for...' means that a plan has failed: the project will not be finished early. The fitting reply shares the disappointment and mentions what went wrong. Replies that celebrate finishing early misread the idiom."
+    },
+    {
+      "type": "lcr", "voice": "au_f1", "topic": "technology",
+      "text": "You might want to back up your files before you install that update.",
+      "opts": ["Good call. I lost everything last time.", "Yes, I might want an update later.", "I already backed the car up, thanks.", "The files are at the back, I think."],
+      "skill": "inference",
+      "why": "'You might want to...' is polite advice, and to 'back up' files is to make a safety copy. 'Good call' accepts the advice and gives a reason. The others misunderstand 'back up' or 'might want'."
+    },
+    {
+      "type": "lcr", "voice": "us_m2", "topic": "course selection",
+      "text": "Honestly, I'd sooner take the eight a.m. section than sit through another evening class.",
+      "opts": ["Really? I can barely stay awake that early.", "So you've settled on the evening one, then.", "Sooner or later, you'll have to sit down.", "The evening class is in section eight."],
+      "skill": "inference",
+      "why": "'I'd sooner A than B' means 'I prefer A to B', so the speaker prefers the early section. The natural reply reacts to that preference with surprise. Concluding that he has chosen the evening class reverses his meaning."
+    },
+    {
+      "type": "conversation", "topic": "student clubs",
+      "context": "Listen to a conversation between two members of a university film society.",
+      "turns": [
+        { "voice": "au_m1", "text": "Leila, have you thought any more about standing for treasurer? Nominations close on Friday." },
+        { "voice": "us_f2", "text": "I have, and I'm still leaning towards no. I'm hopeless with spreadsheets, and I've got my thesis proposal this term." },
+        { "voice": "au_m1", "text": "It's honestly not much. Kofi set the whole thing up so it more or less runs itself. You'd approve a few expenses a month." },
+        { "voice": "us_f2", "text": "That's what people always say, and then it eats your weekends." },
+        { "voice": "au_m1", "text": "Okay, but if nobody stands, the society loses its funding from the student union. No treasurer, no budget." },
+        { "voice": "us_f2", "text": "Seriously? I didn't realize it was that drastic." },
+        { "voice": "au_m1", "text": "And Kofi's offered to stay on as an adviser until January, so you wouldn't be thrown in at the deep end." },
+        { "voice": "us_f2", "text": "Well, if he really would walk me through it, fine. Put my name down. But I'm holding you to that." },
+        { "voice": "au_m1", "text": "Deal. I'll tell him tonight." }
+      ],
+      "questions": [
+        {
+          "q": "What does the woman mean when she says, \"That's what people always say\"?",
+          "opts": [
+            "She doubts the role is as light as the man claims.",
+            "She has heard that Kofi wants to keep the position himself.",
+            "She thinks several other members have already been asked.",
+            "She agrees that the accounts more or less run themselves."
+          ],
+          "skill": "inference",
+          "why": "The man has just said the job is 'honestly not much'. Her reply, followed by 'and then it eats your weekends', shows she is skeptical of that reassurance."
+        },
+        {
+          "q": "What can be inferred about the woman's decision to stand for treasurer?",
+          "opts": [
+            "It depends on Kofi staying to guide her.",
+            "It was made mainly to strengthen her resume.",
+            "It means her thesis proposal will be delayed.",
+            "It will not take effect until January."
+          ],
+          "skill": "inference",
+          "why": "She agrees only 'if he really would walk me through it' and adds, 'I'm holding you to that', making Kofi's support a condition. January is when his help would end, and she says nothing about her resume."
+        }
+      ]
+    },
+    {
+      "type": "conversation", "topic": "shared housing",
+      "context": "Listen to a conversation between two roommates.",
+      "turns": [
+        { "voice": "us_m1", "text": "Hey, Imogen, did you transfer the rent to the landlord yesterday?" },
+        { "voice": "uk_f1", "text": "I did, first thing. Why?" },
+        { "voice": "us_m1", "text": "Because he just texted me to say he's only received half of it." },
+        { "voice": "uk_f1", "text": "Half? Hang on, let me check my banking app. Oh, dear. I sent my share and completely forgot to add yours. You'd already paid me, hadn't you?" },
+        { "voice": "us_m1", "text": "On Monday, yeah. Six hundred." },
+        { "voice": "uk_f1", "text": "I'm so sorry. It's been sitting in my account the whole time. I'll send the rest right now." },
+        { "voice": "us_m1", "text": "The thing is, today's the second. Doesn't he charge a late fee after the first?" },
+        { "voice": "uk_f1", "text": "He does. Fifty dollars. Look, it was my slip, so if he insists, I'll cover it. But I'll ring him and explain. He's usually reasonable." },
+        { "voice": "us_m1", "text": "Thanks. Maybe from now on we should each just pay him directly." },
+        { "voice": "uk_f1", "text": "Probably wise." }
+      ],
+      "questions": [
+        {
+          "q": "What mistake did the woman make?",
+          "opts": [
+            "She paid the landlord only her own part of the rent.",
+            "She sent the whole rent to the wrong bank account.",
+            "She forgot to collect the man's share on Monday.",
+            "She transferred the rent a day after it was due."
+          ],
+          "skill": "detail",
+          "why": "She says, 'I sent my share and completely forgot to add yours.' The man's money had reached her on Monday, and her own transfer was made on the first, which was on time."
+        },
+        {
+          "q": "What will the woman probably do about the late fee?",
+          "opts": [
+            "Try to talk the landlord out of charging it",
+            "Ask the man to pay half of the fifty dollars",
+            "Refuse to pay because most of the rent arrived",
+            "Take the amount out of next month's rent"
+          ],
+          "skill": "prediction",
+          "why": "She says she will 'ring him and explain' because 'he's usually reasonable', and she will pay the fee herself only 'if he insists'. So her first step is to ask him to let it go."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "archaeology", "title": "What Ancient Teeth Remember",
+      "context": "Listen to part of a talk in an archaeology class.",
+      "voice": "au_f1",
+      "text": "Let's stay with the question of how we know what ancient people ate, because, frankly, the evidence is thinner than you might think. Food rots. Cooking pots get washed, or broken. But there's one source that survives remarkably well, and it's been sitting in museum drawers all along: teeth. Or, more precisely, the hardened plaque on teeth, which dentists call calculus. Here's why it matters. Plaque is sticky, and while a person is alive, it traps tiny particles from whatever passes through the mouth: starch grains, bits of plant tissue, even smoke from a cooking fire. Then it hardens, a bit like cement, and seals those particles in for thousands of years. Under a microscope, a starch grain from wheat looks quite different from one from a root vegetable, so we can often tell which plants a person actually chewed. And notice the word actually. Animal bones at a site tell us what was butchered there. A grinding stone tells us that something was ground. Calculus, though, is direct evidence of what went into one individual's mouth. Now, I don't want to oversell it. It records what got trapped, not the whole diet, and some foods leave hardly a trace. Still, the irony is that early curators often scraped the stuff off, to make skulls look nicer for display.",
+      "questions": [
+        {
+          "q": "What is the talk mainly about?",
+          "opts": [
+            "How hardened plaque on teeth reveals what ancient people ate",
+            "Why people in the ancient world had such poor dental health",
+            "How museums clean and preserve ancient skulls for display",
+            "Why cooking pots are unreliable evidence of ancient diets"
+          ],
+          "skill": "main_idea",
+          "why": "After noting that most evidence of diet is lost, the professor introduces dental calculus and explains how it traps and preserves food particles. Pots and museum cleaning are mentioned only in passing."
+        },
+        {
+          "q": "According to the professor, what allows researchers to tell which plants a person ate?",
+          "opts": [
+            "Starch grains from different plants do not look alike.",
+            "Plant tissue changes color once the plaque has hardened.",
+            "Smoke particles show which plants were cooked on a fire.",
+            "Grinding stones found nearby carry matching grains."
+          ],
+          "skill": "detail",
+          "why": "She says that 'a starch grain from wheat looks quite different from one from a root vegetable, so we can often tell which plants a person actually chewed'."
+        },
+        {
+          "q": "Why does the professor mention animal bones and a grinding stone?",
+          "opts": [
+            "To contrast them with the more direct evidence from calculus",
+            "To show that meat mattered more than plants in ancient diets",
+            "To list finds that survive less often than ancient teeth do",
+            "To explain how starch grains came to be trapped in plaque"
+          ],
+          "skill": "function",
+          "why": "Bones show what was butchered and a stone shows that something was ground, but 'calculus, though, is direct evidence of what went into one individual's mouth'. The examples highlight what is special about calculus."
+        },
+        {
+          "q": "What is the professor's attitude toward dental calculus as evidence?",
+          "opts": [
+            "She values it but admits it gives a partial picture.",
+            "She doubts that it will ever be widely used.",
+            "She believes it makes other evidence unnecessary.",
+            "She worries that studying it damages the teeth."
+          ],
+          "skill": "attitude",
+          "why": "She calls it a source that 'survives remarkably well' and 'direct evidence', yet adds, 'I don't want to oversell it. It records what got trapped, not the whole diet.' She is enthusiastic but careful."
+        }
+      ]
+    },
+    {
+      "type": "talk", "topic": "technology", "title": "Sunlight Into Current",
+      "context": "Listen to part of a talk in an engineering class.",
+      "voice": "uk_m1",
+      "text": "So, how does a solar panel turn sunlight into electricity with no moving parts whatsoever? The key is silicon, the same element that's in ordinary sand. A solar cell is essentially two thin layers of silicon, each treated with a different impurity, so that one layer has spare electrons and the other has a shortage. Where the layers meet, you get a kind of one-way street. When light strikes the cell, it knocks electrons loose, and that junction lets them flow in one direction only. Connect a wire, and that flow is your current. Now, people often ask me why panels aren't more efficient. A typical panel on a rooftop converts roughly a fifth of the sunlight that hits it. That sounds dreadful, doesn't it? But efficiency is, I'd argue, the wrong thing to fixate on. Sunlight is free, after all, so wasting some of it costs nothing. What matters is the cost of each unit of electricity you get out, and that has fallen dramatically, mostly because manufacturing has become cheaper, not because the physics has changed. The real headache is timing. Panels produce the most at midday, whereas households use the most in the evening. So, increasingly, the interesting engineering isn't in the panel at all. It's in the storage.",
+      "questions": [
+        {
+          "q": "According to the professor, what does the junction between the two layers of silicon do?",
+          "opts": [
+            "It makes loose electrons travel in a single direction.",
+            "It holds electrons in place until the light fades.",
+            "It adds a different impurity to each layer of silicon.",
+            "It sends unused sunlight back out of the cell."
+          ],
+          "skill": "detail",
+          "why": "He calls the junction 'a kind of one-way street' that lets electrons knocked loose by light 'flow in one direction only', which is the current."
+        },
+        {
+          "q": "Why does the professor point out that sunlight is free?",
+          "opts": [
+            "To argue that low efficiency matters less than it seems",
+            "To explain why panels have become cheaper to manufacture",
+            "To suggest that solar electricity ought to cost nothing",
+            "To show that the physics of solar cells has improved"
+          ],
+          "skill": "function",
+          "why": "Having admitted that converting a fifth of the light 'sounds dreadful', he says efficiency is 'the wrong thing to fixate on' because 'sunlight is free... so wasting some of it costs nothing'."
+        },
+        {
+          "q": "What does the professor say is the main reason solar electricity has become cheaper?",
+          "opts": [
+            "Panels now cost less to produce.",
+            "Panels now capture far more of the light.",
+            "Silicon has been replaced by cheaper materials.",
+            "Households now need less electricity."
+          ],
+          "skill": "detail",
+          "why": "The cost per unit 'has fallen dramatically, mostly because manufacturing has become cheaper, not because the physics has changed'."
+        },
+        {
+          "q": "What does the professor imply about future progress in solar power?",
+          "opts": [
+            "It will depend largely on better ways to store energy.",
+            "It will require panels that are twice as efficient.",
+            "It will come from moving panels off household rooftops.",
+            "It will slow down as manufacturing costs stop falling."
+          ],
+          "skill": "inference",
+          "why": "He identifies 'the real headache' as the gap between midday production and evening use and concludes that 'the interesting engineering isn't in the panel at all. It's in the storage.'"
+        }
+      ]
+    }
+  ]
+}

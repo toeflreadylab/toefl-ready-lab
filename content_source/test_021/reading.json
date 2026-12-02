@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "psychology",
+      "text": "The mere exposure effect is the tendency to develop a preference for things simply because they are familiar. In a classic series of experiments, participants [were] shown unfamiliar shapes, faces [or] invented words, some many [times] and others only once. When later asked [which] items they liked, they usually [chose] the ones they had seen most [often], even when they could [not] remember seeing them at [all]. Advertisers [rely] on the same effect when they [repeat] a slogan again and again.",
+      "why": [
+        "Passive 'were shown' after the plural subject 'participants', in a past-tense description of an experiment.",
+        "Conjunction completing a list of three kinds of item: shapes, faces or words.",
+        "'Many times' contrasts with 'only once'; a plural noun is needed after 'many'.",
+        "Question word before a noun: they were asked which items they liked.",
+        "Past tense of 'choose'; participants selected the familiar items.",
+        "Fixed phrase 'most often' after 'seen', meaning the greatest number of times.",
+        "'Could not remember' sets up the surprise: they liked items they did not recall seeing.",
+        "Fixed negative phrase 'not ... at all', meaning not in any way.",
+        "Pattern 'rely on' something: advertisers depend on this effect.",
+        "'Again and again' tells us the slogan is said many times, so the verb is 'repeat'."
+      ],
+      "alt": { "10": ["replay"] }
+    },
+    {
+      "type": "ctw",
+      "topic": "music",
+      "text": "Musical notation is a system for writing music down so that others can perform it. In the standard Western system, notes [are] placed on a staff of five horizontal [lines], and the higher a note [sits], the higher its pitch. The [shape] of each note shows how [long] it should be held, [while] symbols at the start of the staff [indicate] the key and the time [signature]. Before such systems [existed], melodies had to [be] learned by ear and passed on from memory.",
+      "why": [
+        "Passive 'are placed' after the plural subject 'notes'.",
+        "A staff is made of five parallel lines; a plural noun follows 'five horizontal'.",
+        "Verb for 'a note' in the pattern 'the higher ..., the higher ...'; a note sits on the staff.",
+        "Noun after 'the': the form of the note tells the player its length.",
+        "'How long it should be held' asks about duration.",
+        "Conjunction linking two different facts about the written page.",
+        "Third-person plural verb for 'symbols'; symbols show or point out the key.",
+        "Collocation 'time signature', the symbol that shows the beat of the music.",
+        "Past tense of 'exist' after 'before such systems'.",
+        "Passive infinitive after 'had to': melodies had to be learned."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "campus workshop",
+      "title": "Flyer posted in a student residence",
+      "body": "# Repotting Workshop at the Campus Greenhouse\nIs your desk plant looking cramped? Learn how to move it into a bigger home.\n**Saturday 18 October, 10:30 a.m.–12:00 p.m.**\nGreenhouse Classroom, behind the Life Sciences Building\n- Free for students; $8 for community members (covers soil and a clay pot)\n- Bring one houseplant no taller than 40 cm. Larger plants will not fit through the greenhouse doors.\n- Students who bring their own pot may take home a free cutting from our collection.\n- Places are limited to 20. Sign up at the Greenhouse Office by Wednesday 15 October.\nQuestions? Ask for Priya at the Greenhouse Office.",
+      "questions": [
+        {
+          "q": "A student would like to take home a free cutting. What must she do?",
+          "opts": [
+            "Bring a pot of her own to the workshop",
+            "Pay the eight-dollar fee for soil and a clay pot",
+            "Ask Priya for one as soon as she arrives",
+            "Leave her houseplant at the greenhouse afterwards"
+          ],
+          "skill": "detail",
+          "why": "The flyer says that 'Students who bring their own pot may take home a free cutting.' The eight-dollar fee is charged only to community members, and nothing suggests leaving a plant behind."
+        },
+        {
+          "q": "Why does the flyer mention the greenhouse doors?",
+          "opts": [
+            "To explain the limit on the size of plants",
+            "To tell participants which entrance they should use",
+            "To warn that the classroom is hard to find from outside",
+            "To explain why only twenty people can take part"
+          ],
+          "skill": "function",
+          "why": "Right after asking for a plant 'no taller than 40 cm', the flyer adds that 'Larger plants will not fit through the greenhouse doors', giving the reason for the size rule. The limit of twenty places is not linked to the doors."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "summer storage",
+      "title": "Webpage: Student Housing Office",
+      "body": "# Summer Storage: Compare Your Options\nLeaving campus for the summer? Residence rooms must be empty by 2 May. Here is how the three approved services compare.\n**BoxAway**: $65 per box for the whole summer. Staff collect boxes from your room and deliver them to your new room in August. Boxes are supplied free of charge.\n**Cedar Lane Self-Storage**: $90 per month for a small unit about the size of a closet. You move your things there yourself, but you can visit your unit at any time.\n**Residence Basement Storage**: $25 per item, up to four items. Open only to students who will live in residence again next year. Items must be dropped off by 30 April and are not insured.\nBook BoxAway at least a week before your collection date. The other two services accept walk-in customers.",
+      "questions": [
+        {
+          "q": "A student staying in town for a summer job expects to need some of her stored things in July. Which service suits her best?",
+          "opts": [
+            "Cedar Lane, since she can reach her things whenever she likes",
+            "BoxAway, since its staff can deliver her boxes during the summer",
+            "The basement, since it is the least expensive option for one item",
+            "Any of the three, since each one stores items until the autumn"
+          ],
+          "skill": "inference",
+          "why": "Only Cedar Lane lets customers 'visit your unit at any time'. BoxAway delivers in August, not on request, and basement storage offers no access mentioned during the summer."
+        },
+        {
+          "q": "What is true of Residence Basement Storage?",
+          "opts": [
+            "It is limited to students who are returning to residence.",
+            "It accepts items until the day rooms must be empty.",
+            "It protects stored items against loss or damage.",
+            "It allows students to store as many items as they wish."
+          ],
+          "skill": "detail",
+          "why": "The page says it is 'Open only to students who will live in residence again next year.' Items are due on 30 April, before the 2 May deadline, they are not insured, and there is a limit of four."
+        },
+        {
+          "q": "What can be inferred about BoxAway?",
+          "opts": [
+            "It cannot usually be arranged at the last minute.",
+            "It charges an extra fee for the boxes it provides.",
+            "It is the cheapest choice for students with many boxes.",
+            "It lets customers check on their boxes during the summer."
+          ],
+          "skill": "inference",
+          "why": "Customers must book 'at least a week before your collection date', whereas the other services take walk-ins, so a same-day request is unlikely to work. Its boxes are supplied free."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "economics",
+      "title": "How Markets Find a Price",
+      "text": "In a market economy, the price of most goods is not fixed by any single authority. Instead, it emerges from the interaction of two forces: supply, the amount producers are willing to sell at each price, and demand, the amount buyers are willing to purchase. As a rule, buyers want more of a product when it is cheap, while producers offer more when it is expensive, because a higher price makes production more profitable.\n\nThe price at which these two amounts are equal is called the equilibrium price. If goods are priced above it, unsold stock piles up, and sellers come under pressure to cut their prices. If they are priced below it, shoppers compete for scarce goods, and prices tend to climb.\n\nEconomists are careful to distinguish between a change in demand and a change in the quantity demanded. Suppose a frost destroys part of the orange harvest. Supply has fallen, so the price rises, and consumers buy fewer oranges. Their underlying desire for oranges has not changed; they are simply responding to the higher price. By contrast, a widely publicized report on the health benefits of orange juice would increase demand itself, raising the amount people want at every price.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, why do producers offer more of a product when its price is high?",
+          "opts": [
+            "Making it becomes more profitable for them.",
+            "Buyers want more of it when it costs more.",
+            "An authority requires them to increase output.",
+            "Their production costs fall as the price goes up."
+          ],
+          "skill": "detail",
+          "why": "Producers offer more when a product is expensive 'because a higher price makes production more profitable'. Buyers, by contrast, want more when a product is cheap."
+        },
+        {
+          "q": "The word \"scarce\" in the passage is closest in meaning to",
+          "opts": [
+            "limited",
+            "costly",
+            "fashionable",
+            "fragile"
+          ],
+          "skill": "vocabulary",
+          "why": "When the price is too low, buyers want more than sellers offer, so they 'compete for scarce goods': there are not enough to go round. Scarce means limited in supply, not expensive."
+        },
+        {
+          "q": "What can be inferred about a market in which shoppers are competing to buy goods?",
+          "opts": [
+            "The current price is below the equilibrium price.",
+            "Sellers are being pushed to reduce their prices.",
+            "Large amounts of unsold stock are building up.",
+            "Buyers' basic desire for the goods has fallen."
+          ],
+          "skill": "inference",
+          "why": "Paragraph 2 links competing shoppers to goods priced below the equilibrium price, after which prices tend to climb. Unsold stock and pressure to cut prices belong to the opposite case, a price that is too high."
+        },
+        {
+          "q": "Why does the author mention a frost that damages the orange harvest?",
+          "opts": [
+            "To show how buyers can buy less without wanting oranges any less",
+            "To explain why farmers grow fewer oranges in cold years",
+            "To argue that weather matters more to prices than demand does",
+            "To give an example of an event that increases demand itself"
+          ],
+          "skill": "function",
+          "why": "After the frost, consumers buy fewer oranges, but 'their underlying desire for oranges has not changed'. The example illustrates a change in the quantity demanded; the health report is the example of a change in demand itself."
+        },
+        {
+          "q": "According to the passage, how does the effect of the health report differ from the effect of the frost?",
+          "opts": [
+            "It changes how much people want at any given price.",
+            "It reduces the number of oranges that reach the shops.",
+            "It lowers the price that consumers pay for orange juice.",
+            "It affects the decisions of producers more than of buyers."
+          ],
+          "skill": "relationship",
+          "why": "The report 'would increase demand itself, raising the amount people want at every price', whereas the frost reduces supply and leaves buyers' desire unchanged."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "philosophy",
+      "title": "Shaving Away Assumptions",
+      "text": "Occam's razor is a principle of reasoning named after William of Ockham, a fourteenth-century English philosopher, although the best-known wording of it comes from later writers. In its usual form, it advises that when two explanations account for the same facts equally well, we should prefer the one that requires fewer assumptions. The image of a razor suggests shaving away whatever an explanation does not need.\n\nConsider a lamp that suddenly stops working. One explanation is that the bulb has burned out. Another is that a power cut, a faulty switch and a broken wire all occurred at the same moment. Both would explain the darkness, but the first relies on a single, common event, so it is the sensible place to start.\n\nIt is important to understand what the razor does not claim. It does not say that the simplest explanation is always true; nature is under no obligation to be simple, and many well-supported scientific theories are highly complex. Rather, the razor is a guide for deciding which idea to test first, or for choosing between rivals when the available evidence cannot separate them. An extra assumption is perfectly acceptable when it explains something that the simpler account cannot.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what does the image of a razor suggest?",
+          "opts": [
+            "Cutting out parts of an explanation that serve no purpose",
+            "Testing each explanation until only the sharpest one remains",
+            "Dividing a complicated problem into several smaller problems",
+            "Rejecting any explanation that a later writer has reworded"
+          ],
+          "skill": "detail",
+          "why": "The passage says the image 'suggests shaving away whatever an explanation does not need', that is, removing unnecessary parts. Dividing problems and rewording are not mentioned."
+        },
+        {
+          "q": "Why does the author describe a lamp that suddenly stops working?",
+          "opts": [
+            "To show how the principle favors an explanation with one cause",
+            "To prove that the simplest explanation always turns out to be true",
+            "To show that power cuts are a more common problem than broken bulbs",
+            "To illustrate a case where the evidence clearly rules out one answer"
+          ],
+          "skill": "function",
+          "why": "Both explanations fit the facts, but the burned-out bulb 'relies on a single, common event', so the razor makes it the place to start. The author later denies that the simplest answer is always true."
+        },
+        {
+          "q": "What can be inferred about the explanation involving a power cut, a faulty switch and a broken wire?",
+          "opts": [
+            "It is possible, but it is less likely than the other one.",
+            "It fails to account for the darkness in the room at all.",
+            "It is preferable because it accounts for more of the facts.",
+            "It has been disproved by evidence about the lamp's bulb."
+          ],
+          "skill": "inference",
+          "why": "The author says 'Both would explain the darkness', so it is not impossible, but it needs three events at once rather than one common event. Nothing has disproved it, and it explains no extra facts."
+        },
+        {
+          "q": "The word \"rivals\" in the passage is closest in meaning to",
+          "opts": [
+            "competitors",
+            "partners",
+            "critics",
+            "results"
+          ],
+          "skill": "vocabulary",
+          "why": "The razor helps in 'choosing between rivals when the available evidence cannot separate them': the rivals are competing explanations, so competitors is the closest meaning."
+        },
+        {
+          "q": "According to the passage, when is an additional assumption justified?",
+          "opts": [
+            "When it explains something a simpler account leaves unexplained",
+            "When the simpler explanation has already been tested once",
+            "When a theory needs to appear more scientific to its readers",
+            "When there is evidence that nature itself is basically simple"
+          ],
+          "skill": "detail",
+          "why": "The final sentence states that an extra assumption is acceptable 'when it explains something that the simpler account cannot'. The passage says nature is under no obligation to be simple."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "physics",
+      "text": "The law of conservation of energy states that energy cannot be created or destroyed. It [can] only change from one form [to] another. When a ball [is] dropped, for example, its stored energy [turns] into the energy of motion [as] it falls. When it hits the [ground], some of that energy becomes sound [and] heat. The total amount [stays] the same, even though [the] ball does [not] bounce back as high as before.",
+      "why": [
+        "Modal verb before the base verb 'change'; energy can only change form.",
+        "Pattern 'from one form to another'.",
+        "Passive 'is dropped' after the singular subject 'a ball'.",
+        "Third-person singular verb in the pattern 'turn into' something.",
+        "Conjunction meaning 'while': the change happens during the fall.",
+        "A falling ball hits the ground; a noun is needed after 'the'.",
+        "Conjunction joining the two forms the energy becomes: sound and heat.",
+        "Verb for 'the total amount': it stays the same.",
+        "Article before the noun 'ball', which has already been mentioned.",
+        "'Does not bounce back' explains why some energy seems to be missing."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "advertisement",
+      "topic": "tutoring",
+      "title": "Advertisement on a library notice board",
+      "body": "# Stuck on Calculus?\nHi! I'm Aisha, a fourth-year math major, and I have tutored first-year calculus for two years.\n- One-to-one sessions in the Main Library study rooms\n- $20 per hour, or $70 for four hours booked together\n- Evenings and weekends only\n- Your first 30-minute session is free, so you can see if my style works for you\nText me at 555-0182 to book. Please give at least one day's notice.",
+      "questions": [
+        {
+          "q": "How can a student pay less for tutoring?",
+          "opts": [
+            "By booking four hours at the same time",
+            "By meeting in the Main Library study rooms",
+            "By giving Aisha a day's notice before a session",
+            "By choosing a session at the weekend"
+          ],
+          "skill": "detail",
+          "why": "One hour costs $20, but four hours booked together cost $70 instead of $80. One day's notice is required for every booking and does not lower the price."
+        },
+        {
+          "q": "What does Aisha offer new students?",
+          "opts": [
+            "A short first session at no cost",
+            "A lower hourly rate for the first month",
+            "Lessons on weekday mornings if they ask",
+            "Help with any first-year math course"
+          ],
+          "skill": "detail",
+          "why": "The advertisement says, 'Your first 30-minute session is free.' Sessions are only in the evenings and at weekends, and she mentions only calculus."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "shared housing",
+      "title": "Group chat between three roommates",
+      "body": "Nadia: Hey both, can we sort out chores? The kitchen was a mess again this weekend.\nBen: Sorry, that was me. I had friends over on Saturday.\nNadia: No worries. How about we each take one job for a week and then swap?\nJun: Works for me. I'll do the kitchen this week, since I cook the most anyway.\nBen: Then I'll take the bathroom. Nadia, can you do the bins and recycling?\nNadia: Sure. Recycling goes out on Thursday night, right?\nJun: It's Wednesday now. They changed it last month.\nNadia: Oh, good to know! Thanks.\nBen: Let's swap jobs every Sunday.",
+      "questions": [
+        {
+          "q": "Why did Nadia start the conversation?",
+          "opts": [
+            "To agree on a fair way to share the housework",
+            "To complain that Ben's friends stayed too long",
+            "To ask who had cooked dinner on Saturday",
+            "To remind the others about the recycling day"
+          ],
+          "skill": "purpose",
+          "why": "She opens with 'can we sort out chores?' and suggests that each person takes one job and then swaps. She does not complain about Ben's friends, and it is Jun who mentions the recycling day."
+        },
+        {
+          "q": "What will Jun do this week?",
+          "opts": [
+            "Clean the kitchen",
+            "Clean the bathroom",
+            "Take out the bins",
+            "Cook for everyone"
+          ],
+          "skill": "detail",
+          "why": "Jun says, 'I'll do the kitchen this week, since I cook the most anyway.' Cooking is his reason, not his new job."
+        },
+        {
+          "q": "What did Nadia learn from the chat?",
+          "opts": [
+            "Recycling is now collected on a different day.",
+            "Ben would rather not clean the bathroom.",
+            "The jobs will be swapped every Thursday.",
+            "Jun has already cleaned the kitchen this week."
+          ],
+          "skill": "inference",
+          "why": "Nadia thought recycling went out on Thursday, but Jun tells her, 'It's Wednesday now.' She replies, 'Oh, good to know!' Jobs are swapped on Sunday."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "environmental science",
+      "text": "Noise pollution refers to unwanted or harmful sound in the environment, much of it produced by traffic, aircraft and industry. Unlike chemical pollutants, noise [disappears] the moment its source stops, which may [explain] why its effects were long [ignored]. Prolonged exposure to [loud] sound can damage hearing, but even moderate [levels] have been linked to disturbed sleep [and] raised stress. Wildlife is [affected] as well: some songbirds in [cities] now sing at a higher pitch, [apparently] so that their calls are not [drowned] out by low-frequency traffic noise.",
+      "why": [
+        "Verb for 'noise' contrasting it with chemical pollutants: it vanishes when the source stops.",
+        "Verb after 'may' followed by a 'why' clause: the fact may explain why.",
+        "Passive participle after 'were long'; the effects were not taken seriously.",
+        "Adjective before 'sound' that contrasts with 'moderate' later in the sentence.",
+        "Plural noun after 'moderate' and before 'have been linked': moderate levels of noise.",
+        "Conjunction joining two effects: disturbed sleep and raised stress.",
+        "Passive participle after 'is': wildlife is affected too.",
+        "Plural noun after 'in'; urban birds face traffic noise.",
+        "Adverb that hedges the explanation of why the birds sing higher.",
+        "Phrasal verb 'drown out': a louder sound makes a quieter one impossible to hear."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geography",
+      "title": "The Trouble with Flat Maps",
+      "text": "Every flat map of the world is, in a strict sense, wrong. The surface of a sphere cannot be spread onto a plane without being stretched or torn, as anyone who has tried to flatten a piece of orange peel will appreciate. Cartographers therefore rely on projections, mathematical methods for transferring the globe onto paper, and each projection sacrifices some properties in order to preserve others.\n\nThe Mercator projection, published by Gerardus Mercator in 1569, preserves angles and local shapes. A straight line drawn on it corresponds to a constant compass bearing, which made it invaluable to sailors. The price of this accuracy is a distortion of area that grows more severe toward the poles. Greenland appears roughly as large as Africa, although Africa is in reality about fourteen times bigger.\n\nEqual-area projections make the opposite trade: every region occupies its correct share of the map, but shapes near the edges are visibly squashed or stretched. Other projections seek a compromise. The Robinson projection, for instance, preserves neither area nor angles exactly, but keeps both errors moderate, producing a world map that simply looks right to most viewers. No projection is neutral; choosing one means deciding which distortions matter least for a given purpose.",
+      "questions": [
+        {
+          "q": "Why does the author mention flattening a piece of orange peel?",
+          "opts": [
+            "To help readers picture why a sphere cannot lie flat undistorted",
+            "To describe the method early cartographers used to draw globes",
+            "To suggest that round objects are hard to measure accurately",
+            "To compare the shape of the Earth to that of a common fruit"
+          ],
+          "skill": "function",
+          "why": "The peel is an everyday illustration of the claim that a sphere 'cannot be spread onto a plane without being stretched or torn'. It is not presented as a mapmaking method."
+        },
+        {
+          "q": "The word \"invaluable\" in the passage is closest in meaning to",
+          "opts": [
+            "extremely useful",
+            "rather expensive",
+            "rarely needed",
+            "fairly accurate"
+          ],
+          "skill": "vocabulary",
+          "why": "Because a straight line on the map matches a constant compass bearing, the projection was extremely useful to sailors. Invaluable does not mean 'without value'."
+        },
+        {
+          "q": "What can be inferred about the way the Mercator projection shows land far from the equator?",
+          "opts": [
+            "It makes such land appear larger than it really is.",
+            "It shows such land with badly distorted local shapes.",
+            "It shrinks such land so that the poles look smaller.",
+            "It leaves such land off the map altogether."
+          ],
+          "skill": "inference",
+          "why": "Area distortion 'grows more severe toward the poles', and Greenland, far from the equator, looks as large as an Africa fourteen times its size. Local shapes, however, are preserved."
+        },
+        {
+          "q": "According to the passage, how does the Robinson projection differ from the Mercator projection?",
+          "opts": [
+            "It accepts limited errors in both area and shape.",
+            "It shows the area of every region exactly as it is.",
+            "It keeps every compass bearing as a straight line.",
+            "It was designed above all for the needs of sailors."
+          ],
+          "skill": "relationship",
+          "why": "Mercator preserves angles at the cost of large area errors, whereas Robinson 'preserves neither area nor angles exactly, but keeps both errors moderate'. Exact area belongs to equal-area projections."
+        },
+        {
+          "q": "What does the author imply in the final sentence of the passage?",
+          "opts": [
+            "The right projection depends on what a map will be used for.",
+            "The Robinson projection is the most suitable choice for most maps.",
+            "Mapmakers often choose projections to support political opinions.",
+            "Equal-area projections are gradually replacing all the others."
+          ],
+          "skill": "inference",
+          "why": "Saying that choosing a projection means 'deciding which distortions matter least for a given purpose' implies there is no single best projection; the choice follows from the map's use."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "geology",
+      "text": "Volcanoes do not all have the same shape. Their form depends [mostly] on the kind of lava they [produce]. Thin, runny lava flows [long] distances before it cools, [so] it builds wide, gently sloping shield volcanoes. Thick, sticky lava [cannot] travel far, and it often [traps] gas inside. When the pressure [becomes] too great, the volcano [explodes] and throws out ash and rock. Over time, layers of ash and lava [build] a steep cone [called] a stratovolcano.",
+      "why": [
+        "Adverb before 'on'; 'depends mostly on' means 'depends mainly on'.",
+        "Verb after the subject 'they' (volcanoes); volcanoes produce lava.",
+        "Adjective before 'distances'; runny lava can travel far, so the distances are long.",
+        "Conjunction introducing a result: because the lava travels far, it builds wide volcanoes.",
+        "Modal + 'not' before the base verb 'travel'; sticky lava is the opposite of runny lava, which flows far.",
+        "Singular verb joined by 'and' to 'cannot travel'; sticky lava holds, or traps, gas.",
+        "Verb for 'the pressure' followed by the adjective phrase 'too great'.",
+        "Verb for 'the volcano' joined to 'throws out ash and rock'; trapped gas under pressure causes an explosion.",
+        "Plural verb for 'layers'; layers pile up and build a cone.",
+        "Past participle used to give a name: 'a cone called a stratovolcano'."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "computer science",
+      "text": "An algorithm is a set of clear steps for solving a problem. People [follow] algorithms every day without [thinking] about it. A recipe, [for] example, tells a cook exactly [what] to do and in which [order]. Computers use algorithms [too], but they need instructions that are [much] more precise. A navigation app, for instance, [checks] many possible routes and [chooses] the fastest one in [less] than a second.",
+      "why": [
+        "Plural verb for 'people'; you follow a set of steps.",
+        "Gerund after the preposition 'without'; 'without thinking about it' means automatically.",
+        "Fixed expression 'for example'.",
+        "Question word before 'to do'; a recipe tells you what to do.",
+        "Noun after 'in which'; steps must be done in the right order.",
+        "Adverb at the end of the clause meaning 'also': computers, like people, use algorithms.",
+        "Intensifier before the comparative 'more precise'.",
+        "Singular verb for 'a navigation app' followed by an object; the app looks at, or checks, many routes.",
+        "Second verb joined by 'and'; after checking the routes, the app chooses one.",
+        "Comparative 'less than', describing a very short time."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "instructions",
+      "topic": "international programs",
+      "title": "Instructions on the International Center website",
+      "body": "# How to Join the Conversation Partner Program\n1. Create an account on the International Center website using your university email address. Personal email addresses will not be accepted.\n2. Complete the language profile. List the language you want to practise and the language you can offer.\n3. Choose at least two one-hour time slots per week when you are free.\n4. Submit the form by Friday, September 12.\nWe match partners by the languages and free times they list. You will receive your partner's name by email within ten days of the deadline. If you have not heard from us by September 26, please contact Ana Ferreira at the International Center.",
+      "questions": [
+        {
+          "q": "According to the instructions, how are partners matched?",
+          "opts": [
+            "By the languages and free times that students list",
+            "By the order in which students submit the form",
+            "By the email addresses that students register with",
+            "By the subjects that students study at the university"
+          ],
+          "skill": "detail",
+          "why": "The page says, 'We match partners by the languages and free times they list.' The email address is required for the account but is not used for matching, and the order of submission is not mentioned."
+        },
+        {
+          "q": "A student submitted the form on September 10 but has received no email by September 27. What should the student do?",
+          "opts": [
+            "Get in touch with Ana Ferreira",
+            "Submit a new form with more free times",
+            "Create a second account with a personal email",
+            "Wait a few more days for the partner's name"
+          ],
+          "skill": "inference",
+          "why": "Names should arrive within ten days of the September 12 deadline, and students who have not heard anything by September 26 should contact Ana Ferreira. Personal email addresses are not accepted."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "memo",
+      "topic": "student residence",
+      "title": "Memo to residence advisors",
+      "body": "To: Residence Advisors, North Campus\nFrom: Kwame Asante, Residence Life Coordinator\nRe: Change to Thursday's monthly meeting\n\nOur monthly meeting this Thursday will not take place in the Elm Hall lounge as planned. The lounge floor is being replaced, and the work will not be finished until next week. Instead, we will meet in Seminar Room B on the ground floor of the Student Services Building.\nThe time has also changed. We will start at 6:30 p.m. rather than 6:00, because the room is booked by another group until 6:15.\nDinner will still be provided, so please tell me about any food allergies by Tuesday noon. If you have a desk shift at 6:30, find someone to cover the first hour or let me know, and I will share the notes with you afterwards.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the memo?",
+          "opts": [
+            "To announce a new location and time for a regular meeting",
+            "To ask advisors to help replace the floor of a lounge",
+            "To invite advisors to a dinner after the monthly meeting",
+            "To explain new rules about desk shifts in the residence"
+          ],
+          "skill": "purpose",
+          "why": "The memo explains that Thursday's meeting has moved from the Elm Hall lounge to Seminar Room B and will start at 6:30 instead of 6:00. Dinner and desk shifts are only secondary details."
+        },
+        {
+          "q": "Why will the meeting begin later than planned?",
+          "opts": [
+            "Someone else is using the room until shortly before.",
+            "Work on the lounge floor continues until six o'clock.",
+            "The food for the meeting cannot be delivered earlier.",
+            "Several advisors have desk shifts that end at six."
+          ],
+          "skill": "detail",
+          "why": "The memo says the start time moved 'because the room is booked by another group until 6:15'. The floor work affects the place, not the time."
+        },
+        {
+          "q": "What should an advisor who is working at the desk at 6:30 on Thursday do?",
+          "opts": [
+            "Arrange a replacement or inform Kwame Asante",
+            "Go to the Elm Hall lounge after the shift ends",
+            "Send a list of food allergies before Thursday",
+            "Ask another advisor to take notes at the meeting"
+          ],
+          "skill": "detail",
+          "why": "Advisors with a 6:30 shift should 'find someone to cover the first hour or let me know'. The coordinator, not another advisor, will share the notes, and the allergy deadline applies to everyone."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "archaeology",
+      "title": "Pottery as a Record of the Past",
+      "text": "Pottery is one of the most common finds at archaeological sites. Clay pots break easily, but the broken pieces, called sherds, are almost impossible to destroy. They do not rot like wood or cloth, and they had little value once broken, so people simply threw them away. As a result, ancient sites may contain enormous numbers of them.\n\nBecause pottery styles changed over time, sherds can help archaeologists date the layers of soil in which they are found. If a style of decoration is known to have been popular during a particular period, a layer containing it probably formed during or after that period. Pottery can also reveal contact between communities. When chemical tests show that a pot was made from clay found only in a distant region, archaeologists can conclude that it was traded or carried there.\n\nFinally, pots sometimes preserve traces of what they once held. Tiny amounts of fat, wax or plant oil can soak into clay that has no glaze and survive for thousands of years. By analysing these remains, scientists have found evidence of dairy products and beeswax in very early pots, which tells us directly what some ancient communities used and ate.",
+      "questions": [
+        {
+          "q": "According to the passage, why are sherds found in such large numbers at ancient sites?",
+          "opts": [
+            "They last a very long time and were usually thrown away.",
+            "Ancient people buried them in special places for safety.",
+            "Clay pots were made more often than any other kind of object.",
+            "Clay pots were rarely broken while people were using them."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says sherds 'are almost impossible to destroy' and that people 'simply threw them away' because they had little value. The passage does not compare pots with other objects."
+        },
+        {
+          "q": "The word \"rot\" in the passage is closest in meaning to",
+          "opts": [
+            "decay",
+            "burn",
+            "shrink",
+            "melt"
+          ],
+          "skill": "vocabulary",
+          "why": "Wood and cloth slowly break down, or decay, in the ground, while sherds survive. 'Rot' means to decay naturally."
+        },
+        {
+          "q": "What can be inferred about a soil layer that contains sherds with a newly invented style of decoration?",
+          "opts": [
+            "It cannot be older than the time when that style first appeared.",
+            "It must have formed before the style became popular in the area.",
+            "It shows that the pots in it were brought from a distant region.",
+            "It is probably the deepest and oldest layer at the archaeological site."
+          ],
+          "skill": "inference",
+          "why": "A layer containing a style 'probably formed during or after' the period when the style was popular, so it cannot be earlier than the style itself. Distant origins are shown by chemical tests, not by decoration."
+        },
+        {
+          "q": "Why does the author mention chemical tests on clay?",
+          "opts": [
+            "To show how pottery can reveal links between distant groups",
+            "To explain how archaeologists find the age of a soil layer",
+            "To argue that most ancient pots were made in a single region",
+            "To describe how traces of food are removed from old pots"
+          ],
+          "skill": "function",
+          "why": "The tests show that a pot was made from clay found far away, which means it 'was traded or carried there'. This supports the point that pottery can 'reveal contact between communities'."
+        },
+        {
+          "q": "According to paragraph 3, how have scientists learned what some early communities ate?",
+          "opts": [
+            "By studying substances that soaked into the clay of pots",
+            "By comparing the glaze on pots from different regions",
+            "By counting the number of sherds found in each layer",
+            "By examining food that was sealed inside complete pots"
+          ],
+          "skill": "detail",
+          "why": "Fat, wax and plant oil 'soak into clay that has no glaze', and analysing these remains has revealed dairy products and beeswax. The food itself did not survive; only traces in the clay did."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "technology",
+      "title": "Electronic Paper",
+      "text": "Most screens on phones and laptops produce their own light. The e-ink displays used in many e-readers work differently. Like printed paper, they reflect the light that falls on them.\n\nAn e-ink screen contains millions of tiny capsules, each about as wide as a human hair. Inside every capsule, white particles with a positive charge and black particles with a negative charge float in a clear liquid. When an electric charge is applied to the top of a capsule, the particles with the opposite charge are pulled toward the surface. If the white particles rise, the reader sees white at that point; if the black ones rise, the point looks black.\n\nThe greatest advantage of this design is low energy use. Once the particles are in place, they stay there without any further power, so the screen uses electricity only when the image changes. A reader can therefore turn hundreds of pages on a single battery charge. In addition, because the screen reflects light, it is easy to read in bright sunlight, where ordinary screens often look pale.\n\nThe technology has limits, however. Moving the particles takes time, so the screen cannot change quickly enough to show smooth video. Most e-ink displays also show only black, white and shades of gray, although color versions now exist.",
+      "questions": [
+        {
+          "q": "According to the passage, how is an e-ink display different from most phone screens?",
+          "opts": [
+            "It reflects light instead of producing its own.",
+            "It contains fewer capsules than a phone screen.",
+            "It is made from a thin sheet of printed paper.",
+            "It uses a clear liquid to make light brighter."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 1 says most screens 'produce their own light', while e-ink displays, like paper, 'reflect the light that falls on them'. The display is only compared to paper; it is not made of it."
+        },
+        {
+          "q": "What causes a point on an e-ink screen to look black?",
+          "opts": [
+            "A charge pulls the dark particles up to the surface.",
+            "The capsule fills completely with a dark liquid.",
+            "The white particles lose their positive charge.",
+            "The light behind the capsule is switched off."
+          ],
+          "skill": "relationship",
+          "why": "A charge on top of a capsule pulls up the particles with the opposite charge, and 'if the black ones rise, the point looks black'. The liquid is clear, and the screen has no light behind it."
+        },
+        {
+          "q": "The word \"further\" in the passage is closest in meaning to",
+          "opts": [
+            "additional",
+            "distant",
+            "stronger",
+            "earlier"
+          ],
+          "skill": "vocabulary",
+          "why": "Once the particles are in place, they stay there without any more, or additional, power. 'Further' here means extra, not far away."
+        },
+        {
+          "q": "What can be inferred about an e-reader that shows the same page for an hour?",
+          "opts": [
+            "It uses almost no electricity during that time.",
+            "Its particles slowly return to their first position.",
+            "Its screen becomes harder to read in bright light.",
+            "It must be recharged before the page can be turned."
+          ],
+          "skill": "inference",
+          "why": "The screen 'uses electricity only when the image changes', so a page that stays the same for an hour uses almost no power. The particles stay in place, and bright light makes the screen easier to read."
+        },
+        {
+          "q": "According to the passage, why are e-ink screens poor at showing video?",
+          "opts": [
+            "The particles cannot move into place quickly enough.",
+            "Video needs colors that the capsules cannot produce.",
+            "Showing moving images would empty the battery at once.",
+            "The capsules are too large to show small moving details."
+          ],
+          "skill": "detail",
+          "why": "Paragraph 4 says, 'Moving the particles takes time, so the screen cannot change quickly enough to show smooth video.' Color is mentioned as a separate limit, and color versions do exist."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "history",
+      "text": "Lighthouses have helped sailors for thousands of years. They are tall towers [built] on coasts and [islands]. At night, a bright [light] at the top [warns] ships that rocks are [near]. In the past, a keeper [lived] in or near the lighthouse and [kept] the lamp burning. Each lighthouse [has] its own pattern of flashes, [so] sailors can tell [which] one they see. Today, most lighthouses work automatically.",
+      "why": [
+        "Past participle after 'towers'; towers are built in a place.",
+        "Plural noun joined by 'and' to 'coasts'; lighthouses stand on coasts and on islands surrounded by sea.",
+        "Noun after 'a bright'; a lighthouse shines a light.",
+        "Singular verb for 'a bright light' followed by 'ships that...'; the light tells ships about danger.",
+        "Adjective after 'are'; the danger is that rocks are close, or near.",
+        "Past-tense verb for 'a keeper' with 'in the past'; keepers lived in or near the tower.",
+        "Second past-tense verb joined by 'and'; 'keep something burning' is the pattern.",
+        "Singular present verb for 'each lighthouse', followed by 'its own'.",
+        "Conjunction introducing a result: because each pattern is different, sailors can identify the lighthouse.",
+        "Question word before 'one'; sailors can tell which lighthouse they are looking at."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "notice",
+      "topic": "sports equipment",
+      "title": "Notice at the recreation center equipment counter",
+      "body": "# Equipment Loans: Late Fees\nBalls, rackets and yoga mats must be returned by 9 p.m. on the day you borrow them.\n- Late returns: $2 per item for each day late\n- Lost or damaged items: you pay the full cost of a new one\nFees are added to your student account. You cannot borrow any equipment while you have unpaid fees.\nPlease return all items to this counter.",
+      "questions": [
+        {
+          "q": "A student returns one racket two days late. What will happen?",
+          "opts": [
+            "Four dollars will be added to the student's account.",
+            "The student will have to pay for a new racket.",
+            "The student will have to pay two dollars in cash.",
+            "Nothing, because the racket is not damaged."
+          ],
+          "skill": "detail",
+          "why": "Late returns cost two dollars per item for each day late, so two days cost four dollars, and fees are added to the student account. The full cost of a new item is charged only for lost or damaged equipment."
+        },
+        {
+          "q": "Why might a student not be allowed to borrow a yoga mat?",
+          "opts": [
+            "The student has not paid an earlier fee.",
+            "The student wants to keep it for two days.",
+            "The student arrives at the counter after 8 p.m.",
+            "The student has borrowed a ball on the same day."
+          ],
+          "skill": "inference",
+          "why": "The notice says, 'You cannot borrow any equipment while you have unpaid fees.' Nothing limits borrowing in the evening or borrowing more than one item."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "student clubs",
+      "title": "Subject: This week's meeting has moved",
+      "body": "From: Priya Nair\nTo: Hiking Club members\n\nHi everyone,\n\nOur club meeting this week is moving from Tuesday to Wednesday, because Room 112 is being used for an exam on Tuesday. We will meet at the same time, 5 p.m., in Room 108, just down the hall.\n\nWe are going to plan the spring trip to Lake Tamsin, so please bring your ideas for trails. Snacks will be provided.\n\nSee you then!\nPriya",
+      "questions": [
+        {
+          "q": "Why did Priya send this email?",
+          "opts": [
+            "To give members a new day and room for the meeting",
+            "To invite members to a hiking trip this Wednesday",
+            "To tell members that the club will stop meeting",
+            "To ask members to help with an exam on Tuesday"
+          ],
+          "skill": "purpose",
+          "why": "The email says the meeting is moving from Tuesday to Wednesday and from Room 112 to Room 108. The trip will only be planned at the meeting; it is not happening on Wednesday."
+        },
+        {
+          "q": "Why was the meeting changed?",
+          "opts": [
+            "Its usual room is needed for a test.",
+            "Many members are busy on Tuesdays.",
+            "Room 108 has more space for snacks.",
+            "The trip leader is free only on Wednesday."
+          ],
+          "skill": "detail",
+          "why": "Priya writes that 'Room 112 is being used for an exam on Tuesday'. No other reason is given."
+        },
+        {
+          "q": "What does Priya ask members to bring?",
+          "opts": [
+            "Suggestions for places to walk",
+            "Food to share with the group",
+            "Money for the spring trip",
+            "Maps of Lake Tamsin"
+          ],
+          "skill": "detail",
+          "why": "She asks members to 'bring your ideas for trails', which are suggestions for places to walk. Snacks will be provided by the club."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "art history",
+      "text": "The earliest known paintings were made on the walls of caves tens of thousands of years ago. Prehistoric artists [relied] on a small range of natural [pigments]. Red and yellow tones [came] mainly from ochre, an earth [rich] in iron oxide, [while] black was usually produced from charcoal or [certain] minerals. These materials were [ground] into powder and probably [mixed] with water or animal fat. Because mineral pigments do not easily [fade], many images have [survived] in remarkably good condition.",
+      "why": [
+        "Past-tense verb followed by 'on'; 'rely on' means depend on.",
+        "Plural noun after 'natural'; coloring materials are called pigments, as the later sentences confirm.",
+        "Past-tense verb followed by 'from'; colors came from a source.",
+        "Adjective followed by 'in'; ochre is an earth that contains a lot of, or is rich in, iron oxide.",
+        "Conjunction contrasting two facts: red and yellow came from ochre, whereas black came from something else.",
+        "Adjective before 'minerals'; only some particular minerals were used.",
+        "Past participle after 'were'; materials are ground (crushed) into powder.",
+        "Past participle after 'probably', joined by 'with'; powder was mixed with a liquid to make paint.",
+        "Base verb after 'do not easily'; colors that last do not fade.",
+        "Past participle after 'have'; the images still exist today."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "climate and weather",
+      "title": "Rhythms of the Ice Ages",
+      "text": "For most of the last two and a half million years, Earth has alternated between long glacial periods, when vast ice sheets covered much of North America and northern Europe, and shorter, warmer interglacial periods like the present one. During the coldest phases, sea level fell by more than a hundred meters, because so much water was locked up in ice on land.\n\nThe timing of these cycles is linked to slow, regular changes in the shape of Earth's orbit and the tilt of its axis. They are known as Milankovitch cycles, after the Serbian scientist who calculated them. These changes barely affect the total amount of sunlight Earth receives in a year. Instead, they alter how that sunlight is distributed between the seasons and between northern and southern latitudes. When northern summers are relatively cool, some of the winter snow survives until the following winter, and ice sheets can gradually build up.\n\nOrbital changes alone, however, are too weak to explain the size of the temperature swings, so scientists believe that feedbacks amplify them. Expanding ice reflects more sunlight back into space, which cools the planet further. Colder oceans also absorb more carbon dioxide, reducing the greenhouse effect. Air bubbles trapped in Antarctic ice reveal that carbon dioxide levels were consistently lower during glacial periods, which supports this explanation.",
+      "questions": [
+        {
+          "q": "According to the passage, why was sea level much lower during glacial periods?",
+          "opts": [
+            "A large amount of water was stored as ice on the continents.",
+            "Colder ocean water took up less space than warm water did.",
+            "Less rain fell over the oceans while the ice sheets were growing.",
+            "Ice sheets pushed the land upward along the northern coastlines."
+          ],
+          "skill": "relationship",
+          "why": "Paragraph 1 explains that sea level fell 'because so much water was locked up in ice on land'. The other causes are not mentioned."
+        },
+        {
+          "q": "According to the passage, how do Milankovitch cycles influence climate?",
+          "opts": [
+            "They change where and when sunlight arrives, not its yearly total.",
+            "They greatly increase the amount of sunlight Earth receives each year.",
+            "They cause the oceans to release large amounts of carbon dioxide.",
+            "They make winters in the north much colder and far snowier."
+          ],
+          "skill": "detail",
+          "why": "The changes 'barely affect the total amount of sunlight' but alter 'how that sunlight is distributed between the seasons' and latitudes. The passage stresses cool summers, not colder winters."
+        },
+        {
+          "q": "What can be inferred about periods when northern summers were relatively warm?",
+          "opts": [
+            "Ice sheets were less likely to grow from one year to the next.",
+            "Snowfall in the north was heavier than in other periods.",
+            "Earth received more sunlight in total than in glacial periods.",
+            "Carbon dioxide levels were lower than during glacial periods."
+          ],
+          "skill": "inference",
+          "why": "Ice sheets build up when cool summers let winter snow survive. Warm summers would melt that snow, so the ice would not grow. The total sunlight barely changes, and carbon dioxide was lower in glacial, not warm, periods."
+        },
+        {
+          "q": "The word \"amplify\" in the passage is closest in meaning to",
+          "opts": [
+            "strengthen",
+            "reverse",
+            "delay",
+            "measure"
+          ],
+          "skill": "vocabulary",
+          "why": "Orbital changes are 'too weak' on their own, so feedbacks must make their effect larger, or strengthen it. Reflecting ice and lower carbon dioxide both add to the cooling."
+        },
+        {
+          "q": "Why does the author mention air bubbles trapped in Antarctic ice?",
+          "opts": [
+            "To give evidence that carbon dioxide helped drive the cycles",
+            "To explain how ice sheets reflect sunlight back into space",
+            "To show that Antarctica was free of ice in warm periods",
+            "To suggest that scientists cannot measure ancient climates"
+          ],
+          "skill": "function",
+          "why": "The bubbles show that carbon dioxide 'was consistently lower during glacial periods', which 'supports this explanation' that lower carbon dioxide amplified the cooling."
+        }
+      ]
+    }
+  ]
+}

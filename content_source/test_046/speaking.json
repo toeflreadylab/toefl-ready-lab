@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking part in a pottery class at a community arts center. Listen to the teacher and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Wet your hands before you start.",
+      "Press the clay firmly onto the wheel.",
+      "Keep your elbows tucked in against your knees for balance.",
+      "If the clay starts to wobble, slow the wheel down a little.",
+      "Push your thumbs into the center gently, so the base doesn't get too thin.",
+      "The walls should rise evenly, which means keeping the same pressure on both sides.",
+      "Once you're happy with the shape, leave it to dry overnight, and we'll trim the bottom next week before it's fired."
+    ]
+  },
+  "interview": {
+    "topic": "The future of cities",
+    "voice": "us_m1",
+    "intro": "Thanks for taking part in our project on urban life. I'm going to ask you some questions about cities, how they work now and how they might change. There are no right or wrong answers, so just tell me what you think.",
+    "questions": [
+      {
+        "q": "To start with, could you describe the place where you live now? Is it a big city, a small town, or somewhere in between?",
+        "function": "personal experience",
+        "model": "I live in a medium-sized city, about an hour from the capital. It's big enough to have a university, a few shopping centers and a good bus network, but it doesn't feel crowded like a really big city. My neighborhood is mostly apartment buildings, with a park and a market nearby. I like it because I can walk to most places I need. The main problem is traffic in the morning, when everyone is driving to work at the same time. Overall, though, it's a comfortable place to live.",
+        "stronger": "I live in what I'd call a mid-sized city, roughly an hour's drive from the capital. It's large enough to have a university and decent public transport, but it hasn't lost its small-town feel. People still greet each other at the local market, for instance. My neighborhood is fairly dense, mostly apartment blocks built in the eighties, with a long park running along the river. What I appreciate most is that nearly everything I need is within walking distance. The downside is rush hour, when the main roads grind to a halt. So it's not perfect, but on balance I wouldn't trade it for somewhere bigger.",
+        "tips": [
+          "Start with a direct answer to the size question, then add two or three details.",
+          "Mention one thing you like and one problem to give the answer shape.",
+          "Use descriptive phrases such as 'within walking distance' or 'fairly dense'."
+        ]
+      },
+      {
+        "q": "If you could choose, would you rather live in the center of a big city or on its outskirts? What makes that option more appealing to you?",
+        "function": "preference",
+        "model": "I would rather live in the center of a big city. The main reason is convenience. Everything is close, so I could walk to university, cafés and cinemas instead of spending hours on the bus. I also like the energy of busy streets, with people around in the evening. Of course, apartments in the center are smaller and more expensive, but I think it's worth it while I'm young. Maybe when I'm older and have a family, I'll want a quieter place with a garden on the outskirts.",
+        "stronger": "For me, it would have to be the center, at least for this stage of my life. Commuting is the thing I'd most like to avoid. A friend of mine lives on the edge of the city and spends nearly two hours a day on trains, which seems like a huge waste of time. In the center, I could walk or cycle almost everywhere and actually use the evenings for something. I'm also drawn to the mix of people and things going on, like small concerts or a new restaurant opening. I realize I'd be paying more for less space, but that's a trade-off I'd happily make for now.",
+        "tips": [
+          "Choose one option clearly in the first sentence.",
+          "Support your choice with a concrete example, such as a friend's long commute.",
+          "Acknowledge one disadvantage of your choice to sound balanced."
+        ]
+      },
+      {
+        "q": "Many cities are trying to reduce the number of cars in their centers, for example by charging drivers or closing streets. Is that a sensible approach, in your view?",
+        "function": "opinion",
+        "model": "Overall, I think it's a good idea, but it has to be done carefully. Fewer cars mean cleaner air, less noise and safer streets for children and cyclists. I visited a city where the main square was closed to traffic, and it was full of people sitting outside and enjoying themselves. However, before cities charge drivers, they need good public transport. Otherwise, people who live far away or who can't afford the charge will suffer. So I support the idea, as long as there are real alternatives to driving.",
+        "stronger": "I'm broadly in favor, although the way it's done matters a great deal. The benefits are hard to argue with: cleaner air, quieter streets, and public space that people can actually use. When a street near my old school was closed to traffic, it turned into a place where families stopped and talked, whereas before it had just been a noisy shortcut. That said, charging drivers can be unfair if public transport isn't up to the job. Someone working a night shift on the other side of town shouldn't be penalized for having no other option. So I'd say restrict cars, but invest in buses and cycle lanes first.",
+        "tips": [
+          "Give a clear position, then add the condition under which you support it.",
+          "Use one example of a place where cars were restricted.",
+          "Mention who might be harmed by the policy to show you have thought about both sides."
+        ]
+      },
+      {
+        "q": "Some people predict that, because of remote work, cities will become less important in the future. How likely do you think that is, and why?",
+        "function": "prediction",
+        "model": "I don't think it's very likely. It's true that remote work has become more common, and some people have moved to smaller towns because they no longer need to go to the office every day. But cities offer much more than offices. They have universities, hospitals, entertainment and the chance to meet many different people. Young people especially want that kind of life. I think cities will change instead of becoming less important. For example, some office buildings might become apartments. But people will still want to live in cities.",
+        "stronger": "I'd be surprised if cities lost much of their importance. Remote work has certainly loosened the link between where people live and where they work, and some have swapped expensive apartments for cheaper towns. But I think that view treats cities as nothing more than places to work. People are drawn to them for universities, specialist hospitals, culture, and simply the chance of meeting people unlike themselves. What I expect instead is that cities will adapt. Empty office towers might be converted into housing, which could even ease the shortage in some centers. So rather than declining, cities will probably become places people choose to live in, not just commute to.",
+        "tips": [
+          "Say how likely you think the prediction is in your first sentence.",
+          "Accept the part of the claim that is true before explaining why you disagree.",
+          "Describe how cities might change instead of only saying they will survive."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "economics",
+      "text": "Price elasticity of demand measures how strongly the quantity people buy responds to a change in price. When a good has many close [substitutes], even a small price [rise] can send buyers [elsewhere], so demand is [described] as elastic. Salt, by [contrast], has few substitutes and [takes] up only a tiny share of a household [budget]; people buy [roughly] the same amount whatever it [costs]. Knowing [which] kind of good they sell tells firms whether a price increase is likely to raise or lower their total revenue.",
+      "why": [
+        "Plural noun after 'many close': other goods that buyers can switch to.",
+        "Noun after 'a small price'; an increase in price is what drives buyers away.",
+        "Adverb of place after 'send buyers': they go to other sellers or products.",
+        "Passive 'is described as', the usual way of introducing a technical label.",
+        "Fixed expression 'by contrast', marking salt as the opposite case.",
+        "Third-person singular verb in the phrasal verb 'take up a share'.",
+        "'A household budget' is the money a family has to spend.",
+        "Adverb before 'the same amount', meaning approximately.",
+        "Verb after 'whatever it': the price of salt, whatever it costs.",
+        "Interrogative word before 'kind of good', introducing an embedded question."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "philosophy",
+      "text": "The trolley problem is a thought experiment about whether it can be right to harm one person in order to save several others. A runaway trolley will [kill] five workers unless a bystander pulls a [lever] that diverts it onto a side track [where] only one person stands. Most people [judge] that pulling the lever is [permissible]. Yet when the only way to [stop] the trolley is to push a [large] stranger off a bridge [into] its path, far [fewer] agree, even though the [numbers] involved are identical.",
+      "why": [
+        "Verb after 'will': the trolley would cause the deaths of the five workers.",
+        "Noun after 'pulls a': the handle that switches the track.",
+        "Relative adverb after 'a side track', introducing the place where one person stands.",
+        "Verb followed by a that-clause expressing a moral opinion.",
+        "Adjective meaning morally allowed; long word whose first half 'permi' is a strong clue.",
+        "Verb after 'the only way to': the aim is to halt the trolley.",
+        "Adjective before 'stranger'; the person's size is what would block the trolley.",
+        "Preposition of movement before 'its path'.",
+        "Comparative after 'far', contrasting with 'most people' in the previous sentence.",
+        "Plural noun: five lives against one in both cases, so the figures are the same."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "receipt",
+      "topic": "online shopping",
+      "title": "Order confirmation from an online furniture shop",
+      "body": "# Larkfield Home Supply: Order 48213 Confirmed\nThank you, Ifeoma. Your order was placed on October 14.\nItem | Qty | Price\nFolding study desk | 1 | $89.00\nDesk lamp (warm white) | 1 | $24.50\nStandard delivery | 1 | $0.00\nOrder total | | $113.50\n**Delivery:** Your desk ships from our warehouse and should arrive in 3-5 working days. The lamp is on back order and will be sent separately when it is back in stock. Your card is charged for each item only when that item ships.\n**A signature is required.** If no one is home, the driver will leave a card, and the parcel can be collected from our Elm Street depot from 2 p.m. the following day.",
+      "questions": [
+        {
+          "q": "What can be inferred about the money taken from Ifeoma's card when the desk is sent?",
+          "opts": [
+            "It will be less than the order total shown.",
+            "It will include a fee for standard delivery.",
+            "It will cover both of the items she ordered.",
+            "It will be returned if the lamp is never found."
+          ],
+          "skill": "inference",
+          "why": "Each item is charged 'only when that item ships', and the lamp is on back order, so only the desk's price is taken at first. Delivery costs nothing, and the lamp is not described as lost."
+        },
+        {
+          "q": "Ifeoma is out at class when the driver tries to deliver the desk. When is the earliest she can get it?",
+          "opts": [
+            "In the afternoon of the next day",
+            "As soon as the driver has left a card",
+            "When the lamp is available to be sent",
+            "Three to five working days afterward"
+          ],
+          "skill": "detail",
+          "why": "A missed parcel 'can be collected from our Elm Street depot from 2 p.m. the following day'. The three to five days describe the original delivery time, not the wait after a missed delivery."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "cafe",
+      "title": "Menu board at a cafe near campus",
+      "body": "# Juniper Corner Cafe: Autumn Specials\nItem | Price | Offer\nSpiced pumpkin soup with bread | $7.50 | $6.00 before 11:30 a.m.\nHalloumi and roasted pepper wrap | $9.00 | -\nOat-milk chai latte | $5.25 | Free refill with any wrap\nApple crumble slice | $4.00 | Half price after 4 p.m.\n- **Study Pass:** Buy any drink and stay in the upstairs room until closing. Laptops are welcome, but please leave the window tables for diners between 12 and 2.\n- **Loyalty card:** One stamp for every item over $5. Ten stamps earn a free lunch item. No stamps on discounted items.\n- Our soup is made fresh each morning, so once it's gone, it's gone.",
+      "questions": [
+        {
+          "q": "A customer orders the soup at ten in the morning. Why will the loyalty card not be stamped?",
+          "opts": [
+            "The soup is being sold at a reduced price at that time.",
+            "The soup costs less than five dollars before eleven thirty.",
+            "Stamps are only given for drinks bought with a Study Pass.",
+            "Stamps are only given for lunch items ordered after noon."
+          ],
+          "skill": "inference",
+          "why": "Before 11:30 the soup is on offer at six dollars, and there are 'no stamps on discounted items'. Six dollars is still more than five, so the price limit is not the reason."
+        },
+        {
+          "q": "What does the cafe ask of customers who are studying with laptops?",
+          "opts": [
+            "To avoid certain seats during the busiest part of the day",
+            "To buy a drink every hour they stay in the upstairs room",
+            "To work only in the upstairs room after four o'clock",
+            "To leave the cafe before the lunchtime rush at noon"
+          ],
+          "skill": "detail",
+          "why": "Laptop users are asked to 'leave the window tables for diners between 12 and 2'. One drink is enough to stay until closing, and nobody is asked to leave."
+        },
+        {
+          "q": "What does the last line of the menu suggest?",
+          "opts": [
+            "Customers who come late in the day may find there is no soup left.",
+            "The cafe offers a different soup each morning of the autumn season.",
+            "Soup that is not sold in the morning is offered at half price later.",
+            "The soup has to be ordered in advance by customers who want it."
+          ],
+          "skill": "inference",
+          "why": "The soup is made once each morning and not replaced, so when it sells out, there is none for later customers. The half-price offer after four applies to the crumble, not the soup."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "physics",
+      "title": "The Trouble with a Tidy Explanation",
+      "text": "Ask why an airplane stays in the air and you may well hear a tidy answer. Because the top of a wing is curved, air flowing over it must travel farther than air flowing beneath; since the two streams supposedly meet again at the back edge, the upper stream must move faster, and faster air exerts lower pressure. The wing is therefore pushed upward.\n\nThe account is appealing, but its central assumption is false. Nothing obliges the two streams to reunite, and wind-tunnel measurements show that air passing over the top in fact reaches the back edge well before air passing underneath. Nor can the theory explain how aircraft manage to fly upside down, or how the flat wings of a paper plane produce any lift at all.\n\nA sounder explanation starts from the observation that a wing, tilted slightly against the oncoming air, turns the flow. Air leaving the wing is directed downward, and, by Newton's third law, the wing is pushed upward in return. The pressure difference is genuine, since faster flow over the top does coincide with lower pressure there, but it belongs to this same process of turning the air; it is not the result of equal journey times. Lift, in short, depends at least as much on how a wing meets the air as on its shape.",
+      "questions": [
+        {
+          "q": "Why does the author call the explanation in the first paragraph \"tidy\"?",
+          "opts": [
+            "To hint that its neatness is more impressive than its accuracy",
+            "To praise it as the clearest account that engineers have produced",
+            "To suggest that it describes the shape of a wing very precisely",
+            "To indicate that it has been simplified from a longer scientific theory"
+          ],
+          "skill": "function",
+          "why": "The next paragraph says that the account is 'appealing, but its central assumption is false', so 'tidy' points to an attractive simplicity that hides an error. The author does not praise it or say it was shortened from another theory."
+        },
+        {
+          "q": "According to the second paragraph, what do wind-tunnel measurements show?",
+          "opts": [
+            "The air above the wing gets to the rear first.",
+            "The two streams of air meet at exactly the same time.",
+            "The air below the wing moves faster than the air above.",
+            "The upper surface of a wing is longer than people assume."
+          ],
+          "skill": "detail",
+          "why": "Measurements show that air over the top 'reaches the back edge well before air passing underneath'. This contradicts the claim that the streams meet at the same moment."
+        },
+        {
+          "q": "The word \"obliges\" in the passage is closest in meaning to",
+          "opts": [
+            "forces",
+            "allows",
+            "helps",
+            "expects"
+          ],
+          "skill": "vocabulary",
+          "why": "'Nothing obliges the two streams to reunite' means that nothing forces or requires them to meet again. 'Allows' would wrongly suggest that the streams are prevented from meeting."
+        },
+        {
+          "q": "What can be inferred about a plane flying upside down, according to the explanation in the third paragraph?",
+          "opts": [
+            "Its wings must still be angled so that they push air downward.",
+            "Its wings must be curved on both the upper and lower surfaces.",
+            "It must fly faster so that the two air streams meet at the back.",
+            "It depends on its engines alone, because its wings give no lift."
+          ],
+          "skill": "inference",
+          "why": "If lift comes from a wing turning the flow downward, an inverted wing can still produce lift as long as it is tilted to deflect air down. Nothing in the passage says that such a plane relies only on engines or needs a special wing shape."
+        },
+        {
+          "q": "How does the author treat the pressure difference above and below a wing?",
+          "opts": [
+            "As a real effect that the popular account explains wrongly",
+            "As a myth that measurements in wind tunnels have disproved",
+            "As the true cause of lift, unlike the turning of the air",
+            "As a minor effect that appears only on paper plane wings"
+          ],
+          "skill": "relationship",
+          "why": "The author says the pressure difference 'is genuine' but belongs to the process of turning the air and 'is not the result of equal journey times'. It is accepted as real, so calling it a myth is wrong."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "environmental science",
+      "title": "Looking Before Building",
+      "text": "In many countries, a large dam, highway or mine cannot be approved until its likely effects have been examined in a formal environmental impact assessment. The process usually begins with scoping, in which the issues worth studying are identified, and moves on to predictions of how air, water, wildlife and nearby communities would be affected. Alternatives, including the option of not building at all, are compared, and the public is invited to comment on a draft report.\n\nSupporters argue that the real value of the exercise lies less in the final document than in the way it shapes decisions early on. Developers who know that their plans will be scrutinized tend to redesign them in advance, moving a road away from a wetland, for instance, rather than defending the original route later.\n\nCritics raise several concerns. The assessment is often commissioned and paid for by the developer, which casts doubt on how impartial its findings can be. Predictions are rarely checked once a project has been completed, so agencies learn little about whether their forecasts were accurate. And in many systems the law requires only that harmful effects be identified and considered, not that the least damaging option be chosen.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what is one step in an environmental impact assessment?",
+          "opts": [
+            "Weighing the project against other choices, including not going ahead",
+            "Asking local residents to vote on whether the project should be approved",
+            "Measuring the actual effects of a project after it has been completed",
+            "Choosing which developer will be given permission to build the project"
+          ],
+          "skill": "detail",
+          "why": "'Alternatives, including the option of not building at all, are compared.' The public is invited to comment, not to vote, and checking results after completion is something the critics say rarely happens."
+        },
+        {
+          "q": "Why does the author mention moving a road away from a wetland?",
+          "opts": [
+            "To show how the prospect of review can lead to changes before submission",
+            "To give an example of a forecast that turned out to be badly mistaken",
+            "To illustrate the kind of project that is usually exempt from assessment",
+            "To show that developers often refuse to change their original plans"
+          ],
+          "skill": "function",
+          "why": "The example follows the claim that developers who expect scrutiny 'tend to redesign them in advance'. It illustrates the supporters' point that the assessment shapes decisions early on."
+        },
+        {
+          "q": "The word \"scrutinized\" in the passage is closest in meaning to",
+          "opts": [
+            "examined closely",
+            "approved quickly",
+            "criticized publicly",
+            "delayed repeatedly"
+          ],
+          "skill": "vocabulary",
+          "why": "Developers redesign their plans because they know the plans will be inspected in detail. 'Criticized publicly' goes beyond the meaning; scrutiny may or may not lead to criticism."
+        },
+        {
+          "q": "Why might the impartiality of an assessment's findings be doubted?",
+          "opts": [
+            "Those who fund the report have a stake in seeing the project approved.",
+            "The public is given too little time to comment on the draft report.",
+            "Agencies rarely have the expertise needed to understand the forecasts.",
+            "The scoping stage leaves out the issues that matter to local people."
+          ],
+          "skill": "inference",
+          "why": "The assessment is 'commissioned and paid for by the developer', who wants the project to go ahead, so its conclusions may lean in the developer's favor. Comment periods and agency expertise are not discussed."
+        },
+        {
+          "q": "What does the final sentence of the passage imply?",
+          "opts": [
+            "A project may go ahead even if its assessment reveals serious harm.",
+            "Developers must always choose the option with the fewest effects.",
+            "Harmful effects are often left out of the assessment altogether.",
+            "The law in most countries forbids projects that damage wetlands."
+          ],
+          "skill": "inference",
+          "why": "The law requires only that harmful effects be 'identified and considered', not avoided, so an approved project can still be damaging. The sentence explicitly denies that the least damaging option must be chosen."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "geography",
+      "alt": { "2": ["more"] },
+      "text": "The Amazon basin is the largest river drainage area on Earth. It [covers] much of northern South America, and [most] of it lies [within] Brazil. More than a thousand [smaller] rivers flow [into] the Amazon, which [carries] more water to the [sea] than any other river in the world. The basin is [also] home to the largest tropical [rainforest] on the planet, where an enormous [variety] of plants and animals can be found.",
+      "why": [
+        "Third-person singular verb: the basin covers an area of land.",
+        "Determiner before 'of it': the greater part of the basin.",
+        "Preposition meaning 'inside the borders of' a country.",
+        "Comparative adjective: the tributaries are smaller than the Amazon.",
+        "Preposition of movement after 'flow': the rivers join the Amazon.",
+        "Third-person singular verb: the river transports water.",
+        "Rivers carry their water to the sea; a three-letter noun after 'the'.",
+        "Adverb adding a second fact about the basin.",
+        "Compound noun after 'tropical': the Amazon rainforest.",
+        "Noun in the phrase 'a variety of', meaning many different kinds."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "tutoring",
+      "title": "Schedule posted outside the campus Writing Centre",
+      "body": "# Writing Centre: Drop-in Tutoring, Week of March 9\nDay | Time | Tutor | Help with\nMon | 10:00-12:00 | Priya | Lab reports\nTue | 2:00-4:00 | Mateus | Essays (all subjects)\nWed | 5:00-7:00 | Priya | Lab reports\nThu | 2:00-4:00 | Aiko | Citations and references\nNo appointment needed. Each student may have one 20-minute session per day. Please write your name on the sheet by the door when you arrive.\nThis week only, Thursday's session is in Room 118.",
+      "questions": [
+        {
+          "q": "A student needs help with a lab report but has classes every day from 9 a.m. until 4:30 p.m. When should she go?",
+          "opts": [
+            "On Wednesday",
+            "On Monday",
+            "On Tuesday",
+            "On Thursday"
+          ],
+          "skill": "inference",
+          "why": "Lab reports are covered on Monday morning and Wednesday evening. Only the Wednesday session, from five to seven, is after her classes end."
+        },
+        {
+          "q": "What should students do when they get to a session?",
+          "opts": [
+            "Put their name on a list",
+            "Book a time with the tutor",
+            "Go to Room 118 first",
+            "Show their student card"
+          ],
+          "skill": "detail",
+          "why": "Students should 'write your name on the sheet by the door when you arrive'. No appointment is needed, and Room 118 is only for Thursday this week."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "transport",
+      "title": "Page from a city bike-share website",
+      "body": "# Compare Our Bike-Share Plans\n- **Pay as You Go:** $1 to unlock a bike, then 15 cents a minute. No monthly fee.\n- **Student Monthly:** $12 a month. The first 45 minutes of every ride are free, then 10 cents a minute. A valid student card is needed to sign up.\n- **Annual:** $90 a year. The first 45 minutes of every ride are free, then 10 cents a minute.\nE-bikes cost an extra 10 cents a minute on every plan.\nYou can change your plan at any time in the app. The new plan starts at the beginning of your next billing period.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the webpage?",
+          "opts": [
+            "To help riders decide which way of paying suits them",
+            "To announce that the prices of all plans are going up",
+            "To explain how to unlock a bike using the app",
+            "To tell students where they can rent e-bikes"
+          ],
+          "skill": "purpose",
+          "why": "The page lists three plans side by side with their prices so that readers can compare them. No price rise is mentioned, and unlocking is not explained."
+        },
+        {
+          "q": "What is true of all three plans?",
+          "opts": [
+            "Riding an e-bike costs more per minute.",
+            "The first 45 minutes of each ride are free.",
+            "A student card is required to sign up.",
+            "There is a fee to unlock each bike."
+          ],
+          "skill": "detail",
+          "why": "'E-bikes cost an extra 10 cents a minute on every plan.' Free minutes are not part of Pay as You Go, and only the student plan needs a student card."
+        },
+        {
+          "q": "Who would probably save the most money with the Pay as You Go plan?",
+          "opts": [
+            "Someone who rides only once or twice a month",
+            "Someone who rides to class every weekday",
+            "Someone who often takes rides of over an hour",
+            "Someone who uses the bikes all year round"
+          ],
+          "skill": "inference",
+          "why": "Pay as You Go has no monthly fee, so it is cheapest for people who ride rarely. Frequent or long rides would quickly cost more than the twelve-dollar monthly plan."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "literature",
+      "text": "Many critics trace modern science fiction to Mary Shelley's Frankenstein, published in 1818. Earlier writers had [imagined] journeys to the Moon, but their [voyages] were usually made possible by [magic] or pure fantasy. Shelley's [novel] was different: its central [event] is brought about by a scientist [working] in a laboratory, and the story [dwells] on the consequences of his [ambition]. Later in the [century], Jules Verne and H. G. Wells [extended] this approach to submarines, time machines and invasions from Mars.",
+      "why": [
+        "Past participle after 'had': earlier writers pictured such journeys in their stories.",
+        "Plural noun referring back to 'journeys to the Moon'.",
+        "Noun paired with 'pure fantasy' as a non-scientific way of making things happen.",
+        "Frankenstein is a long work of fiction; noun after 'Shelley's'.",
+        "Noun after 'its central': the main happening of the story.",
+        "Participle describing the scientist's activity in the laboratory.",
+        "Verb with 'on': to dwell on something is to spend a long time considering it.",
+        "Noun after 'his': the scientist's strong desire to achieve something.",
+        "'Later in the century' refers to the nineteenth century, after 1818.",
+        "Past tense verb with 'to': they applied the same approach to new subjects."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "linguistics",
+      "title": "Errors That Signal Progress",
+      "text": "Children acquiring English often pass through a curious phase. A toddler who has correctly said \"went\" and \"feet\" for months may suddenly start saying \"goed\" and \"foots.\" To an anxious parent this looks like a step backward, but linguists read it as a sign of progress. The early correct forms were most likely memorized as separate words; the errors reveal that the child has extracted a general pattern, adding an ending for the past tense or the plural, and is now applying it more widely than adult usage allows. Because accuracy rises, dips and then recovers, the sequence is often described as U-shaped.\n\nThat children generalize rather than merely imitate was demonstrated in a well-known study from the 1950s. Shown a drawing of an invented creature called a \"wug\" and then a picture of two of them, young children readily supplied the plural \"wugs,\" a word they could not have heard from anyone.\n\nHow children eventually abandon forms like \"goed\" is less clear. Parents seldom correct grammar directly, and when they do, children often seem not to notice. One proposal is that every time a child hears an irregular form, the memory of it is strengthened until it blocks the general rule. On this view, the errors fade not through instruction but through sheer exposure.",
+      "questions": [
+        {
+          "q": "Why does the author mention the reaction of \"an anxious parent\"?",
+          "opts": [
+            "To set an understandable worry against the view of specialists",
+            "To show that parents usually notice grammar errors before linguists",
+            "To suggest that the errors should be corrected as soon as possible",
+            "To explain why children tend to use fewer irregular words over time"
+          ],
+          "skill": "function",
+          "why": "The parent sees 'a step backward', but 'linguists read it as a sign of progress'. The worry is mentioned so that the expert interpretation can be contrasted with it; correction is not recommended."
+        },
+        {
+          "q": "What can be inferred about a toddler's early correct use of \"went\"?",
+          "opts": [
+            "It did not show that the child grasped how past forms are usually made.",
+            "It proved that the child had already learned the rule for adding endings.",
+            "It was a result of parents correcting the child's earlier mistakes.",
+            "It shows that the child prefers irregular verbs to regular ones."
+          ],
+          "skill": "inference",
+          "why": "The early forms 'were most likely memorized as separate words', so using them correctly says nothing about knowing the general pattern; that knowledge appears only with the errors. Parents rarely correct grammar, according to the last paragraph."
+        },
+        {
+          "q": "The word \"extracted\" in the passage is closest in meaning to",
+          "opts": [
+            "worked out",
+            "left out",
+            "taken over",
+            "written down"
+          ],
+          "skill": "vocabulary",
+          "why": "The child has drawn a general pattern out of the language heard, that is, worked it out. 'Left out' and 'taken over' do not describe discovering a rule."
+        },
+        {
+          "q": "According to the passage, what did the study with the invented creature demonstrate?",
+          "opts": [
+            "Children apply patterns to words they have never encountered.",
+            "Children can learn new words after hearing them only once.",
+            "Children find drawings easier to describe than real objects.",
+            "Children memorize plurals more easily than past tense forms."
+          ],
+          "skill": "detail",
+          "why": "Children produced 'wugs', 'a word they could not have heard from anyone', so they must have applied the plural pattern to a new word. The study was not about learning words or describing drawings."
+        },
+        {
+          "q": "According to the proposal in the last paragraph, which child would most likely stop saying \"goed\" soonest?",
+          "opts": [
+            "One who hears \"went\" used frequently in everyday talk",
+            "One whose parents often tell the child that \"goed\" is wrong",
+            "One who has been taught the rule for forming past tenses",
+            "One who memorized \"went\" earlier than other children did"
+          ],
+          "skill": "inference",
+          "why": "The proposal is that each time a child hears an irregular form, its memory grows stronger until it blocks the rule, so frequent exposure to 'went' should end the error fastest. Correction and instruction are said to have little effect."
+        }
+      ]
+    }
+  ]
+}

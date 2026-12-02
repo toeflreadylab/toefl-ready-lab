@@ -1,0 +1,172 @@
+{
+ "number": 25,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "zoology",
+     "topic": "giraffe necks"
+    },
+    {
+     "discipline": "medicine and health",
+     "topic": "allergies"
+    }
+   ],
+   "daily": [
+    {
+     "format": "social_post",
+     "subject": "a question to a community group with replies"
+    },
+    {
+     "format": "webpage",
+     "subject": "rules for borrowing equipment"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "astronomy",
+     "topic": "light pollution and astronomy"
+    },
+    {
+     "discipline": "chemistry",
+     "topic": "acids and bases"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "biology",
+     "topic": "how plants sense gravity"
+    }
+   ],
+   "daily": [
+    {
+     "format": "social_post",
+     "subject": "a question to a community group with replies"
+    },
+    {
+     "format": "instructions",
+     "subject": "how to use a shared machine"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "sociology",
+     "topic": "volunteering and social capital"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "the history of the potato"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and gym receptionist",
+     "situation": "a scheduling conflict that needs a compromise"
+    },
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "equipment or a system that is not working"
+    },
+    {
+     "speakers": "two classmates after a lecture",
+     "situation": "a plan must change because of unexpected news"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a club president at a meeting",
+     "content": "a service disruption and what to do"
+    },
+    {
+     "setting": "a conference organizer at an opening session",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a campus radio bulletin",
+     "content": "a correction of earlier information"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "ecology",
+     "topic": "keystone species"
+    },
+    {
+     "discipline": "architecture",
+     "topic": "adaptive reuse of factories"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and professor in office hours",
+     "situation": "a choice between two options with different advantages"
+    },
+    {
+     "speakers": "student and campus security officer",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a residence hall loudspeaker",
+     "content": "a new rule with an exception"
+    },
+    {
+     "setting": "a bookstore announcement",
+     "content": "an opportunity with limited places"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two students in a study group",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "student and exchange program coordinator",
+     "situation": "a favor is asked and conditions are attached"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "education",
+     "topic": "libraries as learning spaces"
+    },
+    {
+     "discipline": "business and marketing",
+     "topic": "word-of-mouth marketing"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask the library about reserving a group room and borrowing a projector for a presentation rehearsal",
+  "discussion": {
+   "course": "Computer Ethics",
+   "question": "whether people should have the right to have their online data deleted"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a volunteer guide at an open day listening to the admissions officer",
+  "interview_topic": "Museums and culture"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "geography",
+      "text": "Population density is the number of people living in a given area, usually expressed per square kilometer. As a [measure], it is easy to [calculate] but often [misleading], because people are [rarely] spread evenly [across] a territory. Canada, for [example], has a very low national [figure], yet most of its residents live [within] a few hundred kilometers of its [southern] border. Geographers therefore [prefer] finer measures, such as the number of people per square kilometer of settled or farmable land.",
+      "why": [
+        "'As a measure' presents density as a way of quantifying something; a noun is needed after 'a'.",
+        "'Easy to' + base verb; a density is worked out, or calculated, by simple division.",
+        "Adjective contrasted with 'easy to calculate' by 'but'; a figure that gives a false impression is misleading.",
+        "Adverb of frequency before 'spread evenly'; the point is that even spreading seldom happens.",
+        "'Spread evenly across' an area is the natural collocation.",
+        "Fixed expression 'for example', introducing Canada as an illustration.",
+        "A national density is a single number, or figure; 'low national figure' contrasts with where people actually live.",
+        "'Within a few hundred kilometers of' expresses distance from the border.",
+        "Adjective before 'border'; Canada's populated border with the United States lies to its south.",
+        "Plural verb for 'geographers'; they favor, or prefer, more detailed measures."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "literature",
+      "text": "A fable is a short story, usually featuring animals, that ends with a moral lesson. The animals [behave] like people, and each [tends] to stand for a single [quality], such as greed, pride or [patience]. Because the characters are so [simple], the reader [grasps] the point at once. Many of the [best] known fables in Europe are [attributed] to Aesop, though [scholars] doubt that a single person composed them [all].",
+      "why": [
+        "Plural verb for 'the animals'; to 'behave like people' is to act as humans do.",
+        "Singular verb for 'each'; 'tend to' + verb describes what is usually true.",
+        "Greed, pride and patience are examples of a human quality, or trait.",
+        "A third quality in the list; it is a virtue to set beside the two vices.",
+        "Adjective after 'so'; one-trait characters are simple, which makes the lesson easy to see.",
+        "Singular verb for 'the reader'; to 'grasp the point' is to understand it.",
+        "'Best known' is a fixed combination meaning most famous.",
+        "Passive 'are attributed to' someone: they are said to be his work.",
+        "Plural noun for the experts who study the question; 'doubt that' introduces their view.",
+        "'Composed them all' means wrote every one of them."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "equipment loans",
+      "title": "Page on a university language center website",
+      "body": "# Sanderson Language Center: Borrowing Recording Kits\nStandard kits (a portable recorder, a headset and a charging cable) may be borrowed by any student enrolled in a language or linguistics course.\n- Standard loans last 48 hours. Kits borrowed on a Friday are due back by noon the following Monday.\n- A loan may be renewed once online for a further 48 hours, unless other students are waiting for a kit.\n- Fieldwork kits, which include a second microphone, are lent for up to seven days but must be requested through your course instructor.\n- A missing cable or headset is charged at cost.\n- Recordings left on a returned device are deleted within 24 hours.\nPlease copy your files before you hand a kit back.",
+      "questions": [
+        {
+          "q": "A student needs a kit for a week of interviews in a nearby town. What is the most suitable way to obtain one?",
+          "opts": [
+            "Ask the instructor of her course to request a fieldwork kit",
+            "Borrow a standard kit on a Friday and renew it once online",
+            "Join the waiting list for a standard kit with two microphones",
+            "Borrow a standard kit and pay for each extra day at cost"
+          ],
+          "skill": "inference",
+          "why": "Only fieldwork kits are lent for up to seven days, and they 'must be requested through your course instructor'. A standard loan with one renewal lasts four days at most, which falls short of a week, and renewal is blocked if others are waiting."
+        },
+        {
+          "q": "What will happen if a borrower returns a kit without copying the recordings on it?",
+          "opts": [
+            "The recordings will be lost shortly afterward.",
+            "The borrower will be charged the full cost of the device.",
+            "Staff will send the files to the borrower.",
+            "The borrower will not be able to renew it."
+          ],
+          "skill": "detail",
+          "why": "Recordings left on a returned device 'are deleted within 24 hours'. Charges apply only to missing cables or headsets, and nothing suggests staff send files on."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "group project",
+      "title": "Group chat of four classmates",
+      "body": "Farida: Update: Dr. Okonjo has moved our presentation from Thursday to Tuesday. Same room.\nKofi: Tuesday?! I haven't even started on the survey results.\nJi-woo: Don't panic. I'll do the charts if you send me the raw spreadsheet tonight.\nKofi: You're a star. Fair warning, it's a mess. About a third of the responses have no age filled in.\nFarida: Leave those out. Better a smaller sample than numbers we can't defend.\nJi-woo: Fine by me, but we should admit it on the methods slide.\nTomás: Only just seeing this. I'm on the geology field trip until Tuesday morning and the signal is terrible. Can someone be ready to do my section in case the bus is late?\nFarida: I'll take the intro and yours. Send me your notes when you can.",
+      "questions": [
+        {
+          "q": "What does Farida propose doing about the incomplete survey responses?",
+          "opts": [
+            "Excluding them from the analysis",
+            "Mentioning them on the methods slide",
+            "Estimating the missing ages from other data",
+            "Asking the respondents to complete them"
+          ],
+          "skill": "detail",
+          "why": "Farida says 'Leave those out', preferring a smaller sample. Mentioning the omission on the methods slide is Ji-woo's addition, not Farida's proposal."
+        },
+        {
+          "q": "Why does Ji-woo offer to make the charts?",
+          "opts": [
+            "To relieve a classmate who is behind on his part",
+            "To make sure the gaps in the data are explained",
+            "Because she is the only one with the spreadsheet",
+            "Because the instructor asked her to take charge"
+          ],
+          "skill": "purpose",
+          "why": "Kofi has just said he has not started on the survey results, and Ji-woo responds 'Don't panic' with her offer. She actually needs Kofi to send her the spreadsheet."
+        },
+        {
+          "q": "What can be inferred about Tomás?",
+          "opts": [
+            "He may not be back in time to present his own section.",
+            "He has already sent his notes to Farida for the intro.",
+            "He would prefer the presentation to stay on Thursday.",
+            "He has offered to prepare the slides about the methods."
+          ],
+          "skill": "inference",
+          "why": "He returns only on Tuesday morning, the day of the presentation, and asks for someone to cover his section 'in case the bus is late'. Farida asks him to send notes, so he has not done so yet."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "linguistics",
+      "title": "The Short Life of Slang",
+      "text": "Slang is often treated as a symptom of linguistic decay, the careless speech of people who cannot be bothered to find proper words. Linguists see it rather differently. Most slang does not replace existing vocabulary so much as duplicate it: a group that already has perfectly serviceable words for 'excellent' or 'nonsense' coins further ones anyway. The redundancy is the point. Slang is less a means of conveying information than of signaling membership, marking the speaker as an insider and, just as importantly, excluding those who are not.\n\nThis social function accounts for slang's notorious instability. A term is valuable only so long as it remains the property of a group; once parents, advertisers and news presenters adopt it, it loses its power to distinguish, and the group that coined it moves on. Much slang therefore vanishes within a generation, surviving only as an awkward reminder of the decade in which it flourished.\n\nSome terms, however, escape this cycle by shedding their associations altogether. In the early eighteenth century, purists condemned 'mob', a clipped form of the Latin phrase mobile vulgus, as a vulgar abbreviation; today it appears without comment in the most formal prose. Paradoxically, then, the surest route to permanence for a slang word is to stop being slang.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, how does most slang differ from the vocabulary it sits alongside?",
+          "opts": [
+            "It supplies further words for meanings that are already covered.",
+            "It names new ideas for which no standard term has yet been coined.",
+            "It conveys information more briefly than standard words can.",
+            "It is used mainly by speakers who lack a wide vocabulary."
+          ],
+          "skill": "detail",
+          "why": "Slang 'does not replace existing vocabulary so much as duplicate it', creating more words for ideas such as 'excellent' that already have words. The idea that slang users lack vocabulary is the popular view the author sets aside."
+        },
+        {
+          "q": "Why does the author state that \"the redundancy is the point\"?",
+          "opts": [
+            "To indicate that slang serves a purpose other than expressing new meanings",
+            "To concede that slang is, after all, a sign of careless and wasteful speech",
+            "To explain why groups favor short words over longer and older ones",
+            "To show that most slang words carry several meanings at the same time"
+          ],
+          "skill": "function",
+          "why": "The next sentence explains that slang is 'less a means of conveying information than of signaling membership'. Having extra words is useful precisely because their job is social, not informational."
+        },
+        {
+          "q": "The word \"notorious\" in the passage is closest in meaning to",
+          "opts": [
+            "widely recognized",
+            "rarely examined",
+            "deliberately created",
+            "slowly increasing"
+          ],
+          "skill": "vocabulary",
+          "why": "Slang's instability is 'notorious' in the sense that it is well known, usually as something unfavorable."
+        },
+        {
+          "q": "What can be inferred about a slang term that begins to appear in television commercials?",
+          "opts": [
+            "The group that created it is likely to abandon it.",
+            "It will soon be accepted in formal written English.",
+            "It has probably lost its original meaning entirely.",
+            "It was most likely invented by the advertisers."
+          ],
+          "skill": "inference",
+          "why": "Once 'advertisers and news presenters adopt it, it loses its power to distinguish, and the group that coined it moves on'. Entering formal prose happens only to some terms, and nothing is said about a change of meaning."
+        },
+        {
+          "q": "What does the example of \"mob\" suggest about slang?",
+          "opts": [
+            "A word can become standard once its social associations fade.",
+            "Words borrowed from Latin outlast other kinds of slang.",
+            "Critics of slang have generally been proved right in time.",
+            "Shortened forms of words tend to remain informal for good."
+          ],
+          "skill": "inference",
+          "why": "'Mob' escaped the cycle 'by shedding their associations altogether' and is now ordinary formal English. Its Latin origin is incidental, and the purists' condemnation was clearly not borne out."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "geology",
+      "title": "The Odds Against Fossilization",
+      "text": "Of all the organisms that have ever lived, only a minute fraction have left any trace in the rock. When a plant or animal dies, scavengers, bacteria and weathering ordinarily dispose of it within weeks or years. Fossilization requires that this process be interrupted, and the commonest interruption is rapid burial in fine sediment, which shields remains from scavengers and from much of the oxygen on which decay depends.\n\nEven then, it is usually only the hard parts, such as shells, bones and teeth, that endure. Over long periods, groundwater seeping through buried bone may deposit minerals in its pores, a process called permineralization. Elsewhere the original material dissolves completely, leaving a hollow mold that may later fill with minerals to form a cast. In neither case does much living tissue survive.\n\nThe consequence is a record skewed toward creatures that had skeletons and lived where sediment accumulated, such as shallow seas and river floodplains. Upland forest dwellers and soft-bodied animals are underrepresented. This is why rare deposits such as the Burgess Shale in Canada, where the soft bodies of Cambrian marine animals are preserved in remarkable detail, are so prized by paleontologists: they offer a glimpse of the many organisms that the ordinary record omits.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, why does rapid burial favor fossilization?",
+          "opts": [
+            "It keeps remains away from animals and slows their decay.",
+            "It speeds up the deposit of minerals inside the buried bones.",
+            "It keeps remains moist enough to resist the weather.",
+            "It allows soft tissue to harden before it can rot away."
+          ],
+          "skill": "detail",
+          "why": "Burial in fine sediment 'shields remains from scavengers and from much of the oxygen on which decay depends'. Mineral deposits are described later and are not linked to the speed of burial."
+        },
+        {
+          "q": "The word \"endure\" in the passage is closest in meaning to",
+          "opts": [
+            "last",
+            "harden",
+            "dissolve",
+            "appear"
+          ],
+          "skill": "vocabulary",
+          "why": "Only the hard parts 'endure', meaning that they last or survive while the rest of the body disappears."
+        },
+        {
+          "q": "What can be inferred about a fossil formed as a mold and cast?",
+          "opts": [
+            "It records the organism's shape but none of its original substance.",
+            "It preserves more of the living tissue than a permineralized bone.",
+            "It forms only where groundwater cannot reach the buried remains.",
+            "It develops more quickly than fossils formed by permineralization."
+          ],
+          "skill": "inference",
+          "why": "The original material 'dissolves completely', leaving a hollow that minerals later fill, so the cast copies the form of the remains without containing them. The passage says that in neither case does much tissue survive."
+        },
+        {
+          "q": "What does the passage imply about animals that lived in upland forests?",
+          "opts": [
+            "Their remains seldom came to rest where sediment was building up.",
+            "Most of them lacked the kind of skeleton needed for fossils to form.",
+            "Their bones were too fragile to undergo permineralization.",
+            "They are best known from deposits such as the Burgess Shale."
+          ],
+          "skill": "inference",
+          "why": "The record favors creatures that 'lived where sediment accumulated', such as seas and floodplains, and upland dwellers are underrepresented. The Burgess Shale preserves marine animals, not forest ones."
+        },
+        {
+          "q": "Why does the author mention the Burgess Shale?",
+          "opts": [
+            "To give an exception that reveals what the usual record leaves out",
+            "To provide an example of fossils formed through permineralization",
+            "To show that upland animals were well preserved in some regions",
+            "To argue that the fossil record is less biased than once believed"
+          ],
+          "skill": "function",
+          "why": "It is one of the 'rare deposits' that preserve soft-bodied animals and so 'offer a glimpse of the many organisms that the ordinary record omits'. Its rarity confirms the bias rather than disproving it."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "computer science",
+      "text": "Data compression makes computer files smaller so that they take up less storage space. Most methods [work] by finding patterns that [repeat]. Instead of storing the [same] sequence many times, the program [stores] it once and [notes] every place where it appears. Some compression is lossless, [meaning] that the original file can be [rebuilt] exactly. Other [methods], used for photos and music, [throw] away details that people are unlikely to [notice].",
+      "why": [
+        "Plural verb for 'most methods'; 'work by doing something' explains how they operate.",
+        "Plural verb for 'patterns that'; patterns that occur again and again repeat.",
+        "'The same sequence' is one that occurs more than once.",
+        "Singular verb for 'the program', contrasting with 'instead of storing' earlier in the sentence.",
+        "Second verb joined by 'and' to 'stores'; the program records, or notes, the places.",
+        "'Meaning that' introduces an explanation of the term 'lossless'.",
+        "Past participle after 'can be'; the file is put back together, or rebuilt.",
+        "Plural noun contrasting with 'some compression'; 'other methods' refers back to the start of the paragraph.",
+        "Plural verb for 'methods'; the phrasal verb 'throw away' means discard.",
+        "'Unlikely to' + base verb; people would not see or hear, that is, notice, the missing details."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "webpage",
+      "topic": "campus services",
+      "title": "FAQ page of a university writing center",
+      "body": "# Writing Center: Frequently Asked Questions\n**Do I need an appointment?** For a 50-minute session, yes. You can book up to one week ahead. Short drop-in help (15 minutes) is available on weekdays from 3 to 5 p.m.\n**Will a tutor fix the mistakes in my draft?** Not directly. Tutors help you find and fix problems yourself. They do not edit or proofread.\n**What should I bring?** Your draft and the assignment instructions.\n**What if I can't come?** Please cancel at least two hours before. After two missed appointments without notice, you may use drop-in help only for the rest of the term.",
+      "questions": [
+        {
+          "q": "What can a student who wants a tutor to proofread her paper expect?",
+          "opts": [
+            "The tutor will help her spot errors but not fix them for her.",
+            "The tutor will correct her paper during a 50-minute session.",
+            "The tutor will proofread her paper if she books a week ahead.",
+            "The tutor will look only at the assignment instructions."
+          ],
+          "skill": "detail",
+          "why": "Tutors 'help you find and fix problems yourself' and 'do not edit or proofread', whatever the type of session."
+        },
+        {
+          "q": "A student has missed two appointments without cancelling. What can he still do this term?",
+          "opts": [
+            "Get short help without booking",
+            "Book a session one week ahead",
+            "Book a session for the evening",
+            "Send his draft to a tutor by email"
+          ],
+          "skill": "inference",
+          "why": "After two missed appointments without notice, students 'may use drop-in help only', which means short visits that need no booking."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "flyer",
+      "topic": "workshops",
+      "title": "Flyer in a student union building",
+      "body": "# Beginners' Calligraphy Workshop\n**Thursday, March 12, 6:00 to 8:00 p.m., Student Union Room 3B**\nLearn the basic strokes of italic handwriting and make your own greeting cards to take home.\n- Free for students; $10 for staff and guests\n- Pens, ink and paper provided\n- Only 20 places. Register at the Student Union front desk by March 10\n- Please arrive on time: the first half hour covers the basic strokes\n- Left-handed? Tell us when you register, and we'll have special pens ready\nCan't come? We will run a second workshop in April if enough people are interested.",
+      "questions": [
+        {
+          "q": "What is the main purpose of the flyer?",
+          "opts": [
+            "To advertise a class in a style of handwriting",
+            "To sell greeting cards made by students",
+            "To find a teacher for a writing workshop",
+            "To announce a change to a workshop's date"
+          ],
+          "skill": "purpose",
+          "why": "The flyer invites people to 'learn the basic strokes of italic handwriting'. The cards are something participants make, not a product for sale."
+        },
+        {
+          "q": "What should left-handed participants do?",
+          "opts": [
+            "Mention it when they sign up",
+            "Bring their own pens and ink",
+            "Arrive half an hour early",
+            "Pay the fee for special pens"
+          ],
+          "skill": "detail",
+          "why": "Left-handed participants should 'tell us when you register' so that special pens can be prepared. Pens are provided, and arriving early is not mentioned."
+        },
+        {
+          "q": "What can be inferred about the April workshop?",
+          "opts": [
+            "It will only take place if there is enough demand.",
+            "It will be open to staff members free of charge.",
+            "It is meant for people who have finished the first one.",
+            "It will be held in a larger room than the first one."
+          ],
+          "skill": "inference",
+          "why": "The flyer says a second workshop will run in April 'if enough people are interested', so it is not certain. Nothing is said about its price, level or room."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "archaeology",
+      "text": "Göbekli Tepe, a hilltop site in southeastern Turkey, contains some of the oldest monumental architecture yet discovered. Its massive limestone [pillars], many [carved] with foxes, snakes and vultures, were [erected] more than eleven thousand years [ago], before [pottery] or farming had [emerged] in the region. The site was long [interpreted] as a ceremonial center [visited] by mobile hunter-gatherers, but later [excavations] uncovered traces of [everyday] activity, suggesting that some people may have lived there.",
+      "why": [
+        "Plural noun for the tall standing stones of the site; 'massive limestone pillars' is the subject of 'were erected'.",
+        "Past participle in a reduced clause: the pillars were carved with animal images.",
+        "Passive 'were erected': monuments are put up, or erected.",
+        "'More than eleven thousand years ago' places the event in the past.",
+        "Noun joined by 'or' to 'farming'; pottery is a marker of later settled societies.",
+        "Past perfect 'had emerged': farming and pottery had not yet appeared.",
+        "Passive 'was long interpreted as': it was understood in that way for many years.",
+        "Reduced relative clause: a center that was visited by mobile groups.",
+        "Plural noun after 'later'; archaeologists dig in successive excavations.",
+        "Adjective before 'activity', contrasting ordinary daily life with ceremonies."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "technology",
+      "title": "Light in a Glass Thread",
+      "text": "An optical fiber guides light by exploiting total internal reflection. Its glass core is surrounded by a cladding with a slightly lower refractive index, so that a ray striking the boundary at a sufficiently shallow angle is turned back into the core rather than escaping. Successive reflections carry the light onward even where the fiber curves gently, although a sharp bend lets it leak away.\n\nThe principle had been demonstrated in the nineteenth century, yet early glass fibers were useless for communication, losing most of their light within a few tens of meters. In 1966 Charles Kao argued that the losses stemmed not from glass as such but from impurities in it, and that sufficiently purified glass could carry signals for kilometers. The claim met with considerable skepticism, but within a few years manufacturers had produced fiber that met his target, and a signal can now travel many tens of kilometers before it needs amplifying.\n\nAttenuation is not the only constraint. In a relatively thick core, light can follow many paths of different lengths, so a sharp pulse arrives smeared out, and pulses sent in quick succession run into one another. Long-distance links therefore use single-mode fiber, whose core is so narrow that, in effect, only one path is permitted.",
+      "questions": [
+        {
+          "q": "According to the first paragraph, what keeps light inside the core of a fiber?",
+          "opts": [
+            "The cladding turns back rays that meet it at a shallow enough angle.",
+            "The core absorbs any rays that approach its boundary too steeply.",
+            "The fiber is kept straight so that rays seldom reach the boundary.",
+            "The cladding has a higher refractive index than the core it covers."
+          ],
+          "skill": "detail",
+          "why": "Because the cladding's refractive index is slightly lower, a ray striking the boundary 'at a sufficiently shallow angle is turned back into the core'. The fiber may curve gently, and the index of the cladding is lower, not higher."
+        },
+        {
+          "q": "What does the author imply about the nineteenth-century demonstrations?",
+          "opts": [
+            "They established the principle long before it could be put to practical use.",
+            "They relied on a kind of glass that was purer than later manufactured fiber.",
+            "They were the source of the target that Kao later set for manufacturers.",
+            "They proved that light could travel many kilometers inside glass fibers."
+          ],
+          "skill": "inference",
+          "why": "The principle 'had been demonstrated', 'yet early glass fibers were useless for communication'; only after Kao's work and better manufacturing did fibers carry signals far. Nothing links the early experiments to Kao's target."
+        },
+        {
+          "q": "The word \"skepticism\" in the passage is closest in meaning to",
+          "opts": [
+            "doubt",
+            "enthusiasm",
+            "confusion",
+            "urgency"
+          ],
+          "skill": "vocabulary",
+          "why": "The contrast 'but within a few years manufacturers had produced fiber that met his target' shows that many people had doubted Kao's claim."
+        },
+        {
+          "q": "According to the passage, why do pulses blur together in a fiber with a thick core?",
+          "opts": [
+            "Light from each pulse arrives spread over time because its paths differ in length.",
+            "Impurities in a thick core absorb the leading edge of each separate pulse unevenly.",
+            "Light leaks out at bends and then re-enters the core a little later.",
+            "A thick core allows only one path, which becomes crowded with pulses."
+          ],
+          "skill": "relationship",
+          "why": "Light 'can follow many paths of different lengths, so a sharp pulse arrives smeared out', and closely spaced pulses therefore overlap. It is the narrow single-mode core that permits only one path."
+        },
+        {
+          "q": "What can be inferred about single-mode fiber?",
+          "opts": [
+            "It keeps pulses distinct over distances at which a thicker core would not.",
+            "It removes the need for the purified glass that Kao had called for.",
+            "It allows light to follow quite sharp bends in the fiber without leaking out.",
+            "It was the type of fiber that Kao described in his original proposal."
+          ],
+          "skill": "inference",
+          "why": "Long-distance links use it because its narrow core permits essentially one path, so pulses are not smeared out as they are in a thicker core. Purity, bending and Kao's proposal are separate matters that the passage does not connect to it."
+        }
+      ]
+    }
+  ]
+}

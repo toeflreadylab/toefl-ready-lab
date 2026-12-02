@@ -1,0 +1,411 @@
+{
+  "router": [
+    {
+      "type": "ctw",
+      "topic": "education",
+      "text": "Apprenticeships are one of the oldest ways of passing on practical skills. A young person [works] alongside an experienced craftsperson and [learns] the trade by doing real [tasks] rather than by reading [about] them. In medieval Europe, apprentices [often] lived in their master's house [for] several years. Today, many countries [combine] workplace training with classroom [study], so that apprentices earn a wage [while] they gain a recognized [certificate].",
+      "why": [
+        "Verb for the singular subject 'a young person'; the apprentice works next to the expert.",
+        "Second verb joined by 'and' to 'works'; you learn a trade.",
+        "Plural noun after 'real'; apprentices practise by doing real tasks.",
+        "'Reading about something' — the preposition that follows 'reading' here.",
+        "Adverb of frequency before the past-tense verb 'lived'.",
+        "'For several years' — a preposition showing length of time.",
+        "Plural verb for 'many countries'; 'combine A with B' is a fixed pattern.",
+        "Noun after 'classroom'; classroom study contrasts with workplace training.",
+        "Conjunction showing two things happen at the same time: earning and gaining a qualification.",
+        "Noun after 'a recognized'; a document that proves a qualification."
+      ]
+    },
+    {
+      "type": "ctw",
+      "topic": "business and marketing",
+      "text": "A cooperative is a business that is owned by the people who use it. Its [members] may be customers, workers or farmers, and [each] member usually has one vote, [no] matter how much money they have [invested]. This makes a cooperative [different] from an ordinary company, where large shareholders [control] most decisions. Profits are [either] put back into the business or [shared] among the members. Many farmers [join] cooperatives so that they can sell their crops [at] better prices.",
+      "why": [
+        "Plural noun for the people who own a cooperative; the verb 'may be' and the list that follows describe them.",
+        "Determiner before the singular noun 'member'; every single member has one vote.",
+        "Fixed expression 'no matter how much'.",
+        "Past participle after 'have'; people invest money in a business.",
+        "'Different from' — the adjective that introduces the contrast with an ordinary company.",
+        "Verb for 'large shareholders'; they decide, or control, most decisions.",
+        "Pairs with 'or' later in the sentence: 'either ... or'.",
+        "Past participle in the passive 'are ... shared among', parallel to 'put back'.",
+        "Plural verb for 'many farmers'; people join a cooperative.",
+        "Fixed pattern 'sell something at a price'."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "schedule",
+      "topic": "tutoring services",
+      "title": "Schedule posted at the Learning Commons",
+      "body": "# Final Exam Week: Drop-in Tutoring\nDay | Time | Subject | Room\nMon | 10:00–12:00 | Calculus | Room 112\nMon | 2:00–4:00 p.m. | Statistics | Room 112\nTue | 1:00–3:00 p.m. | Chemistry | Room 207\nWed | 10:00–12:00 | Calculus | Room 207\nThu | 6:00–8:00 p.m. | Statistics exam review | Hall B\n**The Thursday review is limited to 40 students. Sign up at the Learning Commons desk by Wednesday at noon.**\nAll other sessions are drop-in. Please bring your own calculator; tutors cannot lend them.",
+      "questions": [
+        {
+          "q": "A student has classes all day Monday and wants help with statistics. What should she do?",
+          "opts": [
+            "Put her name down at the desk before Wednesday noon",
+            "Go to Room 112 on Tuesday afternoon",
+            "Ask a tutor at the Monday session to lend her a calculator",
+            "Come to Room 207 on Wednesday morning"
+          ],
+          "skill": "inference",
+          "why": "The only other statistics session is the Thursday review, which requires signing up at the desk by Wednesday at noon. Tuesday is chemistry and Wednesday morning is calculus."
+        },
+        {
+          "q": "What is required for the Thursday session but not for the others?",
+          "opts": [
+            "Registering ahead of time",
+            "Bringing a calculator",
+            "Arriving before six o'clock",
+            "Showing a student card"
+          ],
+          "skill": "detail",
+          "why": "Students must sign up by Wednesday for the Thursday review, while 'all other sessions are drop-in'. Calculators are needed for every session, and student cards are not mentioned."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "text_messages",
+      "topic": "group work",
+      "title": "Group text messages between three classmates",
+      "body": "Amara: Hi both, bad news. My manager just moved my shift to Saturday afternoon, so I can't make it to Bean There at 2.\nRafael: No worries. What about Sunday morning?\nKenji: I'm driving my grandmother to the airport on Sunday at 10. I'm free Saturday evening, though.\nAmara: My shift ends at 6, so I could get to the library by 6:30.\nRafael: The library closes at 7 on weekends. That's not enough time to go through the whole presentation.\nRafael: Why don't you both come to my apartment instead? There's a big table, and we can use my projector to rehearse with the slides.\nKenji: Perfect. I'll bring snacks.\nAmara: Great! Can you send the address? I've never been to your place.\nRafael: Sending it now. See you at 6:30!",
+      "questions": [
+        {
+          "q": "Why does the group need a new plan?",
+          "opts": [
+            "One member now has to work at the original time.",
+            "The café is closed on Saturday afternoons.",
+            "Kenji has to go to the airport on Saturday.",
+            "The library cannot be used on weekends."
+          ],
+          "skill": "detail",
+          "why": "Amara's manager moved her shift to Saturday afternoon, so she cannot meet at 2. Kenji's airport trip is on Sunday, and the library is open on weekends until 7."
+        },
+        {
+          "q": "Why does Rafael suggest meeting at his apartment?",
+          "opts": [
+            "The group would have too little time at the library.",
+            "Amara does not know how to get to the library.",
+            "Kenji would like somewhere to eat snacks while they work.",
+            "The café is too noisy for practising."
+          ],
+          "skill": "inference",
+          "why": "Amara could arrive at 6:30, but the library closes at 7, which Rafael says is 'not enough time'. Kenji offers snacks only after the apartment is suggested."
+        },
+        {
+          "q": "What does Rafael say his apartment can provide?",
+          "opts": [
+            "Equipment for practising the presentation",
+            "A shorter trip from Amara's workplace",
+            "Food and drinks for the whole group",
+            "A quiet room for each member to work"
+          ],
+          "skill": "detail",
+          "why": "Rafael mentions a big table and a projector 'to rehearse with the slides'. It is Kenji, not Rafael, who will bring food."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "anthropology",
+      "title": "The Rules of Hospitality",
+      "text": "In almost every society, there are rules about how to treat a guest. A visitor may be offered tea, a meal or a place to sleep, often before anyone asks why he or she has come. Anthropologists, who study human cultures, have long been interested in why such customs are so widespread.\n\nOne explanation is that hospitality turns a stranger into a temporary member of the group. In the past, an unknown traveler could be a source of danger, but also of useful news and trade. By sharing food, the host and the guest enter a relationship with clear expectations on both sides. The host promises protection and generosity, while the guest agrees to respect the household and its rules.\n\nThese obligations also explain why refusing hospitality can cause offense. In the 1920s, the French anthropologist Marcel Mauss argued that gifts create three duties: to give, to receive, and to give something back. A guest who declines a meal is, in a sense, rejecting the relationship itself. A guest who accepts, on the other hand, is expected to return the favor someday, perhaps by welcoming the host into his or her own home.\n\nSeen in this way, hospitality is more than simple kindness. It is a system that builds trust and connects families and communities over time.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, what often happens when a visitor arrives?",
+          "opts": [
+            "The host offers food or rest before asking about the visit.",
+            "The visitor must first explain the purpose of the journey.",
+            "The host and the visitor exchange gifts of equal value.",
+            "The visitor brings tea or a meal to show respect to the host."
+          ],
+          "skill": "detail",
+          "why": "A visitor 'may be offered tea, a meal or a place to sleep, often before anyone asks why he or she has come'. It is the host, not the visitor, who provides the food."
+        },
+        {
+          "q": "The word \"widespread\" in the passage is closest in meaning to",
+          "opts": [
+            "common in many places",
+            "very old",
+            "difficult to explain",
+            "strictly followed"
+          ],
+          "skill": "vocabulary",
+          "why": "The passage says such rules exist 'in almost every society', so 'widespread' means found in many places."
+        },
+        {
+          "q": "According to paragraph 2, what does the guest agree to do?",
+          "opts": [
+            "Respect the household and follow its rules",
+            "Protect the host's family from any danger",
+            "Bring news and goods that the host can trade",
+            "Stay with the host for only a short time"
+          ],
+          "skill": "detail",
+          "why": "The guest 'agrees to respect the household and its rules'. Protection is what the host promises, and news and trade are only mentioned as reasons a traveler could be valuable."
+        },
+        {
+          "q": "What can be inferred about a host whose guest refuses a meal?",
+          "opts": [
+            "The host may feel insulted by the refusal.",
+            "The host will expect to be invited back later.",
+            "The host will probably offer a larger meal.",
+            "The host will see the refusal as polite."
+          ],
+          "skill": "inference",
+          "why": "Refusing hospitality 'can cause offense' because the guest is 'rejecting the relationship itself', so the host is likely to feel insulted. Being invited back is expected only when a guest accepts."
+        },
+        {
+          "q": "Which statement best expresses the main idea of the passage?",
+          "opts": [
+            "Hospitality creates duties for both sides that build trust between people.",
+            "Hospitality customs began mainly as a way of trading with distant villages.",
+            "Modern societies no longer follow the traditional rules for treating guests.",
+            "Guests should always accept what a host offers in order to avoid offense."
+          ],
+          "skill": "main_idea",
+          "why": "The passage explains hospitality as a set of obligations on host and guest and concludes that it 'builds trust and connects families and communities'. Trade is only one detail, and the passage gives no advice to guests."
+        }
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "psychology",
+      "title": "Learning by Association",
+      "text": "At the beginning of the twentieth century, the Russian scientist Ivan Pavlov was studying digestion in dogs. He noticed something unexpected: the dogs began to produce saliva before any food reached their mouths. They did so when they saw the assistant who usually fed them, or even when they heard his footsteps.\n\nPavlov realized that the animals had learned to connect a signal with food. To test this idea, he repeatedly played a sound just before giving the dogs their meal. At first, the sound produced no reaction. After a number of pairings, however, the dogs salivated at the sound alone, even when no food followed. Psychologists now call this process classical conditioning. The response to the sound is learned, whereas the response to food is natural and needs no training.\n\nConditioned responses are not permanent. If the sound is played again and again without food, salivation gradually weakens and finally stops. This fading is known as extinction.\n\nClassical conditioning helps explain many everyday reactions in humans. A person who once became sick after eating a certain dish may feel uncomfortable at its smell for years afterward, even if the dish itself was not the cause of the illness.",
+      "questions": [
+        {
+          "q": "What first made Pavlov interested in this kind of learning?",
+          "opts": [
+            "His dogs reacted to food before it was given to them.",
+            "His dogs refused to eat when they heard a sound.",
+            "His assistant forgot to feed the dogs at the usual time.",
+            "His research on digestion failed to give results."
+          ],
+          "skill": "detail",
+          "why": "Pavlov 'noticed something unexpected': the dogs produced saliva 'before any food reached their mouths'. The dogs never refused food, and nothing suggests his digestion research failed."
+        },
+        {
+          "q": "What can be inferred about the footsteps of Pavlov's assistant?",
+          "opts": [
+            "The dogs had learned to link them with being fed.",
+            "They were louder than the sound Pavlov later used.",
+            "They made the dogs nervous before their meals.",
+            "Pavlov used them in his first planned experiment."
+          ],
+          "skill": "inference",
+          "why": "The dogs salivated when they heard the footsteps of the man who fed them, and Pavlov concluded they had 'learned to connect a signal with food'. His planned test used a sound, not footsteps."
+        },
+        {
+          "q": "According to paragraph 2, how does the response to the sound differ from the response to food?",
+          "opts": [
+            "Only the reaction to the sound has to be learned.",
+            "Only the reaction to food weakens over time.",
+            "The reaction to the sound is always stronger.",
+            "The reaction to food needs many pairings."
+          ],
+          "skill": "relationship",
+          "why": "'The response to the sound is learned, whereas the response to food is natural and needs no training.' It is the learned response, not the natural one, that weakens."
+        },
+        {
+          "q": "The word \"permanent\" in the passage is closest in meaning to",
+          "opts": [
+            "lasting",
+            "natural",
+            "strong",
+            "useful"
+          ],
+          "skill": "vocabulary",
+          "why": "The sentences that follow explain that conditioned responses weaken and stop, so they are not permanent, or lasting."
+        },
+        {
+          "q": "Why does the author mention a person who became sick after eating a certain dish?",
+          "opts": [
+            "To show that conditioning also shapes human reactions",
+            "To prove that some foods often cause illness",
+            "To explain how extinction happens in daily life",
+            "To compare the eating habits of dogs with those of people"
+          ],
+          "skill": "function",
+          "why": "The final paragraph says conditioning 'helps explain many everyday reactions in humans', and the sick person is the example. The reaction lasts for years, so it does not illustrate extinction."
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "type": "ctw",
+      "topic": "music",
+      "text": "The human voice is produced in the throat. When we speak or sing, air [from] the lungs passes between two small [folds] of tissue called the vocal cords. The cords [vibrate] very quickly and [make] sound. To sing a high [note], we tighten the cords, and to [sing] a low one, we relax [them]. The mouth, nose and throat work [like] the body of a guitar, making the sound [louder] and giving [each] voice its own special quality.",
+      "why": [
+        "Preposition showing where the air comes from.",
+        "Plural noun after 'two small'; the vocal cords are folds of tissue.",
+        "Verb for 'the cords'; they move back and forth very fast.",
+        "Second verb joined by 'and'; vibrating cords make sound.",
+        "'A high note' — what a singer produces.",
+        "Parallel with 'to sing a high note'; base verb after 'to'.",
+        "Object pronoun referring to 'the cords'.",
+        "'Work like' — the mouth and throat are compared to a guitar body.",
+        "Comparative adjective; the guitar body makes the sound stronger.",
+        "Determiner before the singular noun 'voice'; every voice sounds different."
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "menu",
+      "topic": "food and drink",
+      "title": "Menu board at a campus café",
+      "body": "# Corner Cup Café: This Week's Specials\nItem | Regular price | Special\nSoup of the day with bread | $6.50 | $5.00 (Mon–Wed only)\nVeggie wrap | $7.00 | –\nLarge coffee | $3.25 | $2.00 before 10 a.m.\nBlueberry muffin | $2.75 | Free with a large coffee (Fri only)\n**Students: show your student card for 10% off regular prices.**\nSpecials cannot be combined with the student discount.",
+      "questions": [
+        {
+          "q": "What can a customer get for free on Friday?",
+          "opts": [
+            "A muffin, with a large coffee",
+            "A coffee, before ten o'clock",
+            "Some bread, with the soup",
+            "A coffee, with a veggie wrap"
+          ],
+          "skill": "detail",
+          "why": "The muffin is 'Free with a large coffee (Fri only)'. Coffee before 10 a.m. is cheaper, not free."
+        },
+        {
+          "q": "A student orders the soup on Tuesday and shows her student card. How much will she probably pay?",
+          "opts": [
+            "$5.00",
+            "$4.50",
+            "$5.85",
+            "$6.50"
+          ],
+          "skill": "inference",
+          "why": "On Tuesday the soup special is $5.00. The 10% discount applies only to regular prices and cannot be combined with a special, so she pays $5.00, which is less than $5.85."
+        }
+      ]
+    },
+    {
+      "type": "daily",
+      "format": "email",
+      "topic": "room booking",
+      "title": "Subject: Booking confirmed: Riverside Room, Thursday",
+      "body": "From: Student Union Bookings\nTo: Nadia Haddad\n\nDear Nadia,\n\nThank you for your request. The Riverside Room is reserved for the Language Exchange Club on Thursday, April 17, from 6:00 to 8:00 p.m. The room has 30 chairs, a whiteboard and a screen.\n\nThere is one condition: your club advisor must sign the attached form, and you must return it to our office by Monday at 4:00 p.m. If we do not receive it, the room will be offered to another group.\n\nLight snacks are allowed, but please take all rubbish with you.\n\nBest regards,\nStudent Union Bookings",
+      "questions": [
+        {
+          "q": "Why was this email sent?",
+          "opts": [
+            "To confirm a booking and explain one requirement",
+            "To ask Nadia which room her club would prefer to use",
+            "To tell Nadia that her booking was cancelled",
+            "To invite the club to a Student Union event"
+          ],
+          "skill": "purpose",
+          "why": "The email says the room 'is reserved' and then gives 'one condition' about a signed form. Nothing is cancelled yet, and no choice of room is offered."
+        },
+        {
+          "q": "What must Nadia do by Monday?",
+          "opts": [
+            "Return a form signed by the club's advisor",
+            "Pay a fee for using the Riverside Room",
+            "Tell the office how many chairs she needs",
+            "Send a list of the club's members"
+          ],
+          "skill": "detail",
+          "why": "The advisor must sign the attached form, and Nadia must return it 'by Monday at 4:00 p.m.' No fee or member list is mentioned."
+        },
+        {
+          "q": "What will probably happen if the office receives the form on Tuesday?",
+          "opts": [
+            "The club may lose the room to another group.",
+            "The club will have to pay a late fee.",
+            "The meeting will be moved to a later date.",
+            "The advisor will have to attend the meeting."
+          ],
+          "skill": "inference",
+          "why": "Tuesday is after the Monday deadline, and the email says that without the form 'the room will be offered to another group'."
+        }
+      ]
+    }
+  ],
+  "upper": [
+    {
+      "type": "ctw",
+      "topic": "economics",
+      "text": "The tragedy of the commons describes what can happen when a resource is shared by everyone but owned by no one. Imagine a pasture [open] to all the herders in a village. Each herder [gains] the full benefit of adding [another] animal, while the cost of [overgrazing] is spread across the whole [community]. As a result, every individual has [an] incentive to add more animals, [even] though the pasture may eventually be [destroyed]. Economists [argue] that clear rules, shared [management] or private ownership can prevent this outcome.",
+      "why": [
+        "Adjective after 'a pasture'; the land is available, or open, to everyone.",
+        "Singular verb for 'each herder'; the herder receives the whole benefit.",
+        "Determiner meaning 'one more' before the singular noun 'animal'.",
+        "Noun for the damage caused when too many animals eat the grass of a pasture.",
+        "Noun after 'the whole'; the cost is shared by all the villagers.",
+        "Article before a word beginning with a vowel sound: 'an incentive'.",
+        "Fixed expression 'even though', introducing a contrast.",
+        "Past participle after 'may eventually be'; overused land is ruined.",
+        "Verb for 'economists' followed by a 'that' clause giving their view.",
+        "Noun after 'shared'; the resource is managed together by its users."
+      ]
+    },
+    {
+      "type": "academic",
+      "topic": "philosophy",
+      "title": "Character Before Rules",
+      "text": "Most moral theories try to answer the question of what a person should do. Some focus on rules, such as never telling lies; others judge actions by their consequences. Virtue ethics, a tradition that goes back to the ancient Greek philosopher Aristotle, starts with a different question: what kind of person should I be?\n\nFor Aristotle, a virtue is a stable trait of character, such as courage or generosity, that enables a person to act well. He argued that each virtue lies between two extremes. Courage, for example, is a middle point between cowardice, which is too little, and recklessness, which is too much. This middle point is not a fixed amount, however. What counts as courageous depends on the circumstances.\n\nAristotle also believed that virtues are acquired through practice, much as a musician improves by playing. A person becomes honest by telling the truth again and again, until honesty feels natural rather than forced.\n\nCritics object that virtue ethics offers little practical guidance. Advising someone in a difficult situation to act as a virtuous person would may not tell them what to actually do. Supporters reply that moral life is too varied to be captured by any fixed set of rules, and that good judgment is itself a virtue.",
+      "questions": [
+        {
+          "q": "According to paragraph 1, how is virtue ethics different from other moral theories?",
+          "opts": [
+            "It starts from character instead of from single actions.",
+            "It judges each action only by the results it produces.",
+            "It is built on fixed rules, such as never telling lies.",
+            "It appeared much later than theories about consequences."
+          ],
+          "skill": "detail",
+          "why": "Other theories ask what a person should do, while virtue ethics asks 'what kind of person should I be?' Rules and consequences describe the other theories, and the tradition goes back to ancient Greece."
+        },
+        {
+          "q": "What can be inferred from paragraph 2 about the middle point between two extremes?",
+          "opts": [
+            "An action that is brave in one situation could be reckless in another.",
+            "It is exactly the same for every person in every single kind of situation.",
+            "It can be measured precisely once a person has developed courage.",
+            "It applies to courage but not to virtues such as generosity."
+          ],
+          "skill": "inference",
+          "why": "The middle point 'is not a fixed amount' and 'depends on the circumstances', so the same action could be courageous in one case and too much in another. The passage says 'each virtue' lies between extremes."
+        },
+        {
+          "q": "The word \"acquired\" in the passage is closest in meaning to",
+          "opts": [
+            "gained",
+            "tested",
+            "inherited",
+            "lost"
+          ],
+          "skill": "vocabulary",
+          "why": "Virtues are acquired 'through practice', the way a musician improves, so they are gained over time. 'Inherited' would mean a person is born with them, which is the opposite idea."
+        },
+        {
+          "q": "Why does the author mention a musician?",
+          "opts": [
+            "To show that virtues, like skills, grow with repeated practice",
+            "To suggest that artists are more virtuous than other people",
+            "To give an example of a person who finds honesty difficult",
+            "To explain why some good habits can feel forced at first"
+          ],
+          "skill": "function",
+          "why": "The musician comparison illustrates Aristotle's view that virtues are 'acquired through practice', just as playing improves musical skill."
+        },
+        {
+          "q": "How do supporters of virtue ethics respond to the criticism in paragraph 4?",
+          "opts": [
+            "They argue that rules cannot cover every moral situation.",
+            "They admit that the theory offers no useful advice at all.",
+            "They claim that most people already know the right rules.",
+            "They suggest combining virtue ethics with a set of rules."
+          ],
+          "skill": "detail",
+          "why": "Supporters 'reply that moral life is too varied to be captured by any fixed set of rules' and that good judgment is a virtue. They do not accept the criticism or propose adding rules."
+        }
+      ]
+    }
+  ]
+}

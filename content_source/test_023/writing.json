@@ -1,0 +1,154 @@
+{
+  "build": [
+    {
+      "prompt": "Where are you off to after class?",
+      "pre": "I'm", "chunks": ["heading", "to the gym", "to meet", "a friend"], "post": ".",
+      "sentence": "I'm heading to the gym to meet a friend.",
+      "focus": "infinitive of purpose",
+      "why": "'Head to' + place comes first; the infinitive 'to meet' then explains the purpose of going there."
+    },
+    {
+      "prompt": "Did you ever find your keys?",
+      "pre": "Yes, they were", "chunks": ["exactly", "where", "I had", "left them"], "post": ".",
+      "sentence": "Yes, they were exactly where I had left them.",
+      "focus": "past perfect in a 'where' clause",
+      "why": "'Exactly' modifies the 'where' clause. Leaving the keys happened before finding them, so the past perfect 'had left' is used."
+    },
+    {
+      "prompt": "Do you know when the shuttle stops running tonight?",
+      "pre": "I'm not sure", "chunks": ["what time", "the last", "one", "leaves"], "post": ".",
+      "extra": ["does"],
+      "sentence": "I'm not sure what time the last one leaves.",
+      "focus": "embedded question",
+      "why": "Inside an embedded question the word order is subject + verb ('the last one leaves'), so the auxiliary 'does' is not needed."
+    },
+    {
+      "prompt": "Why did you decide to come to this university?",
+      "pre": "It was", "chunks": ["the only one", "that offered", "the program", "I wanted"], "post": ".",
+      "sentence": "It was the only one that offered the program I wanted.",
+      "focus": "relative clauses (with and without 'that')",
+      "why": "'That offered...' describes 'the only one'. A second, reduced relative clause, 'I wanted', describes 'the program' without a relative pronoun."
+    },
+    {
+      "prompt": "How do you like your new apartment?",
+      "pre": "It's", "chunks": ["much quieter", "than", "the one", "we had", "last year"], "post": ".",
+      "sentence": "It's much quieter than the one we had last year.",
+      "focus": "comparative with 'much' and 'than'",
+      "why": "'Much' strengthens the comparative 'quieter', and 'than' introduces the thing compared: 'the one we had last year'."
+    },
+    {
+      "prompt": "Is the budget report ready yet?",
+      "pre": "It", "chunks": ["has", "already been", "sent", "to the manager"], "post": ".",
+      "extra": ["sending"],
+      "sentence": "It has already been sent to the manager.",
+      "focus": "present perfect passive with 'already'",
+      "why": "The present perfect passive is 'has been' + past participle ('sent'). 'Already' goes between 'has' and 'been'; the -ing form cannot follow 'been' here."
+    },
+    {
+      "prompt": "Are you coming to the film night on Friday?",
+      "pre": "I", "chunks": ["would", "if I", "didn't have", "an early shift", "on Saturday"], "post": ".",
+      "sentence": "I would if I didn't have an early shift on Saturday.",
+      "focus": "second conditional (unreal present)",
+      "why": "The result clause uses 'would' and the 'if' clause uses the past simple ('didn't have') to describe an imaginary situation that is not true now."
+    },
+    {
+      "prompt": "Why did you drop the morning yoga class?",
+      "pre": "I", "chunks": ["just couldn't", "get used", "to waking up", "so early"], "post": ".",
+      "extra": ["wake"],
+      "sentence": "I just couldn't get used to waking up so early.",
+      "focus": "get used to + gerund",
+      "why": "In 'get used to', 'to' is a preposition, so it is followed by the -ing form 'waking', not the base verb 'wake'."
+    },
+    {
+      "prompt": "What did your advisor say in your meeting?",
+      "pre": "She", "chunks": ["asked me", "whether", "I had", "considered", "adding a minor"], "post": ".",
+      "sentence": "She asked me whether I had considered adding a minor.",
+      "focus": "reported yes/no question",
+      "why": "A reported yes/no question uses 'whether' followed by statement word order. The tense moves back to the past perfect, and 'consider' is followed by a gerund."
+    },
+    {
+      "prompt": "Did you get much out of the guest lecture?",
+      "pre": "I", "chunks": ["wish", "I had", "taken", "more notes", "during it"], "post": ".",
+      "sentence": "I wish I had taken more notes during it.",
+      "focus": "wish + past perfect (regret)",
+      "why": "To express regret about the past, 'wish' is followed by the past perfect: 'I had taken'. 'During it' refers back to the lecture."
+    }
+  ],
+  "email": {
+    "scenario": "You are taking Introduction to Marketing with Professor Nakamura. Your group must give a presentation next month, but the assignment sheet is unclear on some points, and the members of your group disagree about what it means. Write an email to Professor Nakamura.",
+    "to": "Professor Nakamura",
+    "subject_hint": "Questions about the group presentation",
+    "bullets": [
+      "Say which assignment you are writing about",
+      "Ask about two requirements that are unclear",
+      "Suggest a way to discuss your questions further"
+    ],
+    "keywords": [
+      ["presentation", "group", "assignment", "marketing", "due", "course", "project"],
+      ["unclear", "unsure", "whether", "minutes", "include", "requirement", "every member", "slides"],
+      ["office hours", "meet", "in person", "discuss", "available", "appointment", "convenient"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Questions about the group presentation\n\nDear Professor Nakamura,\n\nI am a student in your Introduction to Marketing course, and I am writing about the group presentation due on 18 March. My group has started planning, but we are unsure about two of the requirements.\n\nFirst, the assignment sheet says the presentation should last about fifteen minutes, but it does not say whether this includes time for questions. Second, we would like to know whether every member has to speak, or whether some of us may focus on research and the slides instead.\n\nCould you please clarify these points? If it would be easier to discuss them in person, two of us could come to your office hours on Wednesday afternoon.\n\nThank you for your time.\n\nBest regards,\nAmara Osei",
+    "why_effective": [
+      "The first paragraph names the course and the assignment, so the professor knows at once what the email is about.",
+      "Each question is introduced with 'First' and 'Second', which makes the two requirements easy to find and answer.",
+      "The questions are specific and show that the group has read the assignment sheet carefully.",
+      "Offering to come to office hours gives the professor a simple alternative to writing a long reply.",
+      "The tone is polite and formal without being stiff."
+    ],
+    "phrases": [
+      "I am writing about ...",
+      "My group has started planning, but we are unsure about ...",
+      "it does not say whether ...",
+      "we would like to know whether ...",
+      "Could you please clarify these points?",
+      "If it would be easier to discuss them in person, ...",
+      "Thank you for your time."
+    ],
+    "pitfalls": [
+      "Asking a vague question such as 'Can you explain the presentation?' instead of naming the exact requirements",
+      "Complaining that the assignment sheet is badly written, which sounds rude",
+      "Forgetting to say which course or assignment you mean"
+    ]
+  },
+  "discussion": {
+    "course": "Transportation Studies",
+    "professor": "Doctor Mensah",
+    "prof_post": "Several cities are now testing self-driving cars on ordinary streets, sometimes with no safety driver on board. Supporters say these vehicles never get tired or distracted, so they could prevent many accidents. Critics reply that the technology still struggles with unusual situations, such as road works or a police officer directing traffic, and that it is unclear who is responsible when something goes wrong. Should self-driving cars be allowed on public roads? Why or why not?",
+    "students": [
+      {
+        "name": "Aiko",
+        "post": "Yes, I think they should be allowed. Most crashes happen because of human mistakes, like speeding or checking a phone while driving. A computer does not make those mistakes. If we wait until the technology is perfect, we will never use it, and people will keep getting hurt in accidents that could have been avoided."
+      },
+      {
+        "name": "Rafael",
+        "post": "I disagree, at least for now. Roads are shared with cyclists, children and delivery workers, who all do unpredictable things. Testing a new technology among people who never agreed to take part seems unfair to me. These cars should stay on private test tracks until they have proven they can handle normal city traffic."
+      }
+    ],
+    "keywords": ["self-driving", "safety", "accident", "responsibility", "technology", "test", "traffic", "regulation", "public roads"],
+    "sample": "In my view, self-driving cars should be allowed on public roads, but gradually and under strict rules. Aiko is right that human error causes most crashes, yet I understand Rafael's concern about testing on people who never agreed to it. The problem is that a test track cannot copy the chaos of a real city, so at some point these cars have to learn on real streets. A sensible compromise would be to start with simple, fixed routes, such as a shuttle between an airport and a train station, where traffic is fairly predictable. Last year my cousin rode a driverless shuttle on a university campus, and it simply stopped whenever it was unsure, which was slow but felt safe. In addition, companies should be required to publish their safety data and accept responsibility for any accident. If the cars prove themselves on easy routes first, people will trust them more later.",
+    "why_effective": [
+      "It takes a clear position in the first sentence and adds a condition ('gradually and under strict rules').",
+      "It responds to both classmates by name, accepting part of each argument.",
+      "It adds a new idea that neither classmate raised: starting with simple, fixed routes.",
+      "The personal example of the campus shuttle makes the argument concrete and believable.",
+      "It connects back to the professor's question about responsibility."
+    ],
+    "vocab": [
+      { "term": "a safety driver", "meaning": "a person who sits in a self-driving car, ready to take control if needed" },
+      { "term": "human error", "meaning": "a mistake made by a person rather than a machine" },
+      { "term": "unpredictable", "meaning": "impossible to know in advance" },
+      { "term": "a compromise", "meaning": "a solution in which each side accepts part of what the other wants" },
+      { "term": "prove oneself", "meaning": "show that one is able to do something well" },
+      { "term": "be held responsible", "meaning": "be the one who must answer for something that goes wrong" },
+      { "term": "gradually", "meaning": "slowly, over a period of time, in small steps" }
+    ],
+    "structure_tip": "Give your position with a condition → acknowledge both classmates → explain why a middle path is needed → propose a concrete compromise with an example → finish with the benefit of your approach.",
+    "pitfalls": [
+      "Describing how self-driving cars work instead of answering whether they should be allowed",
+      "Repeating Aiko's or Rafael's reason without adding your own idea",
+      "Making up statistics about accidents that you cannot support"
+    ]
+  }
+}

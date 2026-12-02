@@ -1,0 +1,172 @@
+{
+ "number": 12,
+ "tier": "upper_intermediate",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "history",
+     "topic": "the history of the calendar"
+    },
+    {
+     "discipline": "art history",
+     "topic": "calligraphy"
+    }
+   ],
+   "daily": [
+    {
+     "format": "memo",
+     "subject": "a change of meeting arrangements"
+    },
+    {
+     "format": "email",
+     "subject": "a reminder about a deadline or renewal"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "climate and weather",
+     "topic": "snowflake formation"
+    },
+    {
+     "discipline": "zoology",
+     "topic": "play behavior in animals"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "medicine and health",
+     "topic": "epidemiology and maps"
+    }
+   ],
+   "daily": [
+    {
+     "format": "instructions",
+     "subject": "steps to register or apply for something"
+    },
+    {
+     "format": "menu",
+     "subject": "a catering order form with conditions"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "astronomy",
+     "topic": "the Milky Way's shape"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "chemistry",
+     "topic": "fireworks colors"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "student and librarian",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "student and internship supervisor",
+     "situation": "a complaint handled politely"
+    },
+    {
+     "speakers": "customer and phone shop employee",
+     "situation": "a recommendation is requested"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a field trip leader on a bus",
+     "content": "a change of time or place with a reason"
+    },
+    {
+     "setting": "a tour guide before a museum visit",
+     "content": "a change of time or place with a reason"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "biology",
+     "topic": "how spiders make silk"
+    },
+    {
+     "discipline": "sociology",
+     "topic": "subcultures"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "two friends planning a trip",
+     "situation": "a favor is asked and conditions are attached"
+    },
+    {
+     "speakers": "student and bookstore clerk",
+     "situation": "an appointment that has to be rearranged"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a campus radio bulletin",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "a campus safety officer",
+     "content": "a change of time or place with a reason"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "student and museum guide",
+     "situation": "a request that is first refused, then an alternative is offered"
+    },
+    {
+     "speakers": "two volunteers at an event",
+     "situation": "a problem with a payment or fee"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "agriculture and food science",
+     "topic": "greenhouse growing"
+    },
+    {
+     "discipline": "ecology",
+     "topic": "invasive species on islands"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "inform a professor that there may be an error in your exam grade and ask for a review",
+  "discussion": {
+   "course": "Environmental Economics",
+   "question": "whether rich countries should pay poorer ones to protect forests"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a new resident at a move-in day listening to the residence assistant",
+  "interview_topic": "Shopping habits"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

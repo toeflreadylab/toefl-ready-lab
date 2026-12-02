@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are taking a weekend photography workshop in a city park. Listen to the instructor and repeat what she says.",
+    "voice": "uk_f1",
+    "sentences": [
+      "Switch your cameras on now.",
+      "Keep the lens cap in your pocket.",
+      "We'll start with the trees near the fountain.",
+      "Hold the camera with both hands to keep it steady.",
+      "If the sunlight's too harsh, try moving into the shade first.",
+      "The photos that work best usually have one clear subject in the frame.",
+      "Before we meet back here at four, take at least ten pictures of a single object in different kinds of light."
+    ]
+  },
+  "interview": {
+    "topic": "Campus facilities",
+    "voice": "us_f1",
+    "intro": "Hi, thanks for coming in. Our student union is collecting views on campus facilities before next year's budget is set. I've got four questions for you, so just answer as naturally as you can.",
+    "questions": [
+      {
+        "q": "Let's start with something simple. Which place on campus do you use most often, and what do you usually do there?",
+        "function": "personal experience",
+        "model": "The place I use most is probably the main library, especially the second floor. I go there almost every afternoon between classes. Usually I do my reading for the next day or work on assignments, because it's much quieter than my apartment. I also like that I can borrow a laptop charger at the front desk if I forget mine. Sometimes I meet classmates in one of the group study rooms there, but you have to book those a few days ahead. So it's really the center of my day on campus.",
+        "stronger": "Without a doubt, it's the main library, and more specifically one corner of the second floor by the windows. I end up there most afternoons in the gap between my morning and evening classes. Mostly I use it to get through the next day's reading, because my apartment has too many distractions, my roommate's music being the main one. What I appreciate is the little practical stuff, like being able to borrow a charger from the front desk when I've left mine at home. Now and then I book a group study room with classmates, although you need to reserve those days in advance. So, in a way, it's become my unofficial office on campus.",
+        "tips": [
+          "Name one specific place, not a list of buildings.",
+          "Say how often you go and what exactly you do there.",
+          "Add one small detail, like a favorite spot or a useful service, to make the answer vivid."
+        ]
+      },
+      {
+        "q": "If you had to choose, would you rather study in a silent library or in a busy café on campus? Why do you prefer that?",
+        "function": "preference",
+        "model": "I'd choose the busy café, which might sound strange. When it's completely silent, I notice every small sound, like someone typing or turning a page, and I find it hard to relax. In a café there's a steady background noise, and somehow that helps me concentrate. I also feel less pressure, because I can get a coffee and take short breaks without disturbing anyone. Of course, for something difficult, like studying for a math exam, I might go to the library instead. But for most reading and writing, the café works better for me.",
+        "stronger": "I know it sounds a bit backwards, but I'd go for the café. In a truly silent room, every little noise becomes a distraction, whether it's someone's keyboard or a page being turned, and I end up more tense than focused. A café gives me a constant hum in the background, which strangely makes it easier to block everything out. There's also less pressure. I can grab a coffee or stretch my legs without feeling that the whole room is watching me. That said, I'm not completely loyal to it. When I'm preparing for something really demanding, like a statistics exam, I'll still retreat to the library. But for everyday reading and writing, the café wins.",
+        "tips": [
+          "State your choice in the first sentence.",
+          "Explain the main reason with a real example of how you study.",
+          "Mention when the other option might be better; it shows balance."
+        ]
+      },
+      {
+        "q": "Universities spend a lot on things like new sports centers and modern student lounges. Do you think that money would be better spent on academic resources instead?",
+        "function": "opinion",
+        "model": "I think universities need both, but academic resources should come first. Students come here mainly to learn, so things like library books, lab equipment and enough teaching staff are the most important. At my university, some labs still have very old equipment, while a new sports center opened last year. That doesn't seem balanced to me. However, I don't think sports and lounges are a waste of money. They help students stay healthy and meet people, which is important for mental health. So my opinion is that they're useful, but only after the academic basics are properly covered.",
+        "stronger": "I'd say academic resources deserve priority, although I wouldn't dismiss the other spending altogether. At the end of the day, students enroll to learn, so up-to-date labs, well-stocked libraries and enough instructors are the core of what a university offers. Ironically, on my campus a brand-new sports center opened last year, while some chemistry labs are still using equipment that's older than the students. That contrast bothers me. On the other hand, facilities like gyms and lounges aren't just luxuries. They give people a place to unwind and build friendships, which has a real effect on wellbeing and even on whether students stay enrolled. So I'd keep them, but only once the academic essentials have been properly funded.",
+        "tips": [
+          "Take a clear position, even if it is a balanced one ('both, but ... first').",
+          "Use a concrete comparison from your own campus as evidence.",
+          "Acknowledge the value of the other side before restating your view."
+        ]
+      },
+      {
+        "q": "Some people predict that as more courses move online, universities will need far fewer buildings. How do you think campus facilities might change over the next twenty years?",
+        "function": "prediction",
+        "model": "I don't think campuses will disappear, but I think they will change a lot. Large lecture halls will probably become less common, because lectures can easily be recorded and watched online. Instead, universities might build more small rooms for group work and discussion, since those activities are much better in person. Labs and studios will still be needed for practical subjects like chemistry or art. I also think libraries will have fewer printed books and more spaces for studying together. So in twenty years, campuses may be smaller, but they will be designed more for interaction than for listening.",
+        "stronger": "I don't buy the idea that campuses will simply shrink away, but I do expect them to look quite different. The first casualty will probably be the huge lecture hall, since a recorded lecture does that job just as well, and students can pause it. What can't be moved online so easily is collaboration, so I imagine far more small, flexible rooms where groups can work through problems together. Hands-on spaces such as labs, studios and workshops will remain essential too. Libraries will likely keep evolving from book storage into shared study spaces. So my guess is that universities may end up with fewer square meters, but the space they keep will be built around people interacting rather than people sitting in rows.",
+        "tips": [
+          "Respond to the prediction in the question: agree, disagree, or partly agree.",
+          "Name specific facilities and say how each might change.",
+          "Use future forms and hedging ('will probably', 'I imagine', 'my guess is')."
+        ]
+      }
+    ]
+  }
+}

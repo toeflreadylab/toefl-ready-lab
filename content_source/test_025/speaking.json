@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You are a volunteer guide at a university open day. Listen to the admissions officer and repeat what she says.",
+    "voice": "au_f1",
+    "sentences": [
+      "Welcome to our open day.",
+      "Please grab a map at the door.",
+      "The first campus tour leaves from here at ten.",
+      "Ask visitors which subjects they're most interested in.",
+      "Families who arrive late can join the next tour at eleven thirty.",
+      "If anyone asks about scholarships, send them to the table by the stairs.",
+      "Before the tour finishes, make sure you show everyone the library, since that's the building most students want to see."
+    ]
+  },
+  "interview": {
+    "topic": "Museums and culture",
+    "voice": "us_m1",
+    "intro": "Hi, thanks for taking part. We're doing a survey for the city's cultural office about how young people use museums and galleries. I'll ask you four questions.",
+    "questions": [
+      {
+        "q": "To start with, how often do you visit museums or galleries, and what kind do you usually go to?",
+        "function": "personal experience",
+        "model": "I don't go very often, maybe three or four times a year. Usually I go to science museums, because I've always liked learning how things work. In my hometown there's a museum with old trains and machines, and I went there many times as a child. Now that I'm at university, I sometimes visit the art gallery on campus too, because it's free and it's only five minutes from my dorm. I usually go with a friend, and afterwards we have a coffee and talk about what we saw. So not often, but I enjoy it when I go.",
+        "stronger": "Honestly, not as often as I'd like, probably three or four times a year. My first love is science museums. I grew up near a transport museum full of old steam trains and engines, and I must have dragged my parents there a dozen times. These days, though, I've started dropping into the small gallery on campus between classes. It's free, it's never crowded, and the exhibitions change every couple of months, so there's always something new. I'll often go with a friend and then we'll grab a coffee and argue about whether we actually liked it. So I'm not a regular, but when I do go, it's usually the highlight of my week.",
+        "tips": [
+          "Answer both parts: how often, and what kind.",
+          "Add one specific memory or place so the answer sounds personal.",
+          "Round off with a short summary sentence."
+        ]
+      },
+      {
+        "q": "Some people like to visit a museum with a guide, while others prefer to explore on their own. Which way suits you better, and what makes you say that?",
+        "function": "preference",
+        "model": "I prefer to explore on my own. When I'm alone, I can spend a long time in front of the things that interest me and skip the rooms that I find boring. With a guide, you have to follow the group, and sometimes you don't have time to look closely. However, guides can be very useful in history museums. Last year I joined a guided tour of a castle, and the guide told us stories that weren't written on any of the signs. So, in general I like going alone, but for history I'd choose a guide.",
+        "stronger": "On the whole, I'd rather wander around by myself. Part of the pleasure for me is setting my own pace, so I can stand in front of one painting for ten minutes and then walk straight past a whole room that doesn't grab me. On a tour you're tied to the group, and just as you get interested, everyone moves on. That said, I've learned not to dismiss guides completely. Last summer I did a guided walk around an old castle, and the guide's stories brought the place to life in a way the information boards never could. So my rule is roughly this: art on my own, history with a guide.",
+        "tips": [
+          "Give your preference in the first sentence.",
+          "Mention a situation where the other option is better, then return to your choice.",
+          "A real example, such as a particular tour, makes the reason convincing."
+        ]
+      },
+      {
+        "q": "Many museums are free, but others charge quite high entrance fees. Do you think museums should be free for everyone? Why or why not?",
+        "function": "opinion",
+        "model": "I think museums should be free, or at least very cheap. Museums keep the history and art of a whole society, so everyone should be able to see them, not only people with money. When museums are free, families and students visit more often, and they can come back many times. For example, the history museum in my city became free a few years ago, and now it's always busy with school groups. Of course, museums need money, so I think the government should pay most of the costs, and visitors could give a donation if they want.",
+        "stronger": "I'd say yes, at least for the permanent collections. A museum is really a shared memory for a whole society, and it seems wrong to put that behind a price that some families simply can't afford. Free entry also changes how people use a museum. Instead of trying to see everything in one exhausting visit to get their money's worth, they can drop in for half an hour and come back another day. When the history museum in my city stopped charging, it suddenly filled up with school groups and teenagers. Obviously the money has to come from somewhere, so I'd fund it through public budgets and voluntary donations, and perhaps charge for special exhibitions only.",
+        "tips": [
+          "Give a clear yes or no before your reasons.",
+          "Deal with the obvious problem (who pays?) in one or two sentences.",
+          "Use a local example rather than only general statements."
+        ]
+      },
+      {
+        "q": "Some people say that in the future, virtual museums online will replace real museums. How likely do you think that is, and what would be gained or lost?",
+        "function": "prediction",
+        "model": "I don't think virtual museums will replace real ones, but they will become more important. Online, people can see famous objects from any country without traveling, which is great for students and people who can't travel. You can also zoom in and see details that are hard to see in a real room. But something would be lost. When you stand in front of a real object, like an old statue, you feel its size and age, and a screen can't give you that feeling. So I think both types will exist together.",
+        "stronger": "I really doubt it'll happen, although virtual museums will definitely keep growing. What they offer is access. Someone in a small town can explore a collection on the other side of the world, and you can zoom in on brushstrokes you'd never get close enough to see in a crowded gallery. But I think we'd lose something that's hard to put into words. Standing in front of a real two-thousand-year-old statue, you're aware that it's the actual object, that people touched it centuries ago. A screen flattens that experience. So my prediction is that virtual museums will become a kind of doorway, getting people interested, while the real buildings remain the destination.",
+        "tips": [
+          "Make a clear prediction first, then discuss gains and losses.",
+          "Name one concrete advantage of online museums and one thing that would be lost.",
+          "Finish with a balanced conclusion about how the two might exist together."
+        ]
+      }
+    ]
+  }
+}

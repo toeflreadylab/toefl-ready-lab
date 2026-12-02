@@ -1,0 +1,172 @@
+{
+ "number": 32,
+ "tier": "advanced",
+ "reading": {
+  "router": {
+   "ctw": [
+    {
+     "discipline": "geology",
+     "topic": "groundwater and aquifers"
+    },
+    {
+     "discipline": "computer science",
+     "topic": "encryption basics"
+    }
+   ],
+   "daily": [
+    {
+     "format": "flyer",
+     "subject": "a workshop or event"
+    },
+    {
+     "format": "social_post",
+     "subject": "an event recommendation or review"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "archaeology",
+     "topic": "radiocarbon dating"
+    },
+    {
+     "discipline": "technology",
+     "topic": "the shipping container"
+    }
+   ]
+  },
+  "lower": {
+   "ctw": [
+    {
+     "discipline": "history",
+     "topic": "ancient Greek theaters"
+    }
+   ],
+   "daily": [
+    {
+     "format": "memo",
+     "subject": "a change of meeting arrangements"
+    },
+    {
+     "format": "webpage",
+     "subject": "an FAQ about a campus service"
+    }
+   ]
+  },
+  "upper": {
+   "ctw": [
+    {
+     "discipline": "art history",
+     "topic": "Art Nouveau"
+    }
+   ],
+   "academic": [
+    {
+     "discipline": "climate and weather",
+     "topic": "drought and tree rings"
+    }
+   ]
+  }
+ },
+ "listening": {
+  "router": {
+   "conversations": [
+    {
+     "speakers": "two students in a study group",
+     "situation": "something is missing or lost"
+    },
+    {
+     "speakers": "student and academic advisor",
+     "situation": "a scheduling conflict that needs a compromise"
+    },
+    {
+     "speakers": "two students in a residence kitchen",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a department secretary over an intercom",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a library public address system",
+     "content": "a deadline reminder with consequences"
+    },
+    {
+     "setting": "an airport gate announcement",
+     "content": "a safety instruction with a specific requirement"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "zoology",
+     "topic": "how geckos climb walls"
+    },
+    {
+     "discipline": "medicine and health",
+     "topic": "public sanitation"
+    }
+   ]
+  },
+  "lower": {
+   "conversations": [
+    {
+     "speakers": "student and career counselor",
+     "situation": "a disagreement about how to divide work"
+    },
+    {
+     "speakers": "student and department secretary",
+     "situation": "something is missing or lost"
+    }
+   ],
+   "announcements": [
+    {
+     "setting": "a theater house manager before a performance",
+     "content": "a procedure that listeners must follow step by step"
+    },
+    {
+     "setting": "a train station announcement",
+     "content": "an opportunity with limited places"
+    }
+   ]
+  },
+  "upper": {
+   "conversations": [
+    {
+     "speakers": "two lab partners",
+     "situation": "a deadline that turns out to be different from what was assumed"
+    },
+    {
+     "speakers": "student and museum guide",
+     "situation": "a shortage (rooms, places, copies) and a waiting list"
+    }
+   ],
+   "talks": [
+    {
+     "discipline": "astronomy",
+     "topic": "the rings of Saturn"
+    },
+    {
+     "discipline": "chemistry",
+     "topic": "how glue sticks"
+    }
+   ]
+  }
+ },
+ "writing": {
+  "email": "ask a former supervisor to be a reference for a job application",
+  "discussion": {
+   "course": "Public Health",
+   "question": "whether governments should tax sugary drinks"
+  }
+ },
+ "speaking": {
+  "repeat_scenario": "a student in a photography workshop listening to the instructor",
+  "interview_topic": "Campus facilities"
+ },
+ "notes": [
+  "Academic topics are fixed: write about exactly the assigned topic (you choose the angle).",
+  "Daily-life, conversation and announcement entries are seeds: invent the concrete details, names, places and numbers yourself; you may swap a daily format if two in this test would both be 'email'.",
+  "Choose-a-Response items, Build-a-Sentence items and vocabulary are entirely yours to invent."
+ ]
+}

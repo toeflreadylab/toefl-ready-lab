@@ -1,0 +1,155 @@
+{
+  "build": [
+    {
+      "prompt": "Have you heard back about the scholarship?",
+      "pre": "Not yet, but", "chunks": ["the committee", "expects", "to announce", "the winners", "next month"], "post": ".",
+      "sentence": "Not yet, but the committee expects to announce the winners next month.",
+      "focus": "verb + to-infinitive",
+      "why": "'Expect' is followed by a to-infinitive (expects to announce). The object 'the winners' follows 'announce' directly, and the time phrase comes last."
+    },
+    {
+      "prompt": "Why didn't you come to the study group last night?",
+      "pre": "I had", "chunks": ["no idea", "that it", "had been", "moved", "to Tuesday"], "post": ".",
+      "sentence": "I had no idea that it had been moved to Tuesday.",
+      "focus": "past perfect passive in a 'that' clause",
+      "why": "'Have no idea' is followed by a 'that' clause. The move happened before that moment and was done by someone else, so the past perfect passive 'had been moved' is used."
+    },
+    {
+      "prompt": "Is the cafeteria food any good?",
+      "pre": "It's", "chunks": ["not nearly", "as bad", "as people", "say", "it is"], "post": ".",
+      "sentence": "It's not nearly as bad as people say it is.",
+      "focus": "comparison with 'not nearly as ... as'",
+      "why": "'Not nearly' strengthens the negative comparison 'as + adjective + as'. The second 'as' introduces a clause: 'people say it is'."
+    },
+    {
+      "prompt": "Do you know how I can get my student card replaced?",
+      "pre": "You could", "chunks": ["ask", "the registrar", "where", "the forms", "are kept"], "post": ".",
+      "extra": ["are they"],
+      "sentence": "You could ask the registrar where the forms are kept.",
+      "focus": "embedded question with passive",
+      "why": "'Ask' takes the person first and then the embedded question. Inside an embedded question the order is subject + verb (the forms are kept), so the question order 'are they' cannot be used."
+    },
+    {
+      "prompt": "How was the guest speaker?",
+      "pre": "She was", "chunks": ["so quiet", "that", "hardly anyone", "could", "hear her"], "post": ".",
+      "sentence": "She was so quiet that hardly anyone could hear her.",
+      "focus": "so + adjective + that (result)",
+      "why": "'So + adjective' is followed by a 'that' clause giving the result. 'Hardly anyone' is the subject of that clause and already has a negative meaning, so the verb stays positive."
+    },
+    {
+      "prompt": "Are you going to accept the internship?",
+      "pre": "I'd", "chunks": ["rather", "wait until", "I've spoken", "to", "my advisor"], "post": ".",
+      "sentence": "I'd rather wait until I've spoken to my advisor.",
+      "focus": "would rather + base verb; present perfect after 'until'",
+      "why": "'Would rather' is followed by a base verb without 'to'. After 'until', the present perfect shows that one action must be completed before the other."
+    },
+    {
+      "prompt": "Why are you so tired today?",
+      "pre": "I'm", "chunks": ["not used", "to getting", "up", "this", "early"], "post": ".",
+      "extra": ["get"],
+      "sentence": "I'm not used to getting up this early.",
+      "focus": "be used to + gerund",
+      "why": "In 'be used to', 'to' is a preposition, so it is followed by the -ing form (getting), not the base verb 'get'. 'This' modifies the adverb 'early'."
+    },
+    {
+      "prompt": "Did the professor like your proposal?",
+      "pre": "She", "chunks": ["suggested", "that I", "narrow down", "the topic", "a little"], "post": ".",
+      "extra": ["narrowing"],
+      "sentence": "She suggested that I narrow down the topic a little.",
+      "focus": "suggest + that + base verb",
+      "why": "After 'suggest that' + subject, the verb is in the base form (narrow down). The -ing form 'narrowing' is only possible directly after 'suggested', without 'that I'."
+    },
+    {
+      "prompt": "What would have happened if you'd missed the deadline?",
+      "pre": "If I'd", "chunks": ["handed it in", "late,", "I would", "have lost", "ten percent"], "post": ".",
+      "sentence": "If I'd handed it in late, I would have lost ten percent.",
+      "focus": "third conditional",
+      "why": "For an unreal past situation, the 'if' clause uses the past perfect (I'd handed) and the result clause uses 'would have' + past participle (would have lost)."
+    },
+    {
+      "prompt": "Nobody told me the seminar had moved to another room.",
+      "pre": "You", "chunks": ["should have", "been told", "about", "the change", "in advance"], "post": ".",
+      "sentence": "You should have been told about the change in advance.",
+      "alt": [["should have", "been told", "in advance", "about", "the change"]],
+      "focus": "modal perfect passive",
+      "why": "'Should have' + 'been' + past participle expresses something that was expected in the past but did not happen, with the person affected as the subject. 'In advance' can come at the end or directly after 'been told'."
+    }
+  ],
+  "email": {
+    "scenario": "You are a member of the Linguistics Students' Association at your university. Your group wants to hold a careers evening next month, at which former students will talk about their jobs. You have heard that rooms in the department building, Fenwick Hall, are booked through the department secretary, Ms. Okonkwo, but you do not know how the process works. Write an email to her.",
+    "to": "Ms. Okonkwo",
+    "subject_hint": "Booking a room for a student event",
+    "bullets": [
+      "Describe the event your group is planning",
+      "Ask how to book a room for it",
+      "Mention something the room must have"
+    ],
+    "keywords": [
+      ["event", "careers evening", "association", "planning", "students", "speakers", "graduates", "attend"],
+      ["book", "reserve", "process", "form", "how", "in advance", "apply", "available"],
+      ["projector", "need", "require", "screen", "seats", "equipment", "slides", "space for"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Booking a room for a student event\n\nDear Ms. Okonkwo,\n\nMy name is Daniel Reyes, and I am the events coordinator of the Linguistics Students' Association. We are planning a careers evening on Thursday, 14 November, from 6 to 8 p.m., at which three graduates of the department will talk about their jobs. We expect about forty students to attend.\n\nI understand that rooms in Fenwick Hall are booked through your office. Could you please tell me how the process works? In particular, I would like to know whether there is a form to complete and how far in advance we need to apply.\n\nWe would also need a room with a projector, as one of the speakers will be showing slides.\n\nThank you very much for your help. I look forward to hearing from you.\n\nKind regards,\nDaniel Reyes",
+    "why_effective": [
+      "The writer introduces himself and his role at once, so the secretary knows who is asking and on whose behalf.",
+      "The event is described with the facts a room booker needs: date, time, type of event and number of people.",
+      "The main question is asked politely and then made precise with two specific points (a form, and how early to apply), which makes it easy to answer.",
+      "The equipment need is stated together with its reason, in a single clear sentence.",
+      "The tone is formal and courteous throughout, with an appropriate greeting and closing for a member of staff the writer has not met."
+    ],
+    "phrases": [
+      "My name is ..., and I am the ... of ...",
+      "We are planning ... at which ...",
+      "I understand that ... are booked through your office.",
+      "Could you please tell me how the process works?",
+      "In particular, I would like to know whether ...",
+      "We would also need ..., as ...",
+      "I look forward to hearing from you."
+    ],
+    "pitfalls": [
+      "Asking 'Can we have a room?' without giving the date, time or number of people",
+      "Describing the event at length and forgetting to ask how the booking process works",
+      "Writing too casually ('Hi, quick question') to a staff member you do not know"
+    ]
+  },
+  "discussion": {
+    "course": "Health Sciences",
+    "professor": "Doctor Lindqvist",
+    "prof_post": "This week we have looked at how working conditions affect health. Many companies now offer gym memberships, health checks or step-count challenges, and some even reward employees who meet fitness targets. Supporters argue that people spend so much of their lives at work that employers are well placed to help. Others feel that a person's body is none of the company's business. In your view, should employers take responsibility for their employees' health and fitness? Why or why not?",
+    "students": [
+      {
+        "name": "Marisol",
+        "post": "I think they should. Many health problems among working adults come from sitting for eight hours and eating whatever is quick. An employer controls the schedule and the building, so it can make healthy choices easier, for example with longer lunch breaks or standing desks. Healthier staff also take fewer sick days, so everyone benefits."
+      },
+      {
+        "name": "Henrik",
+        "post": "I'm not convinced. Once a company starts tracking who goes to the gym, health becomes one more thing you are judged on at work. People with disabilities or family duties could end up looking like bad employees. I would rather employers paid fair wages and respected working hours, and left the rest to us."
+      }
+    ],
+    "keywords": ["employer", "employee", "responsibility", "fitness", "workplace", "privacy", "pressure", "choice", "wellness program", "working hours"],
+    "sample": "I believe employers are responsible for not damaging their employees' health, but not for managing it. Marisol is right that the workplace shapes our habits, and I agree that companies should fix what they control, such as long hours, poor seating and the lack of real breaks. However, I share Henrik's concern about fitness targets. My aunt's company ran a step-count competition, and the results were posted on a screen in the lobby. She has a knee problem, so her name was always near the bottom, and she found it humiliating. That kind of program turns a private matter into a public ranking. In my opinion, the best approach is to offer options, like a subsidized gym or healthier food in the cafeteria, and then let people decide without collecting any data on them. Support should be available, but participation should never be measured.",
+    "why_effective": [
+      "The first sentence gives a clear and slightly original position by separating two kinds of responsibility: not harming health versus managing it.",
+      "It engages with both classmates by name, agreeing with part of each instead of simply choosing a side.",
+      "A specific, believable example (the step-count screen in the lobby) shows how a well-meant program can embarrass people.",
+      "It adds a new idea that neither student raised: offering support without measuring who takes part.",
+      "The final sentence sums up the argument in a short, balanced statement that is easy to remember."
+    ],
+    "vocab": [
+      { "term": "be well placed to do something", "meaning": "be in a good position to do something" },
+      { "term": "none of someone's business", "meaning": "a private matter that another person has no right to know about or control" },
+      { "term": "a wellness program", "meaning": "activities an employer organizes to improve the health of its staff" },
+      { "term": "subsidized", "meaning": "partly paid for by someone else, so that it costs you less" },
+      { "term": "humiliating", "meaning": "making you feel ashamed or foolish in front of others" },
+      { "term": "a private matter", "meaning": "something personal that should not be made public" },
+      { "term": "sick days", "meaning": "days when an employee stays away from work because of illness" }
+    ],
+    "structure_tip": "State a clear position → say where you agree with one classmate → raise a concern linked to the other → give one concrete example → finish with what employers should do instead.",
+    "pitfalls": [
+      "Listing the benefits of exercise in general instead of discussing the employer's role",
+      "Agreeing with Marisol or Henrik and stopping there, without adding a reason or example of your own",
+      "Trying to argue both sides equally, so that the reader cannot tell what you actually think"
+    ]
+  }
+}

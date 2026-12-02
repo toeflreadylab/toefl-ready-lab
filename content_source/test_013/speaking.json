@@ -1,0 +1,66 @@
+{
+  "repeat": {
+    "context": "You have just started a job at the campus mail room. Listen to your supervisor and repeat what he says.",
+    "voice": "us_m1",
+    "sentences": [
+      "Welcome to the mail room.",
+      "Let me show you around first.",
+      "Letters for students go into these numbered boxes.",
+      "Every package has to be signed for at the counter.",
+      "If a parcel doesn't fit in a box, we leave a yellow card instead.",
+      "Anything that's marked urgent should go on the shelf that's closest to the door.",
+      "Before you leave each evening, please make sure the back door's locked and the scanner's switched off."
+    ]
+  },
+  "interview": {
+    "topic": "Part-time work",
+    "voice": "uk_m1",
+    "intro": "Thanks for taking part in our study on students and part-time work. I'll ask you four questions. Please answer as honestly and naturally as you can.",
+    "questions": [
+      {
+        "q": "To start with, do you have a part-time job at the moment, or have you had one in the past? What did the job involve?",
+        "function": "personal experience",
+        "model": "Yes, I work part-time at a small bakery near my apartment. I've been there for about eight months. I usually work two mornings a week and every Saturday. My main job is serving customers at the counter, but I also help with packing orders and cleaning up at the end of the shift. Sometimes, when it's very busy, I help the bakers decorate cakes, which is my favorite part. The job isn't difficult, but the mornings start early, at six o'clock. Still, I like it because my coworkers are friendly and I get to talk to all kinds of people.",
+        "stronger": "At the moment, I work at a small family-run bakery just down the street from where I live. I've been there for most of this year, usually two early mornings during the week and a full shift on Saturdays. Officially, I'm behind the counter serving customers, but in practice I end up doing a bit of everything: packing online orders, restocking shelves and, when things get hectic, helping decorate cakes, which I secretly love. The six o'clock starts were tough at first, I'll admit. But I've come to enjoy the rhythm of it, and dealing with such a range of customers has done wonders for my confidence.",
+        "tips": [
+          "Answer both parts: whether you have a job and what it involves.",
+          "Mention how often you work and one or two specific tasks so the answer sounds real.",
+          "If you have never had a job, describe a volunteer role or a job you would like and say so clearly."
+        ]
+      },
+      {
+        "q": "If you could choose, would you rather work on campus, for example in the library, or off campus in a shop or restaurant? Why?",
+        "function": "preference",
+        "model": "I'd rather work on campus. The main reason is time. If I worked in the library, I could go straight from class to work without traveling, and I could even study during quiet periods. Campus employers also understand that students have exams, so they're usually flexible about schedules. On the other hand, off-campus jobs sometimes pay more, and you meet people outside the university, which is useful. But for me, saving time and having a boss who understands my timetable are more important. So I'd choose a campus job, like one in the library or the sports center.",
+        "stronger": "Given the choice, I'd go for a job on campus, mainly because of how much time it saves. If I worked at the library, I could walk there between lectures instead of spending forty minutes on a bus, and on quiet evenings I might even get some reading done. Campus employers also tend to work around exam periods, which a busy restaurant probably wouldn't. That said, I can see the appeal of working off campus. The pay is often better, and it gets you out of the student bubble, which isn't a bad thing. But at this stage of my degree, flexibility matters more to me than an extra dollar or two an hour.",
+        "tips": [
+          "State your choice in the first sentence, using the conditional ('I'd rather', 'I'd go for').",
+          "Give at least two reasons of different kinds, such as time and flexibility.",
+          "Briefly admit an advantage of the other option, then return to your own choice."
+        ]
+      },
+      {
+        "q": "Some people believe students shouldn't work at all during the semester, so that they can focus completely on their studies. What's your view on that?",
+        "function": "opinion",
+        "model": "I don't really agree with that. I understand the idea, because studying at university takes a lot of time and energy. But for many students, working isn't a choice. They need the money for rent and food. Also, I think a small job can actually help you study better, because you have to organize your time carefully. For example, when I started working, I stopped wasting my free afternoons. However, I think students should work only a limited number of hours, maybe ten or fifteen a week. More than that could really hurt their grades.",
+        "stronger": "I can see where that view comes from, but I think it's a bit unrealistic. For a lot of students, working isn't a lifestyle choice; it's how they pay the rent. Telling them not to work is really telling them they can't afford to study. And actually, I'd argue that a modest amount of work can sharpen your focus. When I took my job, I suddenly had far less free time, so I stopped drifting through afternoons and started planning my week properly. Where I do agree is that there's a limit. Once someone's working thirty hours a week, their studies almost inevitably suffer. So the goal should be manageable hours, not no hours at all.",
+        "tips": [
+          "Make your position clear early, even if it is a partial agreement.",
+          "Consider why some students have to work; it shows you understand the wider issue.",
+          "Use a short personal example to support a general claim."
+        ]
+      },
+      {
+        "q": "Some employers say part-time jobs teach skills that university courses don't, while others say they mostly take time away from learning. How would you weigh the benefits against the costs?",
+        "function": "evaluation",
+        "model": "I think part-time work has real value, but it depends on the job and the number of hours. University courses teach you theory, but a job teaches practical skills, like dealing with difficult customers, working in a team and being on time. Employers notice these things on a resume. On the other hand, every hour at work is an hour you can't spend studying or resting. If students get too tired, their learning suffers. So in my opinion, the benefits are greater than the costs, as long as the job doesn't take up too many hours and students still have time to rest.",
+        "stronger": "Honestly, I think both sides have a point, and the answer depends on the job and how much of it you do. A degree is good at teaching you how to think about a subject, but it rarely teaches you how to calm down an angry customer or cover for a colleague who's called in sick. Those soft skills are exactly what employers look for, and you mostly learn them by doing. The cost is time, which students never have enough of. Push the hours too far, and both your grades and your sleep suffer. So on balance, I'd say a part-time job is worth it, provided it complements your education rather than crowding it out.",
+        "tips": [
+          "This question asks you to weigh two sides, so mention a benefit and a cost before giving your verdict.",
+          "Name specific skills a job teaches instead of saying 'useful skills' in general.",
+          "Finish with a balanced conclusion that includes a condition, such as 'as long as' or 'provided that'."
+        ]
+      }
+    ]
+  }
+}

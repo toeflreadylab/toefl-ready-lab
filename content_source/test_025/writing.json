@@ -1,0 +1,152 @@
+{
+  "build": [
+    {
+      "prompt": "Where should we meet before the field trip?",
+      "pre": "Let's", "chunks": ["meet", "outside", "the main", "entrance"], "post": ".",
+      "sentence": "Let's meet outside the main entrance.",
+      "focus": "let's + base verb + place",
+      "why": "'Let's' is followed by a base verb, and the prepositional phrase of place 'outside the main entrance' comes after it."
+    },
+    {
+      "prompt": "Have you handed in your lab report?",
+      "pre": "", "chunks": ["I", "still", "haven't", "finished", "it"], "post": ".",
+      "sentence": "I still haven't finished it.",
+      "focus": "'still' with negative present perfect",
+      "why": "In negative sentences 'still' comes before the auxiliary 'haven't', and the object 'it' follows the past participle."
+    },
+    {
+      "prompt": "Why did you ask to change rooms?",
+      "pre": "The room", "chunks": ["that", "I", "was given", "was", "far too noisy"], "post": ".",
+      "sentence": "The room that I was given was far too noisy.",
+      "focus": "relative clause with a passive verb",
+      "why": "The relative clause 'that I was given' follows 'the room' directly; the main verb 'was' comes after the whole subject."
+    },
+    {
+      "prompt": "Do you know where the exchange office is now?",
+      "pre": "I have no idea", "chunks": ["where", "it", "moved", "to", "this year"], "post": ".",
+      "extra": ["did"],
+      "sentence": "I have no idea where it moved to this year.",
+      "focus": "embedded question",
+      "why": "An embedded question uses statement word order (where + subject + verb), so no auxiliary 'did' is needed. The preposition 'to' stays after the verb."
+    },
+    {
+      "prompt": "Is the new gym any good?",
+      "pre": "It's", "chunks": ["a lot", "less", "crowded", "than", "the old one"], "post": ".",
+      "sentence": "It's a lot less crowded than the old one.",
+      "focus": "comparative of inferiority with intensifier",
+      "why": "'A lot' strengthens the comparison and comes before 'less + adjective'; 'than' introduces the thing compared."
+    },
+    {
+      "prompt": "What's going on with the old chemistry building?",
+      "pre": "It", "chunks": ["is being", "turned", "into", "student", "apartments"], "post": ".",
+      "sentence": "It is being turned into student apartments.",
+      "focus": "present continuous passive",
+      "why": "The present continuous passive is 'is being' + past participle. 'Turn something into something' is the pattern, and 'student' describes 'apartments'."
+    },
+    {
+      "prompt": "Would you ever join the debate team?",
+      "pre": "I would", "chunks": ["if", "I", "didn't", "have", "a part-time job"], "post": ".",
+      "extra": ["don't"],
+      "sentence": "I would if I didn't have a part-time job.",
+      "focus": "second conditional",
+      "why": "An unreal present condition uses 'would' in the main clause and a past form in the if-clause, so 'didn't' is needed, not 'don't'."
+    },
+    {
+      "prompt": "What did your advisor suggest?",
+      "pre": "She", "chunks": ["suggested", "taking", "the statistics", "course", "in the spring"], "post": ".",
+      "extra": ["to take"],
+      "sentence": "She suggested taking the statistics course in the spring.",
+      "focus": "verb + gerund",
+      "why": "'Suggest' is followed by a gerund, not an infinitive, so 'taking' is correct. The time phrase comes after the object."
+    },
+    {
+      "prompt": "What did the librarian tell you about the books?",
+      "pre": "She told me", "chunks": ["that", "the books", "had to", "be returned", "by Monday"], "post": ".",
+      "sentence": "She told me that the books had to be returned by Monday.",
+      "focus": "reported speech with a passive modal",
+      "why": "In reported speech 'must' becomes 'had to', and the passive infinitive 'be returned' follows it. 'By Monday' gives the deadline."
+    },
+    {
+      "prompt": "Who is the woman giving the talk tonight?",
+      "pre": "She's the author", "chunks": ["whose", "novel", "we", "are reading", "in", "class"], "post": ".",
+      "sentence": "She's the author whose novel we are reading in class.",
+      "focus": "relative clause with 'whose'",
+      "why": "'Whose' shows possession and is followed immediately by the noun it owns, 'novel'; the rest of the clause has normal word order."
+    }
+  ],
+  "email": {
+    "scenario": "You and three classmates have to give a group presentation in your marketing course next week. You want to rehearse it together in the university library a few days before. The library has group study rooms and lends equipment, but you are not sure how to arrange this. Write an email to the library's front desk staff.",
+    "to": "Library Services",
+    "subject_hint": "Group room and projector for a rehearsal",
+    "bullets": [
+      "Explain why you need a room and what you are planning to do",
+      "Ask whether you can borrow a projector and what you need to do",
+      "Suggest a day and time that would suit your group"
+    ],
+    "keywords": [
+      ["presentation", "rehearse", "rehearsal", "practice", "group", "room", "classmates", "marketing"],
+      ["projector", "borrow", "equipment", "screen", "laptop", "cable", "collect", "need to"],
+      ["available", "thursday", "wednesday", "afternoon", "morning", "two hours", "from", "until"]
+    ],
+    "register": "formal",
+    "sample": "Subject: Group room and projector for a presentation rehearsal\n\nDear Library Services team,\n\nMy name is Amira Haddad, and I am a second-year business student. Three classmates and I are giving a group presentation in our marketing course next Monday, and we would like to rehearse it together in a quiet room beforehand.\n\nWould it be possible to reserve one of the group study rooms for about two hours? We would also like to practice with slides, so I would be grateful if you could tell me whether we can borrow a projector, and whether I need to collect it from the front desk or book it in advance.\n\nThursday afternoon from 2 to 4 p.m. would suit our group best. If that time is not available, Friday morning would also work for us.\n\nThank you very much for your help.\n\nBest regards,\nAmira Haddad",
+    "why_effective": [
+      "The first paragraph introduces the writer and explains the reason for the request in two sentences.",
+      "The two questions about the room and the projector are asked politely and specifically, including how to collect the equipment.",
+      "The suggested time is precise and is followed by a backup option, which makes it easy for staff to reply.",
+      "Short paragraphs, one per task, make the email easy to read quickly."
+    ],
+    "phrases": [
+      "We would like to ...",
+      "Would it be possible to reserve ...?",
+      "I would be grateful if you could tell me whether ...",
+      "... would suit our group best.",
+      "If that time is not available, ... would also work for us.",
+      "Thank you very much for your help."
+    ],
+    "pitfalls": [
+      "Asking only about the room and forgetting the projector",
+      "Saying 'sometime next week' instead of proposing a specific day and time",
+      "Writing in a very casual tone ('Hey, can we grab a room?') to staff you do not know"
+    ]
+  },
+  "discussion": {
+    "course": "Computer Ethics",
+    "professor": "Doctor Nakamura",
+    "prof_post": "This week we are looking at personal data online. In some places, people can already ask companies and search engines to remove information about them, such as old posts, photos or news stories. Supporters say this protects people from being judged forever by their past. Critics worry that it lets people hide information the public has a right to know. Should people have the right to have their online data deleted? Why or why not?",
+    "students": [
+      {
+        "name": "Lucía",
+        "post": "Yes, I think this should be a basic right. Most of us posted things as teenagers without thinking about the future. It's unfair if an embarrassing photo from years ago appears every time an employer searches our name. People change, and the internet should let them move on."
+      },
+      {
+        "name": "Kofi",
+        "post": "I'm more cautious. If anyone can delete anything, then politicians or business owners could erase stories about their mistakes. Journalists and voters need that information. Maybe ordinary people should have some protection, but a general right to delete data seems dangerous to me."
+      }
+    ],
+    "keywords": ["personal data", "delete", "privacy", "public interest", "past", "employer", "search engine", "journalism", "consent", "control"],
+    "sample": "I believe people should have this right, but with clear limits. I agree with Kofi that powerful people must not be able to erase reports about how they used their power. However, his concern can be solved by an exception for public figures and news stories, not by denying the right to everyone. What neither classmate mentioned is that most of our data is not posts at all. It is information companies collect quietly, such as our location history and shopping habits. For example, when I closed an old shopping account last year, I discovered the company still kept my address and every purchase I had made. I never agreed to that, and I should be able to make them delete it. In short, a right to deletion gives ordinary users back some control, while a public-interest exception protects the information society really needs.",
+    "why_effective": [
+      "The first sentence gives a clear position with a condition.",
+      "It answers Kofi's objection directly and offers a practical solution instead of ignoring it.",
+      "It adds a new idea that neither student raised: data collected by companies, not only posts.",
+      "A short personal example makes the argument concrete and believable.",
+      "The final sentence sums up both the benefit and the limit."
+    ],
+    "vocab": [
+      { "term": "public figure", "meaning": "a famous or powerful person, such as a politician, whose actions interest the public" },
+      { "term": "public interest", "meaning": "what is good or important for society as a whole to know" },
+      { "term": "erase", "meaning": "remove completely" },
+      { "term": "location history", "meaning": "a record of the places a phone or user has been" },
+      { "term": "give someone back control", "meaning": "let someone make decisions about something again" },
+      { "term": "move on", "meaning": "leave a past situation behind and continue with life" },
+      { "term": "with clear limits", "meaning": "allowed, but only under certain conditions" }
+    ],
+    "structure_tip": "State your position with any condition → respond to one classmate's concern → add a new point with a personal example → sum up in one sentence.",
+    "pitfalls": [
+      "Repeating Lucía's point about embarrassing photos without adding anything new",
+      "Arguing only in general terms about 'privacy' without a concrete example",
+      "Ignoring the strongest objection (hiding information the public needs)"
+    ]
+  }
+}
