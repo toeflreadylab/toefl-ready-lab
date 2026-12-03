@@ -131,11 +131,13 @@ export async function renderDashboard(main) {
 export async function renderTests(main) {
   const [index, hist, sessions] = await Promise.all([getIndex(), getHistory(), listSessions()]);
   const avail = new Map(index.map((t) => [t.number, t]));
-  const tierOf = (n) => (n <= 10 ? 'intermediate' : n <= 25 ? 'upper_intermediate' : n <= 40 ? 'advanced' : 'very_advanced');
+  const tierOf = (n) => (avail.get(n)?.tier || (n <= 10 ? 'intermediate' : n <= 25 ? 'upper_intermediate' : n <= 40 ? 'advanced' : 'very_advanced'));
+  const total = Math.max(50, ...index.map((t) => t.number));
+  const pro = total > 50;
   let filter = '';
   const table = h('tbody');
   const draw = () => {
-    mount(table, Array.from({ length: 50 }, (_, i) => i + 1).filter((n) => !filter || tierOf(n) === filter).map((n) => {
+    mount(table, Array.from({ length: total }, (_, i) => i + 1).filter((n) => !filter || tierOf(n) === filter).map((n) => {
       const t = avail.get(n);
       const att = hist.filter((a) => a.test === n && !a.drill);
       const last = att[att.length - 1];
@@ -144,7 +146,7 @@ export async function renderTests(main) {
       const status = sess ? h('span', { class: 'pill warn' }, 'In progress') : att.some((a) => a.sections.length === 4) ? h('span', { class: 'pill ok' }, 'Completed') : att.length ? h('span', { class: 'pill' }, 'Partly done') : h('span', { class: 'pill' }, 'Not started');
       return h('tr', null,
         h('td', null, h('strong', null, n)),
-        h('td', null, t ? t.title : h('span', { class: 'muted' }, '—')),
+        h('td', null, t ? t.title : h('span', { class: 'muted' }, '—'), n > 50 ? h('span', { class: 'pill ok', style: { marginLeft: '6px' } }, 'Pro') : null),
         h('td', null, tierPill(tierOf(n))),
         h('td', null, t ? status : h('span', { class: 'pill' }, 'Not yet available')),
         h('td', { class: 'small muted' }, t ? 'about 90 min' : ''),
@@ -152,7 +154,8 @@ export async function renderTests(main) {
         h('td', { class: 'right' }, t ? (sess ? h('button', { class: 'btn sm primary', onclick: () => launch(sess) }, 'Resume') : h('button', { class: 'btn sm' + (att.length ? '' : ' primary'), onclick: () => startDialog(n) }, att.length ? 'Retake' : 'Start')) : null));
     }));
   };
-  mount(main, h('div', { class: 'page-head' }, h('div', null, h('h1', null, 'Practice Tests'), h('p', null, `${index.length} complete tests available. Tests 1–10 intermediate, 11–25 upper-intermediate, 26–40 advanced, 41–50 very advanced.`)),
+  mount(main, h('div', { class: 'page-head' }, h('div', null, h('h1', null, 'Practice Tests'), h('p', null, `${index.length} complete tests available. Tests 1–10 intermediate, 11–25 upper-intermediate, 26–40 advanced, 41–50 very advanced.`,
+      pro ? ` Pro Pack tests ${51}–${total} are installed.` : ' Tests 51–60 come with the TOEFL Ready Lab Pro Pack.')),
     h('div', { class: 'seg' }, [['', 'All'], ...Object.entries(TIER_LABEL)].map(([k, l]) => h('button', { 'aria-pressed': filter === k ? 'true' : 'false', onclick: (e) => { filter = k; [...e.target.parentNode.children].forEach((b) => b.setAttribute('aria-pressed', b === e.target ? 'true' : 'false')); draw(); } }, l)))),
   h('div', { class: 'card' }, h('table', { class: 'tbl' }, h('thead', null, h('tr', null, ['Test', 'Title', 'Difficulty', 'Status', 'Duration', 'Last score', ''].map((x) => h('th', null, x)))), table)));
   draw();

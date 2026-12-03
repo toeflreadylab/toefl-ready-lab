@@ -13,9 +13,21 @@ async function getJson(url) {
   try { return await p; } catch (e) { cache.delete(url); throw e; }
 }
 
-const dir = (n) => `/data/tests/test_${String(n).padStart(3, '0')}`;
+// Tests 51+ come from the optional Pro Pack, installed as data/pro/ (index.json, tests/, audio/).
+export const FREE_TESTS = 50;
+const dir = (n) => `/data/${n > FREE_TESTS ? 'pro/' : ''}tests/test_${String(n).padStart(3, '0')}`;
 
-export async function getIndex() { return (await getJson('/data/index.json')).tests; }
+let proIndex = null;
+async function getProIndex() {
+  if (!proIndex) proIndex = getJson('/data/pro/index.json').then((j) => j.tests || []).catch(() => []);
+  return proIndex;
+}
+export async function hasPro() { return (await getProIndex()).length > 0; }
+
+export async function getIndex() {
+  const [free, pro] = await Promise.all([getJson('/data/index.json'), getProIndex()]);
+  return [...free.tests, ...pro.filter((t) => t.number > FREE_TESTS)];
+}
 
 export async function loadTest(n) {
   const [meta, reading, listening, writing, speaking, audio] = await Promise.all([
@@ -29,11 +41,12 @@ export async function loadTest(n) {
 export async function loadAnswers(n) { return getJson(`${dir(n)}/answers.json`); }
 
 export async function loadVocabulary() {
-  const [core, tests] = await Promise.all([
+  const [core, tests, pro] = await Promise.all([
     getJson('/data/vocabulary/core.json').catch(() => []),
     getJson('/data/vocabulary/test_words.json').catch(() => []),
+    getJson('/data/pro/test_words.json').catch(() => []),
   ]);
-  return { core, tests };
+  return { core, tests: [...tests, ...pro] };
 }
 export async function loadRubrics() { return getJson('/data/rubrics/rubrics.json'); }
 
