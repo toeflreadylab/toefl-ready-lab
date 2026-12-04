@@ -35,6 +35,17 @@ The local server is built from `server/ToeflServer.cs`, which is included, so yo
 
 Full instructions are in [`README.txt`](README.txt).
 
+## ⭐ Want more practice? The Pro Pack
+
+The free app stays free. If you want more, the optional **[TOEFL Ready Lab Pro Pack](https://toeflreadylab.gumroad.com/l/toefl-pro-pack)** adds:
+
+- **10 extra full practice tests (Tests 51–60)** that appear right inside this app (needs v1.1 or newer)
+- **Study Plans** (56 pages): day-by-day 2-, 4- and 8-week plans for bands 3.5, 4.5 and 5.5+
+- **Writing Guide** (44 pages) with 20 model answers and band comments
+- **Speaking Toolkit** (28 pages) with 60 MP3 drills
+
+👉 **[Get the Pro Pack on Gumroad](https://toeflreadylab.gumroad.com/l/toefl-pro-pack)**
+
 ## Videos
 
 Video guides are on the **TOEFL Ready Lab** YouTube channel: how to use the app, and a 12-part series explaining every task of the new TOEFL iBT.
